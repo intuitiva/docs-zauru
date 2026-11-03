@@ -113,32 +113,7 @@ Las entradas de texto permitidas para cada campo están especificadas en la imag
 
 ## Variaciones de Ítems
 
-Zauru le permite manejar variaciones de un mismo producto (por ejemplo: diferentes colores, tallas o materiales de un mismo artículo). Las variaciones se manejan a través de un sistema de Ítem Maestro e Ítems Hijos.
-
-Los pasos para gestionar las variaciones de un ítem son los siguientes:
-
-1. Ir al detalle del ítem que será el maestro.
-2. Seleccionar la opción "Editar Variaciones".
-
-En esta vista podrá:
-
-- Ver todos los ítems hijos (variaciones) del ítem maestro.
-- Agregar nuevos ítems como variaciones seleccionándolos de una lista de ítems similares.
-- Crear nuevos ítems hijos directamente con sus atributos de variación (ej. Color: Rojo, Talla: M).
-- Editar los atributos de cada variación (clave, valor y color).
-- Desvincular un ítem hijo del maestro.
-
-Cada ítem hijo hereda automáticamente los atributos del ítem maestro cuando este se actualiza, manteniendo la consistencia entre todas las variaciones.
-
-### Atributos de Ítem
-
-Los atributos son pares clave-valor que definen las características de las variaciones. Por ejemplo:
-
-- **Clave:** Color, **Valor:** Rojo
-- **Clave:** Talla, **Valor:** M
-- **Clave:** Material, **Valor:** Algodón
-
-Cada atributo puede tener un color asociado (útil para el módulo de Punto de Venta).
+¿Necesita manejar colores, tallas o materiales de un mismo producto? Zauru agrupa estas versiones con un Ítem Maestro y sus Ítems Hijos. Vea el tutorial [Variaciones de Ítems](/primeros-pasos/variaciones-de-items) para crearlas y editarlas.
 
 ## Importar Ítems con Precios de Venta
 
@@ -495,36 +470,6 @@ Esto devolverá un JSON similar a este:
   "gemma_q4f16_embedding": null,
   "force_as_good_for_document_external_storage_service": false,
   "extra_description": null
-}
-```
-
-### Actualizar variaciones de ítem
-```bash
-curl -v \
-  -H "Accept: application/json" \
-  -H "Content-type: application/json" \
-  -H "X-User-Email: prueba@zauru.com" \
-  -H "X-User-Token: XSDFKK09238487DLFS" \
-  -X PATCH \
-  -d '{
-    "id": "1",
-    "items": [
-      {
-        "id": "2",
-        "master_item_id": "1",
-        "item_attributes_attributes": [
-          {"key": "Color", "value": "Rojo", "color": "#FF0000"}
-        ]
-      }
-    ]
-  }' \
-  https://app.zauru.com/settings/items/1/update_item_variations.json
-```
-
-Esto devolverá un JSON similar a este:
-```json
-{
-  "status": "ok"
 }
 ```
 
