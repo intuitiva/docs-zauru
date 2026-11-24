@@ -231,6 +231,7 @@ Si la fila incluye la columna `amount`, al importarla se crea el precio sugerido
 - `price_list_id` o `price_list_name`: listado de precios al que pertenece. Si no se indica, el precio pertenece al listado general.
 - `flexible_price`: si el precio puede modificarse al facturar (valores `TRUE` o `FALSE`).
 - `flexible_price_expiration`: fecha de expiración del precio flexible (ver [Precios flexibles con fecha de expiración](#precios-flexibles-con-fecha-de-expiración)).
+- `estimated_margin`: margen esperado del precio en puntos porcentuales (ej. `25` para 25 %). Es opcional: si se deja vacío, el precio se crea sin margen esperado. Los valores deben estar entre 0 y 99.9999; si la fila trae un valor negativo, de 100 o más, o un texto que no es un número, la fila reporta el error al validarla y no se importa.
 - `tag_ids`: IDs de etiquetas separados por coma.
 
 Si la moneda o la lista de precios indicadas no existen, la fila no se importa y reporta "La moneda no existe" o "La lista de precios no existe".

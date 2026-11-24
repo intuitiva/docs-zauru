@@ -7,7 +7,7 @@ Carga los Markdown de `docs/` en Postgres para búsqueda y embeddings. Con un us
 1. Se conecta a la base de mantenimiento (`postgres` por defecto) y crea `rag` si no existe.
 2. En `rag` activa las extensiones `pg_trgm` y `vector`.
 3. Crea la tabla `data` si no existe.
-4. Recorre `docs/**/*.md`, separa el frontmatter (`title`, `sidebar_label`, `sidebar_position`) del cuerpo y hace upsert por `path`.
+4. Recorre `docs/**/*.md`, separa el frontmatter (`title`, `sidebar_label`, `sidebar_position`) del cuerpo y hace upsert por `path`. `title` y `sidebar_label` son obligatorios; si falta `sidebar_position` se usa `0` (páginas de índice `unlisted`).
 5. Borra las filas cuyo archivo ya no está en `docs/`.
 6. Pide un embedding por cada fila con `embedding` NULL y lo guarda. El texto ya quedó confirmado antes de este paso: si el servidor no responde, el import del Markdown no se revierte.
 
@@ -56,6 +56,7 @@ Copia `.env.example` a `.env`. El archivo `.env` no se sube al repositorio. Si u
 | `DOCS_PATH` | `<repo>/docs` | Carpeta de Markdown |
 | `EMBEDDING_SERVER` | — | `llamafile` (`{"content"}`) o `lmstudio` (`{"input"}`). Obligatorio si `EMBEDDING_URL` tiene valor |
 | `EMBEDDING_URL` | vacío | URL del POST de embeddings. Vacío deja `embedding` en `NULL` |
+| `EMBEDDING_MODEL` | vacío | Solo `lmstudio`: campo `model` del POST. Vacío usa el modelo por defecto del servidor |
 
 ## Tabla `data`
 
