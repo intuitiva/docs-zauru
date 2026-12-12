@@ -2,18 +2,27 @@
 /**
  * import_tutorials.mjs — Crea la base rag (si no existe), la tabla data,
  * carga los Markdown de docs/ en las columnas content y metadata (path,
- * title, sidebar_label y sidebar_position) y pide los embeddings que
- * faltan a EMBEDDING_URL. EMBEDDING_SERVER elige el formato: llamafile
- * ({"content"}) o lmstudio ({"input"}).
+ * title, sidebar_label, sidebar_position, embedding_hash y embedding_model)
+ * y pide los embeddings que faltan a EMBEDDING_URL. EMBEDDING_SERVER elige
+ * el formato: llamafile ({"content"}) o lmstudio ({"input"}).
  *
  * Uso:
  *   node import_tutorials.mjs
  *   bun import_tutorials.mjs
  *   DOCS_PATH=/ruta/a/docs node import_tutorials.mjs
+ *
+ * Opciones:
+ *   --help                Muestra esta ayuda y sale
+ *   --path a.md,b.md       Procesa solo las rutas relativas a docs/ (separadas
+ *                         por comas); omite el DELETE de limpieza
+ *   --force-embeddings     Regenera los embeddings de las filas seleccionadas
+ *                         en esta misma corrida
+ *   --audit               Solo comprueba consistencia (no escribe nada)
  */
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { createHash } from 'node:crypto';
 import pg from 'pg';
 
 const { Client } = pg;
@@ -53,6 +62,52 @@ function env(name, fallback) {
   const value = process.env[name];
   if (value === undefined || value.length === 0) return fallback;
   return value;
+}
+
+const USAGE = `Uso: node import_tutorials.mjs [opciones]
+
+Opciones:
+  --help                Muestra esta ayuda y sale
+  --path a.md,b.md       Procesa solo las rutas relativas a docs/ (separadas
+                        por comas); omite el DELETE de limpieza
+  --force-embeddings     Regenera los embeddings de las filas seleccionadas
+                        en esta misma corrida
+  --audit               Solo comprueba consistencia (no escribe nada)
+
+Sin opciones se procesan todos los archivos .md de docs/.
+`;
+
+function normalizeRelPath(value) {
+  return value.trim().replace(/\\/g, '/').replace(/^\.\//, '');
+}
+
+function parseArgs(argv) {
+  const options = { paths: null, forceEmbeddings: false, audit: false, help: false };
+  const rawPaths = [];
+  const args = argv.slice(2);
+  for (let i = 0; i < args.length; i += 1) {
+    const arg = args[i];
+    if (arg === '--help') {
+      options.help = true;
+    } else if (arg === '--path') {
+      const value = args[i + 1];
+      if (value === undefined || value.startsWith('--')) {
+        throw new Error('--path requiere una lista de rutas separada por comas');
+      }
+      rawPaths.push(...value.split(','));
+      i += 1;
+    } else if (arg === '--force-embeddings') {
+      options.forceEmbeddings = true;
+    } else if (arg === '--audit') {
+      options.audit = true;
+    } else {
+      throw new Error(`Opción desconocida: ${arg}. Usa --help para ver el uso`);
+    }
+  }
+  if (rawPaths.length > 0) {
+    options.paths = Array.from(new Set(rawPaths.map(normalizeRelPath).filter((item) => item.length > 0)));
+  }
+  return options;
 }
 
 function quoteIdent(identifier) {
@@ -215,6 +270,16 @@ async function assertCompatibleSchema(client) {
 }
 
 const EMBEDDING_DIM = 1024;
+const EMBEDDING_CONCURRENCY = 4;
+
+// El texto para el embedding es exactamente title + "\n\n" + content.
+function embeddingText(title, content) {
+  return `${title}\n\n${content}`;
+}
+
+function embeddingHash(text) {
+  return createHash('sha256').update(text, 'utf8').digest('hex');
+}
 
 function errorMessage(error) {
   if (!(error instanceof Error)) return String(error);
@@ -333,9 +398,35 @@ function embeddingClient() {
   }
 }
 
-async function fillEmbeddings(client, url, fetchEmbedding) {
+// Procesa filas con un pool de concurrencia fijo, manteniendo el orden de
+// salida determinista por finalización (cada worker toma el siguiente índice).
+async function runWithConcurrency(items, limit, worker) {
+  let next = 0;
+  async function run() {
+    while (next < items.length) {
+      const index = next;
+      next += 1;
+      await worker(items[index], index);
+    }
+  }
+  const workers = [];
+  for (let i = 0; i < Math.min(limit, items.length); i += 1) {
+    workers.push(run());
+  }
+  await Promise.all(workers);
+}
+
+async function fillEmbeddings(client, url, fetchEmbedding, paths) {
+  const where = paths
+    ? "WHERE embedding IS NULL AND metadata->>'path' = ANY($1::text[])"
+    : 'WHERE embedding IS NULL';
+  const params = paths ? [paths] : [];
   const pending = await client.query(
-    "SELECT id, metadata->>'path' AS path, content FROM data WHERE embedding IS NULL ORDER BY metadata->>'path'",
+    `SELECT id, metadata->>'path' AS path, metadata->>'title' AS title, content
+       FROM data
+       ${where}
+       ORDER BY metadata->>'path'`,
+    params,
   );
   const rows = pending.rows;
   if (rows.length === 0) {
@@ -346,20 +437,20 @@ async function fillEmbeddings(client, url, fetchEmbedding) {
   console.log(`Calculando embeddings: ${rows.length} filas en ${url}`);
   let filled = 0;
   const failed = [];
-  for (const row of rows) {
+  await runWithConcurrency(rows, EMBEDDING_CONCURRENCY, async (row) => {
     if (row.content.trim().length === 0) {
       console.log(`Sin texto, se omite: ${row.path}`);
-      continue;
+      return;
     }
 
     let vector;
     try {
-      vector = await fetchEmbedding(url, row.content);
+      vector = await fetchEmbedding(url, embeddingText(row.title, row.content));
     } catch (error) {
       const reason = errorMessage(error);
       failed.push({ path: row.path, reason });
       console.error(`Embedding vacío (error), se continúa: ${row.path} — ${reason}`);
-      continue;
+      return;
     }
 
     await client.query('UPDATE data SET embedding = $1::vector WHERE id = $2', [
@@ -368,7 +459,7 @@ async function fillEmbeddings(client, url, fetchEmbedding) {
     ]);
     filled += 1;
     console.log(`Embedding ${filled}/${rows.length}: ${row.path}`);
-  }
+  });
   console.log(`Embeddings listos: ${filled}`);
   if (failed.length === 0) return;
 
@@ -386,12 +477,120 @@ ON CONFLICT ((metadata->>'path')) DO UPDATE
 SET content = EXCLUDED.content,
     metadata = EXCLUDED.metadata,
     embedding = CASE
-      WHEN data.content IS DISTINCT FROM EXCLUDED.content THEN NULL
+      WHEN data.metadata->>'embedding_hash' IS DISTINCT FROM EXCLUDED.metadata->>'embedding_hash'
+        OR data.metadata->>'embedding_model' IS DISTINCT FROM EXCLUDED.metadata->>'embedding_model'
+      THEN NULL
       ELSE data.embedding
     END
 `;
 
+const AUDIT_THRESHOLD = 0.98;
+
+async function runAudit(options) {
+  const database = env('PGDATABASE', 'rag');
+  const embeddingUrl = env('EMBEDDING_URL', '');
+  if (embeddingUrl.length === 0) {
+    console.log('EMBEDDING_URL vacío: no se puede auditar');
+    process.exitCode = 1;
+    return;
+  }
+
+  const embeddings = embeddingClient();
+  console.log(`Auditando consistencia de embeddings en ${embeddingUrl}`);
+  console.log(`Modelo: ${env('EMBEDDING_MODEL', '')}`);
+
+  const client = new Client(clientConfig(database));
+  await client.connect();
+  try {
+    const where = options.paths ? "WHERE metadata->>'path' = ANY($1::text[])" : '';
+    const params = options.paths ? [options.paths] : [];
+    const result = await client.query(
+      `SELECT id, metadata->>'path' AS path, metadata->>'title' AS title, content,
+              embedding IS NULL AS sin_embedding
+         FROM data
+         ${where}
+         ORDER BY metadata->>'path'`,
+      params,
+    );
+    const rows = result.rows;
+    const nullRows = rows.filter((row) => row.sin_embedding);
+    const withEmbedding = rows.filter((row) => !row.sin_embedding);
+
+    const similarities = new Map();
+    await runWithConcurrency(withEmbedding, EMBEDDING_CONCURRENCY, async (row) => {
+      let vector;
+      try {
+        vector = await embeddings.fetchEmbedding(embeddingUrl, embeddingText(row.title, row.content));
+      } catch (error) {
+        console.error(`Error al recalcular el embedding de ${row.path}: ${errorMessage(error)}`);
+        similarities.set(row.id, null);
+        return;
+      }
+      const comparison = await client.query(
+        'SELECT 1 - (embedding <=> $1::vector) AS similitud FROM data WHERE id = $2',
+        [`[${vector.join(',')}]`, row.id],
+      );
+      similarities.set(row.id, comparison.rows[0].similitud);
+    });
+
+    const inconsistent = [];
+    let confirmed = 0;
+    let failed = 0;
+    for (const row of withEmbedding) {
+      const similarity = similarities.get(row.id);
+      if (similarity === undefined || similarity === null) {
+        failed += 1;
+      } else if (similarity < AUDIT_THRESHOLD) {
+        inconsistent.push({ path: row.path, id: row.id, similarity });
+      } else {
+        confirmed += 1;
+      }
+    }
+
+    console.log('\nResumen de la auditoría');
+    console.log(`Filas con embedding NULL: ${nullRows.length}`);
+    console.log(`Filas con embedding: ${withEmbedding.length}`);
+    console.log(`Discrepancias (coseno < ${AUDIT_THRESHOLD}): ${inconsistent.length}`);
+    console.log(`Correspondencias correctas: ${confirmed}`);
+    console.log(`Errores de recálculo: ${failed}`);
+
+    if (nullRows.length > 0) {
+      console.log('\nFilas con embedding NULL:');
+      for (const row of nullRows) {
+        console.log(`- ${row.path} (id: ${row.id})`);
+      }
+    }
+
+    if (inconsistent.length > 0) {
+      console.log('\nInconsistentes (coseno < 0.98):');
+      for (const item of inconsistent) {
+        console.log(`- ${item.path} (id: ${item.id}, similitud: ${item.similarity.toFixed(6)})`);
+      }
+    }
+
+    if (nullRows.length > 0 || inconsistent.length > 0 || failed > 0) {
+      process.exitCode = 1;
+    }
+    if (nullRows.length === 0 && inconsistent.length === 0 && failed === 0) {
+      console.log(`\nauditoría OK: ${confirmed} embeddings consistentes`);
+    }
+  } finally {
+    await client.end();
+  }
+}
+
 async function main() {
+  const options = parseArgs(process.argv);
+  if (options.help) {
+    console.log(USAGE);
+    return;
+  }
+
+  if (options.audit) {
+    await runAudit(options);
+    return;
+  }
+
   const database = env('PGDATABASE', 'rag');
   const docsPath =
     process.env.DOCS_PATH !== undefined && process.env.DOCS_PATH.length > 0
@@ -410,7 +609,14 @@ async function main() {
     await assertCompatibleSchema(client);
     await client.query(SCHEMA_SQL);
 
-    const files = await collectMarkdown(docsPath);
+    let files = await collectMarkdown(docsPath);
+    if (options.paths) {
+      const wanted = new Set(options.paths);
+      files = files.filter((file) => wanted.has(file.relPath));
+      if (files.length === 0) {
+        throw new Error(`Ningún archivo coincide con --path: ${options.paths.join(', ')}`);
+      }
+    }
     if (files.length === 0) {
       throw new Error(`No se encontraron archivos .md en ${docsPath}`);
     }
@@ -422,20 +628,37 @@ async function main() {
       for (const file of files) {
         const raw = await fs.promises.readFile(file.fullPath, 'utf8');
         const doc = parseDocument(raw, file.relPath);
+        doc.metadata.embedding_model = env('EMBEDDING_MODEL', '');
+        doc.metadata.embedding_hash = embeddingHash(
+          embeddingText(doc.metadata.title, doc.content),
+        );
         await client.query(UPSERT_SQL, [doc.content, JSON.stringify(doc.metadata)]);
         paths.push(doc.metadata.path);
         console.log(`Insertado: ${file.relPath}`);
       }
 
-      await client.query(
-        "DELETE FROM data WHERE NOT (metadata->>'path' = ANY($1::text[]))",
-        [paths],
-      );
+      // El DELETE de limpieza solo tiene sentido en corridas completas: con
+      // --path se borrarían las filas que no están en la lista de esta corrida.
+      if (!options.paths) {
+        await client.query(
+          "DELETE FROM data WHERE NOT (metadata->>'path' = ANY($1::text[]))",
+          [paths],
+        );
+      }
       await client.query('COMMIT');
       console.log(`Listo: ${paths.length} tutoriales en ${database}.data`);
     } catch (error) {
       await client.query('ROLLBACK');
       throw error;
+    }
+
+    if (options.forceEmbeddings) {
+      const where = options.paths
+        ? "WHERE metadata->>'path' = ANY($1::text[])"
+        : '';
+      const params = options.paths ? [options.paths] : [];
+      const forced = await client.query(`UPDATE data SET embedding = NULL ${where}`, params);
+      console.log(`Forzado: ${forced.rowCount} filas con embedding NULL`);
     }
 
     const embeddingUrl = env('EMBEDDING_URL', '');
@@ -444,7 +667,7 @@ async function main() {
     } else {
       const embeddings = embeddingClient();
       console.log(`Servidor de embeddings: ${embeddings.name}`);
-      await fillEmbeddings(client, embeddingUrl, embeddings.fetchEmbedding);
+      await fillEmbeddings(client, embeddingUrl, embeddings.fetchEmbedding, options.paths);
     }
   } finally {
     await client.end();
