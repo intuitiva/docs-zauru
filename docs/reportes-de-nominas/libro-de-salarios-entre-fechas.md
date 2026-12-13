@@ -4,7 +4,7 @@ sidebar_label: "Libro de Salarios entre Fechas"
 sidebar_position: 22
 ---
 
-Cuando un empleado pide ver el desglose completo de todo lo que ha ganado y todo lo que se le ha descontado, este es el documento que usted le muestra o le imprime. Es el libro de salarios oficial del empleado: todas sus nóminas en el rango de fechas, con cada concepto —salario, horas extra, comisiones, bonificación, beneficios, deducciones, incidencias, destajos, tiempo personal— y los totales.
+Cuando un empleado pide ver el desglose completo de todo lo que ha ganado y todo lo que se le ha descontado, este es el documento que usted le muestra o le imprime. Es el libro de salarios oficial del empleado: todas sus nóminas en el rango de fechas, con cada concepto —salario ordinario, horas extra, séptimo y feriados, vacaciones, bonificación, deducciones y total liquidado— y los totales.
 
 Para ingresar al reporte:
 

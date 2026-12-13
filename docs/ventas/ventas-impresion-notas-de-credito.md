@@ -32,7 +32,7 @@ Seleccionar la Nota de Crédito que desea imprimir en el ícono de Detalles Norm
 
 
 
-A continuación le desplegara el detalle de todos los movimientos implicados en la Nota de Crédito (Detalle NC, Cliente, Memo, Proyectos, Transacciones, Envíos Asociados, Cobros Asociados, Flujo de Trabajo), Mostrando al final del documento la opción para imprimir la Nota de Crédito.
+A continuación le desplegara el detalle de todos los movimientos implicados en la Nota de Crédito (Detalle NC, Cliente, Memo, Proyectos, Transacciones, Envíos Asociados, Cobros Asociados, Flujo de Trabajo), Mostrando al final del documento la opción para imprimir la Nota de Crédito. Las opciones de impresión aparecen solo si la empresa tiene plantillas de impresión configuradas para notas de crédito.
 
 <figure>
 

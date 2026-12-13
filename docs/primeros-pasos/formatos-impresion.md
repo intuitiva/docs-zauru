@@ -119,7 +119,7 @@ Los pasos para colocar datos son:
 <figcaption><a href="https://app.zauru.com/settings/templates/print_templates/:id/edit_data">{"https://app.zauru.com/settings/templates/print_templates/:id/edit_data"}</a></figcaption>
 </figure>
 
-Aparecerá un mensaje de éxito confirmando que la plantilla fue creada. Antes de imprimir sobre cheques o facturas reales, haga pruebas en una hoja en blanco para ver si la plantilla necesita ajustes.
+Aparecerá un mensaje de éxito confirmando que la plantilla fue actualizada. Antes de imprimir sobre cheques o facturas reales, haga pruebas en una hoja en blanco para ver si la plantilla necesita ajustes.
 
 En "Tareas Especiales" aparecen cuatro iconos: vista previa con datos de ejemplo, vista previa con las variables, editar datos y duplicar. En algunas plantillas aparece además la vista previa PDF. El siguiente ejemplo muestra cómo duplicar la plantilla de impresión.
 
@@ -612,7 +612,7 @@ curl -v \
   https://app.zauru.com/settings/templates/print_templates/1.json
 ```
 
-En caso de exito, retorna un codigo HTTP `204 No Content` (sin cuerpo).
+En caso de exito, retorna un codigo HTTP `200 OK` (sin cuerpo).
 
 ### Duplicar plantilla de impresión
 ```bash

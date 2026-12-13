@@ -44,7 +44,7 @@ Todavia no vamos a comparar la informacion de Zauru (ese es el paso 4).
 
 ### 3. Ingresar a conciliar
 
-Para conciliar hay que entrar al boton de "Conciliar" en la conciliacion recien creada.
+Para conciliar hay que entrar al icono de conciliar (el de la lista) en la conciliacion recien creada.
 
 <figure>
 
@@ -57,10 +57,10 @@ Para conciliar hay que entrar al boton de "Conciliar" en la conciliacion recien 
 
 Este es el paso donde realmente comparamos lo que dice Zauru vs. lo que dice el estado de cuenta del banco. El proceso consiste en:
 
-1. El sistema muestra todas las transacciones de la cuenta de banco en Zauru para el periodo.
+1. El sistema muestra las transacciones de la cuenta de banco en Zauru desde el primer movimiento registrado hasta el final del mes de la conciliacion, incluidas las de meses anteriores que sigan pendientes.
 2. Usted debe marcar una a una las partidas que SI aparecen en el estado de cuenta del banco.
 3. Las partidas que no aparecen en el estado de cuenta (cheques en circulacion, depositos no acreditados) se dejan sin marcar.
-4. Haga clic en "Guardar Conciliacion" para registrar las marcas.
+4. Haga clic en "Actualizar conciliación" para registrar las marcas.
 
 Puede guardar la conciliacion este cuadrada o no, y volver a editarla despues.
 

@@ -19,7 +19,7 @@ Estos tres parámetros conviene dejarlos listos antes de que un contrato empiece
 
 ### Item de Mora
 
-Cuando un cliente se atrasa en el pago de sus cuotas, el sistema le generará una orden de venta o una factura por ese cargo. Este parámetro define el item (producto o servicio) que se utilizará para ese concepto de mora.
+Cuando un cliente se atrasa en el pago de sus cuotas, el sistema le generará una orden de venta por ese cargo. Este parámetro define el servicio que se utilizará para ese concepto de mora.
 
 Si no se selecciona ningún item de mora, la funcionalidad de generar moras queda deshabilitada para todos los contratos, aunque tengan las moras configuradas individualmente.
 
@@ -35,12 +35,14 @@ Cuando un cliente tiene varias cuotas al mes, distinguir un documento de otro pu
 
 Las opciones son:
 
-1. **Número de Recurrencia** — Solo se incluye el número de cuota como referencia extra.
-2. **Fecha** — Se incluye la fecha de generación como referencia extra.
+1. **Número de Recurrencia** — Se incluye el número de cuota y el total de cuotas como referencia extra (por ejemplo, 3/12).
+2. **Fecha** — Se incluye la fecha que corresponde a la cuota como referencia extra.
 3. **Fecha + Número de Recurrencia** — Se incluye tanto la fecha como el número de cuota en la referencia extra.
+
+Cuando el tiempo entre cada cuota es mayor a 1, la referencia solo incluye el número de cuota. Si la periodicidad se mide en semanas y se elige únicamente la opción "Fecha", no se agrega referencia extra.
 
 Esta configuración aplica a todos los contratos de la entidad y permite identificar más fácilmente a qué cuota corresponde cada documento generado.
 
 ## Guardar Configuración
 
-Al hacer clic en "Guardar" (Update), los cambios se aplican inmediatamente a todos los contratos de la entidad. Los cambios en item de mora y término de pago afectan las generaciones futuras de moras. El cambio en referencia extra afecta los documentos que se generen a partir de ese momento.
+Al hacer clic en "Actualizar Configuración" (Update), los cambios se aplican inmediatamente a todos los contratos de la entidad. Los cambios en item de mora y término de pago afectan las generaciones futuras de moras. El cambio en referencia extra afecta los documentos que se generen a partir de ese momento.

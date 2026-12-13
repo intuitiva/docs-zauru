@@ -4,7 +4,7 @@ sidebar_label: "Gastos por Categoria de Beneficiario"
 sidebar_position: 32
 ---
 
-¿Quiere saber cómo se reparte su gasto entre las distintas categorías de beneficiarios, por ejemplo cuánto va a proveedores y cuánto a colaboradores? Este reporte le muestra los gastos asociados a una etiqueta (tag), agrupados por categoría de beneficiario.
+¿Quiere saber cuánto gastó con un tipo de beneficiario puntual, por ejemplo todos sus proveedores, y en qué etiquetas se reparte ese gasto? Este reporte le muestra los gastos de una categoría de beneficiario, agrupados por etiqueta (tag).
 
 Para ingresar a este reporte:
 
@@ -16,4 +16,4 @@ Para ingresar a este reporte:
 
 - **Categoria de beneficiario**.
 
-Con esta vista puede identificar rápidamente a qué tipo de beneficiario se va su dinero y evaluar si el reparto es el que esperaba.
+Con esta vista puede ver en qué etiquetas se concentra el gasto de esa categoría de beneficiario y evaluar si el reparto es el que esperaba.

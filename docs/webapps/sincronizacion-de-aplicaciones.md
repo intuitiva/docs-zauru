@@ -44,15 +44,37 @@ curl -v \
     "apps_app_sync": {
       "app_name": "Mi Webapp",
       "active": true,
-      "tables": "1,2,3"
+      "tables": "payees"
     }
   }' \
   https://app.zauru.com/apps/app_syncs.json
 ```
 
-Esto devolverá un JSON similar a este:
+En `tables` se indican los nombres de las tablas que desea sincronizar (por ejemplo `payees`), no sus identificadores.
+
+Esto devolverá un JSON similar a este, con los datos del AppSync creado y sus tablas (HTTP `201 Created`):
 ```json
-{}
+{
+  "id": 1,
+  "zid": 1,
+  "active": true,
+  "app_name": "Mi Webapp",
+  "entity_id": 2,
+  "app_sync_tables_count": 1,
+  "options": [],
+  "app_sync_tables": [
+    { "id": 3, "table_name": "payees", "sync_order": 0 }
+  ],
+  "tables": ["payees"],
+  "database_url": "postgres://usuario:clave@servidor:5432/base",
+  "webapp_tables": [],
+  "refresh_status": {
+    "operation": null,
+    "state": "idle",
+    "last_status": "",
+    "last_update": null
+  }
+}
 ```
 
 ### Actualizar sincronización
@@ -72,10 +94,7 @@ curl -v \
   https://app.zauru.com/apps/app_syncs/1.json
 ```
 
-Esto devolverá un JSON similar a este:
-```json
-{}
-```
+Devuelve el AppSync actualizado (HTTP `200 OK`) con la misma estructura del ejemplo de creación.
 
 ### Eliminar sincronización
 ```bash
@@ -88,7 +107,14 @@ curl -v \
   https://app.zauru.com/apps/app_syncs/1.json
 ```
 
-En caso de exito, retorna un codigo HTTP `204 No Content` (sin cuerpo).
+En caso de exito, retorna un codigo HTTP `200 OK` con el identificador y la confirmación de borrado:
+
+```json
+{
+  "id": 1,
+  "deleted": true
+}
+```
 
 ### Obtener columnas de un modelo
 ```bash
@@ -153,7 +179,9 @@ Esto devolverá un JSON similar a este:
   "taxpayer_registry": "string",
   "district_id": "integer",
   "default_payment_term_id": "integer",
-  "country_id": "integer"
+  "country_id": "integer",
+  "government_entity": "boolean",
+  "gateway_customer_ids": "jsonb"
 }
 ```
 
@@ -189,9 +217,13 @@ curl -v \
   https://app.zauru.com/apps/app_sync_ids_to_syncs.json
 ```
 
-Esto devolverá un JSON similar a este:
+Esto devolverá un JSON similar a este, con la lista y el estado de las sincronizaciones:
 ```json
-[]
+{
+  "app_sync_ids_to_syncs": [],
+  "sync_in_progress": false,
+  "full_refresh_in_progress": false
+}
 ```
 
 ### Ver detalle de un ID pendiente
@@ -204,9 +236,19 @@ curl -v \
   https://app.zauru.com/apps/app_sync_ids_to_syncs/1.json
 ```
 
-Esto devolverá un JSON similar a este:
+Esto devolverá un JSON similar a este, con el ID pendiente y sus errores de sincronización:
 ```json
-{}
+{
+  "id": 1,
+  "entity_id": 2,
+  "table_name": "payees",
+  "row_id": 10,
+  "action": "insert",
+  "syncing": false,
+  "created_at": "2026-08-06T04:16:14.949Z",
+  "updated_at": "2026-08-06T04:16:14.949Z",
+  "app_sync_ids_to_sync_errors": []
+}
 ```
 
 ### Eliminar un ID pendiente
@@ -220,7 +262,14 @@ curl -v \
   https://app.zauru.com/apps/app_sync_ids_to_syncs/1.json
 ```
 
-En caso de exito, retorna un codigo HTTP `204 No Content` (sin cuerpo).
+En caso de exito, retorna un codigo HTTP `200 OK` con el identificador y la confirmación de borrado:
+
+```json
+{
+  "id": 1,
+  "deleted": true
+}
+```
 
 ### Sincronizar IDs pendientes ahora
 ```bash
@@ -233,4 +282,13 @@ curl -v \
   https://app.zauru.com/apps/app_sync_ids_to_syncs/sync_now.json
 ```
 
-Esta acción no devuelve JSON; el servidor responde con una redirección (HTTP 302) una vez iniciada la sincronización.
+Con `Accept: application/json`, el servidor responde `202 Accepted` e inicia la sincronización:
+
+```json
+{
+  "started": true,
+  "message": "…"
+}
+```
+
+Si la petición se hace desde el navegador (formato HTML), redirige con HTTP 302 al listado.

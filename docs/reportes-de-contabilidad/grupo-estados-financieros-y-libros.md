@@ -8,7 +8,7 @@ Balance general, estado de resultados, flujo de caja y libros contables.
 
 - **[Balance General](/reportes-de-contabilidad/balance-general)**: Presenta activos, pasivos y capital contable de la empresa en una fecha.
 - **[Balance de Cuenta Mensual](/reportes-de-contabilidad/balance-de-cuenta-mensual)**: Muestra los movimientos de una cuenta contable y su balance mes a mes.
-- **[Estado de Resultados](/reportes-de-contabilidad/estado-resultados)**: Desglosa ingresos y gastos por categoría y muestra el resultado del período.
+- **[Estado de Resultados](/reportes-de-contabilidad/estado-resultados)**: Desglosa ingresos, costos y gastos por cuenta y muestra el resultado del período.
 - **[Estado de Resultados Categorizado](/reportes-de-contabilidad/estado-de-resultados-categorizado)**: Agrupa ingresos y gastos por categorías detalladas y muestra el resultado del período.
 - **[Flujo de Caja](/reportes-de-contabilidad/flujos-de-caja)**: Muestra las entradas y salidas de caja o efectivo en un período.
 - **[Libro de Ventas](/reportes-de-contabilidad/libro-de-ventas)**: Registra cronológicamente todas las ventas del mes para el respaldo fiscal.

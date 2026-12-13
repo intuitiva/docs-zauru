@@ -11,7 +11,7 @@ Para ingresar al reporte:
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
 3. Seleccionar "Cierre Diario de Ítems".
-4. Seleccionar el día a consultar.
+4. Seleccionar el día a consultar y, si lo desea, el punto de venta.
 
 <figure>
 

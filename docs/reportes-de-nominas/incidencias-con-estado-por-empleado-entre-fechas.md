@@ -12,6 +12,13 @@ Para ingresar al reporte:
 2. Seleccionar **"Reportes"**.
 3. Seleccionar **"Incidencias con Estado por Empleado entre Fechas"**.
 
+**Parametros**:
+
+- Empleado.
+- Rango de fechas.
+
+**Opcion de exportacion**: descarga en Excel (XLS).
+
 Con los estados a la vista sabrá cuáles incidencias están listas para incluirse y cuáles conviene revisar antes de pagar.
 
 <figure>

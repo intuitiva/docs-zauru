@@ -71,12 +71,7 @@ curl -v \
   https://app.zauru.com/support/cases/1/create_log.json
 ```
 
-Esto devolverá un JSON similar a este:
-```json
-{
-  "errors": []
-}
-```
+La respuesta devuelve el caso actualizado en formato JSON.
 
 ### crear una entrada de bitacora con delegados
 
@@ -97,9 +92,4 @@ curl -v \
   https://app.zauru.com/support/cases/1/create_log.json
 ```
 
-Esto devolverá un JSON similar a este:
-```json
-{
-  "errors": []
-}
-```
+La respuesta devuelve el caso actualizado en formato JSON.

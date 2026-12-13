@@ -23,9 +23,9 @@ Los pasos para importar facturas no pagadas son los siguientes:
 
 Le aparecerá el formulario de importación donde deberá:
 
-a. Seleccionar el archivo a importar (formato CSV, XLS o XLSX).
+a. Seleccionar el archivo a importar (formato CSV, XLS, XLSX u ODS).
 
-b. Presionar **"Importar Facturas"**.
+b. Presionar **"Importar factura"**.
 
 <figure>
 
@@ -39,6 +39,7 @@ El sistema procesará el archivo y creará las facturas no pagadas según los da
 ### Recomendaciones para la Importación
 
 - Verifique que los datos del archivo estén correctamente formateados antes de importar.
+- Cada archivo admite un máximo de 100 facturas; si tiene más, divídalo en varios archivos.
 - Asegúrese de que los clientes, ítems, vendedores y puntos de venta referenciados en el archivo ya existan en Zauru.
 - Se recomienda hacer una importación de prueba con pocos registros antes de importar el archivo completo.
 

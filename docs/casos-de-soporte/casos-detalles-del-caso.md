@@ -28,7 +28,7 @@ En la pagina de detalles del caso encontrara las siguientes secciones:
 
 - **ID** y **numero de caso**
 - **Referencia**
-- **Fecha** de creacion
+- **Fecha** de recepcion
 - **Fecha de cierre** (si ya fue cerrado)
 - **Cliente** asociado
 - **Responsable** del caso
@@ -42,7 +42,7 @@ En la pagina de detalles del caso encontrara las siguientes secciones:
 ### Suministros del Caso
 
 Listado de los productos o servicios utilizados en el caso, mostrando:
-- **Producto o servicio** (con codigo y EAN13)
+- **Producto o servicio** (con codigo)
 - **Cantidad**
 - **Precio unitario**
 - **Numero de serie** o **lote** asignado (si aplica)
@@ -68,7 +68,7 @@ Si se generaron ordenes de compra relacionadas al caso (por ejemplo, para adquir
 
 ### Bitacora del Caso
 
-Registro cronologico de las actividades realizadas en el caso. Cada entrada puede incluir:
+Si su entidad utiliza la bitacora tradicional, encontrara un registro cronologico de las actividades realizadas en el caso. Cada entrada puede incluir:
 - Fecha
 - Texto descriptivo
 - Imagenes
@@ -82,7 +82,7 @@ Si la entidad utiliza formularios personalizados para casos de soporte, en esta 
 
 ### Plantillas de Impresion
 
-En la parte superior de la pagina, si tiene plantillas de impresion configuradas, podra seleccionar una para imprimir o descargar el caso en PDF.
+En los botones de accion, al final de la pagina, si tiene plantillas de impresion configuradas, podra seleccionar una para imprimir o descargar el caso en PDF.
 
 Con la página de detalles dominada, podrá responder cualquier pregunta sobre un caso sin salir de esta pantalla. Cuando la atención esté terminada, desde aquí mismo podrá imprimir o descargar el documento, enviar el resumen por correo y revisar la rentabilidad antes de cerrar el caso.
 

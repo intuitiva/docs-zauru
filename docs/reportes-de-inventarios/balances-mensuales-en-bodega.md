@@ -28,15 +28,15 @@ Una vez se haya ingresado, se tiene que seleccionar la que se quiere observar, e
 <figcaption><a href="https://app.zauru.com/inventories/reports/monthly_warehouse_balance">{"https://app.zauru.com/inventories/reports/monthly_warehouse_balance"}</a></figcaption>
 </figure>
 
-El reporte muestra el balance de inventario mensual: saldo inicial, ingresos, egresos, egresos no entregados y saldo final para cada producto en una bodega o en todas las bodegas.
+El reporte muestra el balance de inventario mensual: saldo inicial, ingresos, egresos y saldo final para cada producto en una bodega o en todas las bodegas.
 
 **Filtros**:
 
 - **Mes y año**: periodo a consultar.
 - **Bodega**: bodega especifica o todas.
-- **Tipo de stock**: stock disponible (available) o stock fisico (available + outgoing).
+- **Tipo de stock**: stock disponible (available) o stock fisico (available + outgoing). Con el stock disponible, los egresos incluyen los egresos no entregados.
 
-**Columnas**: producto, categoria, saldo inicial, ingresos, egresos, egresos no entregados, saldo final.
+**Columnas**: codigo, producto, categoria, unidad de volumen, saldo inicial, ingresos, egresos, saldo final.
 
 **Exportacion**: disponible en formato XLS.
 

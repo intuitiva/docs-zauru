@@ -13,7 +13,7 @@ Para imprimir un caso:
 1. Ir a **"Soporte"**.
 2. Seleccionar **"Casos Abiertos"**.
 3. Hacer click sobre **"Verificar"** (ojo) en el caso deseado.
-4. En la pagina de detalles, seleccione una **plantilla de impresion** del listado desplegable.
+4. En la pagina de detalles, localice los botones de impresion: por cada plantilla de impresion disponible aparecen dos botones, **"Imprimir como «plantilla»"** y **"Descargar PDF como «plantilla»"**.
 
 <figure>
 
@@ -22,15 +22,15 @@ Para imprimir un caso:
 <figcaption><a href="https://app.zauru.com/support/cases/:id/print">{"https://app.zauru.com/support/cases/:id/print"}</a></figcaption>
 </figure>
 
-5. Haga click sobre **"Imprimir"** para ver la vista previa.
+5. Haga click sobre **"Imprimir como «plantilla»"** para abrir la vista previa del documento con esa plantilla.
 6. Presione **CTRL + P** para enviar a la impresora.
 
 ## Descargar como PDF
 
 Para descargar un caso en formato PDF:
 
-1. Siga los mismos pasos anteriores para seleccionar una plantilla de impresion.
-2. En lugar de hacer click en **"Imprimir"**, seleccione la opcion **"Descargar PDF"**.
+1. Siga los mismos pasos anteriores para ubicar los botones de impresion en la pagina de detalles.
+2. En lugar de hacer click en **"Imprimir como «plantilla»"**, haga click sobre **"Descargar PDF como «plantilla»"**.
 3. El sistema generara el archivo PDF y lo descargara automaticamente.
 
 <figure>

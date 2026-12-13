@@ -31,7 +31,7 @@ El listado muestra todas las solicitudes con su estado:
 - **Rechazado** (icono rojo): solicitud rechazada.
 - **Gozado** (icono verde con doble verificacion): solicitud aprobada y ya gozada.
 
-Cada fila muestra: ID, empleado, tipo de tiempo fuera personal, fecha de inicio, fecha de fin, dias solicitados y estado.
+Cada fila muestra: ID, empleado, tipo de tiempo fuera personal, fecha de inicio, fecha de fin, dias solicitados, notas y estado.
 
 ### Crear una solicitud de tiempo fuera personal
 
@@ -50,10 +50,10 @@ Cada fila muestra: ID, empleado, tipo de tiempo fuera personal, fecha de inicio,
 - **Fecha de inicio**: primer dia de la ausencia.
 - **Fecha de fin**: ultimo dia de la ausencia.
 - **Dias**: cantidad de dias habiles solicitados.
-- **Notas**: motivo o descripcion de la solicitud.
+- **Notas** (dentro de **"Informacion Adicional"**): motivo o descripcion de la solicitud.
 
 3. Opcionalmente, adjuntar archivos PDF de respaldo (certificado medico, carta de solicitud, etc.).
-4. Hacer clic en **"Guardar"**.
+4. Hacer clic en **"Crear"**.
 
 La solicitud queda en estado **"En proceso"**.
 
@@ -113,7 +113,7 @@ Muestra las fases del flujo de trabajo con fecha, usuario e informacion relevant
 
 1. En el detalle de la solicitud, hacer clic en **"Rechazar"** (icono de pulgar abajo).
 2. Se abre un dialogo donde debe ingresar la **"Razon del rechazo"**.
-3. Hacer clic en **"Confirmar rechazo"**.
+3. Hacer clic en **"Rechazar"**.
 4. La solicitud cambia a estado **"Rechazado"**.
 
 ### Desaprobar una solicitud
@@ -135,7 +135,7 @@ Si una solicitud fue rechazada pero aun no ha sido gozada, se puede revertir el 
 1. En el detalle de la solicitud, hacer clic en **"Editar"**.
 2. Solo se pueden editar solicitudes que esten en estado **"En proceso"** (no aprobadas ni rechazadas).
 3. Modificar los campos necesarios.
-4. Hacer clic en **"Guardar"**.
+4. Hacer clic en **"Actualizar"**.
 
 ### Borrar una solicitud
 
@@ -156,7 +156,7 @@ Para acceder a los saldos:
 
 ### Listado de saldos
 
-El listado muestra todos los empleados con su saldo de tiempo fuera personal. Se puede filtrar por:
+El listado muestra los empleados con su saldo de tiempo fuera personal. Se puede filtrar por:
 
 <figure>
 
@@ -169,11 +169,11 @@ El listado muestra todos los empleados con su saldo de tiempo fuera personal. Se
 - **Terminados**: empleados con contrato terminado.
 - **Todos**: ambos estados.
 
-Cada fila muestra: empleado, dias disponibles, dias gozados, dias pendientes.
+Cada fila muestra: empleado, fecha de inicio del contrato, dias disponibles y cantidad de eventos registrados en el historial.
 
 ### Ver detalle del saldo
 
-En el listado, hacer clic en el empleado para ver el historial completo:
+En el listado, hacer clic en el ID del saldo para ver el historial completo:
 
 <figure>
 

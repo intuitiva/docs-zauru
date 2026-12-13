@@ -28,7 +28,7 @@ El reporte muestra el estado de cuenta mensual de una cuenta contable especifica
 - **Cuenta**: cuenta contable a consultar.
 - **Mes y año**: periodo inicial.
 - **Cantidad de meses**: cuantos meses mostrar.
-- **Mostrar dolares**: si la cuenta maneja multiples monedas, muestra equivalente en dolares.
+- **Mostrar dolares**: muestra el tipo de cambio y el equivalente en dolares. Solo aparece si la empresa tiene configurado el tipo de cambio diario del Banco de Guatemala.
 
 **Informacion por transaccion**:
 

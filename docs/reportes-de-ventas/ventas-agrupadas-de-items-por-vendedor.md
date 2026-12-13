@@ -4,7 +4,7 @@ sidebar_label: "Ventas Agrupadas de Ítems por Vendedor"
 sidebar_position: 28
 ---
 
-Cuando quiere comparar el desempeño de sus vendedores sin perderse en el detalle de cada factura, esta vista agrupada le da el panorama completo. Reúne las ventas de ítems por vendedor en un solo vistazo.
+Cuando quiere revisar las ventas de ítems de un vendedor sin perderse en el detalle de cada factura, esta vista agrupada le da el panorama completo. Reúne las ventas de ítems por grupo y categoría de ítem, y puede filtrarlas por vendedor.
 
 Para ingresar al reporte:
 
@@ -12,4 +12,4 @@ Para ingresar al reporte:
 2. Seleccionar "Reportes".
 3. Seleccionar "Ventas Agrupadas de Ítems por Vendedor".
 
-Así puede ver de un vistazo quién está moviendo más producto y quién necesita apoyo.
+Así puede ver de un vistazo qué productos vendió cada vendedor y en qué categorías se concentran sus ventas.

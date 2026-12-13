@@ -27,16 +27,13 @@ Puede ver su estado de resultados global o puede seleccionar los detalles por me
 
 **Estructura**:
 
-1. **Ingresos**: agrupados por grupo de cuenta.
+1. **Ingresos**: por cuenta individual, ordenadas por grupo de cuenta.
 2. **Costos**: costo de ventas y costos operativos.
 3. **Gastos**: gastos operativos y administrativos.
 4. **Utilidad bruta**: ingresos - costos.
 5. **Utilidad neta**: utilidad bruta - gastos.
 
-**Versiones**:
-
-- **Estandar**: por cuenta individual.
-- **Por grupos de cuenta**: consolidado por grupo de cuenta.
+Para ver el consolidado por grupo de cuenta use el reporte "Estado de Resultados Categorizado".
 
 ## API (llamadas desde sistemas externos)
 

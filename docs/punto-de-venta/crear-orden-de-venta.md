@@ -24,6 +24,8 @@ e. **Cantidad**: use "+" y "-" para agregar o quitar unidades del mismo producto
 
 f. **Sujeto a impuestos**: seleccione si la orden se emitirá como factura o solo como recibo comprobante.
 
+El formulario también permite elegir el término de pago y las etiquetas de la orden.
+
 <figure>
 
 ![imagen1](/img/punto-de-venta/crear-orden-de-venta-1.png)

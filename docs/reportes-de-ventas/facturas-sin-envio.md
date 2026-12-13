@@ -4,13 +4,14 @@ sidebar_label: "Facturas Sin Envío"
 sidebar_position: 75
 ---
 
-Cuando un cliente llama preguntando por qué no le ha llegado su pedido, este reporte le muestra las facturas que no tienen envíos asociados, para detectar a tiempo las entregas pendientes.
+Cuando un cliente llama preguntando por qué no le ha llegado su pedido, este reporte le muestra las facturas emitidas que incluyen ítems con inventario o combos y que no tienen envíos asociados, para detectar a tiempo las entregas pendientes.
 
 Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
 3. Seleccionar "Facturas sin Envío".
+4. Hacer clic en "Verificar" para generar el listado.
 
 ## API (llamadas desde sistemas externos)
 
@@ -54,4 +55,4 @@ Esto devolverá un JSON similar a este:
 }
 ```
 
-Mientras el proceso se ejecuta, `status` es 1 y `percentage` va avanzando; cuando termina, `status` es 2 y `percentage` es 100.
+Mientras el proceso se ejecuta, `status` es 0 y `percentage` es 0; cuando termina, `status` es 2 y `percentage` es 100.

@@ -8,12 +8,12 @@ No todas las ausencias se tratan igual: unas vacaciones, una enfermedad o un per
 
 Para gestionar tipos de tiempo fuera personal:
 
-1. Ir a **"Nominas"**.
-2. En **"Settings"**, seleccionar **"Tipos de tiempo fuera personal"**.
+1. Ir a **"Planillas"**.
+2. En **"Configuraciones"**, seleccionar **"Tipos de tiempo fuera"**.
 
 ## Crear un tipo de tiempo fuera personal
 
-1. Hacer clic en **"Nuevo"**.
+1. Hacer clic en **"Nuevo tipo de tiempo fuera"**.
 2. Completar los campos:
 
 <figure>
@@ -23,11 +23,12 @@ Para gestionar tipos de tiempo fuera personal:
 <figcaption><a href="https://app.zauru.com/payroll/settings/personal_time_off_types/new">{"https://app.zauru.com/payroll/settings/personal_time_off_types/new"}</a></figcaption>
 </figure>
 
+- **Activa**: marcar para que el tipo esté disponible.
 - **Nombre**: nombre del tipo (ej. "Vacaciones", "Enfermedad", "Permiso personal").
 - **Descripcion**: descripcion opcional.
-- **Tipo general**: clasificacion del tipo de tiempo fuera personal.
+- **Categoría**: clasificacion del tipo de tiempo fuera personal.
 
-3. Hacer clic en **"Guardar"**.
+3. Hacer clic en **"Crear tipo de tiempo fuera personal"**.
 
 Con sus categorías listas, cada solicitud de tiempo fuera personal quedará bien clasificada desde el primer día. El siguiente paso es usarlas al registrar solicitudes de vacaciones o enfermedad, y dejar que el sistema cuide los saldos de cada empleado.
 

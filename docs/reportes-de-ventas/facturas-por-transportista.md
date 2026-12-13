@@ -11,6 +11,6 @@ Para ingresar al reporte:
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
 3. Seleccionar "Facturas por Transportista".
-4. Seleccionar el transportista y la fecha de entrega.
+4. Seleccionar el transportista (o "Todos"), la fecha de entrega y el tipo de documento: facturas, órdenes o ambos.
 
 Así cada piloto sale con su ruta clara y usted puede cuadrar lo entregado al final del día.

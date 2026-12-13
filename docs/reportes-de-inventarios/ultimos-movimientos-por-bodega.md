@@ -10,7 +10,7 @@ Para generar el reporte:
 
 1. Ir a "Inventarios" > "Reportes".
 2. Seleccionar "Ultimos movimientos por bodega".
-3. Seleccionar la bodega y el rango de fechas.
+3. Seleccionar la bodega y la fecha limite.
 4. Presionar "Generar reporte".
 
 <figure>
@@ -22,14 +22,16 @@ Para generar el reporte:
 
 **Filtros**:
 
-- **Bodega**: seleccione la bodega a consultar.
-- **Rango de fechas**: filtre por fecha de creacion.
+- **Bodega**: seleccione la bodega a consultar, o todas.
+- **Fecha limite**: solo se incluyen los productos que no tienen movimientos desde esa fecha.
+
+**Columnas**: codigo, producto, categoria, costo promedio, existencia disponible, fecha del ultimo movimiento, referencia del ultimo envio, dias desde el ultimo movimiento y fecha del primer movimiento.
 
 **Funcionamiento**:
 
 - La primera vez que consulta este reporte, se inicia la generacion en segundo plano.
 - Puede monitorear el progreso en pantalla.
-- Una vez generado, el reporte queda disponible en cache.
+- Una vez generado, el reporte queda disponible en cache durante un dia.
 - Puede refrescar el reporte para regenerarlo con datos actualizados.
 
 **Exportacion**: disponible en formato XLS.

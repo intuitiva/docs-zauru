@@ -41,7 +41,7 @@ Le aparecerán las opciones para crear un nuevo listado de precios, las opciones
 1. Si selecciona la caja de **"Activa"**, el listado de precios estará disponible para usar en el sistema.
 2. Coloque el **nombre** del listado de precios.
 3. Coloque una **descripción** del listado de precios.
-4. Marque **Exclusivo para cliente** (`client_exclusive`) si este listado de precios aplica únicamente a categorías de clientes específicas (no a agencias).
+4. Elija la **Exclusividad** (`client_exclusive`): **Cliente** para asignar el listado a categorías de clientes específicas, o **Agencia** para asignarlo a agencias o puntos de venta.
 5. Marque **Comercio electrónico** (`ecommerce`) si este listado de precios estará disponible para ventas en línea.
 6. Para guardar los cambios presione **"Crear lista de precio"**.
 
@@ -67,7 +67,7 @@ Ahora deberá editar el listado de precios para seleccionar las categorías de c
 <figcaption><a href="https://app.zauru.com/sales/settings/price_lists">{"https://app.zauru.com/sales/settings/price_lists"}</a></figcaption>
 </figure>
 
-En la vista de edición podrá:
+En la vista de edición podrá asignar categorías de clientes o agencias, según la **Exclusividad** del listado:
 
 1. Seleccionar qué **categorías de clientes** aplicarán a este listado de precios. Se muestran dos listas:
    - **Categorías seleccionadas**: Las que ya están asignadas a este listado.

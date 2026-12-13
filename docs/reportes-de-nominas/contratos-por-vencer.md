@@ -19,4 +19,12 @@ Para ingresar al reporte:
 2. Seleccionar **"Reportes"**.
 3. Seleccionar **"Contratos por Vencer"**.
 
+**Parametros**:
+
+- Días (de 1 a 30).
+
+**Opcion de exportacion**: descarga en Excel (XLS).
+
+Solo se incluyen los contratos activos que tienen fecha de terminación definida.
+
 Con esa anticipación puede preparar las renovaciones o los avisos que correspondan antes de que el plazo se cumpla.

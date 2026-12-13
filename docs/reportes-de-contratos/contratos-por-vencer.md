@@ -18,6 +18,6 @@ Para ingresar al reporte:
 2. Seleccionar "Reportes".
 3. Seleccionar "Contratos por Vencer".
 
-**Filtro disponible:** fecha hasta la cual buscar (por defecto fin del mes actual).
+**Filtro disponible:** fecha hasta la cual buscar (por defecto, fin del mes actual). Si elige una fecha anterior a hoy, el reporte usa el fin del mes actual.
 
 **Nota:** los contratos infinitos no aplican para este reporte ya que no tienen fecha de expiración.

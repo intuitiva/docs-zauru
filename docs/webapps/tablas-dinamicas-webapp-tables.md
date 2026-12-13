@@ -31,7 +31,7 @@ Nuestro listado se llamará "Tipos de monedas", el cuál necesitamos que almacen
 <figcaption><a href="https://app.zauru.com/apps/webapp_tables/new">{"https://app.zauru.com/apps/webapp_tables/new"}</a></figcaption>
 </figure>
 
-Con nuestra estructura lista, podemos ahora dar en la opción (Crear WebApp Table)
+Con nuestra estructura lista, podemos guardar la tabla.
 
 Con eso nuestra webapp table se creará y ya la tendremos lista para ser utilizada.
 
@@ -65,7 +65,7 @@ Cada columna admite uno de estos tipos de datos:
 | Fecha | `date` | Fechas. Aceptan formato ISO (`2026-08-27`), `dd/mm/yyyy` y otros formatos comunes; se muestran en formato largo. |
 | Decimal | `decimal` | Números con decimales, mostrados con separadores de miles y decimales, sin ceros finales. |
 | JSON | `json` | Estructuras JSON (objetos o arreglos), mostradas formateadas. |
-| JSON (jsonb) | `jsonb` | Igual que JSON; se almacena como tipo `jsonb` en la base de datos. |
+| JSON (jsonb) | `jsonb` | Igual que JSON. |
 | JSON (URLs de archivos) | `jsonb_urls` | Una URL o un listado de URLs. En el show de un documento vinculado, cada URL se muestra como imagen en miniatura si apunta a una imagen (jpg, png, gif, webp, svg, entre otras extensiones) o como botón de descarga en cualquier otro caso. |
 
 ## Configuración de la tabla y sus columnas
@@ -112,17 +112,21 @@ curl -v \
 Esto devolverá un JSON similar a este:
 ```json
 {
-  "id": "153",
-  "zid": "2",
-  "entity_id": "1303",
+  "id": 153,
+  "zid": 2,
+  "entity_id": 1303,
   "name": "Actualizaciones Ordenes de Trabajo",
-  "structure": "{\"image_s3_urls\": \"jsonb_urls\", \"observaciones\": \"string\", \"production_work_order_id\": \"int\"}",
-  "creator_id": "2512",
-  "updater_id": "2512",
+  "structure": {
+    "image_s3_urls": "jsonb_urls",
+    "observaciones": "string",
+    "production_work_order_id": "int"
+  },
+  "creator_id": 2512,
+  "updater_id": 2512,
   "created_at": "2026-06-22 21:45:41.980008",
   "updated_at": "2026-07-07 19:39:37.3826",
-  "hidden_in_show_columns": "[]",
-  "show_column_titles": "{}",
+  "hidden_in_show_columns": [],
+  "show_column_titles": {},
   "load_in_rowable_show": false
 }
 ```
@@ -182,20 +186,24 @@ curl -v \
   https://app.zauru.com/apps/webapp_tables/1.json
 ```
 
-Esto devolverá un JSON similar a este:
+Esto devolverá un JSON similar a este, con la tabla actualizada:
 ```json
 {
-  "id": "153",
-  "zid": "2",
-  "entity_id": "1303",
-  "name": "Actualizaciones Ordenes de Trabajo",
-  "structure": "{\"image_s3_urls\": \"jsonb_urls\", \"observaciones\": \"string\", \"production_work_order_id\": \"int\"}",
-  "creator_id": "2512",
-  "updater_id": "2512",
+  "id": 153,
+  "zid": 2,
+  "entity_id": 1303,
+  "name": "Tipos de monedas actualizado",
+  "structure": {
+    "image_s3_urls": "jsonb_urls",
+    "observaciones": "string",
+    "production_work_order_id": "int"
+  },
+  "creator_id": 2512,
+  "updater_id": 2512,
   "created_at": "2026-06-22 21:45:41.980008",
   "updated_at": "2026-07-07 19:39:37.3826",
-  "hidden_in_show_columns": "[]",
-  "show_column_titles": "{}",
+  "hidden_in_show_columns": [],
+  "show_column_titles": {},
   "load_in_rowable_show": false
 }
 ```
@@ -287,23 +295,7 @@ curl -v \
   https://app.zauru.com/apps/webapp_tables/1/edit.json
 ```
 
-Esto devolverá un JSON similar a este:
-```json
-{
-  "id": "153",
-  "zid": "2",
-  "entity_id": "1303",
-  "name": "Actualizaciones Ordenes de Trabajo",
-  "structure": "{\"image_s3_urls\": \"jsonb_urls\", \"observaciones\": \"string\", \"production_work_order_id\": \"int\"}",
-  "creator_id": "2512",
-  "updater_id": "2512",
-  "created_at": "2026-06-22 21:45:41.980008",
-  "updated_at": "2026-07-07 19:39:37.3826",
-  "hidden_in_show_columns": "[]",
-  "show_column_titles": "{}",
-  "load_in_rowable_show": false
-}
-```
+Devuelve un objeto con la tabla (`webapp_table`) y la lista de tipos disponibles (`types`), con la misma estructura del ejemplo de «Nueva webapp table (prellenado)».
 
 ### Obtener filas asociables (rowables) de una webapp table
 ```bash
@@ -347,17 +339,17 @@ curl -v \
   https://app.zauru.com/apps/webapp_tables/1/webapp_rows.json
 ```
 
-Esto devolverá un JSON similar a este:
+Esto devolverá un JSON similar a este (solo `id` y `data`):
 ```json
 [
   {
-    "id": "15171",
-    "webapp_table_id": "6",
-    "data": "{\"Otras_razones\": \"\", \"Razon_primaria\": \"Mancha Café\", \"Razon_terciaria\": \"\", \"Razon_secundaria\": \"\"}",
-    "creator_id": "2472",
-    "updater_id": null,
-    "created_at": "2023-10-04 23:47:39.990827",
-    "updated_at": "2023-10-04 23:47:39.990827"
+    "id": 15171,
+    "data": {
+      "Otras_razones": "",
+      "Razon_primaria": "Mancha Café",
+      "Razon_terciaria": "",
+      "Razon_secundaria": ""
+    }
   }
 ]
 ```
@@ -372,19 +364,27 @@ curl -v \
   https://app.zauru.com/apps/webapp_tables/1/webapp_rows.json?page=1&per_page=25
 ```
 
-Esto devolverá un JSON similar a este:
+Esto devolverá un JSON similar a este, con los datos y el resumen de paginación:
 ```json
-[
-  {
-    "id": "15171",
-    "webapp_table_id": "6",
-    "data": "{\"Otras_razones\": \"\", \"Razon_primaria\": \"Mancha Café\", \"Razon_terciaria\": \"\", \"Razon_secundaria\": \"\"}",
-    "creator_id": "2472",
-    "updater_id": null,
-    "created_at": "2023-10-04 23:47:39.990827",
-    "updated_at": "2023-10-04 23:47:39.990827"
+{
+  "data": [
+    {
+      "id": 15171,
+      "data": {
+        "Otras_razones": "",
+        "Razon_primaria": "Mancha Café",
+        "Razon_terciaria": "",
+        "Razon_secundaria": ""
+      }
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "per_page": 25,
+    "total_count": 1,
+    "total_pages": 1
   }
-]
+}
 ```
 
 ### Obtener detalle de una fila
@@ -397,16 +397,16 @@ curl -v \
   https://app.zauru.com/apps/webapp_tables/1/webapp_rows/1.json
 ```
 
-Esto devolverá un JSON similar a este:
+Esto devolverá un JSON similar a este (solo `id` y `data`):
 ```json
 {
-  "id": "15171",
-  "webapp_table_id": "6",
-  "data": "{\"Otras_razones\": \"\", \"Razon_primaria\": \"Mancha Café\", \"Razon_terciaria\": \"\", \"Razon_secundaria\": \"\"}",
-  "creator_id": "2472",
-  "updater_id": null,
-  "created_at": "2023-10-04 23:47:39.990827",
-  "updated_at": "2023-10-04 23:47:39.990827"
+  "id": 15171,
+  "data": {
+    "Otras_razones": "",
+    "Razon_primaria": "Mancha Café",
+    "Razon_terciaria": "",
+    "Razon_secundaria": ""
+  }
 }
 ```
 
@@ -429,16 +429,19 @@ curl -v \
   https://app.zauru.com/apps/webapp_tables/1/webapp_rows.json
 ```
 
-Esto devolverá un JSON similar a este:
+Esto devolverá un JSON similar a este, con la fila creada:
 ```json
 {
-  "id": "15171",
-  "webapp_table_id": "6",
-  "data": "{\"Otras_razones\": \"\", \"Razon_primaria\": \"Mancha Café\", \"Razon_terciaria\": \"\", \"Razon_secundaria\": \"\"}",
-  "creator_id": "2472",
+  "id": 15172,
+  "webapp_table_id": 1,
+  "data": {
+    "nombre": "Quetzal",
+    "estado": true
+  },
+  "creator_id": 2472,
   "updater_id": null,
-  "created_at": "2023-10-04 23:47:39.990827",
-  "updated_at": "2023-10-04 23:47:39.990827"
+  "created_at": "2026-08-06T04:16:14.949Z",
+  "updated_at": "2026-08-06T04:16:14.949Z"
 }
 ```
 
@@ -461,16 +464,19 @@ curl -v \
   https://app.zauru.com/apps/webapp_tables/1/webapp_rows/1.json
 ```
 
-Esto devolverá un JSON similar a este:
+Esto devolverá un JSON similar a este, con la fila actualizada:
 ```json
 {
-  "id": "15171",
-  "webapp_table_id": "6",
-  "data": "{\"Otras_razones\": \"\", \"Razon_primaria\": \"Mancha Café\", \"Razon_terciaria\": \"\", \"Razon_secundaria\": \"\"}",
-  "creator_id": "2472",
-  "updater_id": null,
-  "created_at": "2023-10-04 23:47:39.990827",
-  "updated_at": "2023-10-04 23:47:39.990827"
+  "id": 15172,
+  "webapp_table_id": 1,
+  "data": {
+    "nombre": "Dolar",
+    "estado": true
+  },
+  "creator_id": 2472,
+  "updater_id": 2473,
+  "created_at": "2026-08-06T04:16:14.949Z",
+  "updated_at": "2026-08-06T05:02:31.128Z"
 }
 ```
 
@@ -485,7 +491,14 @@ curl -v \
   https://app.zauru.com/apps/webapp_tables/1/webapp_rows/1.json
 ```
 
-En caso de exito, retorna un codigo HTTP `204 No Content` (sin cuerpo).
+En caso de exito, retorna un codigo HTTP `200 OK` con el identificador y la confirmación de borrado:
+
+```json
+{
+  "id": 15171,
+  "deleted": true
+}
+```
 
 ### Nueva fila (prellenado)
 ```bash
@@ -497,16 +510,23 @@ curl -v \
   https://app.zauru.com/apps/webapp_tables/1/webapp_rows/new.json
 ```
 
-Esto devolverá un JSON similar a este:
+Esto devolverá un JSON similar a este, con la tabla y una fila vacía:
 ```json
 {
-  "id": "15171",
-  "webapp_table_id": "6",
-  "data": "{\"Otras_razones\": \"\", \"Razon_primaria\": \"Mancha Café\", \"Razon_terciaria\": \"\", \"Razon_secundaria\": \"\"}",
-  "creator_id": "2472",
-  "updater_id": null,
-  "created_at": "2023-10-04 23:47:39.990827",
-  "updated_at": "2023-10-04 23:47:39.990827"
+  "webapp_table": {
+    "id": 1,
+    "name": "Tipos de monedas",
+    "structure": { "nombre": "string", "estado": "boolean" }
+  },
+  "webapp_row": {
+    "id": null,
+    "webapp_table_id": 1,
+    "data": null,
+    "creator_id": null,
+    "updater_id": null,
+    "created_at": null,
+    "updated_at": null
+  }
 }
 ```
 
@@ -520,16 +540,19 @@ curl -v \
   https://app.zauru.com/apps/webapp_tables/1/webapp_rows/1/edit.json
 ```
 
-Esto devolverá un JSON similar a este:
+Esto devolverá un JSON similar a este, con la fila y sus atributos:
 ```json
 {
-  "id": "15171",
-  "webapp_table_id": "6",
-  "data": "{\"Otras_razones\": \"\", \"Razon_primaria\": \"Mancha Café\", \"Razon_terciaria\": \"\", \"Razon_secundaria\": \"\"}",
-  "creator_id": "2472",
+  "id": 15171,
+  "webapp_table_id": 1,
+  "data": {
+    "nombre": "Quetzal",
+    "estado": true
+  },
+  "creator_id": 2472,
   "updater_id": null,
-  "created_at": "2023-10-04 23:47:39.990827",
-  "updated_at": "2023-10-04 23:47:39.990827"
+  "created_at": "2026-08-06T04:16:14.949Z",
+  "updated_at": "2026-08-06T04:16:14.949Z"
 }
 ```
 
@@ -547,10 +570,16 @@ curl -v \
   https://app.zauru.com/apps/webapp_tables/1/webapp_rows/1/associate.json
 ```
 
-Esto devolverá un JSON similar a este:
+Esto devolverá un JSON similar a este, con las asociaciones creadas:
 ```json
 {
-  "status": "ok"
+  "webapp_row_id": 1,
+  "associations": [
+    { "id": 8, "rowable_type": "Invoice", "rowable_id": 10 }
+  ],
+  "newly_created": [
+    { "id": 8, "rowable_type": "Invoice", "rowable_id": 10 }
+  ]
 }
 ```
 
@@ -566,10 +595,12 @@ curl -v \
   https://app.zauru.com/apps/webapp_tables/1/webapp_rows/1/dissociate.json
 ```
 
-Esto devolverá un JSON similar a este:
+Esto devolverá un JSON similar a este, con las asociaciones que quedan:
 ```json
 {
-  "status": "ok"
+  "webapp_row_id": 1,
+  "removed_count": 1,
+  "associations": []
 }
 ```
 
@@ -586,10 +617,12 @@ curl -v \
   https://app.zauru.com/apps/webapp_tables/1/webapp_rows/1/dissociate.json
 ```
 
-Esto devolverá un JSON similar a este:
+Esto devolverá un JSON similar a este, con las asociaciones que quedan:
 ```json
 {
-  "status": "ok"
+  "webapp_row_id": 1,
+  "removed_count": 2,
+  "associations": []
 }
 ```
 

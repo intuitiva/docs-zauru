@@ -91,7 +91,7 @@ e. Seleccione el término acordado con su proveedor: crédito o contado.
 
 f. Coloque el nombre del proveedor existente o agregue uno nuevo.
 
-g. Seleccione la orden de compra a la que agrega el cargo.
+g. Confirme el consolidado al que agrega el cargo: se selecciona automáticamente el consolidado desde el que presionó "Agregar cargo" y deje en blanco la orden de compra, ya que el cargo se asocia a una orden o a un consolidado, no a ambos.
 
 h. Seleccione el tipo de cargo y coloque el monto; en el ejemplo, "Flete terrestre". Para agregar más cargos a la misma orden, presione "+". Para crear un tipo de cargo, consulte [Tipos de cargos](/compras/tipos-de-cargos).
 

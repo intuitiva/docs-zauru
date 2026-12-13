@@ -11,5 +11,6 @@ Para ingresar al reporte:
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
 3. Seleccionar "Categoría de Ítem por Cliente".
+4. Seleccionar el período, la categoría de ítem y, si lo desea, el cliente.
 
 Con esa vista puede preparar promociones dirigidas y saber exactamente qué ofrecerle a cada cliente en su siguiente visita.

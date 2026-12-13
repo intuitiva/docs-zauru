@@ -10,7 +10,7 @@ Antes de registrar su primera orden de compra necesita tener al proveedor en el 
 
 Cada vez que empieza a comprarle a alguien nuevo, ese contacto se convierte en un proveedor en Zauru. Aquí aprenderá a crear y editar proveedores de bienes o servicios, y a mantener sus datos al día para ubicarlos fácilmente en cada compra.
 
-Para guardar sus cambios haga click sobre “Crear beneficiario” o "Editar Beneficiario"
+Para guardar sus cambios haga click sobre “Crear beneficiario” o "Actualizar beneficiario"
 
 ## Características del Proveedor:
 

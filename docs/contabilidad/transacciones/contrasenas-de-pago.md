@@ -46,7 +46,7 @@ h. Coloque la cantidad de la factura.
 
 i. Coloque la cuenta de gasto para especificar la factura o coloque Proveedores y Acreedores Locales.
 
-Presione “Crear nueva transacción”.
+Presione “Crear transacción”.
 
 <figure>
 

@@ -527,7 +527,7 @@ Esto devolverá un JSON similar a este:
 ```
 
 ### Exportar órdenes de compra
-Devuelve las órdenes de compra no pagadas y no recibidas con sus detalles, aplicando filtros opcionales por fecha, item y proveedor.
+Devuelve las órdenes de compra abiertas (las no pagadas o no recibidas, incluidas las que están pagadas pero no recibidas) con sus detalles, aplicando filtros opcionales por fecha, item y proveedor.
 ```bash
 curl -v \
   -H "Accept: application/json" \

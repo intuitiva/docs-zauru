@@ -11,7 +11,7 @@ Piense en un cliente que le compra cada semana y siempre paga con la misma tarje
 Antes de poder agregar una tarjeta de crédito a un cliente, se debe contar con lo siguiente:
 
 1. El cliente debe tener configurada su **dirección** (`address_line_1`).
-2. Si el cliente es extranjero, debe tener configurado el **país**.
+2. El cliente debe tener configurado el **país**.
 3. Debe existir al menos una **configuración de gateway** activa (vea el tutorial de "Configuraciones de Gateway/Pasarela de Pago").
 4. El gateway configurado debe tener habilitada la opción de **tokenización**.
 
@@ -35,19 +35,17 @@ Le aparecerán las opciones para agregar una nueva tarjeta de crédito. Los camp
 
 a. **Gateway**: Seleccione la configuración de gateway/pasarela de pago a través de la cual se procesará la tarjeta.
 
-b. **Tipo de tarjeta**: Seleccione si es tarjeta de crédito o débito.
+b. **Nombre del tarjetahabiente**: Coloque el nombre que aparece en la tarjeta.
 
-c. **Nombre del tarjetahabiente**: Coloque el nombre que aparece en la tarjeta.
+c. **Número de tarjeta (PAN)**: Coloque el número de la tarjeta de crédito.
 
-d. **Número de tarjeta (PAN)**: Coloque el número de la tarjeta de crédito.
+d. **CVV**: Coloque el código de seguridad de 3 o 4 dígitos.
 
-e. **CVV**: Coloque el código de seguridad de 3 o 4 dígitos.
+e. **Mes de vencimiento**: Seleccione el mes de vencimiento de la tarjeta.
 
-f. **Mes de vencimiento**: Seleccione el mes de vencimiento de la tarjeta.
+f. **Año de vencimiento**: Seleccione el año de vencimiento de la tarjeta.
 
-g. **Año de vencimiento**: Seleccione el año de vencimiento de la tarjeta.
-
-h. **Predeterminada**: Marque esta opción si desea que esta tarjeta sea la predeterminada para el cliente. Si es la primera tarjeta del cliente, se marcará automáticamente.
+g. **Predeterminada**: Marque esta opción si desea que esta tarjeta sea la predeterminada para el cliente. Si es la primera tarjeta del cliente, se marcará automáticamente.
 
 Para guardar presione **"Crear Tarjeta de Crédito"**.
 
@@ -74,7 +72,6 @@ Para ver los detalles de una tarjeta de crédito:
 En la página de detalles de la tarjeta podrá ver:
 - Los últimos 4 dígitos de la tarjeta.
 - La marca de la tarjeta (Visa, Mastercard, etc.).
-- El nombre del tarjetahabiente.
 - La fecha de vencimiento.
 - El gateway configurado.
 - El historial de **intenciones de operación** del gateway asociadas a esta tarjeta.

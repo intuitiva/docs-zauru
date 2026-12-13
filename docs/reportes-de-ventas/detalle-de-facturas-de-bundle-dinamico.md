@@ -33,6 +33,7 @@ Solo necesita indicar el **rango de fechas** (fecha inicial y fecha final) del p
 El reporte presenta una tabla de detalle con las siguientes columnas:
 
 - **Fecha**: fecha de la factura.
+- **Número de documento**: número de la factura.
 - **Bundle**: nombre del bundle dinámico facturado.
 - **Item**: nombre del ítem contenido en el bundle.
 - **Cantidad**: cantidad correspondiente al bundle padre.

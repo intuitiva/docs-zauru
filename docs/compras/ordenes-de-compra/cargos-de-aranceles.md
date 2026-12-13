@@ -4,7 +4,7 @@ sidebar_label: "Cargos de Aranceles (Impuestos de importación)"
 sidebar_position: 6
 ---
 
-Cuando su importación llega a puerto, la aduana le cobra aranceles e impuestos por cada producto, y esos montos forman parte del costo real de su mercadería. En Centroamérica, el impuesto de importación DAI (Derecho Arancelario a la Importación) aplica un porcentaje extra que varía según el tipo de ítem importado; por eso esta opción permite registrar el impuesto línea por línea, de modo que cada producto lleve su propio porcentaje y no uno igual para todos, como ocurre con el IVA. Si no registra esos cargos, el costo de su inventario queda incompleto. En este tutorial aprenderá a registrar los cargos de arancel a una orden de compra, producto por producto, para que Zauru los reparta en el costo de cada artículo de acuerdo con su póliza de importación.
+Cuando su importación llega a puerto, la aduana le cobra aranceles e impuestos por cada producto, y esos montos forman parte del costo real de su mercadería. En Centroamérica, el impuesto de importación DAI (Derecho Arancelario a la Importación) aplica un porcentaje extra que varía según el tipo de ítem importado; por eso esta opción permite registrar el monto del arancel línea por línea, de modo que cada producto lleve su propio monto y no uno igual para todos, como ocurre con el IVA. Si no registra esos cargos, el costo de su inventario queda incompleto. En este tutorial aprenderá a registrar los cargos de arancel a una orden de compra, producto por producto, para que Zauru los reparta en el costo de cada artículo de acuerdo con su póliza de importación.
 
 Los pasos para agregar aranceles a una orden de compra son los siguientes:
 

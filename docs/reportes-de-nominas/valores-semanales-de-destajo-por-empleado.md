@@ -21,6 +21,10 @@ Para ingresar al reporte:
 
 **Parametros**:
 
-- Rango de fechas (semana).
+- Semana.
+- Ubicación.
+- Incluir beneficios y deducciones.
+
+**Opcion de exportacion**: descarga en Excel (XLS).
 
 Es la forma más rápida de ver cómo se distribuyó el trabajo por destajo durante la semana.

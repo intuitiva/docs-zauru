@@ -254,7 +254,7 @@ Esto devolverá un JSON similar a este:
 
 ## Obtener agencias válidas para un conjunto de ítems
 
-Dado un listado de ítems y cantidades, devuelve las agencias que tienen existencias suficientes para cumplir con el pedido.
+Dado un listado de ítems y cantidades, devuelve las agencias que tienen existencias suficientes para cumplir con el pedido. Si al menos una agencia cumple, `status` es `200` y `data` las lista; si ninguna cumple, `status` es `500` y `data` detalla, por agencia, el máximo disponible de cada ítem faltante.
 
 ```bash
 curl -v \
@@ -339,7 +339,7 @@ Esto devolverá un JSON similar a este:
 }
 ```
 
-## Obtener monedas activas
+## Obtener monedas
 
 ```bash
 curl -v \
@@ -563,7 +563,7 @@ curl -v \
     "print_template_id": "1",
     "quote": {
       "taxable": "1",
-      "date": "2024-05-01",
+      "date_raw": "2024-05-01",
       "subtotal": "100.00",
       "total": "100.00"
     },
@@ -578,10 +578,12 @@ curl -v \
 Esto devolverá un JSON similar a este:
 ```json
 {
-  "quote_html": "",
-  "error": "undefined method `date=' for #<Quote:0x00000001181379c8 @taxable=\"1\">\n\n        send(\"#{name}=\", value)\n        ^^^^\nDid you mean?  date"
+  "quote_html": "<html>…</html>",
+  "error": null
 }
 ```
+
+Si la petición falla, el HTML llega vacío y el detalle aparece en `error`.
 
 ## Generar PDF de una cotización desde una plantilla
 
@@ -599,7 +601,7 @@ curl -v \
     "print_template_id": "1",
     "quote": {
       "taxable": "1",
-      "date": "2024-05-01",
+      "date_raw": "2024-05-01",
       "subtotal": "100.00",
       "total": "100.00"
     },
@@ -633,7 +635,7 @@ curl -v \
     "attachment_name": "cotizacion.pdf",
     "quote": {
       "taxable": "1",
-      "date": "2024-05-01",
+      "date_raw": "2024-05-01",
       "subtotal": "100.00",
       "total": "100.00"
     },
@@ -661,7 +663,7 @@ curl -v \
     "print_template_id": "1",
     "quote": {
       "taxable": "1",
-      "date": "2024-05-01",
+      "date_raw": "2024-05-01",
       "subtotal": "100.00",
       "total": "100.00"
     },
@@ -676,10 +678,12 @@ curl -v \
 Esto devolverá un JSON similar a este:
 ```json
 {
-  "status": 5,
-  "message": "undefined method `date=' for #<Quote:0x0000000117ad6c00 @taxable=\"1\">\n\n        send(\"#{name}=\", value)\n        ^^^^\nDid you mean?  date"
+  "status": 1,
+  "url": "https://…/cotizacion.pdf"
 }
 ```
+
+Si la petición falla, `status` es `5` y el detalle aparece en `message`.
 
 ## Enviar correo con archivo adjunto
 
@@ -819,63 +823,15 @@ curl -v \
 Esto devolverá un JSON similar a este:
 ```json
 {
-  "id": "2080191",
-  "zid": "87",
-  "id_number": null,
-  "active": true,
-  "name": "Cliente CRM",
-  "vendor": false,
-  "buyer": true,
-  "tin": "12345678-9",
-  "reference": null,
-  "address_line_1": null,
-  "address_line_2": null,
-  "delivery_address": null,
-  "currency_id": "1",
-  "credit_limit": "0.0",
-  "payee_category_id": null,
-  "web": null,
-  "phone": null,
-  "email": null,
-  "contact": null,
-  "contact_phone": null,
-  "contact_email": null,
-  "contact2": null,
-  "contact2_phone": null,
-  "contact2_email": null,
-  "notes": null,
-  "entity_id": "1303",
-  "updater_id": "23",
-  "created_at": "2026-08-06 04:12:08.19016",
-  "updated_at": "2026-08-06 04:12:08.19016",
-  "employee_id": null,
-  "service_provider": true,
-  "invoices_in_credit_limit": null,
-  "payment_delay_in_credit_limit": false,
-  "pdf": null,
-  "image": null,
-  "excempt": false,
-  "small_taxpayer": false,
-  "foreign": false,
-  "latitude": null,
-  "longitude": null,
-  "great_contributor": null,
-  "tax_withholding_agent": false,
-  "subject_to_withholding_taxes": false,
-  "personal_identification_number": null,
-  "client_for_export": false,
-  "payee_activity_id": null,
-  "city_id": null,
-  "taxpayer_registry": null,
-  "district_id": null,
-  "default_payment_term_id": null,
-  "country_id": null
+  "status": "ok"
 }
 ```
 
+Si los datos no son válidos, la respuesta es `422` con la lista de errores.
+
 ## Crear orden de venta (Sales Order)
 
-Crea una orden de venta (factura no pagada) a partir de los detalles de la cotización.
+Crea una orden de venta a partir de los detalles de la cotización. La orden queda sin emitir, por lo que todavía no es una factura no pagada.
 
 ```bash
 curl -v \

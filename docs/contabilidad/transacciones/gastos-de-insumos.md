@@ -36,7 +36,7 @@ g. Coloque la cantidad por la que fue el gasto.
 
 h. Aquí deberá seleccionar la cuenta del gasto, en el ejemplo seleccionamos la cuenta “Insumos de Oficina” para registrar este gasto, pero usted podría crear cuentas mas especificas de gastos como “Lapiceros”, “Papel Higienico”, etc. Para llevar un control mas detallado de sus gastos.
 
-Para crear el gasto seleccione “Crear Transacción” en la parte de abajo.
+Para crear el gasto seleccione “Crear transacción” en la parte de abajo.
 
 <figure>
 

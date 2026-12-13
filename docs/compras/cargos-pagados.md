@@ -11,8 +11,7 @@ sidebar_position: 19
 Los pasos para ver los cargos pagados son los siguientes:
 
 1. Ir a "Compras".
-2. Seleccionar "Cargos".
-3. Seleccionar la pestana "Cargos Pagados".
+2. Seleccionar "Cargos Pagados".
 
 <figure>
 
@@ -23,8 +22,7 @@ Los pasos para ver los cargos pagados son los siguientes:
 
 Le aparecera un listado con todos los cargos que han sido pagados. En este listado puede:
 
-- Filtrar por proveedor, fecha, termino de pago, consolidado y orden de compra.
-- Buscar por numero de cargo, referencia o factura.
+- Buscar por número de cargo, referencia, factura, proveedor, orden de compra o monto en el cuadro "Filtrar".
 - Ordenar por cualquiera de las columnas mostradas.
 
 ## Ver detalles de un cargo pagado
@@ -32,9 +30,8 @@ Le aparecera un listado con todos los cargos que han sido pagados. En este lista
 Los pasos para ver los detalles de un cargo pagado son:
 
 1. Ir a "Compras".
-2. Seleccionar "Cargos".
-3. Seleccionar "Cargos Pagados".
-4. Seleccionar "Detalles" (El Ojo) en el cargo que desea consultar.
+2. Seleccionar "Cargos Pagados".
+3. Seleccionar "Detalles" (El Ojo) en el cargo que desea consultar.
 
 <figure>
 
@@ -79,10 +76,9 @@ A veces, después de pagar, se da cuenta de que el número de factura quedó mal
 Los pasos para editar un cargo pagado son:
 
 1. Ir a "Compras".
-2. Seleccionar "Cargos".
-3. Seleccionar "Cargos Pagados".
-4. Seleccionar "Detalles" en el cargo que desea editar.
-5. Seleccionar "Editar".
+2. Seleccionar "Cargos Pagados".
+3. Seleccionar "Detalles" en el cargo que desea editar.
+4. Seleccionar "Editar".
 
 <figure>
 

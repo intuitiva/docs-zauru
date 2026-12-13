@@ -72,9 +72,9 @@ Al crear o editar un término de pago, dispone de opciones contables avanzadas:
 
 Los términos de pago permiten configurar asientos contables adicionales que se generarán automáticamente al emitir una factura:
 
-- **Asientos extra (extra_entries)**: Definición de asientos contables adicionales en formato JSON.
-- **Valores flexibles de asientos (flexible_entries_values)**: Permite que los valores de los asientos extra sean editables al momento de facturar.
-- **Etiquetas de asientos flexibles (flexible_entries_tags)**: Etiquetas asociadas a los asientos flexibles.
+- **Asientos extra**: Número de divisiones (de 0 a 9) en las que se reparte el total de la factura en partes iguales.
+- **Valores flexibles de asientos**: Permite que los valores de los asientos extra sean editables al momento de facturar.
+- **Etiquetas de asientos flexibles**: Etiquetas asociadas a los asientos flexibles.
 - **Memo**: Nota o memo asociado al término de pago.
 
 ## Especificar Categorías de Clientes
@@ -129,7 +129,7 @@ Al hacer click sobre un término de pago en la lista, podrá ver:
 Para eliminar un término de pago:
 
 1. En la lista de términos de pago, localice el que desea eliminar.
-2. Haga click sobre **"Destruirlo"**.
+2. Haga click en el ícono de eliminar de la fila. La opción solo aparece si el término de pago no tiene categorías de clientes ni facturas asociadas.
 
 ## API (llamadas desde sistemas externos)
 

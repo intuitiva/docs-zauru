@@ -17,7 +17,7 @@ Si su negocio fabrica productos, consume inventario internamente o necesita cont
 
 ### Listas de Materiales (BOM)
 - Creacion, edicion y eliminacion de listas de materiales.
-- Definicion de materias primas con cantidades y bodegas de origen.
+- Definicion de materias primas con cantidades y descripcion por linea.
 - Definicion de subproductos esperados con cantidades.
 - Asignacion de bodega predeterminada para producto terminado.
 - Agrupacion y busqueda de items manufacturables.
@@ -49,7 +49,7 @@ Si su negocio fabrica productos, consume inventario internamente o necesita cont
 - Soporte para items individuales y paquetes (bundles).
 - Explosion de paquetes en sus componentes individuales.
 - Asignacion de lotes y numeros de serie en lineas de detalle.
-- Asignacion de responsable, factura relacionada, agencia de destino y centro de costos.
+- Asignacion de responsable, factura relacionada y centro de costos por linea.
 - Cierre con generacion de movimientos de inventario y asientos contables.
 - Reapertura de ordenes de trabajo cerradas.
 - Impresion y descarga de PDF.

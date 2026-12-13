@@ -20,7 +20,7 @@ Los pasos para facturar un caso son los siguientes:
 </figure>
 
 
-Le aparecerán las opciones para crear un nuevo caso, para que se facture cuando usted cree el caso, tiene que colocar si el caso es por garantía o cortesía, esto hara que al mismo tiempo que se crea el caso, se emita una factura a nombre del cliente por la cantidad que usted coloque en los “Detalles” del caso.
+Le aparecerán las opciones para crear un nuevo caso. Al guardarlo, el sistema crea automaticamente una factura asociada a nombre del cliente por la cantidad que usted coloque en los "Detalles" del caso; esa factura queda como pedido y se emite cuando se cierra el caso. Si marca el caso como garantía o cortesía, el total del caso y de la factura queda en cero.
 
 <figure>
 
@@ -91,7 +91,7 @@ Esto devolverá un JSON similar a este:
 ```
 
 ### Crear un caso facturable
-Crea el caso y emite automaticamente la factura por la cantidad colocada en los detalles. Las banderas `warranty` y `courtesy` controlan si el caso se factura.
+Crea el caso y genera automaticamente la factura por la cantidad colocada en los detalles; la factura se emite al cerrar el caso. Las banderas `warranty` y `courtesy` controlan si el caso se cobra: con garantía o cortesía el total del caso queda en cero.
 ```bash
 curl -v \
   -H "Accept: application/json" \

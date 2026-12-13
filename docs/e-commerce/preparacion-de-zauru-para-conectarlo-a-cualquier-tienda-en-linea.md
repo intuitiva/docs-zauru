@@ -57,5 +57,6 @@ Los campos principales que se configuran en esta sección son:
 7. **Usuario de e-commerce** — El usuario asignado para procesar las solicitudes de e-commerce.
 8. **URL de producción** — La URL de la tienda en línea en producción.
 9. **URL de pruebas** — La URL de la tienda en línea en pruebas.
+10. **Entregar automáticamente los envíos de abastecimiento** — Si se activa, los envíos entre bodegas que abastecen la bodega de despacho se entregan de inmediato en lugar de quedar solo registrados.
 
 Con esta preparación lista, Zauru queda a un paso de recibir pedidos de cualquier tienda en línea. Lo que sigue es afinar los parámetros en la configuración avanzada del módulo y, si su tienda es WooCommerce, dejar lista la conexión de ese lado.

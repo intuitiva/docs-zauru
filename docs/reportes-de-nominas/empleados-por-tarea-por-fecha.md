@@ -22,6 +22,7 @@ Para ingresar al reporte:
 **Parametros**:
 
 - Tipo de destajo.
+- Ubicación.
 - Rango de fechas.
 
 **Opcion de exportacion**: descarga en Excel (XLS).

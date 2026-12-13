@@ -4,10 +4,9 @@ sidebar_label: "Clientes"
 unlisted: true
 ---
 
-Cartera asignada al vendedor, estado de cuenta y clientes nuevos o perdidos.
+Estado de cuenta y registro de facturas, pagos y saldos de cada cliente.
 
-- **[Registro de Clientes entre Meses](/reportes-de-ventas/registro-de-clientes-entre-meses)**: Compara dos meses y muestra clientes nuevos, mantenidos y perdidos.
-- **[Estado de Cuenta del Cliente](/reportes-de-ventas/estado-de-cuenta-del-cliente)**: Muestra facturas, pagos, notas de crédito y saldos de un cliente.
-- **[Mis Clientes](/reportes-de-ventas/mis-clientes)**: Reúne los clientes asignados al vendedor, con ventas, facturación y estado de cuenta.
+- **[Registro de Clientes entre Meses](/reportes-de-ventas/registro-de-clientes-entre-meses)**: Detalla, para un cliente y un período de meses, sus facturas, pagos y saldos.
+- **[Estado de Cuenta del Cliente](/reportes-de-ventas/estado-de-cuenta-del-cliente)**: Muestra facturas, pagos y saldos de un cliente.
 
 Volver a [Reportes de Ventas](/reportes-de-ventas).

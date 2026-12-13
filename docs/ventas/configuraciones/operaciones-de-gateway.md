@@ -49,12 +49,14 @@ b. **Rango de fechas**:
 
 Para cada operación de gateway, se muestra la siguiente información:
 
-- **Fecha y hora** de la operación.
-- **Gateway configurado** utilizado.
-- **Cliente (beneficiario)** asociado a la operación.
-- **Tarjeta de crédito** utilizada (si aplica).
-- **Estado** de la operación (exitosa o con error).
-- **Mensaje de error** (si la operación falló).
+- El **ID** de la operación.
+- El **tipo de operación**.
+- El **estado** de la operación (exitosa o con error).
+- El **gateway configurado** utilizado.
+- El **cliente (beneficiario)** asociado a la operación.
+- El **pago** relacionado, si existe.
+- El **monto** y la moneda de la operación.
+- La **fecha y hora** de la operación.
 
 ## Ver Detalles de una Operación
 
@@ -64,6 +66,7 @@ Para ver los detalles completos de una operación de gateway:
 2. Se mostrarán los detalles completos incluyendo:
    - Los datos de la solicitud enviada al gateway.
    - La respuesta recibida del gateway.
+   - El mensaje de error, si la operación falló.
    - Cualquier metadata adicional de la operación.
 
 <figure>

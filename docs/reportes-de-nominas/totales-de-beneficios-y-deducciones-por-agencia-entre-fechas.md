@@ -4,7 +4,7 @@ sidebar_label: "Totales de Beneficios y Deducciones por Agencia entre Fechas"
 sidebar_position: 14
 ---
 
-Si quiere comparar cuánto pesan los beneficios y las deducciones en cada agencia o sucursal, este reporte se lo presenta agrupado por agencia en el rango de fechas que elija. Le sirve, por ejemplo, para preparar el análisis de costos laborales del mes o para detectar dónde se concentran las deducciones.
+Si quiere comparar cuánto pesa un beneficio o una deducción en cada agencia o sucursal, este reporte se lo presenta filtrado por agencia y por tipo de beneficio o deducción, en el rango de fechas que elija. Muestra una fila por empleado y una columna por corrida de nómina, con el total del empleado al final. Le sirve, por ejemplo, para preparar el análisis de costos laborales del mes o para detectar dónde se concentran las deducciones.
 
 Para ingresar al reporte:
 
@@ -22,6 +22,8 @@ Para ingresar al reporte:
 **Parametros**:
 
 - Rango de fechas.
+- Ubicación.
+- Beneficio o deducción.
 
 **Opcion de exportacion**: descarga en Excel (XLS).
 

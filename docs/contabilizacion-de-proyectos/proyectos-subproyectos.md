@@ -4,9 +4,7 @@ sidebar_label: "Subproyectos"
 sidebar_position: 6
 ---
 
-Cuando un proyecto es muy grande — por ejemplo, una obra que incluye cimentación, estructura y acabados, o un proyecto con varias fases — llevarlo como un solo bloque puede volverse confuso. En esos casos conviene dividirlo en subproyectos, de modo que cada fase tenga su propio control de gastos e ingresos sin perder la visión del proyecto completo. El siguiente video le muestra cómo crearlos y aprovecharlos al máximo.
-
-Este video muestra como poder utilizarlos y aprovecharlos al máximo:
+Cuando un proyecto es muy grande — por ejemplo, una obra que incluye cimentación, estructura y acabados, o un proyecto con varias fases — llevarlo como un solo bloque puede volverse confuso. En esos casos conviene dividirlo en subproyectos, de modo que cada fase tenga su propio control de gastos e ingresos sin perder la visión del proyecto completo. El siguiente video le muestra cómo crearlos y aprovecharlos al máximo:
 
   <video controls="true" allowfullscreen="true"><source src="https://res.cloudinary.com/hurynnu8i/video/upload/v1448544355/subproyectos_ihdztf.mp4" type="video/mp4"/></video>
 

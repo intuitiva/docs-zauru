@@ -54,7 +54,7 @@ Al crear una auditoría, tiene múltiples opciones para agregar productos al lis
 - **"+10 Aleatorio"**: Agrega diez productos aleatorios con stock.
 - **"+Todos"**: Agrega todos los productos que tengan algún movimiento en la bodega.
 - **"+Todos (existencia > 0)"**: Agrega todos los productos que tengan stock disponible mayor a cero.
-- **"+Todos (incluyendo sin existencia)"**: Agrega absolutamente todos los productos, incluso los que no tienen stock.
+- **"+Todos (incluyendo sin existencia)"**: Agrega todos los productos con registro de existencia en la bodega; en la práctica obtiene la misma lista que "+Todos".
 
 ### Botones Vista Previa y Refrescar
 
@@ -85,12 +85,14 @@ En los detalles de la auditoría encontrará:
 
 - **Fecha de la auditoría**.
 - **Bodega auditada**.
+- **Tipo de existencia**: "Física" o "Disponible", según la opción elegida al crear la auditoría.
 - **Listado de productos** con:
+  - **Código** e **Ítem**.
   - **Cantidad observada**: Lo que usted contó físicamente.
-  - **Cantidad del sistema**: Lo que Zauru tiene registrado (considerando disponible y saliente).
+  - **Cantidad del sistema**: Lo que Zauru tiene registrado según el tipo de existencia elegido.
   - **Diferencia**: La diferencia entre lo observado y el sistema. Una diferencia positiva significa que hay más de lo registrado (sobrante). Una diferencia negativa significa que hay menos de lo registrado (faltante).
-  - **Costo promedio**: El costo unitario promedio del producto a la fecha de la auditoría.
-  - **Costo total de la diferencia**: La diferencia multiplicada por el costo promedio.
+
+El **costo promedio** del producto a la fecha de la auditoría y el **costo total de la diferencia** (la diferencia multiplicada por el costo promedio) forman parte del reporte de costos que se exporta desde los detalles de la auditoría.
 
 <figure>
 
@@ -101,11 +103,11 @@ En los detalles de la auditoría encontrará:
 
 ### Modo de stock disponible vs stock físico
 
-Al visualizar los detalles de la auditoría, puede alternar entre:
-- **Usar stock disponible (available)**: Compara contra la cantidad disponible (lo que está físicamente en bodega y no está reservado).
-- **Usar stock físico (available + outgoing)**: Compara contra la cantidad total incluyendo lo que está reservado para salir.
+Al crear o editar la auditoría, el campo "Tipo de existencia" permite elegir entre:
+- **Disponible**: compara contra la cantidad disponible (lo que está físicamente en bodega y no está reservado).
+- **Físico**: compara contra la cantidad total, disponible más lo reservado para salir.
 
-Esta opción afecta cómo se calculan las diferencias.
+Esta opción afecta cómo se calculan las diferencias y se puede modificar mientras la auditoría no tenga envíos generados (ver "Editar una auditoría").
 
 ### Actualizar cantidades del sistema
 
@@ -114,7 +116,7 @@ Si las cantidades del sistema cambiaron después de crear la auditoría (por eje
 1. Abra los detalles de la auditoría.
 2. Seleccione "Actualizar cantidades del sistema".
 
-Esto refrescará las cantidades del sistema para reflejar el estado actual del inventario.
+Esto refrescará las cantidades del sistema para reflejar el estado actual del inventario. La opción solo aparece cuando al menos una cantidad del sistema ya no coincide y la auditoría no tiene envíos generados.
 
 ## Reemplazar auditoría con Excel
 
@@ -122,10 +124,10 @@ Si tiene los datos de la auditoría en una plantilla de Excel, puede reemplazar 
 
 1. Ir a "Inventarios".
 2. Seleccionar "Auditorías".
-3. Buscar la auditoría que desea modificar.
+3. Abrir la auditoría que desea modificar.
 4. Seleccionar "Reemplazar con Excel".
-5. Cargue el archivo Excel con los datos de la auditoría.
-6. Presione "Reemplazar".
+5. Cargue el archivo Excel con los datos de la auditoría. El archivo debe tener los nombres de columna en la primera fila e incluir una columna `code` o `ean13` y una columna `quantity`.
+6. Presione "Importar item".
 
 Esto actualizará todas las cantidades observadas de la auditoría con los valores del archivo Excel.
 
@@ -135,6 +137,8 @@ Una vez que ha identificado las diferencias en la auditoría, puede generar auto
 
 1. Abra los detalles de la auditoría.
 2. Seleccione "Generar envíos".
+
+La opción aparece cuando la auditoría tiene diferencias y todos sus envíos, si los hay, están anulados. Los ajustes se generan solo para los productos de tipo normal.
 
 Zauru creará automáticamente:
 
@@ -156,7 +160,7 @@ Los asientos contables utilizan:
 Si los asientos automáticos no se generaron (o si desea regenerarlos):
 
 1. Abra los detalles de la auditoría.
-2. En la sección de envíos generados, seleccione "Crear asiento contable".
+2. Seleccione "Crear asiento contable".
 
 ## Desasociar envíos devueltos
 

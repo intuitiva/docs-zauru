@@ -16,8 +16,8 @@ Para generar el reporte:
 **Filtros**:
 
 - **Mes y año**: seleccione el periodo a consultar.
-- **Empleado**: seleccione el empleado (booker) que realizo las producciones.
+- **Empleado**: seleccione el empleado (booker) que realizo las producciones. Solo aparecen los empleados activos con control de inventario.
 
-**Columnas**: producto, cantidad producida, fecha de entrega, referencia del envio.
+**Columnas**: numero de envio, beneficiario, referencia, fecha de entrega, bodega de origen, cantidad de items y nota.
 
 Con esta información podrá reconocer el aporte de cada empleado a la producción del mes y conversar con datos concretos sobre el desempeño.

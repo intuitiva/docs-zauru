@@ -1,6 +1,6 @@
 ---
-title: "Ingresos del Cliente Agrupado por Proyecto Ingresos del Cliente Agrupado por Proyecto"
-sidebar_label: "Ingresos del Cliente Agrupado por Proyecto Ingresos del Cliente Agrupado por Proyecto"
+title: "Ingresos del Cliente Agrupado por Proyecto"
+sidebar_label: "Ingresos del Cliente Agrupado por Proyecto"
 sidebar_position: 18
 ---
 

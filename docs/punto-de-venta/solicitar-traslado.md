@@ -56,7 +56,7 @@ c. **Referencia**: Coloque una breve referencia para identificar la solicitud (o
 
 d. **Fecha de entrega planificada**: Fecha en que espera recibir los productos.
 
-e. **Solicitante**: Empleado que realiza la solicitud. Se asigna automaticamente.
+e. **Solicitante**: Empleado que realiza la solicitud. Se asigna automaticamente al abrir el formulario; puede cambiarlo en la lista.
 
 f. **Transportista**: Seleccione el transportista encargado del traslado (opcional).
 
@@ -65,8 +65,6 @@ g. **Productos**: Navegue por las categorias y seleccione los productos que dese
 h. **Paquetes (Bundles)**: Si tiene paquetes de productos stockeables, puede seleccionarlos y el sistema desglosara automaticamente sus componentes.
 
 i. **Cantidad solicitada**: Especifique la cantidad que necesita de cada producto.
-
-j. **Referencia por linea**: Puede agregar una referencia en cada linea de producto (opcional).
 
 Presione "Guardar" para crear la solicitud de traslado.
 

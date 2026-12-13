@@ -11,6 +11,6 @@ Para ingresar al reporte:
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
 3. Seleccionar "Costos de Ítems en Facturas en una Fecha".
-4. Seleccionar el rango de fechas.
+4. Seleccionar el mes, el año y la cantidad de meses.
 
 Con él sustenta el costo de ventas del período y cuadra la contabilidad sin repasar factura por factura.

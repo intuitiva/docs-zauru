@@ -37,7 +37,7 @@ f. Coloque la cantidad por la que se va efectuar el cheque.
 
 g. Coloque la cuenta de gasto “salarios”, también puede agregar mas cuentas en un mismo pago, como “comisiones”, “gasolina”, etc. para desglosar el pago de salario.
 
-Para crear el cheque presione “Crear nueva transacción” en la parte de abajo.
+Para crear el cheque presione “Crear transacción” en la parte de abajo.
 
 <figure>
 

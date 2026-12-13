@@ -104,7 +104,7 @@ Para los paquetes, los campos tienen el siguiente comportamiento:
 - `description`: Descripción del paquete
 - `price`: Precio del paquete según la lista de precios
 - `price_note`: Nota del precio del paquete (si existe)
-- `stock`: La cantidad mínima disponible entre todos los items almacenables del paquete, calculada como el mínimo de `(stock_disponible / cantidad_en_paquete)` entre todas las agencias e-commerce. Si el paquete solo contiene servicios (items no almacenables), la existencia es infinita.
+- `stock`: La cantidad disponible del paquete, calculada por agencia como el mínimo de `(stock_disponible / cantidad_en_paquete)` entre todos los items almacenables del paquete y, entre las agencias e-commerce, tomando el mayor de esos mínimos. Si el paquete solo contiene servicios (items no almacenables), la existencia se devuelve vacía (`null`).
 - `measurement_unit`: Siempre es `"paquete"`
 - `weight`: Suma de los pesos de todos los items que componen el paquete
 - `months_warranty`: La garantía mínima entre todos los items del paquete
@@ -144,7 +144,7 @@ Como ejemplo, la respuesta del servidor sería similar a esta:
           "url": null
         }
       },
-      "months_warranty": 0.5,
+      "months_warranty": 0,
       "measurement_unit": "UNIDAD",
       "weight": 8,
       "vendor": "",
@@ -188,7 +188,7 @@ Como ejemplo, la respuesta del servidor sería similar a esta:
 }
 ```
 
-En este ejemplo hay 2 items y 1 paquete. El primer item no tiene categoría (está bajo `""`). El segundo está en "CATEGORIA1". El paquete está en "CATEGORIA2" que tiene una nota. El paquete se identifica por su ID con prefijo `b-`. Además, el primer producto tiene una `price_note` que indica un precio rebajado.
+En este ejemplo hay 2 items. El primero no tiene categoría (está bajo `""`) y el segundo está en "CATEGORIA1". Además, el primer producto tiene una `price_note` que indica un precio rebajado. Los paquetes aparecen en esta misma estructura, agrupados por categoría, y se identifican por su ID con prefijo `b-`.
 
 ## Condiciones para que un item o paquete aparezca en la respuesta
 

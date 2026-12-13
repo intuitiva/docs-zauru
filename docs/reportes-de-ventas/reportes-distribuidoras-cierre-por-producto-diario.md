@@ -4,7 +4,7 @@ sidebar_label: "Cierre por Producto Diario"
 sidebar_position: 4
 ---
 
-Al final del día, conviene saber exactamente qué se vendió, a quién y cómo se pagó. Este reporte le resume todo eso en una sola pantalla: los productos del día, los clientes que los compraron y los pagos que entraron.
+Al final del día, conviene saber exactamente qué se vendió, a quién y cuánto. Este reporte le resume todo eso en una sola pantalla: los productos del día, los clientes que los compraron y los totales por cliente y punto de venta.
 
 Para ingresar al Cierre por Producto Diario es necesario realizar los siguiente:
 
@@ -20,7 +20,7 @@ Para ingresar al Cierre por Producto Diario es necesario realizar los siguiente:
 </figure>
 
 
-Una vez se haya seleccionado la fecha y la bodega, aparecerá las ventas que se realizaron. Enlistado estará los productos que se vendieron y a que cliente se le vendieron. Por último, aparecerán los pagos que se realizaron ese mismo día.
+Una vez se haya seleccionado la fecha y el punto de venta, aparecerán las ventas que se realizaron. Enlistado estará los productos que se vendieron y a qué cliente se le vendieron, con los totales por cliente y por punto de venta.
 
 <figure>
 

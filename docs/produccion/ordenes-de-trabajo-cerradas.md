@@ -20,7 +20,7 @@ Los pasos para ver las ordenes de trabajo cerradas son los siguientes:
 <figcaption><a href="https://app.zauru.com/production/closed_work_orders">{"https://app.zauru.com/production/closed_work_orders"}</a></figcaption>
 </figure>
 
-En esta pantalla vera un listado de todas las ordenes de trabajo que han sido cerradas. Puede filtrar por etiqueta utilizando el selector de tags en la parte superior de la lista. Para cada orden se muestra informacion como: referencia, agencia, responsable, factura asociada, etiqueta, lote/serial de destino y fecha de cierre.
+En esta pantalla vera un listado de todas las ordenes de trabajo que han sido cerradas. Puede filtrar por etiqueta utilizando el selector de tags en la parte superior de la lista. Para cada orden se muestra informacion como: numero de orden, fecha, fecha de cierre, agencia, factura asociada (o agencia, lote o numero de serie de destino), responsable, etiqueta y cantidad de lineas.
 
 ## Ver detalle de una orden de trabajo cerrada
 
@@ -79,7 +79,7 @@ Para imprimir una orden de trabajo:
 1. Ir a **"Produccion"**.
 2. Seleccionar **"Ordenes de Trabajo Cerradas"**.
 3. Seleccione la orden que desea imprimir.
-4. Presione el boton **"Imprimir"**.
+4. Elija el enlace **"Imprimir como …"** de la plantilla que desea utilizar.
 
 <figure>
 
@@ -88,7 +88,7 @@ Para imprimir una orden de trabajo:
 <figcaption><a href="https://app.zauru.com/production/closed_work_orders/:id/print">{"https://app.zauru.com/production/closed_work_orders/:id/print"}</a></figcaption>
 </figure>
 
-Seleccione la plantilla de impresion que desea utilizar y presione **"Imprimir"**. Tambien puede descargar la orden en formato PDF utilizando el boton **"Descargar PDF"**.
+Existe un enlace de impresion por cada plantilla configurada. Tambien puede descargar la orden en formato PDF con el enlace **"Descargar PDF como …"** de la plantilla correspondiente.
 
 ## Busqueda y filtrado
 

@@ -9,8 +9,8 @@ Cuando le compra mercadería a dos o más proveedores y las compras viajan junta
 Los pasos para consolidar órdenes de compra son:
 
 1. Ir a "Compras".
-2. Seleccionar "Ordenes de Compra".
-3. Seleccionar "Nueva Orden de Compra".
+2. Seleccionar "Consolidados".
+3. Seleccionar "Nuevo Consolidado".
 
 <figure>
 
@@ -23,7 +23,7 @@ Complete los campos:
 
 a. Coloque el nombre de la consolidación; en el ejemplo, "Importaciones de Agosto", que solo es una referencia.
 
-b. Seleccione las órdenes de compra a consolidar.
+b. Seleccione las órdenes de compra a consolidar; solo aparecen las órdenes autorizadas y aún no recibidas.
 
 c. Presione "Crear Consolidado".
 
@@ -36,7 +36,7 @@ c. Presione "Crear Consolidado".
 <figcaption><a href="https://app.zauru.com/purchases/consolidates/new">{"https://app.zauru.com/purchases/consolidates/new"}</a></figcaption>
 </figure>
 
-Aparecerá un mensaje de éxito. Presione "Verificar" (el ojo) para ver los detalles de la consolidación.
+Aparecerá un mensaje de éxito. Presione "Detalles" (el ojo) para ver los detalles de la consolidación.
 
 <figure>
 

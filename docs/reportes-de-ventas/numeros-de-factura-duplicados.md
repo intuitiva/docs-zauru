@@ -11,6 +11,7 @@ Para ingresar al reporte:
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
 3. Seleccionar "Números de Factura Duplicados".
+4. Seleccionar la fecha de inicio desde la que desea revisar los duplicados.
 
 Con la lista en mano podrá corregir los duplicados a tiempo y mantener su numeración limpia y confiable.
 

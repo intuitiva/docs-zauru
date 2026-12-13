@@ -82,8 +82,4 @@ curl -v \
   https://app.zauru.com/payroll/paid_pieceworks/1.json
 ```
 
-Esto devolverá un JSON similar a este:
-
-```json
-{}
-```
+La respuesta devuelve el destajo pagado con sus datos generales, sus detalles y los formularios asociados.

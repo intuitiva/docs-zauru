@@ -4,13 +4,14 @@ sidebar_label: "Facturas con Envíos Anulados"
 sidebar_position: 76
 ---
 
-Cuando se anula un envío y queda la duda de qué facturas se vieron afectadas, este reporte le lista las facturas cuyos envíos fueron anulados, para que pueda revisarlas y decidir el siguiente paso.
+Cuando se anula un envío y queda la duda de qué facturas se vieron afectadas, este reporte le lista las facturas cuyos envíos fueron anulados o devueltos en su totalidad, para que pueda revisarlas y decidir el siguiente paso.
 
 Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
 3. Seleccionar "Facturas con Envíos Anulados".
+4. Hacer clic en "Verificar" para generar el listado.
 
 ## API (llamadas desde sistemas externos)
 
@@ -54,4 +55,4 @@ Esto devolverá un JSON similar a este:
 }
 ```
 
-Mientras el proceso se ejecuta, `status` es 1 y `percentage` va avanzando; cuando termina, `status` es 2 y `percentage` es 100.
+Mientras el proceso se ejecuta, `status` es 0 y `percentage` es 0; cuando termina, `status` es 2 y `percentage` es 100.

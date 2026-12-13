@@ -11,6 +11,7 @@ Para ingresar al reporte:
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
 3. Seleccionar "Ítems Activos Vendidos con Clientes".
+4. Elegir el rango de fechas y el punto de venta.
 
 <figure>
 
@@ -25,7 +26,7 @@ Con el reporte en pantalla sabrá qué productos vale la pena seguir impulsando 
 
 ### Ítems activos vendidos con sus clientes
 
-Se puede obtener el listado de ítems y paquetes activos vendidos entre `date_from` y `date_to` (formato `YYYY-MM-DD` o `DD/MM/YYYY`), opcionalmente filtrado por punto de venta con `point_of_sale_id`.
+Se puede obtener el listado de ítems y paquetes activos vendidos entre `date_from` y `date_to` (formato `YYYY-MM-DD` o `DD/MM/YYYY`), filtrado por punto de venta con `point_of_sale_id`; si se omite, se usa el primer punto de venta activo.
 
 ```bash
 curl -v \
@@ -78,3 +79,5 @@ Esto devolverá un JSON similar a este:
   }
 ]
 ```
+
+Además de los campos del ejemplo, cada registro incluye `invoice_zid`, `invoice_reference`, `line_discount` y `seller_name`.

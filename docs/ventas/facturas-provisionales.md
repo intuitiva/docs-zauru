@@ -10,8 +10,8 @@ Las facturas provisionales (pre-facturas) le permiten anticipar el documento de 
 
 Desde la página de detalles de una factura provisional:
 
-1. Seleccione una **plantilla de impresión**.
-2. Haga click en **"Imprimir"** para ver la vista previa, o use la opción para **descargar el PDF**.
+1. Localice el botón de impresión de la **plantilla de impresión** que desea usar.
+2. Haga click sobre ese botón para ver la vista previa, o use el botón de **descarga en PDF** de la misma plantilla. Los botones de descarga en PDF se muestran cuando la factura provisional tiene número de autorización.
 
 <figure>
 

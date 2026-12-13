@@ -24,6 +24,6 @@ El libro de ventas consolidado agrupa las facturas por serie de numeracion corre
 **Parametros**:
 
 - **Mes y año**: mes a reportar.
-- **Agencia** (opcional): filtrar por agencia especifica.
+- **Agrupar por factura electrónica** (opcional): agrupa las facturas por su número de FEL en lugar de por el número de documento.
 
 Con este reporte podrá revisar sus ventas del mes, serie por serie, y entregar a su contador la información lista para la declaración de impuestos.

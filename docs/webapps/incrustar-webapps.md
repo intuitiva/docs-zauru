@@ -15,7 +15,7 @@ Primero debemos navegar al módulo de webapp
 <figcaption><a href="https://app.zauru.com/apps/webapps">{"https://app.zauru.com/apps/webapps"}</a></figcaption>
 </figure>
 
-Luego presionamos "Nueva Webapp" y registramos la información.
+Luego presionamos "Nueva Webapp" y registramos la información: escribimos el nombre y pegamos el código de incrustación en el campo "Código".
 
 Asumiendo que nuestro webapp esté alojado en el dominio https://primerwebapp.zauru.com este es el código de incrustación que deberíamos agregar al webapp:
 
@@ -36,7 +36,7 @@ Asumiendo que nuestro webapp esté alojado en el dominio https://primerwebapp.za
 <figcaption><a href="https://app.zauru.com/apps/webapps/new">{"https://app.zauru.com/apps/webapps/new"}</a></figcaption>
 </figure>
 
-Al guardar tenemos que hacer un último paso y es darnos permisos para que nos aparezca en el listado de webapps
+Si su usuario no es administrador, al guardar hace falta un último paso: entrar a WebApps > Permisos, marcar la casilla de la webapp para su rol y presionar "Actualizar", para que aparezca en el listado de webapps
 
 <figure>
 
@@ -45,7 +45,7 @@ Al guardar tenemos que hacer un último paso y es darnos permisos para que nos a
 <figcaption><a href="https://app.zauru.com/apps/webapps_permissions/:id/edit">{"https://app.zauru.com/apps/webapps_permissions/:id/edit"}</a></figcaption>
 </figure>
 
-Ahora ya podemos accesar desde Zauru a nuestros webapps
+Ahora ya podemos acceder desde Zauru a nuestros webapps
 
 <figure>
 

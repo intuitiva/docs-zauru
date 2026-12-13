@@ -10,7 +10,7 @@ Para ingresar a este reporte hay que seguir los siguientes pasos:
 
 1. Seleccionar Ventas
 2. Hacer click en Reportes
-3. Seleccionar al lado izquierdo Item del Proveedor Mensual
+3. Seleccionar al lado izquierdo Item por Proveedor Mensual
 
 <figure>
 
@@ -20,7 +20,7 @@ Para ingresar a este reporte hay que seguir los siguientes pasos:
 </figure>
 
 
-Después de seleccionar el mes, año y proveedor, se enlistara los productos que se le compro al proveedor. A un lado se puede ver la información los productos como la cantidad que se han vendido, el costo, precio y el margen promedio de ganancia.
+Después de seleccionar el rango de fechas, el punto de venta y el proveedor, se enlistara los productos que se le compro al proveedor. A un lado se puede ver la información los productos como la cantidad que se han vendido, el costo, precio y el margen promedio de ganancia.
 
 <figure>
 

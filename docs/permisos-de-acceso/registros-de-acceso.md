@@ -4,14 +4,12 @@ sidebar_label: "Registros de Acceso"
 sidebar_position: 4
 ---
 
-¿Anularon una factura y nadie sabe quién fue? Los registros de acceso le cuentan exactamente qué hizo cada usuario en Zauru, movimiento por movimiento. Cada clic que un usuario hace en el sistema queda registrado para que usted pueda comprobar si en verdad hizo o no alguna transacción. Tenga presente que el registro histórico de acceso tiene una duración de 48 horas: después de ese tiempo la información se borra, así que conviene revisar los movimientos mientras aún están disponibles.
+¿Anularon una factura y nadie sabe quién fue? La pantalla de “Registros de Acceso” ya no devuelve esa información: Zauru dejó de almacenar el registro histórico de lo que hace cada usuario, por lo que no hay movimientos que consultar.
 
-La forma de ver los registros de acceso de los usuarios es la siguiente:
+La opción sigue disponible en el menú:
 
 1. Ir a “Control de Acceso”.
 2. Seleccionar “Registros de Acceso”.
-3. Seleccionar el usuario que desea ver sus registros de acceso.
-4. Presione “Cambiar Usuario”.
 
 <figure>
 
@@ -20,11 +18,7 @@ La forma de ver los registros de acceso de los usuarios es la siguiente:
 <figcaption><a href="https://app.zauru.com/access_control/access_logs">{"https://app.zauru.com/access_control/access_logs"}</a></figcaption>
 </figure>
 
-5. Seleccione desde que fecha quiere realizar la busqueda de registros.
-6. Seleccione hasta que fecha quiere realizar la busqueda de registros.
-7. Presione “Filtrar por fecha” para que se filtren las fechas de registros indicadas.
-
-Se desplegaran todos los movimientos y transacciones que ha realizado este usuario en la fecha que se especifico.
+La pantalla conserva los filtros “Desde” y “Hasta”, el botón “Filtrar por fecha” y el botón “Cambiar Usuario”, pero el listado de movimientos queda siempre vacío.
 
 <figure>
 
@@ -32,8 +26,6 @@ Se desplegaran todos los movimientos y transacciones que ha realizado este usuar
 
 <figcaption><a href="https://app.zauru.com/access_control/access_logs">{"https://app.zauru.com/access_control/access_logs"}</a></figcaption>
 </figure>
-
-Con esto puede comprobar, movimiento por movimiento, lo que un usuario hizo en el sistema. Como los registros solo se conservan 48 horas, conviene revisarlos pronto cuando necesite aclarar algo, y ajustar los permisos del usuario si encuentra algo fuera de lugar.
 
 ## API (llamadas desde sistemas externos)
 
@@ -47,11 +39,9 @@ curl -v \
   https://app.zauru.com/access_control/access_logs.json
 ```
 
-Esto devolverá un JSON similar a este:
+La respuesta es un arreglo vacío, porque no hay registros disponibles:
 ```json
-[
-  {}
-]
+[]
 ```
 
 ### Obtener detalle de un registro de acceso
@@ -64,7 +54,4 @@ curl -v \
   https://app.zauru.com/access_control/access_logs/1.json
 ```
 
-Esto devolverá un JSON similar a este:
-```json
-{}
-```
+La consulta de un registro responde con el código HTTP `404`, porque no existe ningún registro que mostrar.

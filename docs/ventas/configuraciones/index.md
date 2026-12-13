@@ -16,7 +16,7 @@ Antes de emitir la primera factura, este módulo define cómo se vende y cómo s
 Las pestañas de configuración son las siguientes:
 
 1. **[Términos de Pago](/ventas/configuraciones/terminos-de-pago)**: plazos y porcentajes de crédito, con las cuentas contables y categorías de clientes que aplican a cada término.
-2. **[Descuentos](/ventas/configuraciones/descuentos)**: descuentos de monto fijo o porcentaje, aplicables a términos de pago, ítems, paquetes y categorías de clientes.
+2. **[Descuentos](/ventas/configuraciones/descuentos)**: descuentos de monto fijo o porcentaje, aplicables a términos de pago, ítems, paquetes o categorías de ítems, filtrables por categoría de cliente.
 3. **[Métodos de Pago](/ventas/configuraciones/metodos-de-pago)**: formas de cobro (efectivo, tarjeta, depósito) y cuentas contables que se afectan al registrar cada pago.
 4. **[Listados de Precios](/ventas/configuraciones/listados-de-precios)**: precios de venta distintos por categoría de cliente o punto de venta.
 5. **[Tipos de Tarjeta de Regalo](/ventas/configuraciones/tarjetas-de-regalo)**: características de las tarjetas de regalo que se pueden emitir.

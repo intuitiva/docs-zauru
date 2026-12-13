@@ -4,7 +4,7 @@ sidebar_label: "Pagos Diarios por Método de Pago"
 sidebar_position: 63
 ---
 
-Si quiere ver el mes completo de cobros en una sola mirada, este reporte se lo pinta como un mapa de calor. Muestra los pagos de cada día del mes elegido, separados por método de pago, para que note de inmediato qué días cobra más y por qué vía llega el dinero.
+Si quiere ver el mes completo de cobros en una sola mirada, este reporte se lo muestra día por día. Presenta los pagos de cada día del mes elegido en columnas separadas por método de pago, con el total diario, para que note de inmediato qué días cobra más y por qué vía llega el dinero.
 
 Para ingresar al reporte:
 
@@ -18,6 +18,6 @@ Para ingresar al reporte:
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
 3. Seleccionar "Pagos Diarios por Método de Pago".
-4. Seleccionar el mes a consultar.
+4. Seleccionar el mes y el año a consultar.
 
-Con ese mapa podrá planear mejor la operación de los días fuertes y confirmar que cada método de pago está rindiendo como debería.
+Con esa vista podrá planear mejor la operación de los días fuertes y confirmar que cada método de pago está rindiendo como debería.

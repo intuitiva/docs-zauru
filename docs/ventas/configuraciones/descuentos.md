@@ -4,7 +4,7 @@ sidebar_label: "Descuentos"
 sidebar_position: 2
 ---
 
-Zauru le permite crear descuentos aplicables al término de pago, a ítems específicos, a paquetes o a categorías de clientes. Los descuentos pueden ser de monto fijo o porcentual.
+Zauru le permite crear descuentos aplicables a ítems específicos, a paquetes, a categorías de ítems o a términos de pago, con la posibilidad de filtrarlos por categoría de cliente. Los descuentos pueden ser de monto fijo o porcentual.
 
 ## Listar Descuentos
 
@@ -38,17 +38,18 @@ Ahora le aparecerán las opciones para crear un nuevo Descuento:
 
 1. Si coloca el cheque de **Activo** quiere decir que el descuento se podrá usar en el sistema.
 2. Coloque el **nombre** del descuento.
-3. Seleccione si el descuento es aplicable a un **ítem** (Producto), a un **término de pago**, o a ambos.
-4. Seleccione la **moneda** del descuento.
-5. Si el descuento es de una **cantidad fija**, especifique la cantidad.
-6. Si el descuento es de un **porcentaje** de la cantidad total, coloque el porcentaje de descuento. Para colocar 10% de descuento coloque 0.10.
-7. Si selecciona el cheque de **descartar decimales**, se removerán los decimales en la cantidad del descuento.
-8. Especifique un **umbral mínimo de cantidad** (`min_quantity_threshold`) para que el descuento aplique solo cuando se alcanza una cantidad mínima de ítems.
-9. Especifique un **umbral máximo de cantidad** (`max_quantity_threshold`) para limitar el descuento hasta cierta cantidad de ítems.
-10. Marque **Forzar asignación** (`force_assignation`) si desea que el descuento se aplique automáticamente sin intervención del usuario.
-11. Seleccione si el descuento **aplica a detalles de factura o a la factura completa** (`invoice_details_or_invoices`).
-12. Coloque una **nota** para describir el descuento.
-13. Para guardar los cambios presione **"Crear descuento"**.
+3. Seleccione a qué aplica el descuento: **ítems** (productos), **paquetes**, **categorías de ítems** o **términos de pago**. Solo se puede elegir una opción.
+4. Seleccione las **agencias** en las que estará disponible el descuento (puede seleccionar varias; es obligatorio).
+5. Seleccione la **moneda** del descuento.
+6. Si el descuento es de una **cantidad fija**, especifique la cantidad.
+7. Si el descuento es de un **porcentaje** de la cantidad total, coloque el porcentaje de descuento. Para colocar 10% de descuento coloque 0.10.
+8. Si selecciona el cheque de **descartar decimales**, se removerán los decimales en la cantidad del descuento.
+9. Especifique un **umbral mínimo de cantidad** (`min_quantity_threshold`) para que el descuento aplique solo cuando se alcanza una cantidad mínima de ítems.
+10. Especifique un **umbral máximo de cantidad** (`max_quantity_threshold`) para limitar el descuento hasta cierta cantidad de ítems.
+11. Marque **Forzar asignación** (`force_assignation`) si desea que el descuento se aplique automáticamente sin intervención del usuario.
+12. La opción elegida en **Aplicable a** determina también si el descuento se aplica a los detalles de la factura (ítems, paquetes o categorías de ítems) o a la factura (términos de pago).
+13. Coloque una **nota** para describir el descuento.
+14. Para guardar los cambios presione **"Crear descuento"**.
 
 <figure>
 
@@ -63,11 +64,11 @@ Al crear o editar un descuento, puede activar el **filtro por categoría de bene
 
 - Seleccionar una categoría de clientes específica para la cual aplica el descuento.
 - Si el filtro está desactivado, el descuento aplica para todas las categorías de clientes.
-- Si el filtro está activado y no se selecciona una categoría, el descuento no aplica a ninguna.
+- Si el filtro está activado y no se selecciona una categoría, el descuento aplica solo a los clientes que no tienen categoría asignada.
 
 ## Asignar Ítems, Paquetes y Términos de Pago al Descuento
 
-Después de crear el descuento deberá editarlo para especificar qué términos de pago, ítems o paquetes son aplicables:
+Los términos de pago, ítems, paquetes o categorías de ítems a los que aplica el descuento se seleccionan en el mismo formulario de creación, en la sección que corresponde a la opción marcada en **Aplicable a**, y la selección es obligatoria. Para modificarla después de crear el descuento:
 
 1. Le aparecerá un mensaje de éxito después de crear el descuento.
 2. Presione el botón de **"Editar"** en el descuento.
@@ -79,12 +80,13 @@ Después de crear el descuento deberá editarlo para especificar qué términos 
 <figcaption><a href="https://app.zauru.com/sales/settings/discounts">{"https://app.zauru.com/sales/settings/discounts"}</a></figcaption>
 </figure>
 
-Le aparecerán las opciones de edición:
+Le aparecerán las opciones de edición. Solo se muestra la sección que corresponde a la opción elegida en **Aplicable a**:
 
 3. Seleccione los **términos de pago** que aplican para el descuento (puede seleccionar múltiples).
 4. Seleccione los **ítems** específicos a los que aplica el descuento (puede seleccionar múltiples).
 5. Seleccione los **paquetes** (bundles) a los que aplica el descuento (puede seleccionar múltiples).
-6. Para guardar los cambios presione **"Actualizar Descuento"**.
+6. Seleccione las **categorías de ítems** a las que aplica el descuento (puede seleccionar múltiples).
+7. Para guardar los cambios presione **"Actualizar descuento"**.
 
 <figure>
 
@@ -122,12 +124,9 @@ También puede ver los descuentos desde la vista de detalle de cada término de 
 
 ## Eliminar un Descuento
 
-Para eliminar un descuento permanentemente:
+La lista de descuentos no ofrece la opción de eliminar un descuento. Para eliminarlo debe usar la API (ver **Eliminar descuento** más abajo).
 
-1. En la lista de descuentos, localice el que desea eliminar.
-2. Haga click sobre **"Destruirlo"**.
-
-A diferencia de otros elementos en Zauru, los descuentos se eliminan físicamente de la base de datos (hard delete).
+El descuento se elimina físicamente de la base de datos (hard delete) y no se puede eliminar si tiene facturas o casos asociados.
 
 ## API (llamadas desde sistemas externos)
 

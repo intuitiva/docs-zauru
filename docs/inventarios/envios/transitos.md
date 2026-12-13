@@ -67,7 +67,7 @@ Para recibir el envío en la bodega destino:
 
 Se abre la vista "Entregar Envío en Tránsito", que muestra los items reservados y un campo "Entregados" por cada uno. Colocar la cantidad que realmente se recibió.
 
-Si recibe menos de lo reservado, Zauru genera automáticamente una reservación para solicitar el faltante. Si recibe más, Zauru genera una reservación para devolver el excedente.
+Si recibe menos de lo reservado, Zauru genera automáticamente una reservación para solicitar el faltante. Si recibe más, Zauru genera una reservación para devolver el excedente; esto último no aplica a los envíos de salida, en los que no se permite entregar más de lo reservado.
 
 Presionar "Actualizar envío" para confirmar la recepción.
 

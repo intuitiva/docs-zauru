@@ -25,6 +25,8 @@ Le aparecerán las opciones para crear el nuevo rol, en el ejemplo se crea un ro
 2. Coloque una breve descripción de para que sirve este rol.
 3. Seleccione “Crear rol” para aplicar los cambios.
 
+Si su empresa tiene contratado el CRM, el formulario también muestra las opciones para marcar el rol como usuario, supervisor o administrador de CRM; puede marcarlas o dejarlas sin marcar.
+
 <figure>
 
 ![imagen5](/img/permisos-de-acceso/roles-2.png)
@@ -172,4 +174,4 @@ curl -v \
   https://app.zauru.com/access_control/roles/1.json
 ```
 
-En caso de exito, retorna un codigo HTTP `204 No Content` (sin cuerpo).
+En caso de exito, retorna un codigo HTTP `200 OK` (sin cuerpo).

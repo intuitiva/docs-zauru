@@ -4,7 +4,7 @@ sidebar_label: "Pagos Pendientes de Clientes (Aging)"
 sidebar_position: 52
 ---
 
-Si quiere saber qué tan vieja es la deuda de cada cliente, este reporte se lo dice en rangos claros. Segmenta los saldos pendientes por antigüedad (0-30, 31-60, 61-90 y más de 90 días), y puede filtrarlo por punto de venta y vendedor para enfocarse solo en lo que le toca.
+Si quiere saber qué tan vieja es la deuda de cada cliente, este reporte se lo dice en rangos claros. Segmenta los saldos pendientes por antigüedad en tramos configurables (por defecto, rangos de 15 días alrededor de la fecha de hoy), y puede filtrarlo por agencia (punto de venta) y vendedor para enfocarse solo en lo que le toca.
 
 Para ingresar al reporte:
 

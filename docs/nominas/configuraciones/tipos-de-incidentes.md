@@ -8,12 +8,12 @@ Cuando alguien llega tarde o falta, el descuento no se inventa en el momento: se
 
 Para gestionar tipos de incidentes:
 
-1. Ir a **"Nominas"**.
-2. En **"Settings"**, seleccionar **"Tipos de incidentes"**.
+1. Ir a **"Planillas"**.
+2. En **"Configuraciones"**, seleccionar **"Tipos de incidentes"**.
 
 ## Crear un tipo de incidente
 
-1. Hacer clic en **"Nuevo"**.
+1. Hacer clic en **"Nuevo Tipo de incidente"**.
 2. Completar los campos:
 
 <figure>
@@ -24,16 +24,19 @@ Para gestionar tipos de incidentes:
 </figure>
 
 - **Activo**: marcar para que este disponible.
-- **Nombre**: nombre del tipo (ej. "Llegada tarde", "Ausencia injustificada").
 - **Categoría**: clasificación del tipo de incidente.
-- **Monto de descuento**: monto fijo a descontar por cada incidente.
-- **Porcentaje de descuento**: porcentaje del salario a descontar.
-- **Formula**: formula personalizada para calcular el descuento.
-- **Cuenta contable**: cuenta donde se registra el descuento.
-- **Descuento flexible por incidente**: si se marca, el monto del descuento es editable manualmente en cada incidente.
-- **Descuento como días de tiempo fuera personal**: si se marca, el incidente descuenta días del saldo de tiempo fuera personal del empleado.
+- **Código**: código corto opcional para identificar el tipo.
+- **Nombre**: nombre del tipo (ej. "Llegada tarde", "Ausencia injustificada").
+- **Deducción como Días de Tiempo Fuera Personal**: cantidad de días de tiempo fuera personal que descuenta el incidente. Si se llena, el incidente descuenta días del saldo del empleado y se ocultan los demás modos de descuento.
+- **Deducción flexible por incidente**: si se marca, el monto del descuento es editable manualmente en cada incidente.
+- **Deducción como monto fijo**: monto fijo a descontar por cada incidente.
+- **Deducción de Monto Fijo en Cuenta**: cuenta donde se registra el descuento por monto fijo.
+- **Deducción como porcentaje del salario base**: porcentaje del salario a descontar.
+- **Fórmula para la deducción**: formula personalizada para calcular el descuento.
+- **Deducción en porcentaje o fórmula en Cuenta**: cuenta donde se registra el descuento por porcentaje o fórmula.
+- **Descripción**: descripción opcional del tipo de incidente.
 
-3. Hacer clic en **"Guardar"**.
+3. Hacer clic en **"Crear tipo de incidente"**.
 
 ## Editar y borrar tipos de incidentes
 

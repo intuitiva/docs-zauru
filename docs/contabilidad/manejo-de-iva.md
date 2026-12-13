@@ -36,7 +36,7 @@ En "Transacciones Asociadas" podra ver la transaccion que se genera automaticame
 
 Cada vez que usted realiza una compra se debe registrar el IVA por cobrar o sea alimenta un activo.
 
-Zauru genera una transaccion contable de IVA por cobrar automaticamente cuando se hace una orden de compra local sujeta a impuestos (no importacion) desde el modulo de Compras. Si la compra se registra por medio de una transaccion contable en el modulo de Contabilidad usted tiene que especificarle al sistema si quiere o no registrar IVA. Ambos escenarios se mostraran en el siguiente tutorial.
+Zauru genera una transaccion contable de IVA por cobrar automaticamente cuando se recibe una orden de compra local sujeta a impuestos (no importacion) desde el modulo de Compras. Si la compra se registra por medio de una transaccion contable en el modulo de Contabilidad usted tiene que especificarle al sistema si quiere o no registrar IVA. Ambos escenarios se mostraran en el siguiente tutorial.
 
 ## Registro de IVA por cobrar en el modulo de Compras
 

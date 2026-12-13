@@ -60,11 +60,13 @@ g. **ID de terminal**: Coloque el identificador de terminal si el gateway lo req
 
 h. **ID de adquirente**: Coloque el identificador del banco adquirente si el gateway lo requiere.
 
-i. **Certificado**: Adjunte el archivo de certificado si el gateway lo requiere (ej. archivo .pem o .crt).
+i. **Certificado**: Adjunte el archivo de certificado si el gateway lo requiere (ej. archivo .p12 o .pfx).
 
 j. **Activo**: Marque esta opción para que la configuración esté disponible para su uso.
 
 k. **Predeterminado**: Marque esta opción si desea que esta sea la configuración predeterminada.
+
+l. **CVV requerido**: Elija si desea requerir el CVV de la tarjeta en los pagos.
 
 Para guardar presione **"Crear Configuración de Gateway"**.
 
@@ -281,10 +283,7 @@ curl -v \
   https://app.zauru.com/sales/gateway_configs/1.json
 ```
 
-Esto devolverá un JSON similar a este:
-```json
-{}
-```
+En caso de éxito, retorna un código HTTP `204 No Content` (sin cuerpo).
 
 ### Eliminar una configuración de gateway
 ```bash

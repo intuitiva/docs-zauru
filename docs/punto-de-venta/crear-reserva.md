@@ -28,11 +28,11 @@ a. **Ver detalle**: Haga click sobre una reserva para ver sus detalles.
 
 b. **Editar**: Si la reserva aun no ha sido enviada, puede editarla para modificar productos, cantidades o agencia destino.
 
-c. **Enviar (Ship)**: Marque la reserva como enviada, lo que la convierte en un transito.
+c. **Enviar (Ship)**: Marque la reserva como enviada, lo que la convierte en un transito. Este icono aparece cuando la reserva necesita transporte; si no lo necesita, el icono permite entregarla directamente.
 
 d. **Anular**: Anule la reserva si ya no es necesaria.
 
-e. **Imprimir**: Imprima la reserva utilizando las plantillas configuradas.
+La impresión de la reserva está disponible en su detalle, con las plantillas configuradas.
 
 ## Crear una nueva reserva
 
@@ -50,17 +50,17 @@ Le apareceran las opciones para crear una nueva reserva. Los campos que debe lle
 <figcaption><a href="https://app.zauru.com/pos/bookings/new">{"https://app.zauru.com/pos/bookings/new"}</a></figcaption>
 </figure>
 
-a. **Agencia origen**: La bodega desde donde se reservaran los productos. Se asigna automaticamente segun la agencia del usuario.
+a. **Agencia origen**: La bodega desde donde se reservaran los productos. Se completa automaticamente con la agencia del empleado o con la agencia predeterminada configurada para el punto de venta, y no se edita en el formulario.
 
 b. **Agencia destino**: Seleccione la bodega hacia donde se trasladaran los productos. Si la configuracion de "filtrar agencias por categoria" esta activa, solo se mostraran agencias de la misma categoria.
 
 c. **Fecha de entrega planificada**: Fecha en la que se espera realizar el traslado. Por defecto es la fecha actual.
 
-d. **Responsable de la reserva (Booker)**: Empleado que realiza la reserva. Se asigna automaticamente segun el usuario actual.
+d. **Responsable de la reserva (Booker)**: Empleado que realiza la reserva. Se propone el primer empleado de la lista y puede cambiarlo en el campo "Booker".
 
 e. **Referencia**: Coloque una breve referencia para identificar la reserva (opcional).
 
-f. **Necesita transporte**: Marque esta casilla si el traslado requiere transporte externo. Por defecto viene activado.
+f. **Necesita transporte**: El sistema lo determina automaticamente y viene activado por defecto. Se desactiva cuando la agencia destino tiene configurada la opcion "No establecer transito en destino".
 
 g. **Productos**: Navegue por las categorias y seleccione los productos que desea reservar. Puede filtrar por marcas, categorias y super categorias.
 
@@ -72,7 +72,7 @@ j. **Lotes**: Para productos perecederos, el sistema seleccionara automaticament
 
 k. **Series**: Para productos identificables (con numero de serie), podra seleccionar el numero de serie especifico.
 
-l. **Referencia por linea**: Puede agregar una referencia adicional en cada linea de producto (opcional).
+El formulario tambien incluye el campo opcional "Transportista".
 
 Presione "Guardar" para crear la reserva.
 

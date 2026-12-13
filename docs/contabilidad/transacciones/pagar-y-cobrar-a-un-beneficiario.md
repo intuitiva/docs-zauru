@@ -42,7 +42,7 @@ g. Aquí deberá colocar el salario completo del empleado, que en este ejemplo s
 
 h. Aquí deberá colocar el total de comisiones, que en este ejemplo son Q,1,500, luego deberá colocar el descuento en negativo. En el ejemplo se ve que se va aplicar -500 a la cuenta “Cuentas por cobrar a empleados” para descontarle el préstamo que se le hizo al empleado.
 
-Por ultimo haga click sobre “Crear nueva transacción” para emitir el cheque ya con el descuento.
+Por ultimo haga click sobre “Crear transacción” para emitir el cheque ya con el descuento.
 
 <figure>
 

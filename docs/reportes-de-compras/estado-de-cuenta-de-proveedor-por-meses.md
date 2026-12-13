@@ -4,7 +4,7 @@ sidebar_label: "Estado de Cuenta de Proveedor por Meses"
 sidebar_position: 9
 ---
 
-Antes de pagarle a un proveedor o de renegociar condiciones con él, conviene tener a mano su estado de cuenta completo. Este reporte le muestra todas las órdenes de compra y cargos emitidos entre dos meses, junto con los pagos realizados, para que sepa exactamente cuánto le debe.
+Antes de pagarle a un proveedor o de renegociar condiciones con él, conviene tener a mano su estado de cuenta completo. Este reporte le muestra todas las órdenes de compra y cargos emitidos en el periodo de meses que seleccione, junto con los pagos realizados, para que sepa exactamente cuánto le debe.
 
 <figure>
 
@@ -18,7 +18,7 @@ Para ingresar al reporte:
 1. Ir a "Compras".
 2. Seleccionar "Reportes".
 3. Seleccionar "Estado de Cuenta de Proveedor por Meses".
-4. Seleccionar el proveedor y el rango de meses.
+4. Seleccionar el proveedor, el mes inicial y la cantidad de meses.
 
 Calcula el saldo corriente (compras + cargos - pagos) incluyendo documentos emitidos fuera del periodo que tengan pagos dentro del periodo.
 

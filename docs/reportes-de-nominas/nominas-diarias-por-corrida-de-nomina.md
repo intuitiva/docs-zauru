@@ -22,6 +22,7 @@ Para ingresar al reporte:
 </figure>
 
 - Corrida de nomina.
+- Ubicación.
 
 **Opcion de exportacion**: descarga en Excel (XLS).
 

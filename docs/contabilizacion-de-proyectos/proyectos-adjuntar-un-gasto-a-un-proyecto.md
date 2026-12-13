@@ -20,7 +20,7 @@ Los pasos para hacerlo son los siguientes:
 </figure>
 
 
-Le aparecerán las opciones para crear un nueva transacción, después de colocar los detalles de la transacción del gasto deberá adjuntarla al proyecto que desea, como se muestra en la siguiente imagen.
+Le aparecerán las opciones para crear una nueva transacción, después de colocar los detalles de la transacción del gasto deberá adjuntarla al proyecto que desea, como se muestra en la siguiente imagen.
 
 <figure>
 
@@ -31,7 +31,7 @@ Le aparecerán las opciones para crear un nueva transacción, después de coloca
 
 
 
-Luego de crear la factura le aparecerá un mensaje en la pantalla y podrá ver los detalles de la transacción creada, en la parte inferior de la página podrá ver los proyectos asociados. Esta transacción de gastos se vera reflejada en el balance mensual del proyecto.
+Luego de crear la transacción le aparecerá un mensaje en la pantalla y podrá ver los detalles de la transacción creada, en la parte inferior de la página podrá ver los proyectos asociados. Esta transacción de gastos se verá reflejada en el balance mensual del proyecto.
 
 <figure>
 

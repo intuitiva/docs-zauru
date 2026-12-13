@@ -10,7 +10,7 @@ Para acceder a la configuracion de variables:
 
 1. Ir a "Compras".
 2. Seleccionar el icono de configuraciones.
-3. Seleccionar la pestana "Variables" o "Configuracion de Compras".
+3. Seleccionar la pestana "Otras configuraciones".
 
 <figure>
 
@@ -55,15 +55,10 @@ Permiten configurar una URL de webhook a la que Zauru enviara informacion de las
 
 Cuando esta variable esta activada, los pagos (descargos) requieren un paso adicional de autorizacion antes de ser aplicados. Esto implementa un control de doble verificacion para los pagos a proveedores.
 
-### Usar Recepcion al Recibir Automaticamente
-**Variable:** `use_reception_when_receiving_automatically`
-
-Cuando esta activada (valor por defecto), el sistema crea un registro de recepcion al recibir automaticamente una orden de compra. Si se desactiva, la recepcion se hace sin crear el registro de recepcion.
-
 ### Ocultar Etiquetas en Detalles de Compra
 **Variable:** `hide_tag_in_purchase_details`
 
-Oculta la columna de etiquetas (tags) en las lineas de detalle de las ordenes de compra, requisiciones y otros documentos de compras. Util para simplificar la interfaz si no se utilizan etiquetas.
+Oculta la columna de etiquetas (tags) en las lineas de detalle de las ordenes de compra y requisiciones. Util para simplificar la interfaz si no se utilizan etiquetas.
 
 ### Ocultar Centro de Costo en Detalles de Compra
 **Variable:** `hide_cost_center_in_purchase_details`
@@ -73,12 +68,12 @@ Oculta la columna de centro de costo en las lineas de detalle de las ordenes de 
 ### Ocultar Otras Agencias en Nueva Requisicion
 **Variable:** `hide_other_agencies_in_new_purchase_requisition`
 
-Restringe la lista de agencias disponibles al crear una nueva requisicion de compra. Solo se muestra la agencia del empleado que esta creando la requisicion, evitando que se seleccionen agencias incorrectas.
+Restringe la lista de agencias disponibles al crear una nueva requisicion de compra. Solo se muestra la agencia del empleado que esta creando la requisicion (o la primera agencia de bodega activa si el usuario no tiene agencia asignada), evitando que se seleccionen agencias incorrectas.
 
 ### Ocultar Otros Solicitantes en Nueva Requisicion
 **Variable:** `hide_other_requestors_in_new_purchase_requisition`
 
-Restringe la lista de solicitantes al crear una nueva requisicion de compra. Solo se muestra el empleado actual como solicitante.
+Restringe la lista de solicitantes al crear una nueva requisicion de compra. Solo se muestra el empleado actual como solicitante (o el primer empleado activo si el usuario no tiene empleado asociado).
 
 ### Separar Numero de Factura en Dos Campos
 **Variable:** `split_invoice_number_in_two_fields`
@@ -88,7 +83,7 @@ Divide el campo de numero de factura en dos partes: prefijo y sufijo. Esto es ut
 ### Eliminar Partidas en Recepciones Anuladas
 **Variable:** `eliminate_entries_on_voided_receptions`
 
-Cuando esta activada, al anular una recepcion de mercaderia se eliminan automaticamente las partidas contables asociadas. Si esta desactivada, las partidas permanecen y deben ser eliminadas manualmente.
+Cuando esta activada, al anular una recepcion de mercaderia se eliminan automaticamente las partidas contables asociadas. Si esta desactivada, el sistema genera partidas de reversion (contra-partidas) en lugar de eliminarlas.
 
 ### Mostrar Flag POS en Ordenes de Compra
 **Variable:** `enable_pos_flag_in_purchase_orders_form`
@@ -107,7 +102,7 @@ Cuando esta activada junto con `enable_pos_flag_in_purchase_orders_form`, la cas
 Para guardar los cambios en las variables de configuracion:
 
 1. Ajuste las variables segun sus necesidades.
-2. Al final del formulario, presione "Guardar Configuracion".
+2. Al final del formulario, presione "Actualizar" para guardar.
 
 <figure>
 

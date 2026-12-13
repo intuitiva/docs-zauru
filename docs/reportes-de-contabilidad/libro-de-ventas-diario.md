@@ -21,7 +21,7 @@ Se encuentra localizado en:
 
 **Parametros**:
 
-- **Mes y año**: mes a reportar.
-- **Agencia** (opcional): filtrar por agencia especifica.
+- **Fecha de inicio**: fecha desde la que inicia el reporte.
+- **Días**: cantidad de días a incluir (de 1 a 31).
 
 Este reporte permite consultar el libro de ventas para un dia especifico o un rango de dias.

@@ -72,7 +72,7 @@ Zauru le permite duplicar una categoría de proyecto existente, incluyendo todas
 <figcaption><a href="https://app.zauru.com/settings/tags/:id/edit">{"https://app.zauru.com/settings/tags/:id/edit"}</a></figcaption>
 </figure>
 
-Zauru creará una copia de la categoría con el sufijo "copia" y todas sus subcategorías hijas serán duplicadas también.
+Zauru creará una copia de la categoría con el sufijo "copia", y también se duplicarán sus subcategorías hijas y los proyectos que contenga.
 
 ### Gráfico de Jerarquía de Categorías de proyectos
 
@@ -92,11 +92,11 @@ Zauru le permite visualizar la jerarquía completa de sus categorías de proyect
 <figcaption><a href="https://app.zauru.com/settings/tags/:id/edit">{"https://app.zauru.com/settings/tags/:id/edit"}</a></figcaption>
 </figure>
 
-El gráfico mostrará la estructura jerárquica completa: categorías padre, subcategorías y las proyectos contenidas en cada categoría.
+El gráfico mostrará la estructura jerárquica completa: categorías padre, subcategorías y los proyectos contenidos en cada categoría.
 
 ## Proyectos
 
-Cuando ya tenga sus categorías, crear los proyectos es cuestión de minutos; luego solo deberá asignarlos a los productos o beneficiarios que correspondan. Los proyectos son marcadores que puede asignar a sus productos y beneficiarios para organizarlos y filtrarlos, y cada uno pertenece a una Categoría de Proyecto. Los pasos para crear un nuevo proyecto son:
+Cuando ya tenga sus categorías, crear los proyectos es cuestión de minutos; luego solo deberá asignarlos a los productos o beneficiarios que correspondan. Los proyectos son marcadores que puede asignar a sus productos y beneficiarios para organizarlos y filtrarlos, y cada uno puede pertenecer a una Categoría de Proyecto. Los pasos para crear un nuevo proyecto son:
 
 1. Ir a "Configuraciones".
 2. Seleccionar "Proyectos".
@@ -110,11 +110,11 @@ Cuando ya tenga sus categorías, crear los proyectos es cuestión de minutos; lu
 <figcaption><a href="https://app.zauru.com/settings/tags/tag_categories/:id">{"https://app.zauru.com/settings/tags/tag_categories/:id"}</a></figcaption>
 </figure>
 
-Le deberán aparecer las opciones para crear una nueva proyecto:
+Le deberán aparecer las opciones para crear un nuevo proyecto:
 
-a. Si quita el cheque en este recuadro, el proyecto no estará Activa.
+a. Si quita el cheque en este recuadro, el proyecto no estará Activo.
 
-b. Seleccione la categoría de proyecto a la que pertenecerá esta proyecto.
+b. Seleccione la categoría de proyecto a la que pertenecerá este proyecto.
 
 c. Coloque el nombre del proyecto.
 
@@ -133,7 +133,7 @@ Para guardar los cambios presione "Crear Proyecto".
 <figcaption><a href="https://app.zauru.com/settings/tags/tag_categories/:id/show_graph">{"https://app.zauru.com/settings/tags/tag_categories/:id/show_graph"}</a></figcaption>
 </figure>
 
-Le deberá aparecer un mensaje de éxito en la pantalla indicándole que la proyecto se creó exitosamente.
+Le deberá aparecer un mensaje de éxito en la pantalla indicándole que el proyecto se creó exitosamente.
 
 <figure>
 
@@ -434,28 +434,7 @@ curl -v \
   https://app.zauru.com/settings/tags/1.json
 ```
 
-Esto devolverá un JSON similar a este:
-```json
-{
-  "id": "13545",
-  "zid": "268",
-  "name": "PUERTA Y AEREOS",
-  "description": null,
-  "entity_id": "1303",
-  "updater_id": "1274",
-  "created_at": "2026-05-19 11:27:06.679021",
-  "updated_at": "2026-05-19 11:27:06.679021",
-  "tagging_entries_count": "5",
-  "tagging_shipments_count": "5",
-  "tagging_invoices_count": "1",
-  "tagging_payments_count": "0",
-  "taggings_count": "0",
-  "active": true,
-  "image": null,
-  "tag_category_id": "3257",
-  "pdf": null
-}
-```
+En caso de éxito, retorna un código HTTP `204 No Content` (sin cuerpo).
 
 ### Eliminar proyecto
 
@@ -489,23 +468,7 @@ curl -v \
   https://app.zauru.com/settings/tags/tag_categories/1.json
 ```
 
-Esto devolverá un JSON similar a este:
-```json
-{
-  "id": "3106",
-  "zid": "8",
-  "parent_tag_category_id": "3100",
-  "name": "CONDADO SANTA ELENA",
-  "description": "CSE",
-  "updater_id": "1273",
-  "entity_id": "1303",
-  "pdf": null,
-  "image": null,
-  "created_at": "2026-02-11 18:40:27.735405",
-  "updated_at": "2026-02-11 18:41:05.575377",
-  "active": true
-}
-```
+En caso de éxito, retorna un código HTTP `204 No Content` (sin cuerpo).
 
 ### Eliminar categoría de proyecto
 

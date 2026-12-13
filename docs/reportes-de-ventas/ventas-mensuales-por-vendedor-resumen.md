@@ -18,7 +18,7 @@ Con estos totales puede cerrar el mes, calcular comisiones y tomar decisiones so
 
 ### Obtener el resumen de ventas por vendedor
 
-Se puede obtener el resumen del mes indicado por `year` y `month` (números enteros). El parámetro `invoice_order` acepta `1` para facturas, `2` para órdenes y `3` para ambos; `creation_date` acepta `1` para la fecha de creación y `2` para la fecha de emisión; `sellers` acepta IDs separados por coma o `all`, y `tags` filtra por etiquetas.
+Se puede obtener el resumen del mes indicado por `year` y `month` (números enteros). El parámetro `invoice_order` acepta `1` para facturas, `2` para órdenes y `3` para ambos; `creation_date` acepta `1` para la fecha de creación y `2` para la fecha de emisión; `sellers` acepta IDs de vendedor (repitiendo el parámetro, por ejemplo `sellers=1&sellers=2`) o `all`, y `tags` filtra por etiquetas.
 
 ```bash
 curl -v \

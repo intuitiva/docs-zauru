@@ -52,8 +52,6 @@ Para re-abrir un contrato cerrado:
 
 Los contratos cerrados se pueden imprimir utilizando las plantillas de impresión configuradas. En el detalle del contrato hay un botón de "Imprimir" que genera una vista de impresión con el formato definido.
 
-También se puede descargar como PDF.
-
 ## Documentos Asociados al Contrato Cerrado
 
 Al igual que en los contratos activos, en el detalle del contrato cerrado se pueden ver y asociar los siguientes documentos:

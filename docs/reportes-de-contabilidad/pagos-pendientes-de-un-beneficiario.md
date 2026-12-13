@@ -10,7 +10,7 @@ Para ingresar a este reporte:
 
 1. Ir a "Contabilidad".
 2. Seleccionar "Reportes".
-3. Seleccionar "Pagos Pendientes de un Beneficiario".
+3. Seleccionar "Pagos pendientes del Beneficiario".
 
 <figure>
 

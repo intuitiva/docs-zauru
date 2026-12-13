@@ -34,7 +34,7 @@ Cuando por alguna razón, las solicitudes no han sido procesadas el error va a a
 
 El volver a procesar la solicitud intentará:
 1. Validar que el pedido coincida con la información en Zauru, específicamente códigos del item (SKUs) y existencias disponibles
-2. Crear o encontrar el cliente basado en el __Nombre EXACTO__
+2. Crear o encontrar el cliente por el __Nombre EXACTO__ y, cuando el pedido incluya TIN, por ese TIN
 3. Realizar los envíos a la bodega de despacho desde las otras bodegas para poder procesar la orden de venta
 4. Realizar la orden de venta
 5. Realizar el pago pertinente (si fue enviado)
@@ -59,12 +59,12 @@ Al crear una solicitud, se registra el `user_id` del usuario que la crea y los p
 Se puede modificar una solicitud existente antes de que sea procesada, por ejemplo para corregir datos del cliente, items o cantidades.
 
 ### Anular una solicitud
-Las solicitudes se pueden anular en lugar de eliminar. Al anular (`destroy`), se marca el campo `voided: true` y se registra el usuario que realizó la anulación (`voided_by`). Las solicitudes anuladas permanecen en el sistema pero no se muestran en las vistas principales (se accede desde la vista de anuladas).
+Las solicitudes se pueden anular en lugar de eliminar. Al anular (`destroy`), se marca el campo `voided: true` y se registra el usuario que realizó la anulación (`voider_id`). Las solicitudes anuladas permanecen en el sistema pero no se muestran en las vistas principales (se accede desde la vista de anuladas).
 
 Si la anulación falla, se muestra un mensaje de error con los detalles.
 
 ### Procesar una solicitud (generar movimientos, orden de venta y pago)
-Desde la vista de detalle de una solicitud, se puede ejecutar manualmente el procesamiento completo a través de la acción "Generar movimientos, orden de venta y pagos" (`generate_movements_order_and_payments`). Esto ejecuta el método `EcommerceRequest.generate_movements_order_and_payments` que:
+Desde la vista de detalle de una solicitud, se puede ejecutar manualmente el procesamiento completo a través del botón **Procesar** (`generate_movements_order_and_payments`). Esto ejecuta el método `EcommerceRequest.generate_movements_order_and_payments` que:
 1. Crea o encuentra el cliente
 2. Genera los envíos entre bodegas necesarios
 3. Crea la orden de venta

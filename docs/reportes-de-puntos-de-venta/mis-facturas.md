@@ -25,9 +25,7 @@ Para ingresar al reporte:
 
 **Informacion mostrada**:
 
-- Listado de facturas emitidas por el vendedor en el mes seleccionado.
+- Listado de facturas emitidas por el vendedor en el mes seleccionado, con el total de cada factura.
 - Total facturado en el mes.
-- Cantidad de facturas emitidas.
-- Cantidad de productos vendidos (items facturados).
 
-Con este reporte, su historial del mes queda completo: cuánto facturó, cuántas facturas emitió y cuántos productos movió.
+Con este reporte, su historial del mes queda completo: cuánto facturó y qué facturas emitió.

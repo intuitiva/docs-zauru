@@ -45,7 +45,7 @@ f. Coloque la cantidad por la que se va emitir el cheque.
 
 g. Coloque la cuenta de la caja chica del empleado, en este ejemplo se selecciona "caja chica empleados".
 
-Para crear la transferencia seleccione "Crear nueva transaccion". El siguiente paso es registrar los gastos que haga el empleado de viaticos por medio de una transaccion contable que salga desde "caja chica empleados" hacia "viaticos".
+Para crear la transferencia seleccione "Crear transaccion". El siguiente paso es registrar los gastos que haga el empleado de viaticos por medio de una transaccion contable que salga desde "caja chica empleados" hacia "viaticos".
 
 <figure>
 
@@ -84,13 +84,13 @@ d. Si le dieron factura por la compra, coloque la fecha de la factura, si no dej
 
 e. Coloque la fecha en que se espera pagar los gastos del empleado.
 
-f. Seleccione la cuenta "cuentas por pagar a empleados" porque se esta generando una deuda.
+f. Seleccione la cuenta desde donde se hicieron los gastos, en este caso se selecciona "caja chica empleados".
 
 g. Coloque la cantidad total por la que se hizo el gasto.
 
 h. Seleccione la cuenta gasto, en este ejemplo seleccionamos "gasolina", pero tambien podria desglosar mas rubros de gastos para especificar mas los gastos de viaticos.
 
-Para crear el registro de gastos seleccione "Crear nueva transaccion".
+Para crear el registro de gastos seleccione "Crear transaccion".
 
 <figure>
 
@@ -126,13 +126,13 @@ d. Si le dieron factura por la compra, coloque la fecha de la factura, si no dej
 
 e. Coloque la fecha en que se espera pagarle al empleado los gastos.
 
-f. Seleccione la cuenta desde donde se hicieron los gastos, en este caso se selecciona "caja chica empleados".
+f. Seleccione la cuenta "cuentas por pagar a empleados" porque se esta generando una deuda.
 
 g. Coloque la cantidad total por la que se hizo el gasto.
 
 h. Seleccione la cuenta gasto, en este ejemplo seleccionamos "gasolina", pero tambien podria desglosar mas rubros de gastos para especificar mas los gastos de viaticos.
 
-Para crear el registro de gastos seleccione "Crear nueva transaccion".
+Para crear el registro de gastos seleccione "Crear transaccion".
 
 <figure>
 
@@ -170,7 +170,7 @@ f. Coloque la cantidad por la que se va emitir el cheque.
 
 g. Coloque la cuenta "cuentas por pagar a empleados".
 
-Para crear la transferencia seleccione "Crear nueva transaccion".
+Para crear la transferencia seleccione "Crear transaccion".
 
 <figure>
 

@@ -55,4 +55,4 @@ curl -v \
   https://app.zauru.com/inventories/deliveries/1.json
 ```
 
-En caso de éxito, retorna un código HTTP `204 No Content` (sin cuerpo).
+En caso de éxito, retorna el envío devuelto en formato JSON.

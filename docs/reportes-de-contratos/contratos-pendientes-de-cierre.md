@@ -12,13 +12,13 @@ Por cada contrato muestra:
 - Fecha de Inicio, Total de Cuotas, Cuota Actual.
 - Periodicidad, Fecha Esperada de Cierre.
 
-**Cómo funciona:** identifica contratos donde la cuota actual (`current_fee`) es mayor o igual al total de cuotas configuradas (`fees`) y cuya fecha de próxima cuota ya pasó.
+**Cómo funciona:** identifica los contratos en los que la cuota actual es mayor o igual al total de cuotas configuradas y cuya fecha de próxima cuota ya pasó o es hoy.
 
 Para ingresar al reporte:
 
 1. Ir a "Contratos".
 2. Seleccionar "Reportes".
-3. Seleccionar "Contratos Pendientes de Cierre".
+3. Seleccionar "Contracts overdue for automatic close" (contratos vencidos para cierre automático).
 
 **Filtro disponible:** Tipo de Documento.
 

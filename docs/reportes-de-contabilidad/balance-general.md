@@ -29,13 +29,12 @@ El reporte presenta:
 
 **Parametros**:
 
-- **Mes y año**: fecha de corte del balance.
-- **Cantidad de meses**: cuantos meses hacia atras mostrar (permite ver la evolucion mensual).
+- **Fecha de inicio** (mes y año): primer mes del balance.
+- **Cantidad de meses**: meses que se muestran a partir de ese mes (permite ver la evolucion mensual).
 
-**Versiones**:
+**Reportes relacionados**:
 
-- **Estandar**: clasifica por tipo de cuenta y liquidez, con totales por moneda.
-- **Por grupos de cuenta**: consolida por grupo de cuenta en lugar de cuenta individual.
-- **En moneda local**: convierte todos los saldos a la moneda de la entidad (se genera en segundo plano para balances grandes).
+- **Balance General Categorizado**: consolida por grupo de cuenta en lugar de cuenta individual.
+- **Balance General en Moneda Local**: convierte todos los saldos a la moneda de la entidad; este reporte se genera en segundo plano.
 
 Así puede entregar su balance con la presentación que mejor se adapte a quien lo va a recibir, ya sea su banco, su contador o sus socios.

@@ -19,6 +19,6 @@ Para ingresar al reporte:
 <figcaption><a href="https://app.zauru.com/purchases/reports/detailed_vendors_unpaid_payments">{"https://app.zauru.com/purchases/reports/detailed_vendors_unpaid_payments"}</a></figcaption>
 </figure>
 
-Permite filtrar por categoria de proveedor.
+Permite filtrar por categoría de proveedor y ajustar la cantidad de periodos y los días que abarca cada uno. Exportable a XLS.
 
 Con el detalle documento por documento podrá localizar cualquier diferencia y conciliar sus cuentas por pagar con total tranquilidad.

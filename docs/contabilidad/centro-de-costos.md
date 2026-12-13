@@ -40,7 +40,7 @@ Los campos a completar son:
 
 ### Editar y eliminar categorias
 
-Desde el listado de categorias puede editar o eliminar cualquier categoria existente. Las categorias se pueden filtrar y buscar por nombre, codigo o descripcion.
+Desde el listado de categorias puede editar cualquier categoria existente y eliminar las que no tengan centros de costo asociados. Las categorias se pueden filtrar y buscar por nombre, codigo o descripcion.
 
 ## Centros de costo
 

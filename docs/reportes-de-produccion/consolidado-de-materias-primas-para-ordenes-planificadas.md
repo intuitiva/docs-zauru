@@ -19,6 +19,7 @@ Para cada materia prima el reporte muestra:
 - Cantidad total requerida a lo largo del tiempo.
 - Desglose por fecha de inicio planificada (columnas de fechas).
 - Stock disponible actual del item.
+- Faltante, cuando el stock disponible no alcanza la cantidad total requerida.
 
 Este reporte es util para planificar compras de materias primas y asegurar que haya suficiente inventario para las ordenes planificadas.
 

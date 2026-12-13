@@ -42,7 +42,7 @@ f. Coloque el monto del cheque.
 
 g. Seleccione la cuenta de gasto para detallar que se esta pagando.
 
-Para emitir el cheque seleccione “Crear nueva transacción” en la parte de abajo.
+Para emitir el cheque seleccione “Crear transacción” en la parte de abajo.
 
 <figure>
 
@@ -69,7 +69,7 @@ Los pasos para emitir un cheque Post Fechado son los siguientes:
 
 Le aparecerán las opciones para crear un nueva transacción, los pasos para emitir el cheque post fechado son los mismo que un cheque normal, la diferencia es que en la fecha, debe colocar la fecha en la que se puede cobrar el cheque.
 
-Luego de especificar todos los campos del cheque presione “Crear nueva transacción” para emitir el cheque.
+Luego de especificar todos los campos del cheque presione “Crear transacción” para emitir el cheque.
 
 <figure>
 

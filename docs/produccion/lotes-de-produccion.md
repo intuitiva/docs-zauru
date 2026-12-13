@@ -73,7 +73,7 @@ Solo puede anular un lote de produccion que este en estado abierto y cuyas orden
 1. Ir a **"Produccion"**.
 2. Seleccionar **"Lotes de Produccion"**.
 3. Seleccione el lote que desea anular.
-4. Presione el boton **"Eliminar"**.
+4. Presione el boton **"Anular"**.
 
 <figure>
 
@@ -94,7 +94,7 @@ Para consultar lotes que han sido anulados:
 
 1. Ir a **"Produccion"**.
 2. Seleccionar **"Lotes de Produccion"**.
-3. Seleccionar la pestana **"Anulados"**.
+3. Presione el boton **"Lotes de Produccion Anulados"** para abrir la lista de lotes anulados.
 
 En esta vista podra ver todos los lotes que fueron anulados, incluyendo informacion sobre quien los anulo y cuando.
 

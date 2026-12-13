@@ -31,7 +31,7 @@ b. **Rango de fechas**:
    - **Desde**: Fecha de inicio del rango de búsqueda.
    - **Hasta**: Fecha de fin del rango de búsqueda.
 
-En el listado se muestra información como el número de factura, cliente, total, fecha, vendedor, punto de venta, y notas de crédito asociadas.
+En el listado se muestra información como el número de factura, cliente, término de pago, ítems, total, fecha y punto de venta, además de las acciones disponibles para ver el detalle, editar superficialmente, anular y emitir una nota de crédito.
 
 ## Ver Detalles de una Factura Pagada
 
@@ -60,8 +60,8 @@ En la página de detalles podrá encontrar:
 
 Para imprimir una factura pagada:
 
-1. En la página de detalles de la factura, seleccione una **plantilla de impresión** disponible en la parte inferior.
-2. Haga click sobre **"Imprimir"** para ver la vista previa de impresión.
+1. En la página de detalles de la factura encontrará un botón de impresión por cada **plantilla de impresión** disponible en la parte inferior.
+2. Haga click sobre el botón de la plantilla que desea usar para ver la vista previa de impresión.
 3. Presione **CTRL + P** para enviar a la impresora.
 
 <figure>
@@ -75,8 +75,8 @@ Para imprimir una factura pagada:
 
 También puede descargar la factura como archivo PDF:
 
-1. En la página de detalles de la factura, seleccione la plantilla de impresión.
-2. Haga click sobre **"Descargar PDF"**.
+1. En la página de detalles de la factura, ubique la plantilla de impresión que desea usar.
+2. Haga click sobre el botón de **descarga en PDF** de esa plantilla.
 
 ## Editar Metadata de una Factura Pagada
 
@@ -107,7 +107,7 @@ Para realizar esta edición:
 
 Para anular una factura que ya está pagada, primero debe anular el pago asociado. Consulte el tutorial de **"Anular una factura o recibo"** para el procedimiento completo.
 
-Las facturas pagadas que no tienen detalles de pago y tienen saldo pendiente en cero pueden ser anuladas directamente con la opción **"Anular sin Pagos"**.
+Las facturas pagadas que no tienen detalles de pago y cuyo total es cero pueden anularse directamente con la opción **"Anular"** (icono de papelera).
 
 Con esto podrá encontrar cualquier factura pagada en segundos y entregarle al cliente una copia impresa o en PDF cuando la pida. Si alguna vez necesita corregirla de raíz, recuerde que primero se anula el pago; el procedimiento completo está en el tutorial de anulación de facturas.
 

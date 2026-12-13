@@ -19,7 +19,7 @@ Los campos principales de la factura son:
 - **Cliente**: permite seleccionar un cliente existente o agregar uno nuevo.
 - **Vendedor**: identifica al vendedor de la operación.
 - **Término de pago**: define el plazo de pago del cliente.
-- **Proyecto**: asocia la factura a un proyecto.
+- **Etiquetas**: asocia etiquetas a la factura (por ejemplo, para identificar un proyecto).
 - **Código del producto**: permite escanear el código de barras o escribirlo manualmente para agregar un producto.
 
 <figure>
@@ -29,7 +29,7 @@ Los campos principales de la factura son:
 <figcaption><a href="https://app.zauru.com/pos/invoices/new">{"https://app.zauru.com/pos/invoices/new"}</a></figcaption>
 </figure>
 
-Agregar los productos o servicios y especificar la cantidad. También se puede aplicar un descuento y definir si la operación registra impuestos o funciona como recibo sin impuestos. Seleccionar "Imprimir" para emitir la factura.
+Agregar los productos o servicios y especificar la cantidad. También se puede aplicar un descuento y definir si la operación registra impuestos o funciona como recibo sin impuestos. Para emitir la factura, seleccione el botón de guardado: aparece como "Imprimir" si el punto de venta tiene una plantilla de impresión configurada y como "Guardar" si no la tiene.
 
 <figure>
 
@@ -77,7 +77,6 @@ Desde el listado se puede:
 - **Cobrar**: registra un pago. Consulte [Cobrar una factura o una orden de venta](/punto-de-venta/cobrar-una-factura-o-una-orden-de-venta).
 - **Imprimir**: imprime la factura con las plantillas configuradas.
 - **Anular**: anula una factura emitida por error.
-- **Editar**: abre una factura que todavía está en estado de orden.
 
 ## Editar y convertir una orden de venta en factura
 
@@ -85,7 +84,7 @@ Una orden de venta todavía no ha sido emitida y se puede modificar antes de con
 
 1. Entrar al listado de órdenes de venta y seleccionar "Emitir factura".
 2. Modificar los productos, las cantidades, los precios o los datos generales.
-3. Seleccionar "Guardar" para emitirla con los cambios.
+3. Seleccionar "Guardar" para emitirla con los cambios (el botón aparece como "Imprimir" si hay una plantilla de impresión configurada).
 
 Las facturas ya emitidas no se pueden editar mediante este formulario. Para corregirlas, anular la factura y crear una nueva.
 
@@ -113,7 +112,7 @@ Para modificar datos sin alterar los productos ni los montos:
 1. En el detalle de la factura, seleccionar "Editar datos".
 2. Modificar el número de factura, la referencia, la fecha, el vendedor, el memo o las etiquetas.
 3. Adjuntar una imagen si es necesario.
-4. Seleccionar "Guardar".
+4. Seleccionar "Actualizar factura".
 
 ## API (llamadas desde sistemas externos)
 

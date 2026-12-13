@@ -11,7 +11,7 @@ Para ingresar al reporte:
 1. Ir a "Compras".
 2. Seleccionar "Reportes".
 3. Seleccionar "Productos Comprados entre Fechas".
-4. Seleccionar el rango de fechas.
+4. Seleccionar la fecha inicial y la cantidad de días.
 
 Permite filtrar por agencia.
 

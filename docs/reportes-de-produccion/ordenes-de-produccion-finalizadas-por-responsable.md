@@ -10,8 +10,8 @@ Para generar este reporte:
 
 1. Ir a **"Produccion"** > **"Reportes"**.
 2. Seleccionar **"Ordenes Finalizadas por Responsable"**.
-3. Seleccione el rango de fechas (fecha inicial y fecha final).
-4. Presione **"Generar Reporte"**.
+3. Seleccione el rango de fechas (fecha inicial y fecha final) y, si lo desea, el responsable.
+4. Presione **"Cambiar"**.
 
 <figure>
 
@@ -25,7 +25,7 @@ Para cada orden se muestra:
 - Referencia de la orden.
 - Responsable.
 - Item fabricado.
-- Cantidad objetivo y cantidad completada.
+- Cantidad completada.
 - Fecha de cierre.
 - Si esta habilitado el campo extra en las configuraciones, se mostrara el valor de dicho campo.
 

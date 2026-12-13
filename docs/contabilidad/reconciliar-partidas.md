@@ -21,7 +21,7 @@ Los pasos para crear una reconciliacion son los siguientes:
 
 Le apareceran los detalles de la cuenta, siga los siguientes pasos para reconciliar las transacciones asociadas con esta cuenta:
 
-4. Verifique que la cuenta por pagar sea Reconciliable. Por default, todas las cuentas por pagar y por cobrar son reconciliables (atributo `reconciliable`).
+4. Verifique que la cuenta sea Reconciliable: es una opción de la configuración de la cuenta (Reconciliable: Sí). Si no está activa, la lista de transacciones no mostrará el enlace para reconciliar.
 5. Dirijase a la transaccion que quiere reconciliar y haga Click en "Reconciliar".
 
 <figure>

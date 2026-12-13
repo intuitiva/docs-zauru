@@ -4,7 +4,7 @@ sidebar_label: "Mis Facturas (Vendedor Actual)"
 sidebar_position: 12
 ---
 
-Si quiere saber cómo va su mes, este reporte le muestra sus propias facturas: totales, cantidad de facturas y cantidad de ítems. Es su tablero personal para medir su avance sin depender de nadie más.
+Si quiere saber cómo va su mes, este reporte le muestra sus propias facturas y el monto total facturado. Es su tablero personal para medir su avance sin depender de nadie más.
 
 Para ingresar al reporte:
 

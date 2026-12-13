@@ -38,6 +38,8 @@ A continuación aparecerán las opciones de configuración del Nuevo Método de 
 2. Seleccione de que cuenta saldrá el pago cuando se seleccione este método de pago.
 3. Para guardar los cambios presione “Crear método de pago”.
 
+Además del nombre y la cuenta, el formulario ofrece tres opciones: “Activo?” para habilitar o deshabilitar el método, “Generar impresión” para imprimir el comprobante del pago y “No negociable” para restringir su endoso.
+
 Le deberá aparecer un mensaje de éxito en la pantalla notificándole que se creo el método de pago.
 
 Cada vez que haga una compra podrá seleccionar este nuevo método de pago.
@@ -175,22 +177,7 @@ curl -v \
   https://app.zauru.com/purchases/settings/discharge_methods/1.json
 ```
 
-Esto devolverá un JSON similar a este:
-```json
-{
-  "id": "3282",
-  "zid": "4",
-  "name": "Efectivo",
-  "account_id": "1",
-  "entity_id": "1303",
-  "updater_id": "23",
-  "created_at": "2026-08-06 04:13:34.00872",
-  "updated_at": "2026-08-06 04:13:34.00872",
-  "printable_entry": true,
-  "endorsement_restriction": false,
-  "active": true
-}
-```
+En caso de exito, retorna un codigo HTTP `204 No Content` (sin cuerpo).
 
 ### Eliminar un método de pago
 ```bash

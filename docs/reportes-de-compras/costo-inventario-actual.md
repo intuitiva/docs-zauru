@@ -8,7 +8,7 @@ Cuando va a fijar el precio de un producto, lo primero que necesita es saber cu�
 
 Para ingresar es necesario realizar lo siguiente:
 
-1. Hacer click en Modulo de Ventas
+1. Hacer click en el módulo Compras
 2. Seleccionar Reportes
 3. Hacer click en Costo del Inventario Actual
 
@@ -20,7 +20,7 @@ Para ingresar es necesario realizar lo siguiente:
 </figure>
 
 
-Aparecerán todos los productos que están en el inventario de la empresa. A un lado se enlista el número de existencias, el costo unitario y el costo total.
+Aparecerán todos los productos que están en el inventario de la empresa. A un lado se enlistan las existencias disponibles, las existencias físicas, el costo promedio del kardex y el costo total.
 
 <figure>
 

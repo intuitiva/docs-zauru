@@ -11,6 +11,6 @@ Para ingresar al reporte:
 1. Ir a "Compras".
 2. Seleccionar "Reportes".
 3. Seleccionar "Categorias de Productos Comprados entre Fechas".
-4. Seleccionar el rango de fechas.
+4. Seleccionar la fecha de inicio y la cantidad de días.
 
 Con esta vista podrá identificar qué categorías consumen más presupuesto y planear sus próximas compras con datos claros.

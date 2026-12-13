@@ -4,7 +4,7 @@ sidebar_label: "Ítems por Cliente"
 sidebar_position: 31
 ---
 
-Si un cliente quiere repasar todo lo que le ha comprado en un periodo, este reporte se lo arma al instante. Lista los ítems vendidos a un cliente específico dentro del rango de fechas que usted elija, y puede exportarse a Excel para compartirlo o archivarlo.
+Si un cliente quiere repasar todo lo que le ha comprado en un periodo, este reporte se lo arma al instante. Lista los ítems y paquetes vendidos a un cliente específico dentro del rango de fechas que usted elija.
 
 Para ingresar al reporte:
 

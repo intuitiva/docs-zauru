@@ -59,9 +59,9 @@ La tabla muestra una fila por paquete y una columna por bodega, más una columna
 - **ID**: enlace a "Detalle de existencias de paquetes" en todas las bodegas, que muestra las existencias del paquete desglosadas por bodega.
 - **Código**: texto plano, no es un enlace.
 - **Nombre**: enlace a "Detalle de existencias de paquetes" en todas las bodegas.
-- **Cantidad por bodega**: cada celda es un enlace a "Detalle de existencias de paquetes" en esa bodega, que muestra las métricas del paquete y el desglose de componentes. Si la celda muestra 0, no hay enlace.
+- **Cantidad por bodega**: cada celda es un enlace a "Detalle de existencias de paquetes" en esa bodega, que muestra las métricas del paquete y el desglose de componentes.
 - **Total**: texto plano en negrita, no es un enlace. Es la suma de las cantidades de todas las bodegas.
-- **Columna de acciones (icono camión)**: enlace a "Nueva Reservación" con el paquete preseleccionado, para crear un envío directamente.
+- **Columna de acciones (icono camión)**: enlace a "Nueva Reservación" para crear un envío directamente.
 
 ## Detalle de existencias de paquetes en una bodega
 

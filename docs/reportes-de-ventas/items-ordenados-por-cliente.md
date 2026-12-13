@@ -4,13 +4,15 @@ sidebar_label: "Ítems Ordenados por Cliente"
 sidebar_position: 33
 ---
 
-Cuando quiere revisar qué le ha comprado un cliente mes a mes, este reporte le resume su historial. Muestra los ítems y paquetes que un cliente específico ha ordenado, organizados por mes, para que entienda sus hábitos de compra de un vistazo.
+Cuando necesita saber en qué órdenes de un mes se pidió un producto, este reporte le resume el historial. Muestra, para el ítem o paquete y el mes que usted elija, las órdenes en las que aparece, con la cantidad pedida y el total de cada orden; si además selecciona un cliente, acota la lista a ese cliente.
 
 Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
 3. Seleccionar "Ítems Ordenados por Cliente".
-4. Seleccionar el cliente.
+4. Seleccionar el mes y el año.
+5. Seleccionar el ítem o paquete.
+6. Opcionalmente, seleccionar el cliente.
 
-Con este historial mensual podrá preparar mejor cada visita: sabe qué le ha comprado, cuánto y con qué frecuencia.
+Con este historial podrá revisar cuánto se ha pedido de un producto en el mes y con qué frecuencia, y preparar mejor cada visita.

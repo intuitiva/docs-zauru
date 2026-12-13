@@ -4,7 +4,7 @@ sidebar_label: "Detalle de Ventas con Pagos"
 sidebar_position: 65
 ---
 
-Cuando no sabe si una factura ya fue pagada o cuánto falta por cobrar, este reporte cruza cada venta con sus pagos asociados y le muestra el estado de cada factura.
+Cuando necesita revisar cómo se cobró cada venta, este reporte lista las ventas del período con el detalle de sus ítems y los métodos de pago asociados a cada factura.
 
 Para ingresar al reporte:
 
@@ -12,7 +12,7 @@ Para ingresar al reporte:
 2. Seleccionar "Reportes".
 3. Seleccionar "Detalle de Ventas con Pagos".
 
-Así resuelve las dudas de los clientes sobre sus saldos sin ir a buscar los pagos uno por uno.
+Así revisa los pagos asociados a cada venta sin ir a buscarlos uno por uno.
 
 <figure>
 

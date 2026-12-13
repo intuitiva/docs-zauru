@@ -8,12 +8,12 @@ Cuando paga planilla, cada empleado puede recibir su dinero por depósito bancar
 
 Para gestionar metodos de pago:
 
-1. Ir a **"Nominas"**.
-2. En **"Settings"**, seleccionar **"Metodos de pago"**.
+1. Ir a **"Planillas"**.
+2. En **"Configuraciones"**, seleccionar **"Métodos de Pago"**.
 
 ## Crear un metodo de pago
 
-1. Hacer clic en **"Nuevo"**.
+1. Hacer clic en **"Nuevo Método de Pago para la Planilla"**.
 2. Completar los campos:
 
 <figure>
@@ -23,15 +23,16 @@ Para gestionar metodos de pago:
 <figcaption><a href="https://app.zauru.com/payroll/settings/payroll_payment_methods/new">{"https://app.zauru.com/payroll/settings/payroll_payment_methods/new"}</a></figcaption>
 </figure>
 
+- **Activa**: marcar para que el método de pago esté disponible.
 - **Nombre**: nombre descriptivo del metodo (ej. "Deposito bancario", "Efectivo", "Cheque").
-- **Cuenta de nomina individual**: cuenta contable usada para pagos a empleados individuales.
-- **Cuenta de nómina**: cuenta contable usada para la aprobación y pago consolidado de toda la nómina.
+- **Cuenta DESDE para transacción por empleado**: cuenta contable de la transacción que se genera por cada empleado. Es obligatoria.
+- **Cuenta DESDE para transacción por método de pago para nómina**: cuenta contable de la transacción consolidada que se genera al pagar la nómina con este método. Es opcional; si se deja en blanco, se usa la cuenta por empleado.
 
-3. Hacer clic en **"Guardar"**.
+3. Hacer clic en **"Crear método de pago de planilla"**.
 
 ## Asignar metodo de pago a un contrato
 
-Cada contrato de trabajo puede tener un metodo de pago por defecto. El metodo de pago se selecciona al crear o editar el contrato de trabajo, en el campo **"Metodo de pago por defecto"**.
+Cada contrato de trabajo puede tener un metodo de pago por defecto. El metodo de pago se selecciona al crear o editar el contrato de trabajo, en el campo **"Método de pago predeterminado para la nómina"**.
 
 Con los métodos de pago definidos, cada contrato puede traer el suyo por defecto y las nóminas sabrán a qué cuentas contables mover el dinero. El siguiente paso es configurar los puestos de trabajo, para que cada contrato nuevo herede la configuración correcta desde el primer día.
 

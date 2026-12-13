@@ -13,6 +13,8 @@ Para ingresar al reporte:
 3. Seleccionar "Exportar Respuestas Certificadas".
 4. Seleccionar el rango de fechas.
 
+La opción para incluir notas de crédito viene marcada por defecto; puede desmarcarla si solo desea las facturas.
+
 ## API (llamadas desde sistemas externos)
 
 ### Obtener las respuestas certificadas del almacenamiento externo

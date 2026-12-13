@@ -10,8 +10,8 @@ Para generar este reporte:
 
 1. Ir a **"Produccion"** > **"Reportes"**.
 2. Seleccionar **"Productos Terminados por Responsable"**.
-3. Seleccione el rango de fechas (fecha inicial y fecha final).
-4. Presione **"Generar Reporte"**.
+3. Seleccione el rango de fechas (fecha inicial y fecha final) y, si lo desea, el responsable.
+4. Presione **"Cambiar"**.
 
 <figure>
 
@@ -23,9 +23,9 @@ Para generar este reporte:
 El reporte muestra:
 
 - Empleado responsable.
+- Codigo del item.
 - Item producido.
 - Cantidad total completada.
-- Fechas de las ordenes.
 
 Puede exportar el reporte a Excel presionando el boton **"Exportar a XLS"**.
 

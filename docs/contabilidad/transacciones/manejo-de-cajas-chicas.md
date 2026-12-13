@@ -44,7 +44,7 @@ f. Seleccione la cantidad por la que se va hacer el cheque.
 
 g. Seleccione la caja chica del empleado.
 
-Para realizar el traslado de fondos seleccione "Crear Transaccion" en la parte de abajo. Aqui estamos registrando el proceso para darle los fondos al empleado para que gaste. El siguiente paso es registrar los gastos del empleado.
+Para realizar el traslado de fondos seleccione "Crear transacción" en la parte de abajo. Aqui estamos registrando el proceso para darle los fondos al empleado para que gaste. El siguiente paso es registrar los gastos del empleado.
 
 <figure>
 
@@ -84,7 +84,7 @@ g. Coloque la cantidad que se gasto.
 
 h. Seleccione la cuenta del gasto para registrar la compra. En este ejemplo seleccionamos la cuenta "agua", tambien se podrian seleccionar mas cuentas como "luz", "telefono", "comida" para dejar un registro mas amplio de lo que se esta gastando.
 
-Para guardar los cambios presione "Crear transaccion".
+Para guardar los cambios presione "Crear transacción".
 
 <figure>
 
@@ -128,7 +128,7 @@ g. Coloque la cantidad por la que fue el gasto.
 
 h. Aqui debera colocar la cuenta de gasto, en este ejemplo colocamos "compras contado" pero se podrian crear cuentas de gastos mas especificas como "comida", "llantas", "repuestos", para llevar un control mas detallado de los gastos.
 
-Para guardar los cambios presione "Crear nueva transaccion".
+Para guardar los cambios presione "Crear transacción".
 
 <figure>
 
@@ -168,7 +168,7 @@ g. Seleccione la cantidad por la que se va hacer el pago.
 
 h. Aqui debe colocar la cuenta "Cuentas por pagar a empleados" para saldar sus cuentas por pagar.
 
-Para crear el pago presione "Crear nueva transaccion".
+Para crear el pago presione "Crear transacción".
 
 <figure>
 

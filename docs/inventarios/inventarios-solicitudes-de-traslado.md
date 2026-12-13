@@ -42,7 +42,7 @@ Le aparecerán los campos para crear la solicitud, los cuales debe llenar de la 
 
 a. **Bodega origen**: Seleccione la bodega desde donde se solicita el traslado de los productos. Solo se muestran bodegas activas, no virtuales y que sean almacén.
 
-b. **Bodega destino**: Seleccione la bodega hacia donde se desea trasladar los productos. Por defecto se preselecciona la primera bodega disponible o la bodega asignada al empleado que está creando la solicitud.
+b. **Bodega destino**: Seleccione la bodega hacia donde se desea trasladar los productos. Por defecto se preselecciona la primera bodega disponible.
 
 c. **Solicitante**: Seleccione el empleado que está solicitando el traslado. Solo se muestran empleados activos marcados como "Controlador de Inventario". Por defecto se selecciona al empleado asociado al usuario actual.
 
@@ -50,9 +50,7 @@ d. **Fecha de entrega planificada**: Fecha estimada para la entrega de los produ
 
 e. **Productos solicitados**: Agregue los productos y las cantidades que desea trasladar. Puede usar los botones:
    - **"+"**: Agregar una fila.
-   - **"+2"**: Agregar dos filas.
-   - **"+5"**: Agregar cinco filas.
-   - **Vista Previa**: Revisar la solicitud antes de crearla.
+   - **Vista previa**: Revisar la solicitud antes de crearla.
    - **Refrescar**: Actualizar las opciones del formulario.
 
 f. **Referencia**: Campo opcional para identificar fácilmente la solicitud. Puede agregar una referencia por cada producto solicitado.
@@ -188,7 +186,7 @@ Para satisfacer una solicitud de traslado, debe crear envíos (reservaciones) de
 <figcaption><a href="https://app.zauru.com/inventories/open_transfer_requests/:id">{"https://app.zauru.com/inventories/open_transfer_requests/:id"}</a></figcaption>
 </figure>
 
-2. En la sección de envíos, seleccione "Nuevo envío".
+2. En los detalles de la solicitud, seleccione "Autorizar".
 
 Esto abrirá el formulario de reservación con los datos precargados desde la solicitud:
 - Bodega origen y destino.
@@ -199,7 +197,7 @@ Al crear el envío, las cantidades reservadas se descuentan de las cantidades so
 
 ## Autorizar solo el stock disponible
 
-Además del botón "Autorizar", en los detalles de una solicitud de traslado abierta aparece el botón "Autorizar solo stock disponible". Este botón le permite generar el envío (reservación) reservando únicamente la cantidad de stock que realmente está disponible en la bodega origen, en lugar de la cantidad completa solicitada.
+Además del botón "Autorizar", en los detalles de una solicitud de traslado abierta aparece el botón "Autorizar solo stock disponible". Ambos botones aparecen cuando al menos un producto de la solicitud tiene existencias en la bodega origen. Este botón le permite generar el envío (reservación) reservando únicamente la cantidad de stock que realmente está disponible en la bodega origen, en lugar de la cantidad completa solicitada.
 
 <figure>
 
@@ -227,7 +225,7 @@ En los detalles de la solicitud podrá ver para cada producto:
 
 - **Cantidad solicitada**: Lo que se pidió originalmente.
 - **Cantidad reservada (booked)**: Lo que ya se ha reservado mediante envíos.
-- **Cantidad restante**: Lo que falta por reservar.
+- **Cantidad disponible**: Las existencias de ese producto en la bodega origen, con un indicador verde cuando alcanzan para cubrir lo solicitado.
 
 Con base en esto, la solicitud se clasifica como:
 - **Abierta**: Ningún producto ha sido reservado aún.

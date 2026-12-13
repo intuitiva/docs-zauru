@@ -4,7 +4,7 @@ sidebar_label: "Cantidades Diarias de Destajo por Empleado entre Fechas"
 sidebar_position: 7
 ---
 
-Cuando necesita comparar cuánto produjo cada empleado de destajo día con día —por ejemplo, para medir el rendimiento de la cuadrilla o para aclarar una queja de que no le contaron cierta cantidad—, este reporte le organiza todo en una tabla. Las filas son los empleados, las columnas son las fechas y cada celda muestra la cantidad total destajada por esa persona en ese día.
+Cuando necesita comparar cuánto produjo cada empleado de destajo día con día —por ejemplo, para medir el rendimiento de la cuadrilla o para aclarar una queja de que no le contaron cierta cantidad—, este reporte le organiza todo en una tabla. Las filas son los empleados, las columnas agrupan los tipos de destajo con una columna por fecha, y cada celda muestra la cantidad de ese tipo de destajo que produjo la persona en ese día.
 
 Para ingresar al reporte:
 
@@ -15,6 +15,8 @@ Para ingresar al reporte:
 **Parametros**:
 
 - Rango de fechas.
+- Ubicación.
+- Columna de ubicación (por ubicación del destajo o por la ubicación actual del empleado).
 
 **Opcion de exportacion**: descarga en Excel (XLS).
 

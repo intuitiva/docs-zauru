@@ -31,13 +31,11 @@ c. Seleccione el empleado que esta solicitando la compra.
 
 d. Coloque la fecha en que espera que se reciba la compra.
 
-e. Seleccione el tipo de detalle:
-   - **Detalle de item**: Si la requisicion es para productos de inventario.
-   - **Detalle de cuentas**: Si la requisicion es para servicios o gastos.
+e. En la sección **Ítems**, seleccione los productos que necesita y la cantidad solicitada. Para agregar más productos presione "+1".
 
-f. Si selecciono "Detalle de item", seleccione los productos que necesita, la cantidad solicitada y el costo unitario estimado. Para agregar mas productos presione "+".
+f. En la sección **Cuentas**, seleccione las cuentas contables y una referencia. Para agregar más cuentas presione "+1".
 
-g. Si selecciono "Detalle de cuentas", seleccione las cuentas contables, el costo y una referencia. Para agregar mas cuentas presione "+".
+g. El costo unitario de cada producto y el costo de cada cuenta contable se asignan al aprobar la requisicion (vea "Aprobacion en lote").
 
 h. Presione "Crear requisicion de compra" para guardar los cambios.
 
@@ -84,6 +82,8 @@ Los pasos para aprobar una requisicion individual son los siguientes:
 <figcaption><a href="https://app.zauru.com/purchases/purchase_requisitions/:id/approval_result">{"https://app.zauru.com/purchases/purchase_requisitions/:id/approval_result"}</a></figcaption>
 </figure>
 
+Al seleccionar "Aprobar" se abre el formulario de aprobación con la requisición seleccionada; indique el proveedor y el costo unitario de cada producto y confirme con "Aprobar".
+
 Al aprobar la requisicion, esta cambiara su estado a "Aprobada" y ya no podra ser editada.
 
 ### Aprobacion en lote
@@ -110,9 +110,9 @@ a. Verifique las requisiciones seleccionadas.
 
 b. Para cada producto en las requisiciones, seleccione el proveedor al que se le comprara.
 
-c. Verifique o ajuste el costo unitario de cada producto. El sistema le sugerira automaticamente el costo de la ultima compra realizada a cada proveedor.
+c. Verifique o ajuste el costo unitario de cada producto. En la columna "Ultimo Costo" verá el costo de la última compra realizada a ese proveedor; haga clic en el enlace para copiarlo al costo unitario.
 
-d. Presione "Aprobar y Crear Ordenes de Compra".
+d. Presione "Aprobar".
 
 <figure>
 
@@ -141,8 +141,9 @@ Los pasos para ver el resultado son:
 1. Ir a "Compras".
 2. Seleccionar "Requisiciones de Compra".
 3. Seleccionar "Detalles" en la requisicion aprobada.
+4. Seleccionar "Detalles de aprobación".
 
-En la parte inferior de la pagina podra ver las ordenes de compra creadas a partir de la requisicion.
+Allí podrá ver las ordenes de compra creadas a partir de la requisicion.
 
 ## Anular una requisicion de compra
 
@@ -151,9 +152,9 @@ Si necesita anular una requisicion de compra, puede hacerlo de la siguiente form
 1. Ir a "Compras".
 2. Seleccionar "Requisiciones de Compra".
 3. Seleccionar "Detalles" en la requisicion que desea anular.
-4. Seleccionar "Anular".
+4. Seleccionar la opción de eliminar (el icono de papelera). La requisicion no se borra: queda anulada.
 
-La requisicion pasara a la lista de requisiciones anuladas. Puede ver las requisiciones anuladas seleccionando la pestana "Anuladas" en el listado de requisiciones.
+La requisicion pasara a la lista de requisiciones anuladas. Puede ver las requisiciones anuladas con el botón "Requisiciones Anuladas" del listado de requisiciones.
 
 Con esto ya conoce el ciclo completo de una requisición: crearla, aprobarla y ver cómo se convierte en órdenes de compra, o anularla si ya no aplica. De las órdenes generadas hacia adelante, el flujo sigue como cualquier compra normal: autorizar, recibir en bodega y pagar al proveedor.
 

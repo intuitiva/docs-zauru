@@ -17,6 +17,8 @@ Para ingresar a este reporte:
 - **Cuenta**: cuenta a verificar.
 - **Mes y año**: mes de creacion de las transacciones.
 
+Después de elegir la cuenta y el mes, presione **"Cambiar"** para generar el reporte.
+
 Así podrá cerrar el mes con la seguridad de que no quedaron transacciones sin verificar en la cuenta.
 
 <figure>

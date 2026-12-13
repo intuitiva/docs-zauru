@@ -10,9 +10,9 @@ A veces un caso se crea por error, se duplica, o el cliente cancela la atención
 
 Antes de eliminar un caso, tome en cuenta lo siguiente:
 
-- Solo se pueden eliminar casos **abiertos** (no cerrados).
+- Puede eliminar un caso en cualquier estado, abierto o cerrado: el icono de eliminar aparece en el listado de **"Casos Abiertos"** y en la pagina de detalle del caso.
 - Al eliminar un caso, el sistema automaticamente **anula** todas las facturas asociadas que esten en estado **no emitido** y **no anulado**.
-- Las facturas que ya fueron emitidas no pueden ser anuladas automaticamente; debera anularlas manualmente antes de eliminar el caso.
+- Las facturas que ya fueron emitidas no pueden ser anuladas automaticamente; conviene anularlas manualmente antes de eliminar el caso para que no queden facturas emitidas sin caso.
 - Las ordenes de compra asociadas al caso **no** se eliminan ni se anulan.
 - Esta accion **no se puede deshacer**.
 
@@ -35,7 +35,7 @@ Antes de eliminar un caso, tome en cuenta lo siguiente:
 5. El sistema le mostrara un mensaje de confirmacion: **"Esta seguro de destruirlo?"**
 6. Confirme la eliminacion.
 
-Si las facturas asociadas fueron anuladas exitosamente, el caso se eliminara y aparecera un mensaje de exito.
+El sistema anula las facturas no emitidas asociadas, elimina el caso y le mostrara un mensaje de exito.
 
 Ya sabe cómo mantener limpios sus listados de soporte. Recuerde que esta acción no se puede deshacer, así que conviene confirmar bien antes de borrar; si en realidad lo que necesita es atender al cliente, el siguiente paso natural es crear un caso nuevo y registrarlo desde cero.
 

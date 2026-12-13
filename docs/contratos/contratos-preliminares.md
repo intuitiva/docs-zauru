@@ -21,7 +21,7 @@ Solo se pueden crear "contratos preliminares", los "contratos activos" son "cont
 <figcaption><a href="https://app.zauru.com/contracts/draft_contracts">{"https://app.zauru.com/contracts/draft_contracts"}</a></figcaption>
 </figure>
 
-El hecho de crear un contrato preliminar no lo activa para generar cuotas automáticamente. Hay que activarlo manualmente para que esto suceda (ver [activar contratos preliminares](https://docs.zauru.com/contratos/contratos-preliminares#activar-contratos-preliminares)
+El hecho de crear un contrato preliminar no lo activa para generar cuotas automáticamente. Hay que activarlo manualmente para que esto suceda (ver [activar contratos preliminares](https://docs.zauru.com/contratos/contratos-preliminares#activar-contratos-preliminares)).
 
 ### Campos del Formulario de Creación
 
@@ -60,7 +60,7 @@ El formulario de creación de contrato es extenso y se divide en varias seccione
 - Selección de cuentas contables
 - Costos (fijos o basados en fórmula)
 
-#### 6. Información de Entradas (solo para Facturas no Pagadas)
+#### 6. Información de Entradas (cuando el término de pago tiene entradas extra)
 - Cuentas adicionales del término de pago (splits)
 - Montos fijos o basados en fórmula para cada split
 
@@ -68,7 +68,7 @@ El formulario de creación de contrato es extenso y se divide en varias seccione
 - Partidas contables adicionales con cuentas de origen y destino
 - Splits o desgloses de cada partida con montos fijos o fórmulas
 
-#### 8. Información de Pago Automático
+#### 8. Información de Pago Automático (solo para Órdenes y Facturas, si la entidad tiene pasarelas de pago activas)
 - Si requiere pago automático
 - Método de pago
 - Días después para el pago
@@ -77,7 +77,7 @@ El formulario de creación de contrato es extenso y se divide en varias seccione
 - Imagen del contrato
 - PDF adjunto
 - Memo o notas
-- Enlace a CRM externo
+- Enlace a la cotización de CRM (cuando el contrato proviene de una cotización)
 
 ## Detalles del Contrato Preliminar
 
@@ -95,7 +95,6 @@ El detalle del contrato preliminar muestra:
 - Tabla de detalles de cuentas (si aplica)
 - Detalles de pagos flotantes (entradas extra)
 - Entradas del contrato (partidas contables)
-- Documentos generados (si ya se generaron cuotas)
 - Documentos asociados (transacciones, envíos, facturas, órdenes de compra, casos)
 - Formularios asociados
 - Información adicional (creado, actualizado, última modificación por)

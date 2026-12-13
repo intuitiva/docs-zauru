@@ -22,7 +22,7 @@ Permite cargar masivamente cuentas contables desde un archivo CSV. Util para cua
 <figcaption><a href="https://app.zauru.com/accounting/accounts">{"https://app.zauru.com/accounting/accounts"}</a></figcaption>
 </figure>
 
-3. Hacer clic en "Importar Cuentas".
+3. Hacer clic en "Importar".
 
 <figure>
 
@@ -31,10 +31,10 @@ Permite cargar masivamente cuentas contables desde un archivo CSV. Util para cua
 <figcaption><a href="https://app.zauru.com/accounting/accounts/account_imports/new">{"https://app.zauru.com/accounting/accounts/account_imports/new"}</a></figcaption>
 </figure>
 
-4. Seleccionar el archivo CSV con el formato requerido.
+4. Seleccionar el archivo (CSV, Excel u ODS) con el formato requerido.
 5. Hacer clic en "Importar".
 
-El sistema procesara el archivo y creara las cuentas contables automaticamente. Se mostrara un mensaje con la cantidad de cuentas importadas exitosamente.
+El sistema procesara el archivo y creara las cuentas contables automaticamente. Se mostrara un mensaje confirmando que las cuentas se importaron exitosamente.
 
 ## Importacion de transacciones (partidas contables)
 
@@ -52,7 +52,7 @@ Permite cargar masivamente transacciones contables desde un archivo CSV. Util pa
 <figcaption><a href="https://app.zauru.com/accounting/entries">{"https://app.zauru.com/accounting/entries"}</a></figcaption>
 </figure>
 
-3. Hacer clic en "Importar Transacciones".
+3. Hacer clic en "Importar".
 
 <figure>
 
@@ -61,7 +61,7 @@ Permite cargar masivamente transacciones contables desde un archivo CSV. Util pa
 <figcaption><a href="https://app.zauru.com/accounting/entries/entries_import/new">{"https://app.zauru.com/accounting/entries/entries_import/new"}</a></figcaption>
 </figure>
 
-4. Seleccionar el archivo CSV con el formato requerido.
+4. Seleccionar el archivo (CSV, Excel u ODS) con el formato requerido.
 5. Hacer clic en "Importar".
 
 El sistema procesara el archivo y creara las transacciones. Si alguna fila no puede ser importada, se mostrara un mensaje indicando cuantas filas no se pudieron procesar correctamente.

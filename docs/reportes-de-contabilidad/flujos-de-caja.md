@@ -29,10 +29,11 @@ El reporte muestra los movimientos de efectivo del mes, partiendo de la utilidad
 **Estructura del reporte**:
 
 1. Utilidad neta del mes.
-2. Cambios en cuentas por cobrar.
-3. Cambios en cuentas por pagar.
-4. Cambios en cuentas de activo y pasivo.
-5. Cambios en cuentas de capital.
-6. Flujo de efectivo neto (acumulado).
+2. Cambios en cuentas por cobrar (activos no liquidos).
+3. Cambios en cuentas por pagar (pasivos no liquidos).
+4. Cambios en cuentas de capital.
+5. Flujo de efectivo neto.
+6. Cambios en cuentas liquidas de activo y pasivo.
+7. Flujo de efectivo acumulado.
 
 Con este reporte puede anticipar cómo estará su efectivo al cierre del mes y tomar decisiones con calma antes de que las cuentas lo tomen por sorpresa.

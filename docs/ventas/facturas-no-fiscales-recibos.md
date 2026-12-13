@@ -35,7 +35,7 @@ a. Coloque la fecha en que se emite el recibo.
 
 b. Seleccione desde que punto de venta se esta vendiendo y presione refrescar.
 
-c. Coloque el nombre del vendedor.
+c. Seleccione el vendedor.
 
 d. Seleccione el cliente o agregue uno nuevo.
 

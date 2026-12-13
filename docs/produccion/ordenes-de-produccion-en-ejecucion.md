@@ -20,7 +20,7 @@ Los pasos para ver las ordenes en ejecucion son los siguientes:
 <figcaption><a href="https://app.zauru.com/production/running_production_orders">{"https://app.zauru.com/production/running_production_orders"}</a></figcaption>
 </figure>
 
-En esta pantalla vera un listado de todas las ordenes de produccion que se encuentran en estado de ejecucion. Puede filtrar por lote de produccion utilizando el selector en la parte superior. Para cada orden se muestra informacion como: referencia, item a fabricar, cantidad objetivo, cantidad completada, responsable y tiempo acumulado de ejecucion.
+En esta pantalla vera un listado de todas las ordenes de produccion que se encuentran en estado de ejecucion. Puede filtrar por lote de produccion utilizando el selector en la parte superior. Para cada orden se muestra informacion como: referencia, item a fabricar, cantidad objetivo, progreso (segun la metrica configurada), responsable y tiempo acumulado de ejecucion.
 
 ## Pausar una orden en ejecucion
 
@@ -64,13 +64,13 @@ El sistema registrara el evento de reanudacion y continuara acumulando el tiempo
 
 ## Registrar un conteo parcial
 
-Si su metrica de progreso esta configurada como conteo parcial, puede registrar manualmente la cantidad de unidades producidas hasta el momento:
+Si su metrica de progreso esta configurada como conteo parcial, el porcentaje de avance se calcula con las cantidades que registre manualmente. El boton esta disponible en cualquier orden en ejecucion:
 
 1. Ir a **"Produccion"**.
 2. Seleccionar **"Ordenes en Ejecucion"**.
 3. Seleccione la orden sobre la que desea registrar el conteo.
-4. Presione el boton **"Conteo Parcial"**.
-5. Ingrese la cantidad de unidades producidas hasta el momento.
+4. Presione el boton **"Registrar Conteo Parcial"**.
+5. Ingrese la cantidad de unidades producidas desde el ultimo conteo (no el total acumulado) y, si lo desea, una nota.
 
 <figure>
 
@@ -90,7 +90,7 @@ El momento del cierre llega cuando las unidades ya estan terminadas y listas par
 1. Ir a **"Produccion"**.
 2. Seleccionar **"Ordenes en Ejecucion"**.
 3. Seleccione la orden que desea cerrar.
-4. Presione el boton **"Cerrar"**.
+4. Presione el boton **"Cerrar Orden de Produccion"**.
 
 <figure>
 
@@ -107,11 +107,9 @@ a. **Cantidad Completada**: Coloque la cantidad de producto terminado que efecti
 
 b. **Detalles de Materias Primas**: Revise y ajuste las cantidades entregadas (consumidas) de cada materia prima. Las cantidades sugeridas son las cantidades requeridas originalmente.
 
-c. **Subproductos**: Si la lista de materiales define subproductos, podra registrar las cantidades reales obtenidas de cada uno. Por cada subproducto especifique el item, la cantidad y la bodega de destino.
+c. **Subproductos**: Si la lista de materiales define subproductos, podra registrar las cantidades reales obtenidas de cada uno. El item proviene de la lista de materiales; por cada subproducto indique la cantidad obtenida y la agencia de destino.
 
 d. **Campo Extra**: Si esta habilitado en las configuraciones, podra ingresar el valor del campo extra (peso, volumen, etc.).
-
-e. **Notas**: Puede agregar notas sobre el cierre de la orden.
 
 <figure>
 
@@ -122,7 +120,7 @@ e. **Notas**: Puede agregar notas sobre el cierre de la orden.
 <figcaption><a href="https://app.zauru.com/production/running_production_orders/:id">{"https://app.zauru.com/production/running_production_orders/:id"}</a></figcaption>
 </figure>
 
-Al presionar **"Cerrar Orden"**, el sistema realizara las siguientes operaciones:
+Al presionar **"Cerrar Orden de Produccion"**, el sistema realizara las siguientes operaciones:
 
 - Pausara la orden si se encuentra en ejecucion.
 - Entregara el producto terminado en la bodega de producto terminado (movimiento de inventario de entrada).

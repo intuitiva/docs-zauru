@@ -56,13 +56,13 @@ Solo hay 2 cosas que seleccionar:
 1. __Documentos:__ Cantidad de cuotas *individuales* (no consolidadas) a generar.
 2. __En la fecha esperada:__ Si está marcado, genera la cuota con la fecha que correspondía. Ejemplo: hoy 28 de agosto quiere adelantar una factura que se generaría el 1 de septiembre (4 días después). Si está marcado, la genera con fecha 1 de septiembre; si no, con fecha 28 de agosto.
 
-Arriba se muestra una tabla con las próximas cuotas a generar: fechas, items, cuentas contables (para contratos de factura), totales por cuota y acumulados. Se puede elegir desde qué cuota empezar.
+Arriba se muestra una tabla con las próximas cuotas a generar: fechas, items, cuentas contables (para contratos de orden de compra), totales por cuota y acumulados. La fila marcada indica cuántas cuotas se generan: la cantidad de documentos se toma de la fila seleccionada.
 
 ### Generación por Lotes y Consolidación
 
-Cuando se generan múltiples cuotas a la vez y el contrato permite consolidación, se agrupan en un solo documento consolidado (útil para facturar mensualmente servicios agrupando varias cuotas en una factura).
+Cuando se generan múltiples cuotas a la vez y varias de ellas terminan en un mismo documento consolidado, se agrupan en un solo documento (útil para facturar mensualmente servicios agrupando varias cuotas en una factura).
 
-En el detalle del contrato, la sección "Documentos Consolidados" indica cuántas cuotas se agruparon en cada documento generado.
+En el detalle del contrato, la tabla de documentos generados muestra el documento consolidado una sola vez y abarca las cuotas que agrupa.
 
 ## Detalles de los Documentos Generados por el contrato
 En el detalle del contrato podemos observar el listado de los documentos generados automáticamente o manualmente.
@@ -85,7 +85,7 @@ Dependiendo del tipo de documento del contrato, la columna de documento enlaza a
 
 ### Documentos Consolidados
 
-Los contratos de tipo Orden y Factura pueden generar documentos consolidados que agrupan varias cuotas en un solo documento. En el detalle se muestra una sección adicional con estos documentos y la cantidad de cuotas agrupadas.
+Los contratos de tipo Orden y Factura pueden generar documentos consolidados que agrupan varias cuotas en un solo documento. En la tabla de documentos generados, el documento consolidado se muestra una sola vez y abarca las cuotas que agrupa.
 
 ### Resumen de Estado de Documentos
 
@@ -118,8 +118,8 @@ Los contratos cerrados se pueden reabrir desde [Contratos Cerrados](https://docs
 
 En el detalle del contrato activo, el botón "Estado del Contrato" muestra una vista detallada con:
 
-- **Información general**: Periodicidad, Fecha de Inicio, Cuota Actual, Total de Cuotas, Tasa de Interés, Monto Total, Anticipo.
-- **Tabla de cuotas**: Una fila por cuota con la fecha esperada, el estado del documento generado (o "No Generado") y los montos por item o cuenta.
+- **Información general**: Periodicidad, Fecha de Inicio y Cuota Actual. Si el contrato no es indefinido, también muestra Total de Cuotas, Tasa de Interés, Monto Total y Anticipo.
+- **Tabla de cuotas**: Una fila por cuota con el número, la fecha esperada, el monto y el estado del documento generado (o "No Generado").
 - **Enviar por correo**: Permite enviar el estado del contrato al beneficiario o a uno mismo por correo.
 
 <figure>
@@ -162,7 +162,8 @@ En el detalle, si el contrato tiene moras activas, el botón "Moras Actuales" mu
   - Número de cuota y documento asociado
   - Fecha de emisión y fecha esperada de pago
   - Estado del documento
-  - Días de atraso (períodos de mora aplicables)
+  - Saldo vencido del documento
+  - Períodos de mora aplicables
   - Monto de un período de mora
   - Total de mora acumulada
 
@@ -201,7 +202,7 @@ Permite adjuntar información estructurada adicional: fichas técnicas, encuesta
 
 ## Información de Pago Automático
 
-Los contratos de tipo Orden y Factura pueden generar un pago automático al generar cada cuota. La configuración incluye:
+Los contratos de tipo Orden y Factura pueden generar un pago automático al generar cada cuota, siempre que la entidad tenga al menos una pasarela de pago activa. La configuración incluye:
 
 - **Requiere Pago** (needs_payment): Activa la generación automática de pagos.
 - **Método de Pago**: Método a utilizar (efectivo, transferencia, tarjeta, etc.).

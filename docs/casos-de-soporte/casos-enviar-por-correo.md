@@ -26,6 +26,8 @@ Las configuraciones disponibles incluyen:
 3. Hacer click sobre **"Verificar"** (ojo) en el caso deseado.
 4. En la pagina de detalles, seleccione la opcion **"Enviar Correo"**.
 
+El boton **"Enviar Correo"** solo aparece cuando el remitente configurado es **Zauru** y el cliente tiene un correo electronico valido registrado en su ficha.
+
 <figure>
 
 {/* screenshot: {"focusSelector":"a[href*=\"send_email\"]","captureMode":"preview"} */}
@@ -35,7 +37,7 @@ Las configuraciones disponibles incluyen:
 <figcaption><a href="https://app.zauru.com/support/cases/:id">{"https://app.zauru.com/support/cases/:id"}</a></figcaption>
 </figure>
 
-El sistema enviara automaticamente un correo electronico al cliente con la informacion del caso, utilizando la plantilla de correo configurada.
+El sistema enviara automaticamente un correo electronico al cliente con la informacion del caso, utilizando la plantilla de correo configurada. Con el remitente en **Zauru**, este mismo correo se envia de forma automatica cada vez que se crea un caso.
 
 Le aparecera un mensaje de exito confirmando que el correo fue enviado.
 

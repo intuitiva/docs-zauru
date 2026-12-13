@@ -4,7 +4,7 @@ sidebar_label: "Categoria de Item de Compra entre Fechas"
 sidebar_position: 15
 ---
 
-Si quiere revisar cuánto ha comprado de una categoría completa de productos, como bebidas o abarrotes, este reporte le presenta todas las órdenes de compra que incluyen productos de la categoría seleccionada entre las fechas que elija. Le sirve para ver de un vistazo toda la actividad de compra de una categoría en un periodo.
+Si quiere revisar cuánto ha comprado de una categoría completa de productos, como bebidas o abarrotes, este reporte le presenta las órdenes de compra recibidas que incluyen productos de la categoría seleccionada, en el periodo que elija. Le sirve para ver de un vistazo toda la actividad de compra de una categoría en un periodo.
 
 Para ingresar al reporte:
 
@@ -18,6 +18,6 @@ Para ingresar al reporte:
 1. Ir a "Compras".
 2. Seleccionar "Reportes".
 3. Seleccionar "Categoria de Item de Compra entre Fechas".
-4. Seleccionar la categoria y el rango de fechas.
+4. Seleccionar la categoría, la fecha de inicio y la cantidad de días.
 
 Con este listado podrá revisar la actividad de compra de una categoría completa sin tener que abrir orden por orden.

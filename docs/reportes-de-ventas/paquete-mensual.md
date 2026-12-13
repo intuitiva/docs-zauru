@@ -4,14 +4,14 @@ sidebar_label: "Paquete Mensual"
 sidebar_position: 22
 ---
 
-Si su empresa promociona paquetes y quiere saber qué tan bien se mueven, este reporte le muestra cuántas unidades de cada paquete se vendieron en el mes, desglosadas por vendedor. Es ideal para ver quién impulsa mejor cada promoción.
+Si su empresa promociona paquetes y quiere saber qué tan bien se mueven, este reporte le muestra cuántas unidades de un paquete se vendieron en cada mes del rango que elija, desglosadas por vendedor. Es ideal para ver quién impulsa mejor cada promoción.
 
 Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
 3. Seleccionar "Paquete Mensual".
-4. Seleccionar el paquete y el mes a consultar.
+4. Seleccionar el paquete y el rango de meses a consultar.
 
 <figure>
 

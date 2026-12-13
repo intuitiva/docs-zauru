@@ -10,6 +10,9 @@ A continuación se mostrara un ejemplo de como dar permisos a un rol creado prev
 
 1. Ir a “Control de Accesos”.
 2. Seleccionar “Permisos”.
+3. Seleccionar la pestaña de la aplicación cuyos permisos se van a configurar; en este ejemplo, “Ventas”.
+
+En la tabla, cada fila es un permiso y cada columna un rol: debe marcar la casilla donde se cruzan el permiso y el rol que lo recibirá.
 
 <figure>
 
@@ -74,9 +77,9 @@ Términos de Pago
 
 - __Index__: Asignar este permiso permitirá al usuario ver el listado de Término de Pago.
 - __Show__: Asignar este permiso permitirá al usuario ver el detalle de Término de Pago.
-- __New__: Asignar este permiso permitirá al usuario crear un nuevo Método de Pago.
-- __Edit__:  Asignar este permiso permitirá al usuario editar el Método de Pago.
-- __Destroy__: Asignar este permiso permitirá al usuario destruir el Método de Pago.
+- __New__: Asignar este permiso permitirá al usuario crear un nuevo Término de Pago.
+- __Edit__:  Asignar este permiso permitirá al usuario editar el Término de Pago.
+- __Destroy__: Asignar este permiso permitirá al usuario destruir el Término de Pago.
 
 <figure>
 
@@ -122,31 +125,7 @@ Con los permisos actualizados, el rol de contabilidad ya puede facturar y cobrar
 
 ## API (llamadas desde sistemas externos)
 
-### Obtener permisos por rol de una aplicación
-```bash
-curl -v \
-  -H "Accept: application/json" \
-  -H "Content-type: application/json" \
-  -H "X-User-Email: prueba@zauru.com" \
-  -H "X-User-Token: XSDFKK09238487DLFS" \
-  https://app.zauru.com/access_control/permissions.json
-```
-
-Esto devolverá un JSON similar a este:
-```json
-[
-  {
-    "id": "1",
-    "role_id": "1",
-    "operation_id": "1",
-    "created_at": "2013-01-08 16:54:54.328057",
-    "updated_at": "2013-01-08 16:54:54.328057"
-  }
-]
-```
-
-Para obtener los permisos de una aplicación específica, agregue el id de la aplicación:
-
+### Obtener permisos por aplicación
 ```bash
 curl -v \
   -H "Accept: application/json" \
@@ -156,20 +135,21 @@ curl -v \
   https://app.zauru.com/access_control/permissions.json?id=1
 ```
 
-Esto devolverá un JSON similar a este:
+El parámetro `id` es el id de la aplicación. Si se omite, se devuelve la primera aplicación disponible. La respuesta trae la aplicación, sus roles, sus operaciones y los permisos ya asignados, agrupados por rol:
+
 ```json
-[
-  {
-    "id": "1",
-    "role_id": "1",
-    "operation_id": "1",
-    "created_at": "2013-01-08 16:54:54.328057",
-    "updated_at": "2013-01-08 16:54:54.328057"
-  }
-]
+{
+  "application": { "id": 1, "name": "Sales", "route": "sales", "description": "sales_description" },
+  "roles": [ { "id": 1, "name": "Contabilidad", "description": "Rol de contabilidad", "entity_id": 1303 } ],
+  "operations": [ { "id": 10, "name": "client_new", "controller": "clients", "action": "new", "application_id": 1 } ],
+  "permissions": { "1": [10, 11] },
+  "permission_edit": { "user_id": 5, "user_name": "Usuario Ejemplo", "updated_at": "2013-01-08T16:54:54.328Z" }
+}
 ```
 
-### Actualizar permisos
+En `permissions`, la clave es el id del rol y el valor es la lista de ids de operaciones que ese rol tiene asignadas. `permission_edit` indica quién actualizó los permisos por última vez y puede ser `null`.
+
+### Actualizar permisos de un rol
 ```bash
 curl -v \
   -H "Accept: application/json" \
@@ -178,24 +158,21 @@ curl -v \
   -H "X-User-Token: XSDFKK09238487DLFS" \
   -X PATCH \
   -d '{
-    "permissions": {
-      "1,2": "1",
-      "2,2": "1",
-      "3,2": "1"
-    }
+    "role_id": 1,
+    "operation_ids": [10, 11, 12]
   }' \
   https://app.zauru.com/access_control/permissions/1.json
 ```
 
+El `id` de la URL es el id de la aplicación y el cuerpo lleva el rol (`role_id`) y la lista completa de operaciones que debe tener ese rol (`operation_ids`). Las operaciones que no se incluyan se quitan; para dejar el rol sin permisos en esa aplicación envíe `"operation_ids": []`.
+
 Esto devolverá un JSON similar a este:
 ```json
 {
-  "id": "1",
-  "role_id": "1",
-  "operation_id": "1",
-  "created_at": "2013-01-08 16:54:54.328057",
-  "updated_at": "2013-01-08 16:54:54.328057"
+  "role_id": 1,
+  "application_id": 1,
+  "operation_ids": [10, 11, 12]
 }
 ```
 
-Donde la clave es `"operation_id,role_id"` y el valor es `"1"` para asignar el permiso.
+Las solicitudes JSON sin `role_id`, o con operaciones que no pertenecen a la aplicación, se rechazan con el código HTTP `422` y un mensaje de error.

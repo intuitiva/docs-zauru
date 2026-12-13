@@ -12,7 +12,7 @@ Antes de consolidar ordenes, debe asegurarse de que se cumplan las siguientes co
 
 1. Las ordenes deben estar **abiertas** (no facturadas, no anuladas).
 2. Las ordenes deben pertenecer al **mismo cliente**.
-3. Las ordenes **no deben tener envios en transito**.
+3. Las ordenes **no deben tener envios en transito ni entregas realizadas**.
 4. Se requiere un minimo de **2 ordenes** para consolidar.
 5. Las ordenes no deben estar ya incluidas en otra consolidacion.
 
@@ -20,9 +20,8 @@ Antes de consolidar ordenes, debe asegurarse de que se cumplan las siguientes co
 
 Los pasos para consolidar ordenes de venta son los siguientes:
 
-1. Ir a **"Ventas"**.
-2. Seleccionar **"Consolidar Ordenes"**.
-3. Presionar **"Nueva Consolidacion"**.
+1. Ir a **"Ventas"** > **"Órdenes"**.
+2. Presionar **"Consolidar Órdenes"** en la barra de acciones de la lista de órdenes.
 
 <figure>
 
@@ -33,7 +32,7 @@ Los pasos para consolidar ordenes de venta son los siguientes:
 
 Le apareceran las opciones para crear una nueva consolidacion. Los campos que debe configurar son los siguientes:
 
-a. **Punto de venta**: Seleccione el punto de venta desde donde se emitira la factura consolidada.
+a. **Agencia**: Seleccione el punto de venta desde donde se emitira la factura consolidada. La lista solo muestra las ordenes de la agencia seleccionada.
 
 b. **Alcance (Scope)**: Filtre las ordenes disponibles:
    - **Contado**: Muestra solo ordenes de contado.
@@ -55,9 +54,11 @@ d. **Referencia**: Coloque una breve referencia para identificar la consolidacio
 
 A continuacion se mostrara un listado de las ordenes disponibles para consolidar. Seleccione las ordenes que desea incluir en la consolidacion marcando las casillas correspondientes.
 
-e. **Items con precios flexibles**: Si alguna orden tiene items con precios flexibles, debera confirmar o ajustar los precios para la factura consolidada.
+e. **Ítem único de consolidación**: Si alguna orden tiene ítems con precios flexibles, seleccione un ítem para que la factura consolidada se genere con un solo detalle de ese ítem por el total. Si se deja en blanco, los detalles se consolidan ítem por ítem.
 
-Para crear la consolidacion presione **"Consolidar Ordenes"**.
+Si activa la casilla para consolidar los detalles, los ítems repetidos de las órdenes se agrupan en una sola línea de la factura consolidada; si la deja desactivada, los detalles se copian tal como están en cada orden.
+
+Para crear la consolidacion presione el botón **"Crear consolidado de ordenes"**.
 
 <figure>
 
@@ -66,15 +67,14 @@ Para crear la consolidacion presione **"Consolidar Ordenes"**.
 <figcaption><a href="https://app.zauru.com/sales/sales_consolidates/new">{"https://app.zauru.com/sales/sales_consolidates/new"}</a></figcaption>
 </figure>
 
-Le aparecera un mensaje de exito en pantalla y se generara la factura consolidada. La consolidacion puede ejecutarse en segundo plano (background job) si hay muchas ordenes, o en linea si son pocas.
+Le aparecera un mensaje de exito en pantalla y se generara la factura consolidada. La consolidacion se ejecuta en segundo plano (background job), salvo que en las configuraciones de ventas se haya deshabilitado el trabajo en segundo plano, en cuyo caso se procesa en linea.
 
 ## Ver una Consolidacion Existente
 
 Para ver los detalles de una consolidacion ya realizada:
 
-1. Ir a **"Ventas"**.
-2. Seleccionar **"Consolidar Ordenes"**.
-3. En el listado de consolidaciones, hacer click sobre **"Verificar"** (El ojo) en la consolidacion que desea consultar.
+1. Ir a **"Ventas"** > **"Órdenes"**.
+2. Hacer click sobre el número de la orden consolidada (la orden que generó la consolidación).
 
 <figure>
 
@@ -84,20 +84,21 @@ Para ver los detalles de una consolidacion ya realizada:
 </figure>
 
 En la pagina de detalles de la consolidacion podra ver:
-- Las ordenes que componen la consolidacion.
-- La factura resultante de la consolidacion.
+- La orden consolidada, que es la factura resultante de la agrupación.
+- Las ordenes que componen la consolidacion, con su número, fecha, agencia, cliente, término de pago, subtotal, total y saldo.
 - Las plantillas de impresion disponibles.
 - Los permisos y acciones disponibles.
+- La opción para exportar los detalles de la consolidación.
 
 ## Desconsolidar Ordenes
 
 Si necesita deshacer una consolidacion:
 
-1. Ir a **"Ventas"** > **"Consolidar Ordenes"**.
-2. Localizar la consolidacion que desea deshacer.
-3. Hacer click sobre **"Destruirlo"** en la consolidacion.
+1. Ir a **"Ventas"** > **"Órdenes"**.
+2. Abrir la orden consolidada que desea deshacer.
+3. Presionar **"Desconsolidar"** y confirmar la acción.
 
-Al desconsolidar, las ordenes volveran a su estado original (abiertas) y la factura consolidada sera eliminada.
+Al desconsolidar, las ordenes volveran a su estado original (abiertas) y la factura consolidada sera anulada.
 
 <figure>
 
@@ -110,7 +111,7 @@ Al desconsolidar, las ordenes volveran a su estado original (abiertas) y la fact
 
 ## Configuracion Adicional
 
-En las configuraciones de ventas, existe la opcion **"Deshabilitar trabajos en segundo plano para consolidaciones de ventas"** (`disable_background_jobs_for_sales_consolidates`). Si esta opcion esta activada, las consolidaciones se procesaran en linea en lugar de usar trabajos en segundo plano.
+En las configuraciones de ventas, dentro de la sección de consolidaciones de ventas, existe la opción **"Deshabilitar trabajos en segundo plano"**. Si esta opción esta activada, las consolidaciones se procesaran en linea en lugar de usar trabajos en segundo plano.
 
 ## Exportar Detalles de una Consolidacion
 

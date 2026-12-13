@@ -11,7 +11,7 @@ Para generar este reporte:
 1. Ir a **"Produccion"** > **"Reportes"**.
 2. Seleccionar **"Eficiencia de Ordenes de Produccion"**.
 3. Seleccione el rango de fechas.
-4. Presione **"Generar Reporte"**.
+4. Presione **"Cambiar"**.
 
 <figure>
 
@@ -23,12 +23,13 @@ Para generar este reporte:
 El reporte muestra:
 
 - Orden de produccion y referencia.
+- Fecha de cierre.
 - Item fabricado y cantidad completada.
-- Total de materias primas consumidas (suma de cantidades entregadas vs cantidades requeridas).
+- Total de materias primas consumidas (suma de las cantidades entregadas).
 - Subproductos generados (suma de cantidades).
 - Campo extra (si esta habilitado).
-- Comparativa entre lo planificado y lo real para evaluar la eficiencia.
+- Diferencia entre el consumo (materias primas y subproductos) y el resultado obtenido.
 
 Puede exportar el reporte a Excel presionando el boton **"Exportar a XLS"**.
 
-Con la comparativa entre lo planificado y lo real puede detectar qué órdenes consumieron de más y ajustar la planeación de las siguientes.
+Con la diferencia entre el consumo y la cantidad completada puede detectar qué órdenes consumieron de más y ajustar la planeación de las siguientes.

@@ -4,7 +4,7 @@ sidebar_label: "Existencias de ítems"
 sidebar_position: 1
 ---
 
-La pestaña "Existencias de ítems" muestra las existencias de cada producto por bodega. Cada columna de la tabla es un enlace a una vista distinta; esta página explica qué información contiene cada una.
+La pestaña "Existencias de ítems" muestra las existencias de cada producto por bodega. Algunas columnas de la tabla son enlaces a vistas con más detalle; esta página explica qué información contiene cada una.
 
 ## Vista por bodega
 
@@ -46,9 +46,9 @@ La tabla muestra una fila por producto y una columna por bodega, más una column
 - **ID**: enlace a "Detalles de las existencias de Item", que muestra las existencias de ese producto en todas las bodegas y el historial completo de envíos.
 - **Código**: texto plano, no es un enlace.
 - **Nombre**: enlace a "Detalles de las existencias de Item".
-- **Cantidad por bodega**: cada celda es un enlace a "Detalles de la Existencia" de ese producto en esa bodega. Si la celda muestra 0, no hay enlace.
+- **Cantidad por bodega**: cada celda con existencia registrada es un enlace a "Detalles de la Existencia" de ese producto en esa bodega; si el producto no tiene existencia registrada en esa bodega, la celda muestra 0 sin enlace.
 - **Total**: texto plano en negrita, no es un enlace. Es la suma de las cantidades de todas las bodegas.
-- **Columna de acciones (icono camión)**: enlace a "Nueva Reservación" con el producto preseleccionado, para crear un envío directamente.
+- **Columna de acciones (icono camión)**: enlace a "Nueva Reservación" para crear un envío directamente.
 
 <figure>
 

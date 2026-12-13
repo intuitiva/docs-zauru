@@ -36,7 +36,7 @@ A continuación le aparecerán las opciones para crear un nuevo tipo de cargo, l
 
 1. Coloque el nombre del tipo de cargo.
 2. Seleccione hacia que cuenta se registrara el cargo, recomendamos que se seleccione Inventario de Mercadería, porque al momento de vender su producto, Zauru genera una transacción automática desde Inventario de Mercadería al Costo de Venta por el monto total del Costo de su producto.
-3. Para que este cargo sea incluido en el costo de su producto debe seleccionar esta casilla.
+3. Para que este cargo sea incluido en el costo de su producto seleccione “Sí” en Incluido en el costo (viene seleccionado “Sí” de forma predeterminada).
 4. Para guardar los cambios presione “Crear tipo de cargo”.
 
 <figure>
@@ -134,19 +134,7 @@ curl -v \
   https://app.zauru.com/purchases/settings/charge_types/1.json
 ```
 
-Esto devolverá un JSON similar a este:
-```json
-{
-  "id": "1731",
-  "zid": "1",
-  "name": "IVA",
-  "entity_id": "1303",
-  "account_id": "77716",
-  "created_at": "2026-02-06 18:10:10.149155",
-  "updated_at": "2026-02-06 18:10:10.149155",
-  "included_in_item_cost": false
-}
-```
+En caso de exito, retorna un codigo HTTP `204 No Content` (sin cuerpo).
 
 ### Eliminar un tipo de cargo
 ```bash

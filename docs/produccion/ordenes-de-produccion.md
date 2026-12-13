@@ -29,7 +29,7 @@ b. **Fecha de Orden**: Coloque la fecha en que se crea la orden de produccion.
 
 c. **Lista de Materiales**: Seleccione la lista de materiales (BOM) que define el producto a fabricar y las materias primas necesarias. Al seleccionar una lista de materiales, el item manufacturable y los detalles se cargaran automaticamente.
 
-d. **Item Manufacturable**: Este campo se llena automaticamente al seleccionar la lista de materiales. Muestra el producto que se va a fabricar.
+d. **Item Manufacturable**: No es un campo editable: lo define la lista de materiales seleccionada y corresponde al producto que se va a fabricar.
 
 e. **Bodega de Producto Terminado**: Seleccione la bodega donde se recibira el producto terminado al cerrar la orden. Si la lista de materiales tiene una bodega por defecto, se asignara automaticamente.
 
@@ -39,13 +39,15 @@ g. **Cantidad Objetivo**: Coloque la cantidad de producto terminado que desea pr
 
 h. **Fecha y Hora de Inicio Planificada**: Coloque la fecha y hora en que se planea iniciar la produccion.
 
-i. **Lote de Produccion**: Si desea agrupar esta orden dentro de un lote de produccion existente, seleccionelo aqui. Tambien puede crear la orden sin lote y asignarla mas tarde.
+i. **Fecha y Hora de Fin Esperada**: Coloque la fecha y hora en que se espera terminar la produccion. Si la lista de materiales tiene una duracion esperada definida, el campo se muestra calculado y no editable.
 
-j. **Crear como Lote**: Si activa esta opcion, al guardar la orden se creara automaticamente un nuevo lote de produccion con esta orden como orden raiz. Si la lista de materiales tiene sub-ensamblajes, se generaran ordenes hijas segun la politica de generacion de sub-ensamblajes configurada.
+j. **Lote de Produccion**: El formulario no pide un lote; la orden se crea sin lote y puede agruparla despues con la opcion **"Mover a Lote"**.
 
-k. **Detalles (Materias Primas)**: Los detalles se cargan automaticamente desde la lista de materiales. Por cada linea de detalle puede modificar:
+k. **Crear como Lote**: Si activa esta opcion, al guardar la orden se creara automaticamente un nuevo lote de produccion con esta orden como orden raiz. Si la lista de materiales tiene sub-ensamblajes, se generaran ordenes hijas segun la politica de generacion de sub-ensamblajes configurada. Esta opcion solo aparece cuando la lista de materiales tiene sub-ensamblajes y la politica de generacion no es **"Nunca"**.
+
+l. **Detalles (Materias Primas)**: Los detalles se cargan automaticamente desde la lista de materiales. Por cada linea de detalle puede modificar:
    - **Cantidad Requerida**: La cantidad de materia prima necesaria (calculada como cantidad de la receta x cantidad objetivo).
-   - **Bodega**: La bodega fisica desde donde se tomara la materia prima. El sistema sugerira la bodega con mayor disponibilidad de stock.
+   - **Bodega**: La bodega fisica desde donde se tomara la materia prima. El sistema propone una bodega con existencia del item y usted puede cambiarla.
    - **Lote**: Si el item es perecedero, debera seleccionar el lote especifico del cual se consumira la materia prima.
 
    Para cambiar la lista de materiales, presione **"Cambiar Lista de Materiales"**. Esto limpiara los detalles actuales y cargara los de la nueva lista.
@@ -119,7 +121,7 @@ Para reagrupar una orden de produccion en un lote diferente:
 1. Ir a **"Produccion"**.
 2. Seleccionar **"Ordenes de Produccion"**.
 3. Seleccione la orden que desea mover.
-4. En la seccion de lote, seleccione **"Mover a Lote"** y elija el lote de destino.
+4. Presione el boton **"Mover a Lote"** y elija el lote de destino.
 
 <figure>
 
@@ -130,7 +132,7 @@ Para reagrupar una orden de produccion en un lote diferente:
 <figcaption><a href="https://app.zauru.com/production/production_orders/:id">{"https://app.zauru.com/production/production_orders/:id"}</a></figcaption>
 </figure>
 
-Tambien puede remover la orden de su lote actual con la opcion **"Remover del Lote"**.
+Tambien puede remover la orden de su lote actual, desde el detalle del lote, con la opcion **"Remover del Lote"**.
 
 ## Eliminar (Anular) una orden de produccion
 
@@ -139,7 +141,7 @@ Para anular una orden de produccion:
 1. Ir a **"Produccion"**.
 2. Seleccionar **"Ordenes de Produccion"**.
 3. Seleccione la orden que desea anular.
-4. Presione el boton **"Eliminar"**.
+4. Presione el boton **"Anular"**.
 
 Esto anulara la orden (la marcara como anulada sin eliminarla fisicamente de la base de datos). Si la orden tiene movimientos de inventario asociados, estos seran revertidos.
 

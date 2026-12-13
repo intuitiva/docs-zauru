@@ -64,10 +64,7 @@ curl -v \
   https://app.zauru.com/profile.json
 ```
 
-Esto devolverá un JSON similar a este:
-```json
-{}
-```
+La respuesta es `200 OK` sin cuerpo.
 
 ### Obtener datos de la empresa
 ```bash
@@ -167,7 +164,4 @@ curl -v \
   https://app.zauru.com/company.json
 ```
 
-Esto devolverá un JSON similar a este:
-```json
-{}
-```
+La respuesta es `200 OK` sin cuerpo.

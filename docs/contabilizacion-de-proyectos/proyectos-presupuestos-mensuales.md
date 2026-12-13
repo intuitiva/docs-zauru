@@ -26,9 +26,9 @@ a. Coloque si es un presupuesto de ingresos o gastos.
 
 b. Seleccione de que proyecto es el presupuesto.
 
-c. Coloque el monto total del proyecto.
+c. El monto total del presupuesto se va calculando automáticamente con la suma de los rubros y se muestra en la parte inferior.
 
-d. Coloque el rubro de gastos o ingresos y coloque la cantidad presupuestada. Para agregar un rubro extra presione “+” para agregar dos rubros extras presione “+2”.
+d. Coloque el rubro de gastos o ingresos y coloque la cantidad presupuestada. Para agregar otro rubro presione “+”.
 
 <figure>
 

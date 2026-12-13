@@ -20,7 +20,7 @@ Para obtener la información de los clientes es necesario seguir los siguientes 
 </figure>
 
 
-Después de seleccionar la bodega, el mes y el año, aparecerá enlistado los clientes que han facturado. Si se le otorgo crédito, se mostrará el monto que no ha pagado aún.
+Después de seleccionar el rango de fechas, el punto de venta y, si lo desea, el vendedor, aparecerá enlistado los clientes que han facturado. Si se le otorgó crédito, se mostrará el monto que no ha pagado aún.
 
 <figure>
 
@@ -29,4 +29,4 @@ Después de seleccionar la bodega, el mes y el año, aparecerá enlistado los cl
 <figcaption><a href="https://app.zauru.com/sales/reports/point_of_sale_monthly_clients">{"https://app.zauru.com/sales/reports/point_of_sale_monthly_clients"}</a></figcaption>
 </figure>
 
-El reporte muestra el detalle de ventas mensuales por punto de venta con desglose de facturas, órdenes y notas de crédito. Permite filtrar por vendedor e incluir/excluir IVA y notas de crédito.
+El reporte muestra el detalle de ventas por punto de venta y rango de fechas con desglose de facturas y notas de crédito. Permite filtrar por vendedor e incluir/excluir IVA y notas de crédito.

@@ -74,8 +74,8 @@ A continuación llenar las casillas señaladas, con las cuentas que corresponden
 
 ## Creación de Facturas Especiales
 
-1.       Seleccionar Ordenes de compra.
-2.       Seleccionar Compras.
+1.       Seleccionar Compras.
+2.       Seleccionar Ordenes de compra.
 3.       Seleccionar Nueva orden de compra.
 
 <figure>
@@ -107,7 +107,7 @@ A continuación llenar las casillas señaladas, con los datos que corresponde.
 <figcaption><a href="https://app.zauru.com/purchases/purchase_orders/new">{"https://app.zauru.com/purchases/purchase_orders/new"}</a></figcaption>
 </figure>
 
-5.       Desplazarse al final de la página y dar click en __Crear la orden compra.__
+5.       Desplazarse al final de la página y dar click en __Crear orden de compra.__
 
 ### Partidas generadas en las ordenes de compra
 

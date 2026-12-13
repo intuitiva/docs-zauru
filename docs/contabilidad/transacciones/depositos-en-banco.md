@@ -34,7 +34,7 @@ e. Coloque la cantidad que le depositaron.
 
 f. Coloque la cuenta en la que se hizo el depósito.
 
-Para crear el depósito seleccione “Crear nueva transacción” en la parte de abajo.
+Para crear el depósito seleccione “Crear transacción” en la parte de abajo.
 
 <figure>
 

@@ -56,7 +56,7 @@ a. En lugar de productos del inventario, seleccione **cuentas contables** de gas
 
 b. Las cuentas se organizan por grupos y tipos para facilitar la búsqueda.
 
-c. Especifique el costo, la cantidad y la referencia de cada línea de gasto.
+c. Especifique el costo de cada línea de gasto.
 
 d. Si la configuración "mostrar referencia en líneas de compras de gastos" está activa, cada línea muestra un campo de referencia adicional.
 
@@ -89,7 +89,7 @@ Para registrar el pago a un proveedor:
 2. Seleccione el método de descargo (forma de pago).
 3. Coloque una referencia (opcional).
 4. Verifique el monto a pagar.
-5. Presione "Crear descargo".
+5. Presione "Guardar".
 
 ## API (llamadas desde sistemas externos)
 

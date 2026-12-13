@@ -23,7 +23,7 @@ Los pasos para pagar una orden de compra son:
 <figcaption><a href="https://app.zauru.com/purchases/purchase_orders">{"https://app.zauru.com/purchases/purchase_orders"}</a></figcaption>
 </figure>
 
-Aparecerán las órdenes de compra del proveedor; en el ejemplo se paga una sola. Complete los campos:
+Aparecerán las órdenes de compra pendientes del proveedor y, si las tiene, también sus cargos pendientes; en el ejemplo se paga una sola. Complete los campos:
 
 a. Coloque la fecha del pago.
 
@@ -31,11 +31,11 @@ b. Coloque una referencia breve del pago.
 
 c. Si le dieron un recibo, coloque el número.
 
-d. Seleccione el método de pago: efectivo o cheque.
+d. Seleccione el método de pago configurado en la empresa (por ejemplo, efectivo o cheque).
 
-e. Coloque el monto a pagar, total o parcial. Verá la conversión en quetzales según el tipo de cambio configurado en "Configuraciones".
+e. Coloque el monto a pagar, total o parcial. Si la moneda del pago no coincide con la de la orden, verá además el monto equivalente según el tipo de cambio configurado.
 
-f. Para pagar solo una orden, marque "Eliminar" en las demás órdenes de la lista.
+f. Para pagar solo una orden, marque la casilla de la papelera en las demás órdenes de la lista.
 
 g. Presione "Vista Previa" para refrescar la página.
 
@@ -81,7 +81,7 @@ Los cargos y aranceles que se agregan a las órdenes de compra se pagan de la si
 <figcaption><a href="https://app.zauru.com/purchases/charges">{"https://app.zauru.com/purchases/charges"}</a></figcaption>
 </figure>
 
-Aparecerán los cargos asociados al proveedor. Complete los campos:
+Aparecerán los cargos pendientes asociados al proveedor y también sus órdenes de compra pendientes. Complete los campos:
 
 a. Coloque la fecha del pago.
 
@@ -89,11 +89,11 @@ b. Coloque una referencia breve del pago.
 
 c. Si le dieron un recibo, coloque el número.
 
-d. Seleccione el método de pago: efectivo o cheque.
+d. Seleccione el método de pago configurado en la empresa (por ejemplo, efectivo o cheque).
 
 e. Coloque el monto a pagar, total o parcial.
 
-* Si no desea pagar todos los cargos de la lista, marque el recuadro "Destruir" en los que no va a pagar.
+* Si no desea pagar todos los cargos de la lista, marque la casilla de la papelera en los que no va a pagar.
 
 f. Presione "Crear Pago".
 
@@ -145,7 +145,7 @@ curl -v \
 
 Para pagar un cargo, envíe `charge_id` en lugar de `purchase_order_id`.
 
-En caso de éxito, devuelve el mismo objeto del pago que "Ver detalles de un pago". Si el pago no es válido, devuelve un JSON con los errores, por ejemplo:
+En caso de éxito, devuelve los datos generales del pago (para ver el detalle de las órdenes y cargos consulte "Ver detalles de un pago"). Si el pago no es válido, devuelve un JSON con los errores, por ejemplo:
 ```json
 {
   "date": [

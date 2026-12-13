@@ -20,7 +20,7 @@ Para ingresar al Cierre Diario Consolidado hay que seguir los siguientes pasos:
 </figure>
 
 
-Después seleccionar el mes, se enlistará las facturas de cada día del mes, con su monto y el tipo de pago. A la vez, se enlistara los pagos que se recibieron durante el mes y cuál fue el método del mismo.
+Después seleccionar el mes, el año y el punto de venta, se enlistará las facturas de cada día del mes, con su monto y el término de pago. A la vez, se enlistara los pagos que se recibieron durante el mes y cuál fue el método del mismo.
 
 <figure>
 

@@ -11,9 +11,10 @@ Antes de aprobar una corrida de nómina, conviene revisar que cada empleado haya
 - Jornada nocturna.
 - Comisiones por ventas.
 - Bonificacion.
-- Lista de beneficios y deducciones con montos de empleado y entidad.
+- Lista de beneficios y deducciones con el monto que corresponde al empleado.
 - Total pago empleado.
-- Total costo entidad.
+
+Las columnas de comisiones por ventas y de bonificación aparecen solo cuando la corrida incluye alguno de esos conceptos.
 
 Es el reporte mas completo para revision de una corrida.
 
@@ -33,6 +34,7 @@ Para ingresar al reporte:
 **Parametros**:
 
 - Corrida de nomina.
+- Ubicación.
 
 **Opcion de exportacion**: descarga en Excel (XLS).
 

@@ -93,7 +93,7 @@ Puede exportar el listado en formato CSV o XLS, con la opción de filtrar por ag
 3. Si lo desea, seleccione una agencia para filtrar.
 4. Seleccione el formato de exportación deseado (CSV o XLS).
 
-Los datos exportados incluyen: número de identificación, nombre, identificación, nacionalidad, correo, puesto, dirección, teléfono, cumpleaños, estado civil, ocupación, fecha de inicio, salario, seguro social, NIT, notas, banco, cuenta bancaria, agencia, tarifas por hora y usuario que actualizó.
+Los datos exportados incluyen: número de identificación, nombre, identificación, nacionalidad, correo, puesto, dirección, teléfono, cumpleaños, estado civil, ocupación, fecha de inicio, salario, seguro social, NIT, notas, banco, cuenta bancaria, agencia, tarifa por hora ordinaria, tarifa por hora extra diurna, tarifa por hora extra nocturna, estado, fecha de creación y usuario que actualizó.
 
 ## Formularios Asociados al Empleado
 

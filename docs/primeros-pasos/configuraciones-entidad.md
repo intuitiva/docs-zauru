@@ -41,15 +41,16 @@ Define cómo se mostrarán las fechas en los formularios y sus impresiones. Las 
 
 - **DD/MM/AAAA:** Día, mes y año (ej. 31/12/2024).
 - **MM/DD/AAAA:** Mes, día y año (ej. 12/31/2024).
+- **AAAA-MM-DD:** Año, mes y día (ej. 2024-12-31).
+- **AAAAMMDD:** Año, mes y día sin separadores (ej. 20241231).
 
 ### Formato de Valores Booleanos en Formularios
 
-Define cómo se mostrarán los valores de tipo booleano (verdadero/falso) en los formularios. Las opciones disponibles son:
+Define cómo se mostrarán los valores de tipo booleano (verdadero/falso) en los formularios. Los formatos disponibles son:
 
-- **SI / NO:** Muestra "SI" para verdadero y "NO" para falso.
-- **SÍ / NO:** Muestra "SÍ" (con tilde) para verdadero y "NO" para falso.
-- **VERDADERO / FALSO:** Muestra "VERDADERO" y "FALSO".
-- **X / (vacío):** Muestra "X" para verdadero y deja vacío para falso.
+- **true/false:** Muestra `true` para verdadero y `false` para falso.
+- **verdadero/falso:** Muestra "verdadero" para verdadero y "falso" para falso.
+- **S/N:** Muestra "S" para verdadero y "N" para falso.
 
 ### Mostrar Campos Vacíos en Formularios
 

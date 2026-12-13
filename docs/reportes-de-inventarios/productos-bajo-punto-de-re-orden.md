@@ -33,9 +33,9 @@ Para generar el reporte:
 
 **Filtros**:
 
-- **Bodega**: bodega especifica o todas.
+- **Bodega**: una bodega especifica o todas. Con una bodega se compara el punto de re orden de esa bodega; con todas, la suma de existencias de las bodegas contra el punto de re orden del producto.
 
-**Columnas**: producto, categoria, disponible, punto de re orden, ultima compra (fecha, proveedor, cantidad, precio).
+**Columnas**: codigo, producto, categoria, proveedor predeterminado, punto de re orden, existencia disponible, costo unitario de la ultima orden de compra recibida y fecha de la ultima orden de compra recibida.
 
 **Exportacion**: disponible en formato XLS.
 

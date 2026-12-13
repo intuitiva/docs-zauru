@@ -8,20 +8,20 @@ Cuando llega fin de mes y toca pagar planilla, todo lo que el sistema calcula de
 
 Para acceder a las configuraciones generales de nomina:
 
-1. Ir a **"Nominas"**.
-2. En el submenu de **"Settings"**, seleccionar **"Configuraciones"**.
+1. Ir a **"Planillas"**.
+2. En **"Configuraciones"**, seleccionar **"Otras Configuraciones"**.
 
 ## Parametros del ciclo de pago
 
 - **Inicio del ciclo de pago**: fecha desde la cual el sistema comienza a calcular los ciclos de nomina. Todas las nóminas generadas automáticamente parten de esta fecha.
-- **Mostrar próximas nóminas con días de anticipación**: cantidad de días antes de la fecha de inicio para mostrar las nóminas programadas en la lista de acciones.
+- **Mostrar próximas nóminas con días de anticipación**: cantidad de días antes de la fecha de inicio para mostrar las nóminas programadas en la lista de acciones (de 1 a 28).
 
 ## Calendarios de pago
 
-El sistema soporta cuatro frecuencias de pago. Para cada una se configura el dia de inicio:
+Aquí se configuran cuatro calendarios de pago. Para cada uno se configura el dia de inicio:
 
 - **Mensual**: dia del mes en que inicia el ciclo (1 al 28).
-- **Quincenal**: dia del mes en que inicia el primer ciclo (1 al 14).
+- **Quincenal**: dia del mes en que inicia el primer ciclo (1 al 14); el segundo ciclo inicia 15 dias después.
 - **Catorcenal**: dia de la semana en que inicia el ciclo.
 - **Semanal**: dia de la semana en que inicia el ciclo.
 
@@ -36,7 +36,7 @@ El sistema soporta cuatro frecuencias de pago. Para cada una se configura el dia
 ## Control de partidas contables
 
 - **Evitar generacion de partidas en destajos**: si se marca, el sistema no genera partidas contables automaticamente al guardar destajos.
-- **Evitar generacion de partidas en nominas**: si se marca, el sistema no genera partidas contables automaticamente al guardar nominas.
+- **Evitar generacion de partidas en nominas**: si se marca, el sistema no genera partidas contables automaticamente al aprobar o pagar nóminas.
 
 ## Cálculo de tiempo fuera personal para empleados por destajo
 

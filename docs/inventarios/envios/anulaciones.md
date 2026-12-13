@@ -28,7 +28,7 @@ Al anular una reservación:
 - El envío pasa a la pestaña "Reservaciones Anuladas".
 - Los envíos anulados no se pueden recuperar ni editar.
 
-La anulación solo aplica mientras el envío esté en estado de Reservación. Si el envío ya fue despachado o entregado, se debe usar [Devoluciones](/inventarios/envios/devoluciones) para revertirlo.
+La anulación solo aplica mientras el envío esté en estado de Reservación. Si el envío ya fue despachado, debe recibirse en la bodega destino desde [Tránsitos](/inventarios/envios/transitos). Si ya fue entregado, se debe usar [Devoluciones](/inventarios/envios/devoluciones) para revertirlo.
 
 ## Ver reservaciones anuladas
 

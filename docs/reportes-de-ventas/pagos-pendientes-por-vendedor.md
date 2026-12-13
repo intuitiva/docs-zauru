@@ -4,13 +4,14 @@ sidebar_label: "Pagos Pendientes por Vendedor"
 sidebar_position: 61
 ---
 
-Cuando un vendedor llega a la oficina preguntando qué cuentas le toca cobrar, este reporte le da la respuesta en segundos. Muestra los pagos pendientes agrupados por vendedor, para que cada quien tenga clara su lista del día.
+Cuando un vendedor llega a la oficina preguntando qué cuentas le toca cobrar, este reporte le da la respuesta en segundos. Muestra el listado detallado de los documentos pendientes de cobro, filtrado por vendedor y por etiqueta de cliente, con la antigüedad de cada saldo, para que cada quien tenga clara su lista del día.
 
 Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
 3. Seleccionar "Pagos Pendientes por Vendedor".
+4. Seleccionar el vendedor, el tipo de documento y, si lo desea, las etiquetas de cliente.
 
 <figure>
 
@@ -19,4 +20,4 @@ Para ingresar al reporte:
 <figcaption><a href="https://app.zauru.com/sales/reports/seller_pending_payments">{"https://app.zauru.com/sales/reports/seller_pending_payments"}</a></figcaption>
 </figure>
 
-Con esta vista, cada vendedor sale con su listado claro y usted puede ver de un vistazo quién concentra la mayor deuda pendiente.
+Con esta vista, cada vendedor sale con su listado claro y usted puede revisar con detalle la antigüedad de lo pendiente.

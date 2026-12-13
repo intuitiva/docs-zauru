@@ -4,7 +4,7 @@ sidebar_label: "Gastos por Proyecto"
 sidebar_position: 9
 ---
 
-¿Quiere saber cuánto ha gastado en total en un proyecto y cuáles han sido sus mayores gastos? Este reporte le enlista todos los gastos del proyecto, con la cantidad de veces que se ha utilizado cada uno y su monto total, para que tome decisiones con la información completa.
+¿Quiere saber cuánto ha gastado en total en un proyecto y cuáles han sido sus mayores gastos? Este reporte le enlista todos los gastos del proyecto y su monto total, para que tome decisiones con la información completa.
 
 Para ingresar a este reporte es necesario seguir las siguientes instrucciones:
 

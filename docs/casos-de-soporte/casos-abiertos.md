@@ -14,8 +14,9 @@ Los pasos para ver los casos abiertos son los siguientes:
 Le aparecera el listado de todos los casos que aun no han sido cerrados. En este listado podra ver:
 
 - **ID** del caso (numero consecutivo)
+- **Numero de Caso**
 - **Referencia** del caso
-- **Fecha** de creacion
+- **Fecha** de recepcion
 - **Numero de Serie** asociado (si aplica)
 - **Sintoma** reportado
 - **Responsable** asignado
@@ -42,7 +43,7 @@ Puede filtrar los casos por el agente de soporte responsable. Para ello seleccio
 
 ### Filtro por Etiquetas (Tags)
 
-En la barra lateral izquierda encontrara una nube de etiquetas que le permite filtrar los casos abiertos por las etiquetas que tengan asignadas. Al hacer click en una etiqueta, el listado se filtrara para mostrar solo los casos con esa etiqueta. El tamano de la etiqueta indica la cantidad de casos asociados.
+En el panel desplegable **Etiquetas**, sobre el listado, encontrara una nube de etiquetas que le permite filtrar los casos abiertos por las etiquetas que tengan asignadas. Al hacer click en una etiqueta, el listado se filtrara para mostrar solo los casos con esa etiqueta. Junto a cada etiqueta aparece entre parentesis la cantidad de casos asociados.
 
 Las etiquetas estan agrupadas por categoria para facilitar su localizacion.
 
@@ -56,7 +57,7 @@ Para cada caso en el listado, tiene disponibles las siguientes acciones:
 
 - **Verificar** (icono de ojo): Abre la pagina de detalles del caso.
 - **Editar** (icono de lapiz): Permite modificar los datos del caso.
-- **Eliminar** (icono de basurero): Borra el caso (solo si no tiene facturas emitidas).
+- **Eliminar** (icono de basurero): Borra el caso y anula las facturas que aun no se han emitido.
 - **Cerrar Caso** (icono de check): Cierra el caso y lo mueve a Casos Cerrados.
 
 Con esto ya domina el listado de casos abiertos: encontrar, editar, cerrar y eliminar desde un solo lugar. Cuando localice el caso que le interesa, el siguiente paso natural es abrir sus detalles para registrar el diagnóstico y la solución, y luego cerrarlo cuando el cliente ya haya recibido su equipo.

@@ -90,7 +90,6 @@ Y esto me va a devolver un JSON con las siguientes características:
       ...
     },
     {
-      {
       "id": 2,
       "zid": 2,
       "payee_id": 1,

@@ -6,7 +6,7 @@ sidebar_position: 8
 
 Cuando su equipo crece y necesita dar acceso a varios vendedores, cajeros o bodegueros, las suscripciones son el paso final del proceso. Las suscripciones son lo que une el [Rol](https://docs.zauru.com/permisos-de-acceso/roles) con la [Invitación aceptada](https://docs.zauru.com/permisos-de-acceso/invitaciones); de esta manera puede asignarles los mismos permisos (mismo rol) a varias personas para agilizar la administración de [Permisos Personalizados](https://docs.zauru.com/permisos-de-acceso/permisos).
 
-Se le puede asignar un rol a los usuarios hasta que el usuario haya aceptado la invitación.
+Los roles se asignan solo a usuarios que ya aceptaron la invitación; mientras la invitación no se haya aceptado, el usuario no aparece en la lista.
 
 <figure>
 
@@ -19,7 +19,7 @@ Se le puede asignar un rol a los usuarios hasta que el usuario haya aceptado la 
 
 Si un empleado nuevo ya aceptó su invitación, este es el momento de darle su rol. La nueva suscripción le asigna un rol (y sus permisos) a un usuario en esa empresa y, además, crea un [empleado](https://docs.zauru.com/primeros-pasos/empleados#empleados) con la información del usuario y asociado a ese usuario.
 
-En esta página solo se debe seleccionar el usuario con invitación aceptada y el rol que se le quiere dar.
+En esta página se debe seleccionar el usuario con invitación aceptada y el rol que se le quiere dar. El formulario también muestra las opciones “¿Activa?” y “¿Solo Lectura?” (activadas y desactivadas respectivamente por omisión) y un campo de Notas, que puede dejar en blanco.
 
 <figure>
 
@@ -234,7 +234,7 @@ curl -v \
   https://app.zauru.com/access_control/subscriptions/1.json
 ```
 
-En caso de exito, retorna un codigo HTTP `204 No Content` (sin cuerpo).
+En caso de exito, retorna un codigo HTTP `200 OK` (sin cuerpo).
 
 ### Exportar suscripciones
 ```bash

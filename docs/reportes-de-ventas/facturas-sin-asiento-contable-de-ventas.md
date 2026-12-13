@@ -4,13 +4,14 @@ sidebar_label: "Facturas Sin Asiento Contable de Ventas"
 sidebar_position: 77
 ---
 
-Cuando su contador encuentra diferencias al cuadrar los saldos, este reporte detecta las facturas que no generaron su asiento contable de ventas y le permite regenerarlos para dejar la contabilidad al día.
+Cuando su contador encuentra diferencias al cuadrar los saldos, este reporte detecta las facturas que no generaron su asiento contable de ventas, para que pueda revisarlas y corregir la contabilidad.
 
 Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
 3. Seleccionar "Facturas sin Asiento Contable de Ventas".
+4. Hacer clic en "Verificar" para generar el listado.
 
 ## API (llamadas desde sistemas externos)
 
@@ -54,4 +55,4 @@ Esto devolverá un JSON similar a este:
 }
 ```
 
-Mientras el proceso se ejecuta, `status` es 1 y `percentage` va avanzando; cuando termina, `status` es 2 y `percentage` es 100.
+Mientras el proceso se ejecuta, `status` es 0 y `percentage` es 0; cuando termina, `status` es 2 y `percentage` es 100.

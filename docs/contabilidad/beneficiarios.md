@@ -76,6 +76,8 @@ Los pasos para crear un nuevo beneficiario son:
 - **Email del contacto**: correo del contacto.
 - **Es extranjero**: marcar si el beneficiario es del extranjero.
 
+La ciudad aparece después de seleccionar el estado o departamento, y el distrito después de elegir la ciudad (si tiene distritos registrados).
+
 ### Documentos y notas
 
 - **Imagen**: adjuntar una imagen o logotipo del beneficiario.

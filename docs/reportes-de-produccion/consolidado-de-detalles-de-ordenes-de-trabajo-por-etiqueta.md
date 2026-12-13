@@ -9,9 +9,9 @@ sidebar_position: 5
 Para generar este reporte:
 
 1. Ir a **"Produccion"** > **"Reportes"**.
-2. Seleccionar **"Consolidado de Ordenes de Trabajo por Etiqueta"**.
-3. Seleccione el rango de fechas.
-4. Presione **"Generar Reporte"**.
+2. Seleccionar **"Consolidado de Detalles de Ordenes de Trabajo por Etiqueta"**.
+3. En el formulario del reporte, seleccione la etiqueta que desea analizar.
+4. Presione **"Cambiar"**.
 
 <figure>
 
@@ -22,11 +22,12 @@ Para generar este reporte:
 
 El reporte muestra por cada etiqueta:
 
-- Items o paquetes consumidos con cantidades entregadas y requeridas.
-- Costos de los items consumidos.
+- Items o paquetes consumidos y su cantidad.
+- Costos unitarios y totales de los consumos, con y sin IVA.
 - Ordenes de compra asociadas (con extraccion de IVA).
-- Filas de facturas asociadas.
-- Resultados ordenados por referencia, etiqueta de item/paquete y proveedor.
+- Ingresos de las facturas asociadas (con y sin IVA).
+- Utilidad bruta, calculada como los ingresos menos los costos.
+- Resultados ordenados por etiqueta, referencia, item/paquete y proveedor.
 
 Este reporte es util para analizar la rentabilidad de proyectos, departamentos o cualquier agrupacion definida por etiquetas.
 

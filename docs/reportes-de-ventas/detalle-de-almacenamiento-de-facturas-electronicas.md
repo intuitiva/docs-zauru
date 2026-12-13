@@ -11,6 +11,7 @@ Para ingresar al reporte:
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
 3. Seleccionar "Detalle de Almacenamiento de Facturas Electrónicas".
+4. Seleccionar el mes y el año.
 
 Así su documentación fiscal queda completa y con el nivel de detalle que las revisiones suelen pedir.
 

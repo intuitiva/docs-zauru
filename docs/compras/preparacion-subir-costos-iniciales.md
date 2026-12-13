@@ -77,7 +77,7 @@ Esta es la plantilla de Excel donde deberá colocar los datos de sus costos tota
 
 Nota: No es necesario colocar item_zid, colocando ítem_id (id que sale al lado izquierdo de la fila donde esta su producto) es suficiente. Los campos obligatorios para importar son:
 
-1. item_id, o item_zid.
+1. item_id, item_zid o item_code.
 2. computed_cost
 3. quantity
 

@@ -23,38 +23,35 @@ Los pasos para crear una orden de trabajo son los siguientes:
 
 Le aparecera el formulario para crear una nueva orden de trabajo. Los campos que debe llenar son los siguientes:
 
-a. **Referencia**: Coloque una breve referencia para identificar la orden de trabajo.
+a. **Numero de Orden**: Numero que identifica la orden de trabajo. Se propone automaticamente si la entidad tiene configurada la numeracion automatica; puede cambiarlo.
 
-b. **Fecha de Orden**: Coloque la fecha en que se crea la orden de trabajo. Por defecto se asigna la fecha actual.
+b. **Orden / Factura**: Si la orden de trabajo esta relacionada con una factura de venta, seleccionela aqui. Este campo solo aparece cuando la configuracion de produccion habilita documentos asignables; si la orden se crea desde una factura, la agencia se toma automaticamente de esa factura.
 
-c. **Requiere Entrega**: Active este cheque si la orden de trabajo requiere una entrega formal de los materiales (genera un envio de inventario).
+c. **Bodega de Origen**: Seleccione la bodega fisica desde donde se tomaran los materiales. Solo se muestran bodegas fisicas activas. El boton **"Refrescar"** que acompana al campo vuelve a cargar las existencias disponibles para esa bodega.
 
-d. **Bodega de Origen**: Seleccione la bodega fisica desde donde se tomaran los materiales. Puede ser una bodega fisica o una bodega virtual.
+d. **Responsable**: Seleccione el empleado responsable de la orden de trabajo.
 
-e. **Responsable**: Seleccione el empleado responsable de la orden de trabajo.
+e. **Etiqueta**: Asigne una etiqueta (tag) para categorizar la orden de trabajo y facilitar su busqueda y generacion de reportes.
 
-f. **Factura Asignada**: Si la orden de trabajo esta relacionada con una factura de venta, seleccionela aqui. Al seleccionar una factura, la agencia se asignara automaticamente desde la factura.
+f. **Fecha de Orden**: Coloque la fecha en que se crea la orden de trabajo. Por defecto se asigna la fecha actual.
 
-g. **Agencia de Destino**: Seleccione la agencia (cliente/proveedor) de destino de la orden de trabajo.
+g. **Requiere Entrega**: Active este cheque si la orden de trabajo requiere una entrega formal de los materiales (genera un envio de inventario).
 
-h. **Lote de Destino**: Si los materiales se asignaran a un lote especifico, seleccionelo aqui.
+h. **Referencia**: Coloque una breve referencia para identificar la orden de trabajo.
 
-i. **Numero de Serie de Destino**: Si los materiales se asignaran a un numero de serie especifico, seleccionelo aqui.
-
-j. **Etiqueta**: Asigne una etiqueta (tag) para categorizar la orden de trabajo y facilitar su busqueda y generacion de reportes.
-
-k. **Centro de Costos**: Seleccione el centro de costos al que se imputaran los costos de esta orden de trabajo.
-
-l. **Detalles**: Agregue los items o paquetes que conforman la orden de trabajo. Por cada linea de detalle debe especificar:
-   - **Item o Paquete**: Seleccione el item de inventario que se consumira. Si el codigo del item comienza con "b" seguido de un numero (ej. "b42"), el sistema lo interpretara como un paquete (bundle).
-   - **Cantidad**: La cantidad requerida del item o paquete.
+i. **Detalles**: Agregue los items o paquetes que conforman la orden de trabajo. Por cada linea de detalle debe especificar:
+   - **Item o Paquete**: Seleccione el item de inventario que se consumira o el paquete. Si el codigo del item comienza con "b" seguido de un numero (ej. "b42"), el sistema lo interpretara como un paquete (bundle).
+   - **Centro de Costos**: Puede asignar un centro de costos a la linea. La columna solo se muestra cuando la entidad tiene centros de costos activos.
    - **Lote**: Si el item es perecedero, seleccione el lote especifico del cual se tomara (se muestran las cantidades disponibles y por ingresar).
    - **Numero de Serie**: Si el item es identificable, seleccione el numero de serie especifico.
-   - **Centro de Costos**: Puede asignar un centro de costos diferente al de la orden para esta linea especifica.
+   - **Cantidad**: La cantidad requerida del item o paquete. En items identificables la cantidad queda fija en 1 por linea.
+   - **Referencia**: Una referencia libre para la linea.
 
-   Para agregar mas lineas de detalle, presione el boton **"+"** o **"+N"** para agregar una cantidad especifica de filas.
+   Para agregar mas lineas de detalle, presione el boton **"+"**, **"+2"** o **"+5"** segun la cantidad de filas que desee agregar.
 
    Si desea utilizar un paquete y necesita visualizar o editar sus componentes, utilice la funcion **"Explotar"** que expande el paquete en sus componentes individuales.
+
+j. **Memo**: En la seccion **"Informacion Adicional"** puede agregar una nota interna sobre la orden de trabajo.
 
 <figure>
 
@@ -78,10 +75,11 @@ Le aparecera un mensaje de exito notificandole que la orden de trabajo fue cread
 
 ## Explotar un paquete en sus componentes
 
-Al crear o editar una orden de trabajo, si selecciona un paquete (bundle), puede expandirlo en sus componentes individuales para mayor control:
+Al crear o editar una orden de trabajo, si el paquete tiene componentes con existencia en la bodega de origen, aparece un recuadro **"Paquete"** al pie de la tabla de detalles. Para expandirlo:
 
-1. En el formulario de creacion o edicion, seleccione el paquete en el campo de detalle.
-2. Seleccione la accion **"Explotar"** en el pie del formulario.
+1. En el recuadro al pie de la tabla de detalles, seleccione el paquete en el campo **"Paquete"**.
+2. Indique la **"Cantidad"** de paquetes y, si lo desea, una **"Referencia"** para las lineas generadas.
+3. Presione el boton **"Explotar"**.
 
 <figure>
 
@@ -92,7 +90,7 @@ Al crear o editar una orden de trabajo, si selecciona un paquete (bundle), puede
 <figcaption><a href="https://app.zauru.com/production/open_work_orders/new">{"https://app.zauru.com/production/open_work_orders/new"}</a></figcaption>
 </figure>
 
-El sistema expandira el paquete en sus componentes. Para items identificables (con numero de serie), se crearan lineas individuales de cantidad 1 por cada numero de serie. Para items perecederos (con lote), se mostraran los lotes disponibles.
+El sistema reemplaza el paquete por una linea por cada componente, con la cantidad multiplicada por la cantidad de paquetes indicada. Los items identificables (con numero de serie) se agregan como lineas de cantidad 1, una por unidad; los demas se agregan como una sola linea con la cantidad total. Despues de explotar el paquete puede asignar el lote o el numero de serie en cada linea.
 
 ## Editar una orden de trabajo
 
@@ -130,16 +128,16 @@ Cuando el material ya fue consumido y quiere dejar el inventario y la contabilid
 <figcaption><a href="https://app.zauru.com/production/open_work_orders/:id">{"https://app.zauru.com/production/open_work_orders/:id"}</a></figcaption>
 </figure>
 
-Le aparecera el formulario de cierre donde debera confirmar o ajustar las cantidades entregadas de cada linea de detalle:
+Le aparecera el formulario de cierre donde debera confirmar o ajustar la cantidad entregada de cada linea de detalle:
 
-a. **Cantidad Entregada**: Verifique y ajuste la cantidad de cada item que efectivamente se entrego. Por defecto se sugiere la cantidad requerida.
+a. **Cantidad Entregada**: Verifique y ajuste la cantidad de cada item que efectivamente se entrego. Por defecto se sugiere la cantidad requerida, o la cantidad que realmente salio de bodega si el envio ya fue entregado desde Inventario.
 
-b. **Costo Unitario**: El sistema calculara automaticamente el costo unitario basado en el costo promedio del item o los costos computados.
+El costo unitario de cada linea no se captura en este formulario: el sistema lo calcula automaticamente con el costo promedio del item o sus costos computados.
 
 Al presionar **"Cerrar Orden de Trabajo"**, el sistema realizara las siguientes operaciones:
 
 - Generara los movimientos de inventario de salida para los items consumidos.
-- Si la orden tiene asignado un lote de destino, numero de serie de destino o agencia de destino, ajustara los costos promedio de esos elementos.
+- Si la orden tiene asignado un lote de destino, numero de serie de destino o agencia de destino (y no tiene factura asignada), ajustara los costos promedio de esos elementos.
 - Creara los asientos contables debitando la cuenta de destino de costos de ordenes de trabajo y acreditando las cuentas de inventario correspondientes.
 - Calculara los costos computados para la orden.
 
@@ -161,9 +159,9 @@ Para anular una orden de trabajo abierta:
 1. Ir a **"Produccion"**.
 2. Seleccionar **"Ordenes de Trabajo"**.
 3. Seleccione la orden que desea anular.
-4. Presione el boton **"Eliminar"**.
+4. Presione el boton **"Anular"**.
 
-La orden sera marcada como anulada y los movimientos de inventario asociados seran revertidos.
+La orden sera marcada como anulada y se anulara la reserva de inventario asociada, siempre que el envio de la orden no haya salido de bodega: si el envio esta en transito o ya fue entregado, la orden no se puede anular.
 
 ## Busqueda y filtrado
 

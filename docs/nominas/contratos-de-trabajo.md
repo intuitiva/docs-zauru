@@ -10,8 +10,8 @@ Cuando contrata a alguien —o cuando llega el momento de liquidarlo—, el cont
 
 Para acceder al listado de contratos:
 
-1. Ir a **"Nominas"**.
-2. Seleccionar **"Contratos de trabajo"**.
+1. Ir a **"Planillas"**.
+2. Seleccionar **"Contratos de Trabajo"**.
 
 El listado muestra todos los contratos con su estado (activo, terminado) y permite filtrar por:
 
@@ -22,14 +22,14 @@ El listado muestra todos los contratos con su estado (activo, terminado) y permi
 <figcaption><a href="https://app.zauru.com/payroll/work_contracts">{"https://app.zauru.com/payroll/work_contracts"}</a></figcaption>
 </figure>
 
-- **Agencia**: filtrar contratos por agencia del empleado.
+- **Locación**: filtrar contratos por la agencia (locación) del empleado. Se muestra cuando el usuario tiene el permiso para filtrar por agencia.
 - **Estado**: filtrar por contratos activos, terminados o todos.
 
-Cada fila muestra el ID, empleado, puesto de trabajo, fecha de inicio, fecha de cierre y estado.
+Cada fila muestra el ID, el estado, el empleado, la referencia, el puesto de trabajo, el tipo de contrato (jornal o destajo), el término del contrato, la frecuencia del pago de salario, los beneficios o deducciones predeterminadas, la hora diaria ordinaria, el método de pago predeterminado para la nómina, la fecha de inicio, la fecha de terminación del contrato y la locación.
 
 ## Crear un contrato de trabajo
 
-1. En el listado de contratos, hacer clic en **"Nuevo"**.
+1. En el listado de contratos, hacer clic en **"Nuevo Contrato de Trabajo"**.
 2. Completar los campos:
 
 <figure>
@@ -42,21 +42,21 @@ Cada fila muestra el ID, empleado, puesto de trabajo, fecha de inicio, fecha de 
 ### Datos basicos
 
 - **Activo**: marcar para que el contrato este vigente.
-- **Numero de contrato**: numero o codigo identificador del contrato. Si se deja vacio, el sistema lo genera automaticamente.
+- **Contrato de trabajo #**: numero o codigo identificador del contrato. Si se deja vacio, el sistema lo genera automaticamente con la Numeración Automática de Documentos.
 - **Empleado**: seleccionar el empleado a contratar.
 - **Referencia**: texto descriptivo para identificar el contrato en listados.
 - **Puesto de trabajo**: seleccionar el puesto que ocupara el empleado.
-- **Tipo de termino de contrato**: clasificacion del contrato (indefinido, plazo fijo, etc.).
+- **Término del Contrato de Trabajo**: clasificacion del contrato (tiempo indefinido, plazo fijo, etc.). Si el término es de plazo fijo, también se solicita la **Fecha de terminación**.
 - **Fecha de inicio**: fecha en que el empleado inicia labores.
 
 ### Datos de pago
 
-- **Metodo de pago por defecto**: metodo de pago que se usara para pagar al empleado en las nóminas.
-- **Salario por hora ordinario**: tarifa por hora de trabajo ordinario. El sistema muestra una sugerencia del calculo mensual basado en la frecuencia de pago y las horas de trabajo del puesto.
-- **Salario por hora extraordinario diurno**: tarifa por hora extra diurna.
-- **Salario por hora extraordinario nocturno**: tarifa por hora extra nocturna.
-- **Bonificacion mensual**: monto mensual de bonificacion obligatoria (ej. Decreto 42-92 en Guatemala).
-- **Descontar tiempo fuera personal en cálculo de bonificación**: si se marca, los días de tiempo fuera personal no se consideran como días laborados para el cálculo de la bonificación. Si no se marca, los días de tiempo fuera personal cuentan como laborados para la bonificación.
+- **Método de pago predeterminado para la nómina**: metodo de pago que se usara para pagar al empleado en las nóminas. Se puede cambiar antes de pagar la planilla.
+- **Hora Diaria Ordinaria**: tarifa por hora de trabajo ordinario. En el detalle del contrato, el sistema muestra su equivalente mensual (hora × 8 × días del año / 12).
+- **Hora Diurna Extraordinaria**: tarifa por hora extra diurna.
+- **Hora Nocturna Extraordinaria**: tarifa por hora extra nocturna.
+- **Bonificación-Incentivo (Decreto 78-89) Mensual**: monto mensual de bonificacion obligatoria (ej. Q250.00 en Guatemala, ajustado según la frecuencia de pago).
+- **Descontar inasistencias (injustificadas o justificadas) proporcionalmente de la Bonificación-Incentivo (Decreto 78-89) Mensual**: si se marca, los días de tiempo fuera personal no se consideran como días laborados para el cálculo de la bonificación. Si no se marca, los días de tiempo fuera personal cuentan como laborados para la bonificación.
 
 ### Tiempo fuera personal
 
@@ -67,15 +67,15 @@ Cada fila muestra el ID, empleado, puesto de trabajo, fecha de inicio, fecha de 
 
 - **Contrato firmado (PDF)**: opcional, adjuntar el archivo PDF del contrato firmado por el empleado y la empresa.
 
-3. Hacer clic en **"Guardar"**.
+3. Hacer clic en **"Crear Contrato de Trabajo"**.
 
 Al guardar el contrato, el sistema automaticamente:
-- Asigna los beneficios y deducciones configurados en el puesto de trabajo.
-- Inicializa el saldo de tiempo fuera personal del empleado.
+- Toma los beneficios y deducciones configurados en el puesto de trabajo para aplicarlos en las nóminas del empleado.
+- Crea el saldo de tiempo fuera personal del empleado.
 
 ## Ver detalle de un contrato
 
-En el listado de contratos, hacer clic en el numero de contrato o en el nombre del empleado para ver el detalle completo:
+En el listado de contratos, hacer clic en el ID del contrato (o en el icono del ojo) para ver el detalle completo:
 
 <figure>
 
@@ -86,13 +86,13 @@ En el listado de contratos, hacer clic en el numero de contrato o en el nombre d
 
 ### Informacion basica
 
-Muestra el ID, estado (activo con icono verde, inactivo con icono rojo), numero de contrato, empleado, referencia, tipo de termino de contrato, fecha de inicio y fecha de cierre.
+Muestra el ID, estado (activo con icono verde, inactivo con icono rojo), numero de contrato, empleado, referencia, término del contrato de trabajo, fecha de inicio y fecha de cierre.
 
 ### Puesto de trabajo
 
 Muestra el puesto asignado con su tipo de contrato, frecuencia de pago y horas de trabajo.
 
-Incluye una tabla con los **"Beneficios y deducciones por defecto"** que se heredaron del puesto de trabajo al crear el contrato. Cada fila muestra:
+Incluye una tabla con los **"Beneficios o Deducciones Predeterminadas"** que se heredaron del puesto de trabajo al crear el contrato. Cada fila muestra:
 
 - Nombre del beneficio/deduccion.
 - Condicion de salario minimo para aplicar.
@@ -101,7 +101,7 @@ Incluye una tabla con los **"Beneficios y deducciones por defecto"** que se here
 
 ### Pago
 
-Muestra el metodo de pago por defecto, los salarios por hora (ordinario, extraordinario diurno, extraordinario nocturno), la bonificación mensual y la configuración de descuento de tiempo fuera personal en bonificación.
+Muestra el metodo de pago predeterminado para la nómina, los salarios por hora (ordinario, extraordinario diurno, extraordinario nocturno), la bonificación mensual y la configuración de descuento de tiempo fuera personal en bonificación.
 
 ### Tiempo fuera personal
 
@@ -125,7 +125,7 @@ Si se adjunto un PDF del contrato firmado, muestra un enlace para descargarlo.
 1. En el detalle del contrato, hacer clic en **"Editar"**.
 2. El formulario muestra los mismos campos que al crear, con los valores actuales.
 3. Modificar los campos necesarios.
-4. Hacer clic en **"Guardar"**.
+4. Hacer clic en **"Actualizar Contrato de Trabajo"**.
 
 ## Terminar un contrato de trabajo
 
@@ -139,11 +139,13 @@ Si se adjunto un PDF del contrato firmado, muestra un enlace para descargarlo.
 <figcaption><a href="https://app.zauru.com/payroll/work_contracts/1/work_contract_terminations/new">{"https://app.zauru.com/payroll/work_contracts/1/work_contract_terminations/new"}</a></figcaption>
 </figure>
 
-- **Fecha de terminacion**: fecha en que finaliza la relacion laboral.
-- **Tipo de terminacion**: seleccionar entre **"Despido"** o **"Renuncia"**.
+- **Tipo de terminacion de contrato**: seleccionar entre **"Despido"** o **"Renuncia"**.
+- **Fecha de terminacion del contrato**: fecha en que finaliza la relacion laboral.
+- **Fecha de notificación**: fecha en que se notificó la terminación (opcional).
 - **Razon**: descripcion del motivo de la terminacion.
+- **PDF**: adjuntar la carta de renuncia o la liquidación firmada (opcional).
 
-3. Hacer clic en **"Guardar"**.
+3. Hacer clic en **"Crear Terminación de Contrato de Trabajo"**.
 
 Al guardar, el sistema **desactiva automaticamente al empleado** (ademas de cerrar el contrato). Si posteriormente se revierte la terminacion, el empleado y el contrato se reactivan.
 
@@ -163,7 +165,7 @@ El detalle de la terminacion muestra estos calculos discriminados y el total de 
 </figure>
 
 - **Indemnizacion (Severance Pay)**: salario ordinario, salario extra y, de corresponder, comisiones de ventas y beneficios/deducciones en ciclo del primer mes, resaltados en rojo.
-- **Nomina final (ultimo pago)**: si la configuracion de "Manejo del pago al terminar un contrato" indica liquidar en la terminacion, muestra los dias aplicables, salario, salario extra, salario de turno nocturno, bonificacion mensual y beneficios/deducciones del periodo final, con el total del ultimo pago. Si la configuracion indica incluirlo en la proxima nomina, este pago no aparece aqui y el empleado se procesa en la siguiente nómina.
+- **Nomina final (ultimo pago)**: muestra los dias aplicables, salario, salario extra, salario de turno nocturno, bonificacion mensual y beneficios/deducciones del periodo final, con el total del ultimo pago. Si la configuracion de "Manejo del pago al terminar un contrato" indica liquidar en la terminacion, ese total se resalta en rojo y forma parte de la liquidación; si indica incluirlo en la proxima nomina, el detalle solo muestra un aviso de que el empleado se incluye en la siguiente nómina y el total no se resalta.
 - **Beneficios fuera de ciclo pendientes**: lista de beneficios/deducciones fuera de ciclo que aun no se han pagado, con su monto.
 - **Tiempo fuera personal pendiente**: días pendientes, monto del tiempo fuera personal y bonificación asociada, más el total de la liquidación.
 - **Partidas contables asociadas**: las entradas contables generadas por la liquidación (indemnización, tiempo fuera personal, etc.), con enlace a cada asiento.
@@ -172,11 +174,11 @@ El comportamiento del ultimo pago y la contabilizacion se controlan en las **Con
 
 ## Borrar un contrato de trabajo
 
-En el detalle del contrato, hacer clic en **"Borrar"**. Solo se pueden borrar contratos que no tengan nominas asociadas ni terminaciones de contrato.
+En el detalle del contrato, hacer clic en **"Borrar"**. Solo se pueden borrar contratos cuyo empleado no tenga nóminas ni destajos asociados y que no tengan una terminación de contrato registrada.
 
 ## Imprimir un contrato de trabajo
 
-En el detalle del contrato, hacer clic en **"Imprimir"** o **"Descargar PDF"** para generar una version imprimible del contrato usando la plantilla configurada. El sistema soporta multiples plantillas de impresion para contratos de trabajo.
+En el detalle del contrato, hacer clic en **"Imprimir como …"** o **"Descargar PDF como …"** (hay un botón por cada plantilla de impresión disponible) para generar una version imprimible del contrato con esa plantilla. El sistema soporta multiples plantillas de impresion para contratos de trabajo.
 
 Con los contratos registrados, el sistema ya sabe cuánto pagar a cada empleado, cuánto bonificarle y qué descontarle en cada nómina. Si alguien deja la empresa, termine su contrato y revise la liquidación calculada; si no, siga con las nóminas cuando llegue la fecha de pago.
 

@@ -80,7 +80,7 @@ Para imprimir una orden de produccion cerrada:
 1. Ir a **"Produccion"**.
 2. Seleccionar **"Ordenes Cerradas"**.
 3. Seleccione la orden que desea imprimir.
-4. Presione el boton **"Imprimir"**.
+4. Elija el enlace **"Imprimir como …"** de la plantilla que desea utilizar.
 
 <figure>
 
@@ -91,7 +91,7 @@ Para imprimir una orden de produccion cerrada:
 <figcaption><a href="https://app.zauru.com/production/closed_production_orders/:id">{"https://app.zauru.com/production/closed_production_orders/:id"}</a></figcaption>
 </figure>
 
-Seleccione la plantilla de impresion que desea utilizar y presione **"Imprimir"**. Tambien puede descargar la orden en formato PDF utilizando el boton **"Descargar PDF"**.
+Existe un enlace de impresion por cada plantilla configurada. Tambien puede descargar la orden en formato PDF con el enlace **"Descargar PDF como …"** de la plantilla correspondiente.
 
 Con esto, el historial de su produccion queda completo y trazable. Si luego quiere analizar cuanto rindio cada responsable o comparar el consumo contra lo producido, los reportes de produccion le dan ese panorama a partir de las ordenes cerradas que aprendio a consultar aqui.
 

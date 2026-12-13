@@ -11,7 +11,7 @@ Para ingresar al reporte:
 1. Ir a "Compras".
 2. Seleccionar "Reportes".
 3. Seleccionar "Cierre Diario de Compras".
-4. Seleccionar la fecha a consultar.
+4. Seleccionar la fecha a consultar, el almacén y el comprador.
 
 <figure>
 

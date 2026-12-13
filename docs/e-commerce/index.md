@@ -10,7 +10,7 @@ sidebar_position: 0
 
 ### Recepción de pedidos desde tiendas en línea
 Zauru recibe pedidos a través de su API de e-commerce y los transforma en órdenes de venta, gestionando automáticamente:
-- Creación o búsqueda del cliente por nombre exacto
+- Creación o búsqueda del cliente por nombre exacto y, cuando se envía, por NIT
 - Validación de existencias disponibles
 - Generación de envíos entre bodegas para consolidar el pedido
 - Creación de la orden de venta
@@ -19,7 +19,7 @@ Zauru recibe pedidos a través de su API de e-commerce y los transforma en órde
 ### Sincronización de catálogo de productos
 Los items y paquetes configurados como e-commerce en Zauru se exponen a través del API para que cualquier tienda en línea pueda consumirlos, incluyendo:
 - Nombres, códigos (incluyendo EAN13), descripciones y precios
-- Existencias disponibles por bodega
+- Existencias disponibles en las bodegas habilitadas para e-commerce
 - Imágenes del producto (hasta 5 imágenes)
 - Unidad de medida, peso y garantía
 - Categorías, etiquetas y proveedor

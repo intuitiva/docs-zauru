@@ -4,7 +4,7 @@ sidebar_label: "Libro de Ventas"
 sidebar_position: 20
 ---
 
-Cuando su contador le pide el respaldo de todas las facturas del mes para calcular los impuestos, el libro de ventas es el documento que necesita. Aquí se registran, de manera cronológica y correlativa, todas las ventas e ingresos de la empresa, con el detalle de IVA débito fiscal y notas de crédito de cada factura.
+Cuando su contador le pide el respaldo de todas las facturas del mes para calcular los impuestos, el libro de ventas es el documento que necesita. Aquí se registran, de manera cronológica y correlativa, todas las facturas de venta emitidas en el mes y sus notas de crédito, con el detalle de IVA débito fiscal de cada documento.
 
 El libro de ventas lo ubicamos en:
 
@@ -24,7 +24,7 @@ El libro de ventas es un reporte fiscal que lista todas las facturas de venta em
 **Parametros**:
 
 - **Mes y año**: mes a reportar.
-- **Agencia** (opcional): filtrar por agencia especifica.
+- **Agencia** (opcional): filtrar por agencia especifica. Al ingresar se muestra la primera agencia de punto de venta; elija la opcion de todas para incluir todas las agencias.
 
 **Informacion mostrada por factura**:
 
@@ -37,7 +37,8 @@ El libro de ventas es un reporte fiscal que lista todas las facturas de venta em
 - Ventas exentas.
 - IVA de debito fiscal.
 - Otros impuestos.
-- Notas de credito asociadas.
 - Total.
+
+Las notas de crédito del mes se muestran como filas adicionales al final del detalle, con sus montos en negativo.
 
 Con esta información podrá cuadrar sus ventas del mes y preparar la declaración de impuestos con la seguridad de que cuenta con todas sus facturas.

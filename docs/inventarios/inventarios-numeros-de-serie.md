@@ -74,7 +74,7 @@ Esto abrirá un formulario donde podrá crear hasta 10 números de serie simult�
 
 1. Seleccione el ítem identificable.
 2. Coloque los números de serie (uno por fila).
-3. Presione "Crear números de serie".
+3. Presione "Crear número de serie".
 
 ## Ver números de serie por bodega
 
@@ -121,7 +121,8 @@ Para consultar todos los números de serie de un producto en particular:
 
 1. Ir a "Inventarios".
 2. Seleccionar "Números de Serie".
-3. Hacer clic sobre el nombre del producto en la lista.
+3. Hacer clic sobre el nombre del producto en la lista. Se abrirá la página de movimientos del ítem en esa bodega.
+4. En esa página, hacer clic de nuevo sobre el nombre del producto.
 
 Esto mostrará todos los números de serie asociados a ese producto.
 
@@ -131,7 +132,7 @@ Para ver el historial de movimientos de un ítem identificable en una bodega:
 
 1. Ir a "Inventarios".
 2. Seleccionar "Números de Serie".
-3. Navegue a la opción de movimientos del ítem en la agencia.
+3. Hacer clic sobre el nombre del producto en la lista de números de serie.
 
 Esto mostrará todos los movimientos de números de serie de ese ítem que pasaron por la bodega seleccionada.
 
@@ -145,7 +146,7 @@ Puede exportar el listado de números de serie a formato Excel:
 
 1. Ir a "Inventarios".
 2. Seleccionar "Números de Serie".
-3. Seleccionar "Exportar números de serie".
+3. Seleccionar "Exportar a Excel".
 
 Esto descargará un archivo XLS con todos los números de serie, productos asociados y ubicaciones.
 
@@ -158,7 +159,7 @@ Para modificar los datos de un número de serie:
 3. Buscar el número de serie que desea editar.
 4. Seleccionar "Editar".
 
-Podrá modificar el número de serie (el identificador) y el producto asociado.
+Podrá modificar el nombre y la descripción del número de serie. El ítem asociado solo se puede cambiar si el número de serie aún no tiene movimientos.
 
 ## Eliminar un número de serie
 

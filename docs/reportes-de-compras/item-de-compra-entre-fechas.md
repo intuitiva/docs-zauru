@@ -11,7 +11,7 @@ Para ingresar al reporte:
 1. Ir a "Compras".
 2. Seleccionar "Reportes".
 3. Seleccionar "Item de Compra entre Fechas".
-4. Seleccionar el item y el rango de fechas.
+4. Seleccionar el producto, la fecha de inicio y la cantidad de días.
 
 Con este detalle tendrá a la mano el historial de precios del producto para comparar proveedores o revisar incrementos de costo.
 

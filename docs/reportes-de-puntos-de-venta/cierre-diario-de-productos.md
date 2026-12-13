@@ -27,6 +27,6 @@ Para ingresar al reporte:
 **Informacion mostrada**:
 
 - Facturas del dia con sus productos.
-- Totales facturados y cobrados con desglose por producto.
+- Totales facturados por término de pago y cobrados por método de pago.
 
 Con este desglose, reponer el inventario y reconocer los productos estrella del día se vuelve una tarea natural al cerrar su jornada.

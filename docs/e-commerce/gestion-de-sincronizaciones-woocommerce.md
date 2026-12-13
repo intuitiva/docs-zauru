@@ -78,7 +78,7 @@ En lugar de eliminar una configuración, se puede usar el campo `active` para de
 
 ## Forzar sincronización manual
 
-Además de la sincronización programada, se puede forzar una sincronización manual en cualquier momento a través de la acción "Forzar sincronización" (`force_sync`). Esto ejecuta el método `synchronize_woocommerce` inmediatamente.
+Además de la sincronización programada, se puede forzar una sincronización manual en cualquier momento a través de la acción "Forzar sincronización" (`force_sync`). Esto lanza la sincronización de inmediato.
 
 Si la sincronización se ejecuta exitosamente, se muestra un mensaje de confirmación. Si falla, se muestra una alerta indicando que se revisen los logs para más detalles.
 
@@ -113,7 +113,7 @@ El formulario de creación/edición de una sincronización contiene todos los pa
 - Separador de atributos en el código (`attribute_separator_in_item_code_to_identify_product_variations`)
 
 ### Imágenes
-- Imágenes a publicar (`images_to_publish`): NONE o ONE_IMAGE
+- Imágenes a publicar (`images_to_publish`): cantidad de imágenes que se publican por producto (`0` = ninguna; de `1` a `5` = se publica la imagen principal)
 - Imágenes en alta definición (`hd_images`)
 
 ### Código
@@ -244,7 +244,7 @@ curl -v \
   -d "woocommerce_items_sync[api_user_id]=42" \
   -d "woocommerce_items_sync[active]=1" \
   -d "woocommerce_items_sync[publish_schedule]=HOURLY" \
-  -d "woocommerce_items_sync[images_to_publish]=ONE_IMAGE" \
+  -d "woocommerce_items_sync[images_to_publish]=1" \
   https://app.zauru.com/ecommerce/woocommerce_items_syncs.json
 ```
 
@@ -298,42 +298,7 @@ curl -v \
   https://app.zauru.com/ecommerce/woocommerce_items_syncs/1.json
 ```
 
-Esto devolverá un JSON similar a este:
-```json
-{
-  "id": "12",
-  "zid": "1",
-  "active": true,
-  "site_url": "https://tecnipesa.net/",
-  "api_user_id": "1872",
-  "rest_api_secret": "cs_64accf51b3fd9db7eef70cf43948005c72d4bf96",
-  "rest_api_key": "ck_0d9a588367b863d1dc494b270b6650278933214f",
-  "publish_schedule": "HOURLY",
-  "images_to_publish": "1",
-  "agency_id": "4787",
-  "zcategories_notes_as_wc_parent_categories": true,
-  "existing_wc_parent_category_for_zauru_categories": null,
-  "existing_wc_parent_category_for_zauru_vendors": null,
-  "existing_wc_parent_category_for_zauru_tags": null,
-  "attribute_separator_in_item_code_to_identify_product_variations": null,
-  "product_attributes_for_items_with_code_with_attribute_separator": null,
-  "category_updates_per_api_call": "100",
-  "product_updates_per_api_call": "100",
-  "entity_id": "759",
-  "creator_id": "143",
-  "updater_id": "942",
-  "last_started_sync": "2026-07-08 08:01:18.592147",
-  "last_sync_request": "2026-07-08 08:01:18.378846",
-  "last_syncer_id": null,
-  "created_at": "2021-06-16 13:08:04.227511",
-  "updated_at": "2021-11-11 19:49:49.607121",
-  "hd_images": true,
-  "tag_id": null,
-  "webhook_url_when_voiding": null,
-  "price_list_id": null,
-  "use_vendor_code_instead_of_item_code": false
-}
-```
+Si la actualización se guarda correctamente, la respuesta tendrá el código de estado HTTP `204 No Content` (sin cuerpo). Si los datos no son válidos, se devuelven los errores con el código `422 Unprocessable Entity`.
 
 ### Eliminar una sincronización
 
@@ -360,10 +325,11 @@ curl -v \
   https://app.zauru.com/ecommerce/woocommerce_items_syncs/1/force_sync.json
   ```
 
-Esto devolverá un JSON similar a este:
+Si la sincronización se inicia correctamente, la respuesta tendrá el código de estado HTTP `204 No Content` (sin cuerpo). Si falla, se devuelve un JSON con el error y el código `422 Unprocessable Entity`:
+
 ```json
 {
-  "status": "ok"
+  "error": "Sync failed"
 }
 ```
 
@@ -378,42 +344,7 @@ curl -v \
   https://app.zauru.com/ecommerce/woocommerce_items_syncs/new.json
   ```
 
-Esto devolverá un JSON similar a este:
-```json
-{
-  "id": "12",
-  "zid": "1",
-  "active": true,
-  "site_url": "https://tecnipesa.net/",
-  "api_user_id": "1872",
-  "rest_api_secret": "cs_64accf51b3fd9db7eef70cf43948005c72d4bf96",
-  "rest_api_key": "ck_0d9a588367b863d1dc494b270b6650278933214f",
-  "publish_schedule": "HOURLY",
-  "images_to_publish": "1",
-  "agency_id": "4787",
-  "zcategories_notes_as_wc_parent_categories": true,
-  "existing_wc_parent_category_for_zauru_categories": null,
-  "existing_wc_parent_category_for_zauru_vendors": null,
-  "existing_wc_parent_category_for_zauru_tags": null,
-  "attribute_separator_in_item_code_to_identify_product_variations": null,
-  "product_attributes_for_items_with_code_with_attribute_separator": null,
-  "category_updates_per_api_call": "100",
-  "product_updates_per_api_call": "100",
-  "entity_id": "759",
-  "creator_id": "143",
-  "updater_id": "942",
-  "last_started_sync": "2026-07-08 08:01:18.592147",
-  "last_sync_request": "2026-07-08 08:01:18.378846",
-  "last_syncer_id": null,
-  "created_at": "2021-06-16 13:08:04.227511",
-  "updated_at": "2021-11-11 19:49:49.607121",
-  "hd_images": true,
-  "tag_id": null,
-  "webhook_url_when_voiding": null,
-  "price_list_id": null,
-  "use_vendor_code_instead_of_item_code": false
-}
-```
+Esto devolverá un JSON con la configuración nueva y vacía (sin datos de conexión), que es la que se usa para llenar el formulario de creación.
 
 ### Editar sincronización
 

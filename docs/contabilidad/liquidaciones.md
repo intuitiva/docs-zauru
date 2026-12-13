@@ -39,7 +39,7 @@ Cuando usted tiene varias partidas abiertas en una cuenta reconciliable (como "C
 <figcaption><a href="https://app.zauru.com/accounting/accounts/:id">{"https://app.zauru.com/accounting/accounts/:id"}</a></figcaption>
 </figure>
 
-> Nota: Solo las cuentas marcadas como "Reconciliable" en su configuracion mostraran la opcion de liquidar.
+> Nota: La opción de liquidar solo aparece en las cuentas marcadas como "Reconciliable" en su configuración y cuyo tipo sea Activo o Pasivo.
 
 ### 2. Seleccionar las partidas a liquidar
 

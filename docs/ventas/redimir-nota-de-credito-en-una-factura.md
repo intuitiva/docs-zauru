@@ -45,7 +45,7 @@ b. Coloque el punto de pago.
 
 c. Coloque el método de pago, (redención de nota de crédito).
 
-d. Coloque una breve referencia sobre el pago, este campo es opcional.
+d. Coloque una breve referencia sobre el pago. Para que Zauru asocie el pago con la nota de crédito, escriba en este campo el número de la nota de crédito.
 
 e. Si usted le emitió un recibo al cliente coloque el numero de recibo.
 

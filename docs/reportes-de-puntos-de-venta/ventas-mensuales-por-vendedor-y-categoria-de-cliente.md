@@ -27,10 +27,9 @@ Para ingresar al reporte:
 
 **Informacion mostrada**:
 
-- Matriz de ventas: vendedores (filas) vs categorias de cliente (columnas).
-- Totales facturados por vendedor.
-- Totales facturados por categoria de cliente.
-- Notas de credito desglosadas por vendedor y categoria de cliente (si se incluyen).
-- Ventas reales (facturas menos notas de credito).
+- Matriz de ventas: vendedores (filas) vs categorias de cliente (columnas), mas una columna para las ventas sin categoria de cliente.
+- Total por vendedor y total general.
+- Total por categoria de cliente.
+- Las notas de credito se descuentan en cada cruce y en los totales cuando se activa "Incluir notas de credito".
 
 Con esta matriz de ventas, planear el mes siguiente deja de ser intuición: usted ve exactamente dónde concentrar esfuerzos y reconocer a su equipo.

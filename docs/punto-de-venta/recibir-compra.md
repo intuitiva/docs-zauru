@@ -32,6 +32,7 @@ Los pasos para recibir productos son:
 
 1. En el listado de recepciones, haga click sobre la orden de compra que desea recibir.
 2. Se mostraran los productos de la orden de compra con las cantidades compradas.
+3. Presione "Recibir" para abrir el formulario de recepcion.
 
 <figure>
 
@@ -42,21 +43,21 @@ Los pasos para recibir productos son:
 
 Para cada producto, usted podra:
 
-a. **Cantidad a recibir**: Especifique la cantidad que esta recibiendo. Por defecto se muestra la cantidad total comprada. Puede recibir parcialmente si el proveedor entrega en multiples envios.
+a. **Cantidad a recibir**: Especifique la cantidad que esta recibiendo. Al agregar el producto se coloca 1 por defecto y el maximo permitido es la cantidad comprada. Puede recibir parcialmente si el proveedor entrega en multiples envios.
 
 b. **Lotes** (productos perecederos): Si el producto es perecedero, debera especificar el nombre del lote y la fecha de vencimiento para cada cantidad recibida.
 
-c. **Series** (productos identificables): Si el producto es identificable (con numero de serie), debera especificar el numero de serie y una descripcion para cada unidad recibida.
+c. **Series** (productos identificables): Si el producto es identificable (con numero de serie), debera seleccionar el numero de serie de cada unidad recibida.
 
 d. **Paquetes (Bundles)**: Si la compra incluye paquetes, estos se reciben como paquetes completos.
 
-Asegurese de recibir al menos un producto con cantidad mayor a cero. Presione "Guardar Recepcion" para completar el proceso.
+Asegurese de recibir al menos un producto con cantidad mayor a cero. Presione "Recibir" para completar el proceso.
 
 Al guardar la recepcion:
 
 - Los productos recibidos ingresaran al inventario de la agencia.
 - Si la orden de compra incluia productos perecederos, se crearan los lotes correspondientes.
-- La orden de compra se marcara como recibida (total o parcialmente).
+- La orden de compra se marcara como recibida solo cuando se complete la cantidad total; si la recepcion es parcial, permanece pendiente de recibir.
 
 Si no se recibe la cantidad total comprada, la orden de compra permanecera como "no recibida" para que pueda completar la recepcion en el futuro.
 

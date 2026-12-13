@@ -61,7 +61,6 @@ El formulario del ítem permite especificar, entre otras, las siguientes caracte
 - **Descripción**: características que no se pudieron especificar en los campos anteriores.
 - **Imagen**: imágenes del producto, visibles en el módulo de punto de venta (P.O.S).
 - **PDF**: documento PDF adjunto.
-- **Proyectos**: proyecto creado previamente al que se asocia el ítem.
 - **Proveedor predeterminado**: proveedor definido del producto o servicio.
 
 Para guardar los cambios, presionar "Crear Ítem".
@@ -76,7 +75,7 @@ El único campo obligatorio del ítem es el nombre; todos los demás son opciona
 </figure>
 
 ## Importar Ítems
-Cuando su empresa tiene cientos de productos o servicios puede ser tedioso crear items. Zauru le permite importar cantidades grandes de Ítems en formatos pre-definidos de Excel. Los pasos para importar ítems son los siguientes:
+Cuando su empresa tiene cientos de productos o servicios puede ser tedioso crear items. Zauru le permite importar cantidades grandes de Ítems con una plantilla de Excel (.xlsx) o CSV. Los pasos para importar ítems son los siguientes:
 
 1. Ir a “Configuraciones”.
 2. Seleccionar “Ítems”.
@@ -103,7 +102,7 @@ Las entradas de texto permitidas para cada campo están especificadas en la imag
 
 5. Al terminar de colocar los campos que desee importar en la plantilla de Excel deberá seleccionar el archivo a importar.
 
-6. Seleccione el botón de “Importar Ítems” y espere a que Zauru suba sus ítems, si aparece algún error en la importación, revise si su plantilla de Excel cumple las normas de importación.
+6. Seleccione el botón de “Importar” y espere a que Zauru suba sus ítems, si aparece algún error en la importación, revise si su plantilla cumple las normas de importación.
 <figure>
 
 ![6](/img/primeros-pasos/items-5.jpg)
@@ -117,23 +116,13 @@ Las entradas de texto permitidas para cada campo están especificadas en la imag
 
 ## Importar Ítems con Precios de Venta
 
-Además de la importación básica de ítems, Zauru le permite importar ítems junto con sus precios de venta sugeridos. Para ello:
+La importación de ítems también permite incluir sus precios de venta sugeridos. Para ello:
 
 1. Ir a "Configuraciones".
 2. Seleccionar "Ítems".
-3. Seleccionar "Importar Ítems con Precios de Venta".
+3. Seleccionar "Importar".
 
 Esta funcionalidad le permite especificar, además de los datos del ítem, el precio de venta, la moneda del precio y si es un precio flexible, creando automáticamente el precio sugerido al importar.
-
-## Verificación de Ítems Faltantes en Importación
-
-Cuando realiza una importación de ítems, Zauru le permite verificar si existen ítems que no se importaron correctamente. Esta funcionalidad es útil para auditorías de importación:
-
-1. Ir a "Configuraciones".
-2. Seleccionar "Ítems".
-3. Seleccionar "Verificar Ítems Faltantes".
-
-El sistema comparará los datos del archivo de importación con los ítems existentes y le mostrará cuáles no se encuentran en el sistema, permitiéndole crear los ítems faltantes directamente.
 
 ## Filtrar Ítems por Etiquetas
 
@@ -141,13 +130,13 @@ En el listado de ítems, Zauru le muestra una nube de etiquetas (Tag Cloud) que 
 
 ## Exportar Ítems
 
-Zauru le permite exportar su listado de ítems en formato CSV, XLS o JSON. Para exportar:
+Zauru le permite exportar su listado de ítems en formato CSV o Excel (XLS). Para exportar:
 
 1. Ir a "Configuraciones".
 2. Seleccionar "Ítems".
-3. Seleccionar el formato de exportación deseado (CSV, XLS o JSON).
+3. Seleccione la exportación en CSV o en Excel.
 
-Los datos exportados incluyen: código, nombre, categoría, marca, etiquetas, estado activo, tipo de producto, precios y demás características.
+Los datos exportados incluyen, entre otros: código, nombre, categoría, marca, estado activo, tipo de producto y características del ítem. La exportación en Excel incluye además las etiquetas.
 
 ## Formularios Asociados al Ítem
 
@@ -220,7 +209,6 @@ Esto devolverá un JSON similar a este:
   "youtube_video_url": null,
   "inventory_account_id": null,
   "master_item_id": null,
-  "gemma_q4f16_embedding": null,
   "force_as_good_for_document_external_storage_service": false,
   "extra_description": null
 }
@@ -300,7 +288,7 @@ curl -v \
   -d '{
     "item": {
       "name": "Producto prueba",
-      "reference": "Referencia del producto prueba",
+      "description": "Descripción del producto prueba",
       "stockable": "false"
     }
   }' \
@@ -414,64 +402,7 @@ curl -v \
   https://app.zauru.com/settings/items/1.json
 ```
 
-Esto devolverá un JSON similar a este:
-```json
-{
-  "id": "933677",
-  "zid": "97",
-  "active": false,
-  "stockable": true,
-  "sellable": true,
-  "manufacturable": false,
-  "purchasable": true,
-  "code": "TOP-COC-NEG ESTELAR-SHEILA",
-  "ean13": null,
-  "name": "TOP BLANCO ESTELAR COCINA SHEILA",
-  "image": null,
-  "item_category_id": null,
-  "measurement_unit": null,
-  "weight": null,
-  "volume": null,
-  "description": null,
-  "reorder_point": null,
-  "economic_order_quantity": null,
-  "months_warranty": null,
-  "entity_id": "1303",
-  "updater_id": "1274",
-  "created_at": "2026-03-18 13:33:43.545197",
-  "updated_at": "2026-06-21 05:05:55.796403",
-  "pays_vat": true,
-  "tariff_rate": "0",
-  "pdf": null,
-  "product_type": "1",
-  "payee_id": null,
-  "average_cost": null,
-  "fifo_cost": null,
-  "lifo_cost": null,
-  "extra_tax_1": "0",
-  "extra_tax_2": "0",
-  "quotable": true,
-  "ecommerce": false,
-  "image2": null,
-  "image3": null,
-  "image4": null,
-  "image5": null,
-  "msrp": null,
-  "tax1_use_msrp": false,
-  "tax2_use_msrp": false,
-  "vendor_code": null,
-  "stocks_only_integer": false,
-  "brand_id": null,
-  "color": "#cccccc",
-  "item_country_code_id": null,
-  "youtube_video_url": null,
-  "inventory_account_id": null,
-  "master_item_id": null,
-  "gemma_q4f16_embedding": null,
-  "force_as_good_for_document_external_storage_service": false,
-  "extra_description": null
-}
-```
+En caso de éxito, retorna un código HTTP `204 No Content` (sin cuerpo).
 
 ### Destruir ítem
 ```bash
@@ -505,12 +436,7 @@ curl -v \
   https://app.zauru.com/settings/items/1/update_images.json
 ```
 
-Esto devolverá un JSON similar a este:
-```json
-{
-  "errors": []
-}
-```
+En caso de éxito, retorna un código HTTP `204 No Content` (sin cuerpo).
 
 ### Exportar ítems
 ```bash
@@ -522,64 +448,7 @@ curl -v \
   https://app.zauru.com/settings/items/export.csv
 ```
 
-Esto devolverá un JSON similar a este:
-```json
-{
-  "id": "933677",
-  "zid": "97",
-  "active": false,
-  "stockable": true,
-  "sellable": true,
-  "manufacturable": false,
-  "purchasable": true,
-  "code": "TOP-COC-NEG ESTELAR-SHEILA",
-  "ean13": null,
-  "name": "TOP BLANCO ESTELAR COCINA SHEILA",
-  "image": null,
-  "item_category_id": null,
-  "measurement_unit": null,
-  "weight": null,
-  "volume": null,
-  "description": null,
-  "reorder_point": null,
-  "economic_order_quantity": null,
-  "months_warranty": null,
-  "entity_id": "1303",
-  "updater_id": "1274",
-  "created_at": "2026-03-18 13:33:43.545197",
-  "updated_at": "2026-06-21 05:05:55.796403",
-  "pays_vat": true,
-  "tariff_rate": "0",
-  "pdf": null,
-  "product_type": "1",
-  "payee_id": null,
-  "average_cost": null,
-  "fifo_cost": null,
-  "lifo_cost": null,
-  "extra_tax_1": "0",
-  "extra_tax_2": "0",
-  "quotable": true,
-  "ecommerce": false,
-  "image2": null,
-  "image3": null,
-  "image4": null,
-  "image5": null,
-  "msrp": null,
-  "tax1_use_msrp": false,
-  "tax2_use_msrp": false,
-  "vendor_code": null,
-  "stocks_only_integer": false,
-  "brand_id": null,
-  "color": "#cccccc",
-  "item_country_code_id": null,
-  "youtube_video_url": null,
-  "inventory_account_id": null,
-  "master_item_id": null,
-  "gemma_q4f16_embedding": null,
-  "force_as_good_for_document_external_storage_service": false,
-  "extra_description": null
-}
-```
+Esto devolverá un archivo CSV con todos los ítems de la entidad.
 
 ### Obtener ítems en JSON con todas las asociaciones
 ```bash
@@ -717,10 +586,7 @@ curl -v \
   https://app.zauru.com/settings/items/item_imports.json
 ```
 
-Esto devolverá un JSON similar a este:
-```json
-{}
-```
+En caso de éxito, retorna un código HTTP `201 Created`; si la importación falla, retorna `422 Unprocessable Entity` con los errores.
 
 #### Crear importación de ítems con precios y existencias
 ```bash
@@ -739,10 +605,7 @@ curl -v \
   https://app.zauru.com/settings/items/item_stock_price_imports.json
 ```
 
-Esto devolverá un JSON similar a este:
-```json
-{}
-```
+En caso de éxito, retorna un código HTTP `201 Created`; si la importación falla, retorna `422 Unprocessable Entity` con los errores.
 
 ### API de Verificación de Ítems Faltantes
 
@@ -762,10 +625,7 @@ curl -v \
   https://app.zauru.com/settings/items/item_import_checks.json
 ```
 
-Esto devolverá un JSON similar a este:
-```json
-{}
-```
+Esta acción responde únicamente en formato HTML, por lo que la llamada en JSON no se procesa.
 
 #### Crear ítems faltantes detectados
 ```bash
@@ -784,9 +644,4 @@ curl -v \
   https://app.zauru.com/settings/items/item_import_checks/create_missing_items.json
 ```
 
-Esto devolverá un JSON similar a este:
-```json
-{
-  "errors": []
-}
-```
+En caso de éxito, retorna un código HTTP `201 Created` con los ítems creados. Si algún ítem no se puede guardar, retorna `422 Unprocessable Entity` con la lista de errores.

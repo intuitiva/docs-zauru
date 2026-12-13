@@ -27,7 +27,7 @@ Para gestionar grupos:
 - **Numero de identificacion**: codigo opcional para el grupo.
 - **Descripcion**: descripcion opcional.
 
-3. Hacer clic en **"Guardar"**.
+3. Hacer clic en **"Crear grupo de tipo de destajo"**.
 
 Con los grupos creados, puede asignar cada tipo de destajo al grupo que le corresponde y mantener su listado ordenado. Esa organización se reflejará también en los reportes y le facilitará el día a día cuando registre destajos.
 

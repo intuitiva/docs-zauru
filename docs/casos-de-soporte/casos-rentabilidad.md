@@ -45,7 +45,15 @@ Listado de todas las **ordenes de compra** asociadas al caso que esten recibidas
 - Producto o cuenta contable
 - Referencia
 - Costo prorrateado (descontando descuentos e IVA si aplica)
-- Cantidad despachada
+- Cantidad
+
+### Horas de Agentes
+
+Se muestra el costo de las horas registradas por los agentes de soporte en el caso, multiplicando las horas ordinarias, las extraordinarias diurnas y las extraordinarias nocturnas por la tarifa correspondiente de cada agente.
+
+### Resumen
+
+Al final se presenta un resumen con el total de ingresos, el costo de suministros, el costo de compras, el costo de horas y el margen de ganancia del caso, tanto en monto como en porcentaje.
 
 ## Interpretacion
 

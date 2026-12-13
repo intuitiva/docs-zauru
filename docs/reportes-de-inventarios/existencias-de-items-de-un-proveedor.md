@@ -33,7 +33,7 @@ El reporte muestra el nivel actual de existencias de todos los productos de un p
 
 - **Proveedor**: seleccione el proveedor a consultar.
 
-**Columnas**: producto, categoria, disponible, entrante, saliente.
+**Columnas**: codigo, EAN13, producto, disponible, saliente, entrante, faltante para el punto de re orden.
 
 **Exportacion**: disponible en formato XLS.
 

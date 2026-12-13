@@ -40,7 +40,7 @@ Cada nómina muestra iconos de acción según su estado:
 - **Desaprobar** (icono de cancelación): revierte la aprobación. Solo disponible si la nómina está aprobada y no pagada.
 - **Pagar** (icono de tarjeta de crédito): ejecuta el pago de la nómina. Solo disponible si la nómina está aprobada.
 
-En la misma columna están los iconos de ver detalle, editar y borrar. Editar y borrar solo están disponibles si la nómina no está aprobada ni pagada.
+En una columna de acciones contigua están los iconos de ver detalle, editar y borrar. Editar y borrar solo están disponibles si la nómina no está aprobada ni pagada.
 
 ## Generación automática de nóminas
 
@@ -79,7 +79,7 @@ Para cada nómina fuera de ciclo se muestra un botón con el nombre del benefici
 - **Fecha de inicio**: primer día que cubre la nómina. Solo se define al crear.
 - **Fecha de fin**: último día que cubre la nómina. Solo se define al crear.
 - **Término del Contrato de Trabajo**: tipo de contrato que incluye la nómina (tiempo indefinido, plazo fijo u obra determinada).
-- **Frecuencia del pago de salario**: mensual, quincenal, catorcenal, semanal o fuera de ciclo.
+- **Frecuencia del pago de salario**: mensual, quincenal, catorcenal, semanal, dos variantes adicionales de pago quincenal o fuera de ciclo.
 
 3. Hacer clic en **"Crear Nómina"**.
 
@@ -94,9 +94,9 @@ Para cada nómina fuera de ciclo se muestra un botón con el nombre del benefici
 
 En el listado, hacer clic en el nombre o ID de la nómina. El detalle muestra:
 
-- **Datos generales**: nombre, frecuencia de pago, rango de fechas y estado.
-- **Nóminas incluidas**: tabla con todas las nóminas individuales. Cada fila muestra: empleado, salario, horas extra, jornada nocturna, comisiones, bonificación, beneficios, deducciones, pago total y costo total.
-- **Conteo de detalles de destajos**: cantidad de destajos incluidos en la nómina.
+- **Datos generales**: nombre, frecuencia de pago, rango de fechas, días pagados, pago total, costo total y estado.
+- **Nóminas incluidas**: tabla con todas las nóminas individuales. Cada fila muestra: número de empleado, empleado, agencia, salario, horas extra, jornada nocturna, comisiones y bonificación (cuando el puesto las tiene habilitadas), pago total, costo total, método de pago, así como la cantidad de beneficios, deducciones e incidentes, la cantidad de destajos y la cantidad de partidas contables.
+- **Conteo de detalles de destajos**: cantidad de destajos incluidos en cada nómina individual.
 - **Partidas contables asociadas**: enlace a las transacciones contables generadas por la nómina.
 - **Formularios asociados**: plantillas de impresión vinculadas.
 
@@ -156,7 +156,7 @@ El sistema procesa los cambios de forma asíncrona. Mientras el proceso está en
 
 1. En el detalle de la nómina, hacer clic en el icono de edición.
 2. Solo disponible si la nómina no está aprobada.
-3. Modificar el nombre, el término del contrato o la frecuencia de pago. Las fechas de inicio y fin no se pueden cambiar.
+3. Modificar el nombre. Las fechas de inicio y fin, el término del contrato y la frecuencia de pago solo se definen al crear la nómina.
 4. Hacer clic en **"Actualizar Nómina"**.
 
 ## Borrar una nómina
@@ -169,7 +169,7 @@ En el detalle de la nómina, hay tres opciones de exportación:
 
 - **"Exportar Mini Excel"**: descarga un archivo Excel con los datos básicos de cada nómina individual (empleado, cuenta bancaria y total a pagar).
 - **"Exportar a Excel"**: descarga un archivo XLS con el detalle completo de las nóminas individuales, incluyendo cada beneficio, deducción e incidente.
-- **"Exportar a CSV"**: descarga el mismo detalle completo en formato CSV.
+- **"Exportar a CSV"**: descarga un archivo CSV con los datos básicos de cada nómina individual (número de empleado, nombre, cuenta bancaria y total a pagar).
 
 ## Generar los PDF de las nóminas
 

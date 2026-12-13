@@ -43,7 +43,7 @@ Se desarrolló un reporte nuevo que muestra todas las facturas en contingencia e
 
 Si todavía no tiene número de factura es porque todavía no se le han enviado al certificador para que nos otorgue el número de factura, en el caso de la imagen, ya se certificaron todas las facturas en contingencia.
 
-Cuando las facturas en contingencia se logran enviar al certificador (con los intentos cada 5 minutos), se le enviará un correo a todos los usuarios suscritos en Zauru, notificando que ya se lograron emitir las facturas en contingencia y mostrará las horas en lo que se emitieron esas facturas y cuantas facturas en contingencia se emitieron desde cada agencia/tienda/sucursal. El correo será similar a este:
+Cuando las facturas en contingencia se logran enviar al certificador (con los intentos cada 5 minutos), se envía un correo a la dirección configurada para el reporte de contingencia (o, si no se configuró ninguna, a los empleados activos que tengan correo electrónico), notificando que ya se lograron emitir las facturas en contingencia y mostrará las horas en lo que se emitieron esas facturas y cuantas facturas en contingencia se emitieron desde cada agencia/tienda/sucursal. El correo será similar a este:
 
 ![Correo de notificación de contingencia](/img/ventas/facturas-electronicas-en-contingencia-en-guatemala-4.png)
 

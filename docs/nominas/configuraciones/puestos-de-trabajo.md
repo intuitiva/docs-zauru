@@ -6,8 +6,8 @@ sidebar_position: 2
 
 Antes de contratar al primer empleado, conviene tener los puestos listos —Operario de producción, Administrador, Supervisor de cuadrilla—, porque de aquí salen las reglas de pago de cada quien. Los puestos de trabajo definen el tipo de contratación (jornal o destajo), la frecuencia de pago y las cuentas contables asociadas. Para gestionar puestos:
 
-1. Ir a **"Nominas"**.
-2. En **"Settings"**, seleccionar **"Puestos de trabajo"**.
+1. Ir a **"Planillas"**.
+2. En **"Configuraciones"**, seleccionar **"Puestos de Trabajo"**.
 
 <figure>
 
@@ -18,11 +18,11 @@ Antes de contratar al primer empleado, conviene tener los puestos listos —Oper
 
 ## Listado de puestos
 
-El listado muestra todos los puestos de trabajo con su nombre, tipo de pago, frecuencia de pago y estado (activo/inactivo).
+El listado muestra todos los puestos de trabajo con su estado (activo/inactivo), nombre, puesto de trabajo superior, frecuencia del pago de salario, tipo de contrato, cantidad de beneficios o deducciones predeterminadas, cuenta de salario y si tiene habilitadas las comisiones de ventas.
 
 ## Crear un puesto de trabajo
 
-1. Hacer clic en **"Nuevo Puesto"**.
+1. Hacer clic en **"Nuevo Puesto de Trabajo"**.
 2. Completar los campos:
 
 <figure>
@@ -35,14 +35,14 @@ El listado muestra todos los puestos de trabajo con su nombre, tipo de pago, fre
 - **Activo**: marcar para que el puesto este disponible.
 - **Nombre**: nombre del puesto (ej. "Administrador", "Operario de produccion").
 - **Descripcion**: descripcion opcional del puesto.
-- **Cuenta de salario**: cuenta contable donde se registra el gasto de salario.
-- **Cuenta de horas extra**: cuenta contable para el gasto de horas extra.
-- **Habilitar comisiones**: marcar si el puesto puede recibir comisiones por ventas.
-- **Cuenta de comisiones**: cuenta contable para el gasto de comisiones.
-- **Habilitar bonificacion**: marcar si el puesto incluye bonificacion mensual obligatoria (ej. Decreto 42-92 en Guatemala).
-- **Cuenta de bonificacion**: cuenta contable para el gasto de bonificacion.
-- **Puesto padre**: puesto jerarquicamente superior (opcional, para organigrama).
-- **Frecuencia de pago**: seleccionar entre mensual, quincenal, catorcenal o semanal.
+- **Cuenta de Salario**: cuenta contable donde se registra el gasto de salario.
+- **Cuenta para Salario Extraordinario**: cuenta contable para el gasto de horas extra.
+- **Habilitar Comisiones de Ventas**: marcar si el puesto puede recibir comisiones por ventas.
+- **Cuenta para las Comisiones de Ventas**: cuenta contable para el gasto de comisiones.
+- **Habilitar la bonificación e incentivo**: marcar si el puesto incluye bonificacion mensual obligatoria (ej. Decreto 78-89 en Guatemala). El monto se configura en el contrato de trabajo.
+- **Cuenta contable para la bonificación e incentivo**: cuenta contable para el gasto de bonificacion.
+- **Puesto de Trabajo Superior**: puesto jerarquicamente superior (opcional, para organigrama).
+- **Frecuencia del pago de salario**: seleccionar entre quincenal, catorcenal, semanal, mensual o alguna de las dos variantes de quincenal (100% del pago en la primera o en la segunda quincena).
 - **Tipo de contrato**: seleccionar entre asalariado (jornal) o destajo.
 - **Horas de trabajo**: horas laborales del puesto.
 
@@ -50,20 +50,20 @@ El listado muestra todos los puestos de trabajo con su nombre, tipo de pago, fre
 
 Al crear o editar un puesto, se pueden asignar beneficios y deducciones por defecto que se aplicaran automaticamente a los contratos que usen este puesto:
 
-1. En la tabla **"Beneficios y deducciones"**, seleccionar los beneficios/deducciones deseados.
+1. En la tabla **"Beneficios y Deducciones de Planilla"**, seleccionar los beneficios/deducciones deseados.
 2. Usar los botones **"+"**, **"+2"** o **"+5"** para agregar filas adicionales.
-3. Hacer clic en **"Guardar"**.
+3. Hacer clic en **"Crear Puesto de Trabajo"**.
 
 ## Editar un puesto de trabajo
 
-1. En el listado de puestos, hacer clic en el nombre del puesto.
+1. En el listado de puestos, hacer clic en el ID del puesto (o en el icono del ojo).
 2. Hacer clic en **"Editar"**.
 3. Modificar los campos necesarios.
-4. Hacer clic en **"Guardar"**.
+4. Hacer clic en **"Actualizar Puesto de Trabajo"**.
 
 ## Borrar un puesto de trabajo
 
-En el detalle del puesto, hacer clic en **"Borrar"**. Solo se pueden borrar puestos que no tengan contratos asociados.
+En el detalle del puesto, hacer clic en **"Borrar"**. Solo se pueden borrar puestos que no tengan contratos asociados ni otros puestos que dependan de él como Puesto de Trabajo Superior.
 
 Con los puestos definidos y sus beneficios asignados, cada contrato que cree heredará la configuración completa sin trabajo extra. Ese es el siguiente paso natural: crear el contrato de trabajo de su primer empleado.
 

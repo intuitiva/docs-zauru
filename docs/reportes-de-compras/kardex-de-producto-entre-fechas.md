@@ -11,7 +11,7 @@ Para ingresar al reporte:
 1. Ir a "Compras".
 2. Seleccionar "Reportes".
 3. Seleccionar "Kardex de Producto entre Fechas".
-4. Seleccionar el producto y el rango de fechas.
+4. Seleccionar el producto o paquete, el mes inicial y el mes final.
 
 <figure>
 

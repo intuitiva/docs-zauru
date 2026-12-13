@@ -18,7 +18,7 @@ Cada variación se describe con atributos: pares clave-valor con un color opcion
 
 La clave se comparte entre todas las variaciones (todas tienen "Color" y "Talla"); lo que cambia es el valor. Por eso el editor se ve como una tabla: cada fila es un ítem (maestro o hijo) y cada columna es un atributo.
 
-El color de cada atributo es opcional y sirve para identificar la variación de un vistazo, por ejemplo en el listado o en el punto de venta.
+El color de cada atributo es opcional y sirve para identificar la variación de un vistazo, por ejemplo en el punto de venta.
 
 Cuando actualiza el maestro, los hijos heredan automáticamente las claves de sus atributos para mantener la consistencia entre todas las variaciones.
 
@@ -49,11 +49,11 @@ Para guardar, presione "Actualizar Variaciones".
 
 ### Ítems similares
 
-La lista para agregar variaciones muestra los ítems con código o nombre similar que aún no tengan maestro. Si necesita vincular cualquier ítem, active la opción "Mostrar todos los ítems al editar variaciones" en [Configuraciones de la Entidad](/primeros-pasos/configuraciones-entidad).
+La lista para agregar variaciones muestra los ítems activos con código o nombre similar que aún no tengan maestro. Si necesita vincular cualquier ítem, active la opción "Mostrar todos los ítems al editar variaciones" en [Configuraciones de la Entidad](/primeros-pasos/configuraciones-entidad).
 
 ## Vincular un ítem desde su formulario
 
-También puede asignar el maestro desde el formulario de edición del ítem: en la sección "Variaciones" elija el "Ítem Maestro". Esta sección se muestra cuando existen ítems similares, y permite editar los atributos cuando el ítem tiene hijos o ya es hijo de un maestro.
+También puede asignar el maestro desde el formulario de edición del ítem: en la sección "Variaciones" elija el "Ítem Maestro". El selector de "Ítem Maestro" aparece cuando existen ítems similares, y la tabla de atributos se muestra cuando el ítem tiene hijos o ya es hijo de un maestro.
 
 ## API (llamadas desde sistemas externos)
 
@@ -80,9 +80,4 @@ curl -v \
   https://app.zauru.com/settings/items/1/update_item_variations.json
 ```
 
-Esto devolverá un JSON similar a este:
-```json
-{
-  "status": "ok"
-}
-```
+Esto devolverá un código HTTP `200 OK` con los datos del ítem maestro y un arreglo `item_attributes` con los atributos de todas las variaciones. Si un ítem no existe o no pertenece a la entidad, retorna `404 Not Found`.

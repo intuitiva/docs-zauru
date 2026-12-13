@@ -4,7 +4,7 @@ sidebar_label: "Creación de una orden o pedido con el API"
 sidebar_position: 5
 ---
 
-Si un sistema externo necesita registrar pedidos en Zauru sin pasar por la interfaz web —por ejemplo, cuando su tienda en línea o un servicio propio recibe compras y quiere que queden como órdenes de venta—, este es el endpoint que debe usar. En cada llamada se envían tres bloques principales: el cliente (__obligatorio__), la orden (__obligatorio__) y el pago (__opcional__). En general se debe enviar un JSON con esta estructura:
+Si un sistema externo necesita registrar pedidos en Zauru sin pasar por la interfaz web —por ejemplo, cuando su tienda en línea o un servicio propio recibe compras y quiere que queden como órdenes de venta—, este es el endpoint que debe usar. En cada llamada se envían tres bloques principales: el cliente (__obligatorio__), la orden (__obligatorio__) y el pago (__opcional__; si lo incluye, el campo `reference` es obligatorio). En general se debe enviar un JSON con esta estructura:
 ```json
 {
   "client": {
@@ -37,7 +37,7 @@ Si un sistema externo necesita registrar pedidos en Zauru sin pasar por la inter
 }
 ```
 
-Nótese que solo hay 2 campos que no están dentro de dobles comillas (") y son item_id y quantity. Todos los demás deben ir dentro de dobles comillas (")
+Nótese que los valores numéricos van sin dobles comillas (`item_id`, `quantity`, `unit_price` y `extra_discount`); todos los demás valores deben ir dentro de dobles comillas (")
 
 ## Envío del JSON
 
@@ -176,28 +176,6 @@ curl -v \
   https://app.zauru.com/ecommerce/ecommerce_requests/44312.json
 ```
 
-Esto devolverá un JSON similar a este:
-```json
-{
-  "id": "827",
-  "zid": "36",
-  "entity_id": "670",
-  "user_id": "1514",
-  "raw_params": "\"{\\\"client\\\":{\\\"name\\\":\\\"Las Antorchas SA \\\",\\\"tin\\\":\\\"1251433-0\\\",\\\"address_line_1\\\":\\\"3ra Avenida Sur N 1 Antigua Anti...",
-  "completed": true,
-  "raw_errors": null,
-  "completed_at": "2020-11-20 20:47:36.544391",
-  "invoices_count": "1",
-  "shipments_count": "0",
-  "created_at": "2020-11-20 20:47:33.716787",
-  "updated_at": "2020-11-23 17:06:19.629972",
-  "original_request": null,
-  "error_message": null,
-  "voided": false,
-  "voided_at": null,
-  "voider_id": null,
-  "original_request_id": null
-}
-```
+Si la actualización se guarda correctamente, la respuesta tendrá el código de estado HTTP `204 No Content` (sin cuerpo). Si los datos no son válidos, se devuelven los errores con el código `422 Unprocessable Entity`.
 
 Con esto ya puede crear pedidos desde cualquier sistema externo y actualizarlos cuando lo necesite. Si quiere ver cómo aterriza cada pedido en Zauru, el siguiente paso natural es revisar la sección de solicitudes de e-commerce, donde cada uno queda registrado con su estado y sus movimientos.

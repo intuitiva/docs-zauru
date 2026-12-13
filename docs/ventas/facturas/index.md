@@ -65,7 +65,7 @@ b. **Etiquetas (Tags)**: Filtre las facturas por etiquetas.
 
 c. **Rango de fechas**: Desde y Hasta.
 
-En el listado se muestra el número de factura, cliente, total, saldo pendiente, vendedor, punto de venta, fecha y notas de crédito asociadas.
+En el listado se muestra el número de factura, cliente, término de pago, ítems, total, saldo pendiente, punto de venta y fecha, además de las acciones disponibles para ver el detalle, editar superficialmente, cobrar y emitir una nota de crédito.
 
 También puede exportar las facturas no pagadas a formato XLS usando la opción de exportación.
 
@@ -101,11 +101,11 @@ Para realizar esta edición:
 
 Para imprimir una factura:
 
-1. En la página de detalles de la factura, seleccione una **plantilla de impresión**.
-2. Haga click sobre **"Imprimir"** para ver la vista previa.
+1. En la página de detalles de la factura encontrará un botón de impresión por cada **plantilla de impresión** disponible.
+2. Haga click sobre el botón de la plantilla que desea usar para ver la vista previa.
 3. Presione **CTRL + P** para enviar a la impresora.
 
-También puede **descargar como PDF** desde la opción disponible en la misma sección.
+También puede **descargar como PDF** con el botón de descarga de esa misma plantilla, en la misma sección.
 
 ### Impresión Masiva de Facturas
 
@@ -113,9 +113,8 @@ Zauru permite imprimir todas las facturas no pagadas en lote dentro de un rango 
 
 1. Ir a **"Ventas"** > **"Facturas no Pagadas"**.
 2. Seleccionar **"Imprimir Todas"**.
-3. Seleccione la plantilla de impresión deseada.
-4. Coloque el rango de fechas (Desde y Hasta).
-5. Presione **"Generar Impresión"**.
+3. Coloque el rango de fechas (Desde y Hasta).
+4. Presione **"Generar Impresión"**.
 
 El sistema procesará las facturas en segundo plano y podrá monitorear el progreso. Al finalizar, se generará un archivo PDF con todas las facturas.
 

@@ -41,8 +41,8 @@ Le aparecerán las opciones para crear un nuevo Método de Pago, las opciones so
 3. Seleccione una **segunda cuenta** a la que también se afectará cuando se cobre (opcional).
 4. Seleccione qué **porcentaje del pago** se transferirá a esta segunda cuenta (`account2_rate`). Para 6.11% coloque 0.0611.
 5. Coloque un **monto fijo** que se transferirá a la segunda cuenta (`account2_fixed_amount`) independientemente del porcentaje.
-6. Marque **Asiento contable imprimible** (`printable_entry`) si desea que la transacción contable del pago sea visible en los reportes de impresión.
-7. Marque **Evitar mostrar cambio en sobrepagos** (`avoid_overpay_showing_change`) para que cuando un cliente pague de más no se muestre el cambio en la interfaz.
+6. Marque **Generar impresión** (`printable_entry`) para que la transacción contable del pago quede marcada como imprimible en los reportes.
+7. Marque **Evitar mostrar cambio en sobrepagos** (`avoid_overpay_showing_change`) para que, cuando un cliente pague de más, el monto del pago se limite al saldo pendiente de la factura en lugar de mostrar cambio.
 8. Marque **Comercio electrónico** (`ecommerce`) si este método de pago estará disponible para pagos en línea.
 9. Para guardar los cambios presione **"Crear método de pago"**.
 
@@ -77,6 +77,8 @@ Para eliminar un método de pago:
 
 1. En la lista de métodos de pago, localice el que desea eliminar.
 2. Haga click sobre **"Destruirlo"**.
+
+La opción **"Destruirlo"** solo aparece si el método de pago no tiene pagos registrados, y el sistema no permite eliminarlo si tiene contratos asociados.
 
 ## API (llamadas desde sistemas externos)
 

@@ -24,6 +24,8 @@ Le aparecera un listado de clientes que tienen numeros de serie en su poder (es 
 - **Categoria** del cliente (Mayorista, Minorista, etc.)
 - **Cantidad de series** que posee
 
+El listado tambien muestra el ID, el codigo, la referencia, el estado, el NIT, la direccion, el telefono y el correo del cliente.
+
 ## Ver Detalle de un Cliente y sus Numeros de Serie
 
 1. Haga click sobre **"Verificar"** (ojo) en el cliente deseado.
@@ -51,7 +53,8 @@ Listado de todos los numeros de serie que el cliente posee, mostrando:
 ### Acciones Disponibles
 
 Desde el detalle del cliente, puede:
-- **Crear un nuevo caso** de soporte para un numero de serie especifico haciendo click en el enlace del numero de serie.
+- **Ver el detalle del numero de serie** en Inventario haciendo click en el enlace del numero de serie.
+- **Ver los casos atendidos** de un numero de serie haciendo click en la cantidad de veces atendido.
 - **Ver formularios** y envios asociados al cliente.
 
 ## Flujo de Trabajo Recomendado
@@ -59,7 +62,7 @@ Desde el detalle del cliente, puede:
 1. Un cliente llama reportando un problema con un producto.
 2. Busca al cliente en **"Clientes con #s de Serie"**.
 3. Identifica el numero de serie del producto que presenta el problema.
-4. Hace click sobre el numero de serie para **crear un caso de soporte** directamente con el cliente y el numero de serie pre-seleccionados.
+4. Con el numero de serie identificado, abre **"Casos Abiertos"** y crea un caso nuevo; selecciona el cliente y escribe el numero de serie.
 5. Procede a llenar los datos del caso como se describe en **"Crear un Caso"**.
 
 ## API (llamadas desde sistemas externos)

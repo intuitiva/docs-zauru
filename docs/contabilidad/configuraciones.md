@@ -51,7 +51,7 @@ Seleccione la cuenta de capital (patrimonio) a donde se trasladaran los resultad
 ## Cierre contable
 
 ### Fecha de cierre (closed until date)
-Establezca una fecha hasta la cual el sistema considera cerrada la contabilidad. Las transacciones con fecha anterior a esta fecha no podran ser editadas ni borradas. Esto protege periodos contables ya revisados y declarados.
+Establezca una fecha hasta la cual el sistema considera cerrada la contabilidad. Las transacciones con fecha anterior a esta fecha no podran ser creadas, editadas ni borradas. Esto protege periodos contables ya revisados y declarados.
 
 ## Prioridad de centro de costos
 
@@ -86,4 +86,4 @@ Cuenta secundaria de impuesto al combustible.
 Cuentas contables para impuestos adicionales que requieran ser identificados por separado en el libro de compras.
 
 ### Columna de serial en libro de compras
-Active esta opcion si necesita mostrar una columna con el numero de serie o correlativo interno en el libro de compras.
+Active esta opcion si necesita una columna de serial en el libro de compras. El serial se toma del numero de factura: la parte anterior al primer espacio o guion se usa como serial y el resto como numero de documento, por lo que el numero de factura debe incluir un espacio o un guion.

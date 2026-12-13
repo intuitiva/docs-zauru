@@ -76,7 +76,7 @@ Para ver el historial de versiones de un formulario:
 
 1. Ir a "Configuraciones".
 2. Seleccionar "Formularios".
-3. En el listado, seleccionar "Versiones" en el formulario deseado.
+3. En el listado, haga clic en el número de versión del formulario deseado (o abra el formulario y presione "Versiones"). El enlace aparece cuando el formulario tiene más de una versión.
 
 <figure>
 
@@ -85,9 +85,8 @@ Para ver el historial de versiones de un formulario:
 <figcaption><a href="https://app.zauru.com/settings/forms">{"https://app.zauru.com/settings/forms"}</a></figcaption>
 </figure>
 
-Aparecerá un listado con todas las versiones del formulario, mostrando el número de versión, la fecha de creación y el usuario que la creó. Desde aquí usted puede:
+Aparecerá un listado con todas las versiones del formulario, mostrando el número de versión, la fecha de creación y el usuario que la creó. Desde esta pantalla usted puede:
 
-- **Ver una versión específica:** Haga click en "Ver" para ver el detalle de esa versión.
 - **Restaurar una versión:** Haga click en "Hacer versión actual" para crear una nueva versión basada en la versión seleccionada, restaurando efectivamente esa configuración.
 
 ### Duplicar un Formulario

@@ -20,7 +20,7 @@ Los pasos para ver los lotes de produccion cerrados son los siguientes:
 <figcaption><a href="https://app.zauru.com/production/closed_production_batches">{"https://app.zauru.com/production/closed_production_batches"}</a></figcaption>
 </figure>
 
-En esta pantalla vera un listado de todos los lotes de produccion que han sido cerrados, ordenados por fecha de cierre (los mas recientes primero). Para cada lote se muestra la orden raiz, la fecha de cierre y el progreso final alcanzado.
+En esta pantalla vera un listado de todos los lotes de produccion que han sido cerrados, ordenados por fecha de cierre (los mas recientes primero). Para cada lote se muestra el numero de lote, la referencia, la cantidad de ordenes, el progreso final, el estado y la fecha de cierre.
 
 ## Ver detalle de un lote cerrado
 
@@ -40,8 +40,7 @@ Para ver la informacion completa de un lote cerrado:
 En la vista de detalle podra ver:
 - La orden raiz del lote.
 - Todas las ordenes de produccion que pertenecieron al lote.
-- El resultado final de cada orden (cantidad completada, materias primas consumidas, subproductos generados).
-- La metrica de progreso final del lote.
-- Las metricas configuradas para ordenes en ejecucion y lotes (tiempo, conteo parcial u ordenes).
+- La cantidad a producir, el progreso y el estado final de cada orden.
+- El progreso consolidado del lote segun la metrica configurada, y el progreso de cada orden segun la metrica de ordenes en ejecucion.
 
 Con esto, cada corrida terminada queda documentada y a un par de clics de distancia. La proxima vez que planifique una produccion similar, puede volver aqui para comparar cantidades y tiempos, y ajustar su siguiente lote con datos reales en mano.

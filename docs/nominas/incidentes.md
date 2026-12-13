@@ -13,18 +13,17 @@ Para acceder al listado de incidentes:
 1. Ir a **"Nominas"**.
 2. Seleccionar **"Incidentes"**.
 
-### Busqueda y filtros
+### Búsqueda
 
-El listado muestra todos los incidentes registrados. Se puede buscar por empleado y filtrar por agencia.
+El listado muestra todos los incidentes registrados. El campo **"Filtrar"** de la tabla busca en todas las columnas, incluyendo el empleado.
 
 ### Duplicar un incidente
 
-Cada incidente tiene la opción de **"Duplicar"**, que permite copiar el incidente para el mes siguiente o cualquier otro periodo. Esto es útil para incidentes que se repiten periódicamente (ej. descuentos mensuales fijos).
+Cada incidente tiene la opción de **"Duplicar"**, que permite copiar el incidente para el mes siguiente. Esto es útil para incidentes que se repiten periódicamente (ej. descuentos mensuales fijos).
 
-1. En el listado, hacer clic en **"Duplicar"** sobre el incidente deseado.
-2. El sistema copia los datos del incidente original.
-3. Modificar la fecha y otros datos segun corresponda.
-4. Hacer clic en **"Guardar"**.
+1. En el listado, hacer clic en el icono de **"Duplicar"** sobre el incidente deseado.
+2. El sistema copia los datos del incidente original y guarda la copia de inmediato, con la fecha un mes después.
+3. Si hace falta ajustar la fecha u otros datos, abrir la copia desde el listado y hacer clic en **"Editar"**.
 
 ## Crear un incidente
 
@@ -34,11 +33,13 @@ Cada incidente tiene la opción de **"Duplicar"**, que permite copiar el inciden
 - **Empleado**: seleccionar el empleado al que se le registra el incidente.
 - **Tipo de incidente**: seleccionar el tipo (llegada tarde, ausencia, etc.). El tipo de incidente determina el monto o porcentaje de descuento.
 - **Fecha**: fecha en que ocurrió el incidente.
-- **Cantidad**: numero de ocurrencias (ej. cantidad de llegadas tarde en el periodo).
-- **Referencia**: texto descriptivo para identificar el incidente.
+- **Hora**: hora del incidente (opcional).
+- **Monto total**: aparece cuando el tipo de incidente tiene un monto fijo o un descuento flexible. Con monto fijo se muestra calculado y de solo lectura; con descuento flexible se puede escribir.
+- **Cuotas**: cantidad de pagos en que se reparte el descuento (solo al crear). Con más de una cuota se habilita la **"Frecuencia de cuotas"** y una vista previa de las fechas y montos.
 - **Notas**: observaciones adicionales.
+- **PDF**: archivo adjunto opcional, dentro de **"Información adicional"**.
 
-3. Hacer clic en **"Guardar"**.
+3. Hacer clic en **"Crear incidente"**.
 
 El sistema automaticamente:
 
@@ -58,31 +59,35 @@ En el listado, hacer clic en el incidente. El detalle muestra:
 </figure>
 
 - ID del incidente.
+- Fecha y hora.
 - Empleado.
 - Tipo de incidente con su categoría.
-- Fecha.
 - Monto de descuento calculado.
-- Referencia y notas.
+- Estado del descuento y, cuando corresponde, enlace a la nómina que lo aplicó.
+- Saldo de tiempo fuera personal, si el tipo de incidente descuenta días de ese saldo.
+- PDF adjunto, si lo hay.
+- Notas.
 - Informacion de creacion y edicion.
 
 ## Editar un incidente
 
 1. En el detalle del incidente, hacer clic en **"Editar"**.
 2. Modificar los campos necesarios.
-3. Hacer clic en **"Guardar"**.
+3. Hacer clic en **"Actualizar incidente"**.
 
 ## Borrar un incidente
 
-En el detalle del incidente, hacer clic en **"Borrar"**. Solo se pueden borrar incidentes que no hayan sido incluidos en una nómina pagada.
+En el detalle del incidente, hacer clic en **"Borrar"**. Solo se pueden borrar (y editar) incidentes que todavía no se han descontado: los botones desaparecen cuando la nómina que incluye el incidente ya se generó o se pagó.
 
 ## Importación masiva de incidentes
 
 Si al cierre del día tiene una pila de llegadas tarde de toda la cuadrilla, anotarlas una por una no es el mejor uso de su tiempo. Para registrar muchos incidentes a la vez, se puede usar la importación masiva desde un archivo.
 
 1. Ir a **"Nominas"**.
-2. En el submenú de incidentes, seleccionar **"Importar incidentes"**.
-3. Seleccionar el archivo con los datos de incidentes.
-4. Hacer clic en **"Importar"**.
+2. Seleccionar **"Incidentes"**.
+3. En el listado, hacer clic en **"Importar"**.
+4. En la pantalla de importación, elegir el tipo de documento de incidentes, adjuntar el archivo y completar la nota.
+5. Enviar el formulario y revisar los datos del archivo en la pantalla de edición de la importación antes de confirmarla.
 
 El sistema procesa el archivo y crea los incidentes correspondientes. Los incidentes importados aparecerán en el listado de incidentes y se aplicarán en la siguiente nómina que incluya al empleado.
 

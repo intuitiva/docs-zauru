@@ -69,18 +69,16 @@ Para crear un paquete dinámico:
 1. Ir a "Inventarios".
 2. Seleccionar "Paquetes".
 3. Seleccionar "Crear nuevo paquete".
-4. Active la opción de "Paquete por categoría" (category_bundle).
-5. Seleccione la categoría de ítems que agrupará los productos del paquete.
+4. En la sección **Detalles del paquete por categoría**, agregue una fila con los botones "+ 1", "+ 2" o "+ 5".
+5. Seleccione la categoría de ítems que agrupará los productos del paquete y su cantidad.
 6. Los productos se seleccionarán automáticamente de esa categoría.
 
 ### Consultar ítems dinámicos con stock
 
-Para paquetes dinámicos, puede consultar qué ítems de la categoría tienen stock disponible en una bodega específica:
+Los productos que componen un paquete por categoría se eligen entre los que tienen existencias en la bodega donde se vende:
 
-1. Ir a "Inventarios".
-2. Seleccionar "Paquetes".
-3. Seleccionar el paquete dinámico.
-4. El sistema mostrará automáticamente los ítems de la categoría que tienen existencias disponibles.
+1. Agregue el paquete a una factura o a una venta de punto de venta.
+2. El sistema mostrará los ítems de la categoría que tienen existencias disponibles en la bodega (y los ítems de servicio de esa categoría).
 
 ## Configuración adicional del paquete
 
@@ -100,7 +98,7 @@ Para agregar o modificar las imágenes de un paquete:
 3. Buscar el paquete que desea editar.
 4. Seleccionar "Editar imágenes".
 5. Cargue las imágenes deseadas.
-6. Presione "Actualizar imágenes".
+6. Presione "Actualizar paquete".
 
 ## Exportar paquetes
 
@@ -108,7 +106,7 @@ Puede exportar el listado completo de paquetes a formato Excel:
 
 1. Ir a "Inventarios".
 2. Seleccionar "Paquetes".
-3. Seleccionar "Exportar".
+3. Seleccionar "Exportar a Excel".
 
 Esto descargará un archivo XLS con todos los paquetes, sus componentes y cantidades.
 
@@ -118,9 +116,9 @@ Puede importar paquetes desde un archivo:
 
 1. Ir a "Inventarios".
 2. Seleccionar "Paquetes".
-3. Seleccionar "Importar paquetes".
-4. Seleccione el archivo con los datos de los paquetes.
-5. Presione "Importar".
+3. Seleccionar "Importar".
+4. Revise que el tipo de documento sea el de paquetes con precios, seleccione el archivo y escriba un memo.
+5. Presione "Crear importación de datos".
 
 ## Nube de etiquetas (Tag Cloud)
 
@@ -128,7 +126,7 @@ En la vista de paquetes, puede filtrar por etiquetas usando la nube de etiquetas
 
 1. Ir a "Inventarios".
 2. Seleccionar "Paquetes".
-3. Seleccionar "Nube de etiquetas".
+3. Expandir el panel "Etiquetas".
 
 Esto mostrará las etiquetas disponibles para filtrar los paquetes.
 

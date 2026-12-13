@@ -8,7 +8,7 @@ Cuando el banco le entrega su estado de cuenta, el mejor hábito es compararlo c
 
 ## Verificacion de partidas
 
-La verificación es el primer nivel de bloqueo: piense en ella como el sello que confirma que una partida ya cuadró contra el banco y no debe tocarse. Una vez verificada, una transaccion no puede ser editada ni borrada.
+La verificación es el primer nivel de control: piense en ella como el sello que confirma que una partida ya cuadró contra el banco y no debe tocarse. Una vez verificada, una transaccion ya no puede ser borrada.
 
 ### Como verificar
 
@@ -114,8 +114,8 @@ La auditoria es un segundo nivel de bloqueo, mas fuerte que la verificacion. Una
 
 ### Como auditar
 
-1. Abra el detalle de la transaccion que desea auditar.
-2. Haga clic en el boton "Auditar".
+1. Ir a "Contabilidad" y abrir la cuenta contable donde está la transacción.
+2. En el listado de transacciones, ubicar la partida y hacer clic en "Auditar" en la columna "A?".
 
 La transaccion mostrara un icono de auditoria. Una vez auditada, solo es posible ver su contenido. Si intenta auditarla de nuevo, el sistema indicara que ya esta auditada.
 
@@ -123,11 +123,10 @@ La transaccion mostrara un icono de auditoria. Una vez auditada, solo es posible
 
 | Caracteristica | Verificacion | Auditoria |
 |---|---|---|
-| Bloquea edicion | Si | Si |
+| Bloquea edicion | No | Si |
 | Bloquea borrado | Si | Si |
 | Se puede deshacer | No directamente* | No |
 | Nivel de seguridad | Medio | Alto |
-| Icono | Check verde | Candado / check azul |
 
 *Una transaccion verificada no puede des-verificarse, pero aun conserva el registro de verificacion.
 

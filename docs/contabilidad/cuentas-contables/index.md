@@ -53,14 +53,13 @@ Los pasos para crear una cuenta están en [Grupos de cuentas](/contabilidad/cuen
 - **Tipo de cuenta**: Activo, Pasivo, Capital, Gastos o Ingresos.
 - **Activa**: si la cuenta esta activa para uso.
 - **Líquido**: si es una cuenta corriente o con disponibilidad inmediata (30 días). Afecta cómo se muestra en el balance general (corriente vs no corriente) y en el flujo de efectivo. Ver [Tipificar las cuentas patrimoniales](/contabilidad/cuentas-contables/tipificar-las-cuentas-patrimoniales).
-- **Balance 0**: si es una cuenta que deberia tener balance 0, como cuentas por cobrar, cuentas por pagar, adelantos. Las cuentas marcadas con balance 0 mostraran una alerta si quedan con saldo despues de una reconciliacion.
-- **Reconciliable**: si la cuenta puede ser utilizada para reconciliaciones y liquidaciones. Por defecto, las cuentas por pagar y por cobrar son reconciliables.
+- **Reconciliable**: si la cuenta puede ser utilizada para reconciliaciones y liquidaciones. Conviene marcar como reconciliables las cuentas por cobrar y por pagar; si quedan con saldo pendiente, aparecen en los reportes de partidas no conciliadas.
 - **Es costo**: para cuentas de gastos, marcar si es un costo (en lugar de un gasto operativo). Los costos aparecen en una seccion separada del estado de resultados.
 - **Codigo**: codigo de la cuenta, que deberia de comenzar con el codigo del grupo de cuentas.
 - **Nombre**: nombre de la cuenta.
 - **Grupo de cuenta**: a que grupo de cuentas pertenece.
 - **Moneda**: en que moneda se maneja la cuenta.
-- **Limite de credito**: monto maximo de credito para cuentas por cobrar.
+- **Limite de credito**: monto maximo de credito; el campo se muestra en cuentas de pasivo y capital.
 - **Descripcion**: breve descripcion de la cuenta.
 - **Color**: color opcional para identificacion visual de la cuenta.
 
@@ -75,7 +74,7 @@ Para guardar los cambios presione click en "Crear cuenta".
 
 ### Exportar nomenclatura contable
 
-Desde el listado de cuentas, puede exportar toda la nomenclatura contable a un archivo Excel (.xls). El archivo incluye todas las cuentas activas organizadas por tipo de cuenta, liquidez (corriente/no corriente), grupo de cuenta y moneda.
+Desde el listado de cuentas, puede exportar toda la nomenclatura contable a un archivo Excel (.xls). El archivo incluye todas las cuentas activas organizadas por tipo de cuenta, grupo de cuenta y moneda; los activos y pasivos se separan en corrientes y no corrientes, y las cuentas de gastos en costos y gastos operativos.
 
 ### Filtrar cuentas
 
@@ -287,7 +286,7 @@ curl -v \
   https://app.zauru.com/accounting/accounts.json
 ```
 
-Esto devolverá un JSON similar a este:
+Si el nombre ya está tomado dentro del grupo, la respuesta será un JSON con el error de validación:
 ```json
 {
   "name": [
@@ -313,32 +312,7 @@ curl -v \
   https://app.zauru.com/accounting/accounts/1.json
 ```
 
-Esto devolverá un JSON similar a este:
-```json
-{
-  "id": "77705",
-  "zid": "4",
-  "active": true,
-  "code": null,
-  "name": "cuentas por pagar credito",
-  "description": null,
-  "value": "0.00",
-  "credit_limit": null,
-  "liquid": false,
-  "reconciliable": false,
-  "account_group_id": null,
-  "currency_id": "1",
-  "account_type_id": "2",
-  "entity_id": "1303",
-  "updater_id": "1",
-  "created_at": "2026-02-06 18:10:09.707434",
-  "updated_at": "2026-02-06 18:10:09.707434",
-  "splits_count": "0",
-  "entries_count": "0",
-  "cost": false,
-  "color": "#CCCCCC"
-}
-```
+En caso de exito, retorna un codigo HTTP `204 No Content` (sin cuerpo). Si el tipo de cuenta enviado no coincide con el del grupo seleccionado, la respuesta será un JSON con el error correspondiente.
 
 ### Borrar una cuenta contable
 ```bash

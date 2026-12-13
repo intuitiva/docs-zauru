@@ -4,7 +4,7 @@ sidebar_label: "Libro Mayor"
 sidebar_position: 17
 ---
 
-Si su contador le pregunta por qué el saldo de una cuenta llegó a donde está, o usted quiere revisar el detalle de los movimientos de una cuenta durante el mes, el libro mayor es el reporte que responde. Clasifica las operaciones por cuenta, para que vea cada movimiento y el saldo total de un vistazo.
+Si su contador le pregunta por qué el saldo de una cuenta llegó a donde está, o usted quiere revisar el detalle de los movimientos de una cuenta, el libro mayor es el reporte que responde. Clasifica las operaciones por cuenta, para que vea cada movimiento y el saldo total de un vistazo.
 
 Los pasos para ver el libro mayor son:
 
@@ -26,17 +26,18 @@ Los pasos para ver el libro mayor son:
 <figcaption><a href="https://app.zauru.com/accounting/accounts/:id/balance">{"https://app.zauru.com/accounting/accounts/:id/balance"}</a></figcaption>
 </figure>
 
-El reporte muestra el movimiento de cada cuenta contable durante el mes, con su saldo inicial, movimientos del mes y saldo final, y permite verificar la integridad de los saldos de cada cuenta.
+La pestaña **Balance** muestra todos los movimientos de la cuenta, del más reciente al más antiguo, con la fecha, el beneficiario, el débito, el crédito y el saldo corrido; no tiene filtro por mes. Para un corte mensual use **Contabilidad > Reportes > Libro Mayor**.
 
-**Parametros**:
+**Parametros** (reporte Libro Mayor):
 
 - **Mes y año**: mes a reportar.
 
 **Versiones**:
 
-- **Libro mayor mensual**: acumulado del mes.
+- **Libro mayor mensual**: muestra el saldo anterior de cada cuenta, los movimientos del mes y el saldo final.
 - **Libro mayor diario**: desglose diario de movimientos por cuenta.
+- **Descarga Excel**: disponible en ambos reportes una vez generados.
 
-Ambas versiones se generan asincronamente para meses con alto volumen.
+Los reportes se generan en segundo plano; el sistema muestra el avance y permite descargar el Excel al finalizar.
 
 Con este reporte podrá seguir el rastro de cada cuenta, desde el saldo inicial hasta el último movimiento del mes.

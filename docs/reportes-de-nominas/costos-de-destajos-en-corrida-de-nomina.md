@@ -22,7 +22,10 @@ Para ingresar al reporte:
 **Parametros**:
 
 - Corrida de nomina.
+- Ubicación.
 
 **Opcion de exportacion**: descarga en Excel (XLS).
+
+En el selector solo aparecen las corridas aprobadas.
 
 Con este desglose puede aprobar la corrida con confianza y detectar cualquier diferencia antes de contabilizarla.

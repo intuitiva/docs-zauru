@@ -28,7 +28,7 @@ c. Coloque la cantidad que se esta cobrando en el método de pago que especific�
 
 * Si el cliente pago en dos métodos de pago, digamos efectivo y tarjeta de crédito, presione el mas para especificar el otro método de pago y la cantidad que pago en ese método de pago.
 
-Presione “Crear pago”.
+Presione "Guardar" para registrar el cobro (el botón aparece como "Imprimir" si el punto de venta tiene una plantilla de impresión configurada).
 
 <figure>
 
@@ -101,7 +101,7 @@ Para modificar la referencia, fecha o memo de un cobro existente:
 1. En el listado de cobros, localice el cobro a editar.
 2. Seleccione el icono de "Editar".
 3. Modifique los campos necesarios (referencia, fecha, memo, imagen).
-4. Presione "Guardar".
+4. Presione "Actualizar pago".
 
 ## Anular un cobro
 

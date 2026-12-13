@@ -31,7 +31,7 @@ Para crear un nuevo termino de pago debe hacer click en “Nuevo Termino de Pago
 
 A continuación le aparecerán los opciones para crear un nuevo término de pago, las opciones son las siguientes:
 
-1. Si deja el cheque en esta opción, el termino de pago estará activo y se podrá usar en el sistema. Para desactivarlo debe remover el cheque en la casilla.
+1. Con ¿Activo? en “Sí”, el término de pago estará activo y se podrá usar en el sistema. Para desactivarlo seleccione “No”.
 2. Coloque el nombre del término de pago.
 3. Coloque desde que cuenta saldrá la transacción de la compra, recomendamos que la transacción salga desde Cuentas por Pagar, ya sea crédito o contado.
 4. Coloque hasta que cuenta saldrá la transacción, recomendamos que todas las transacciones de compras vayan hasta la cuenta “Inventario de Mercadería”, al momento de vender, se genera una transacción automática al gasto de venta. Si usted coloca una cuenta de Gasto en el termino de pago, se duplicara la transacción de gasto al momento de vender
@@ -191,34 +191,7 @@ curl -v \
   https://app.zauru.com/purchases/settings/charge_terms/1.json
 ```
 
-Esto devolverá un JSON similar a este:
-```json
-{
-  "id": "2231",
-  "zid": "1",
-  "active": true,
-  "name": "Contado",
-  "entity_id": "1303",
-  "credit_percent": "0",
-  "credit_days": "0",
-  "credit": true,
-  "account_from_id": "77704",
-  "account_to_id": "77718",
-  "updater_id": "214",
-  "created_at": "2026-02-11 14:41:39.165691",
-  "updated_at": "2026-02-11 14:42:41.662229",
-  "force_price_without_taxes": false,
-  "account_from_vat_withheld_id": null,
-  "account_from_income_taxes_withheld_id": null,
-  "account_to_income_taxes_id": null,
-  "issue_purchase_invoice": false,
-  "purchase_invoice_services_import_income_taxes_withheld_percent": "0",
-  "purchase_invoice_services_income_taxes_withheld_percent": "0",
-  "purchase_invoice_products_income_taxes_withheld_percent": "0",
-  "purchase_invoice_products_vat_withheld_percent": "0",
-  "cost_center_id": null
-}
-```
+En caso de exito, retorna un codigo HTTP `204 No Content` (sin cuerpo).
 
 ### Eliminar un término de pago
 ```bash

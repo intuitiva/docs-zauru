@@ -13,7 +13,7 @@ Para un envío sin transporte, la reservación se entrega directamente desde su 
 1. Ir a "Inventarios".
 2. Seleccionar "Reservaciones".
 3. Abrir la reservación que desea entregar.
-4. Presionar "Entregar.
+4. Presionar "Entregar".
 
 <figure>
 
@@ -47,7 +47,7 @@ Una vez entregado el envío, puede editar ciertos campos sin afectar la contabil
 1. Ir a "Inventarios".
 2. Seleccionar "Entregas".
 3. Buscar la entrega que desea editar.
-4. Seleccionar "Editar.
+4. Seleccionar "Editar".
 
 Podrá modificar:
 
@@ -63,7 +63,7 @@ Podrá modificar:
 1. Ir a "Inventarios".
 2. Seleccionar "Entregas".
 3. Abrir la entrega que desea imprimir.
-4. Seleccionar "Imprimir.
+4. Seleccionar "Imprimir".
 
 ## Exportar movimientos a Excel
 
@@ -76,14 +76,14 @@ Se descarga un archivo XLS con el detalle de todos los productos y cantidades de
 
 ## Documentos electrónicos para entregas
 
-Zauru soporta la emisión de documentos fiscales electrónicos para entregas en países como El Salvador (FEL) y República Dominicana (DGII). Estas opciones aparecen en el detalle de la entrega cuando la entidad tiene configurado un servicio de almacenaje externo de documentos.
+Zauru soporta la emisión de documentos fiscales electrónicos para entregas en países como El Salvador (FEL) y República Dominicana (DGII). Estas opciones aparecen en el detalle de la entrega cuando la entidad tiene configurado un servicio de almacenaje externo de documentos. La emisión del documento externo también requiere que el envío esté asociado a una factura y que todavía no tenga un documento emitido; una vez emitido, la opción de emitir deja de mostrarse.
 
 ### Emitir documento electrónico
 
 1. Ir a "Inventarios".
 2. Seleccionar "Entregas".
 3. Abrir la entrega para la cual desea emitir el documento.
-4. Seleccionar "Emitir documento externo.
+4. Seleccionar "Emitir documento externo".
 
 ### Consultar respuesta certificada
 

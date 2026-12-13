@@ -12,7 +12,7 @@ Los pasos para crear un pago provisional son los siguientes:
 
 1. Ir a “Ventas”.
 2. Seleccionar “Facturas no Pagadas”.
-3. Seleccionar “Nueva Factura”.
+3. Seleccionar el ícono de cobro sin confirmar (tarjeta de crédito) en la fila de la factura.
 
 <figure>
 
@@ -49,7 +49,7 @@ Presione “Crear Pago”.
 
 Le aparecerá un mensaje en la pantalla notificándole que el pago fue creado exitosamente, podrá ver los detalles del pago en la parte de abajo de la pagina.
 
-Presione “Imprimir Recibo Provisional” para imprimir el recibo que le dará al cliente, este no es un recibo de caja. El siguiente paso es confirmar el pago y emitir el recibo de caja. Puede confirmar en esta misma pagina o puede confirmar desde “Pagos sin Confirmar” como se muestra en el siguiente ejemplo.
+Seleccione la plantilla con la que desea imprimir el recibo provisional para imprimir el recibo que le dará al cliente, este no es un recibo de caja. El siguiente paso es confirmar el pago y emitir el recibo de caja. Puede confirmar en esta misma pagina o puede confirmar desde “Pagos sin Confirmar” como se muestra en el siguiente ejemplo.
 
 <figure>
 

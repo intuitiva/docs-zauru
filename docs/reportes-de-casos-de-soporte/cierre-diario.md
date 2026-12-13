@@ -15,13 +15,13 @@ Para ingresar al reporte:
 <figcaption><a href="https://app.zauru.com/support/reports/daily_close">{"https://app.zauru.com/support/reports/daily_close"}</a></figcaption>
 </figure>
 
-1. Ir a "Casos de Soporte".
+1. Ir a "Soporte".
 2. Seleccionar "Reportes".
 3. Seleccionar "Cierre Diario".
 
 **Parámetros:**
 
-- **Fecha**: día a consultar. Por defecto muestra la fecha actual.
+- **Fecha**: día a consultar. Por defecto muestra la fecha actual. Se incluyen los casos cerrados cuya fecha de recepción corresponde a ese día.
 
 **Información mostrada:**
 

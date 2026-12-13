@@ -183,7 +183,7 @@ Ya emitió la nota de crédito y Zauru se encargó del resto: revirtió las tran
 
 Al emitir una nota de crédito por devolución (total o parcial), la cantidad ingresada por cada producto se valida contra la cantidad facturada. La suma de las cantidades de **todos los detalles de notas de crédito** aplicados a una misma línea de la factura —incluyendo las notas de crédito ya emitidas y no anuladas, así como los demás renglones que esté agregando en la misma nota— no puede superar la cantidad que se facturó originalmente en esa línea.
 
-Si intenta devolver más de lo facturado, el sistema mostrará un error indicando que la cantidad devuelta supera la cantidad disponible (mostrando la cantidad facturada original) y no permitirá crear la nota de crédito hasta ajustar las cantidades.
+Si intenta devolver más de lo facturado, el sistema mostrará un error indicando que la cantidad devuelta supera la cantidad disponible (mostrando la cantidad facturada original) y no permitirá crear la nota de crédito hasta ajustar las cantidades. En empresas de República Dominicana esta validación de cantidad no se aplica.
 
 ### Errores al emitir notas de crédito desde intenciones de envío (FEL Guatemala)
 
@@ -789,6 +789,10 @@ curl -v \
 Esto devolverá un JSON similar a este:
 ```json
 {
-  "status": "ok"
+  "status": "success",
+  "message": "Correo reenviado exitosamente",
+  "result": "1"
 }
 ```
+
+El reenvío solo se permite una vez por nota de crédito. Si ya se reenvió, la respuesta indica `"status": "error"` con el mensaje `"Correo ya reenviado"`.

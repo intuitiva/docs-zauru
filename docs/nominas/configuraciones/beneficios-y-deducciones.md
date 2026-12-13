@@ -8,8 +8,8 @@ Cuando llega fin de mes y hay que pagar planilla, no todo es salario: quizá un 
 
 Para gestionar beneficios y deducciones:
 
-1. Ir a **"Nominas"**.
-2. En **"Settings"**, seleccionar **"Beneficios y deducciones"**.
+1. Ir a **"Planillas"**.
+2. En **"Configuraciones"**, seleccionar **"Beneficios y Deducciones"**.
 
 <figure>
 
@@ -22,14 +22,15 @@ Para gestionar beneficios y deducciones:
 
 Cuando su lista ya es larga —IGSS, bonos, préstamos, viáticos—, estos filtros le ayudan a ver solo lo que necesita en cada momento. El listado permite filtrar por ámbito de aplicación:
 
-- **En ciclo**: beneficios/deducciones que aplican en nóminas regulares.
-- **Fuera de ciclo**: beneficios/deducciones que aplican en nóminas fuera de ciclo (anuales, semestrales, etc.).
-- **Tiempo fuera personal**: beneficios/deducciones que aplican sobre pagos de tiempo fuera personal.
+- **Activos**: todos los beneficios/deducciones activos, sin importar el ámbito (opción predeterminada).
+- **Planillas en ciclos normales**: beneficios/deducciones que aplican en nóminas regulares.
+- **Planillas fuera de ciclo**: beneficios/deducciones que aplican en nóminas fuera de ciclo (anuales, semestrales, etc.).
+- **Tiempo Fuera Personal**: beneficios/deducciones que aplican sobre pagos de tiempo fuera personal.
 - **Inactivos**: beneficios/deducciones desactivados.
 
 ## Crear un beneficio o deduccion
 
-1. Hacer clic en **"Nuevo"**.
+1. Hacer clic en **"Nuevo Beneficio o Deducción de Planilla"**.
 2. Completar los campos:
 
 <figure>
@@ -41,8 +42,8 @@ Cuando su lista ya es larga —IGSS, bonos, préstamos, viáticos—, estos filt
 
 ### Datos generales
 
-- **Activo**: marcar para que este disponible.
-- **Aplica a**: seleccionar el ambito: nomina regular, fuera de ciclo, tiempo fuera personal o inactivo.
+- **Activa**: marcar para que el beneficio o deducción esté disponible.
+- **Aplica a**: seleccionar el ámbito: **Planillas en ciclos normales**, **Planillas fuera de ciclo** o **Tiempo Fuera Personal**. La inactividad no se elige aquí: se controla con la opción **Activa**.
 - **Nombre**: nombre del beneficio o deduccion (ej. "Prestamo personal", "Bono de productividad", "IGSS laboral").
 - **Aplicar si el salario es mayor o igual a**: umbral de salario minimo para que aplique. Dejar en blanco para que aplique siempre.
 - **Aplicar si los dias por semana con destajo bonificado son**: condicion para empleados por destajo, basada en la cantidad de dias con destajo que incluyen bonificacion.
@@ -78,18 +79,18 @@ Si el beneficio/deduccion aplica fuera de ciclo, configurar el mes de inicio del
 
 - **Aplica al calculo de liquidacion**: si se marca, este beneficio/deduccion se incluye en el calculo de liquidacion por despido o renuncia.
 
-3. Hacer clic en **"Guardar"**.
+3. Hacer clic en **"Crear Beneficio o Deducción de Planilla"**.
 
 ## Editar un beneficio o deduccion
 
-1. En el listado, hacer clic en el nombre.
+1. En el listado, hacer clic en el ID del registro (o en el icono del ojo) para abrir el detalle.
 2. Hacer clic en **"Editar"**.
 3. Modificar los campos necesarios.
-4. Hacer clic en **"Guardar"**.
+4. Hacer clic en **"Actualizar Beneficio o Deducción de Planilla"**.
 
 ## Borrar un beneficio o deduccion
 
-En el detalle, hacer clic en **"Borrar"**. Solo se pueden borrar beneficios/deducciones que no tengan uso en nominas.
+En el detalle, hacer clic en **"Borrar"**. Solo se pueden borrar los beneficios/deducciones que no estén asignados a ningún puesto de trabajo ni se hayan usado en nóminas; el icono de borrar aparece únicamente en esos casos.
 
 ## Formulas
 

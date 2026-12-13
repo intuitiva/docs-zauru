@@ -4,7 +4,7 @@ sidebar_label: "Destajos: Empleados por Fecha"
 sidebar_position: 6
 ---
 
-Cuando un empleado le pregunta cuánto ganó por cada tipo de tarea en un período, este reporte le responde de un vistazo. Presenta una tabla con los empleados en las filas y los tipos de destajo en las columnas, donde cada celda muestra el valor total que esa persona acumuló en el rango de fechas seleccionado.
+Cuando un empleado le pregunta cuánto ganó por cada tipo de tarea en un período, este reporte le responde de un vistazo. Presenta una tabla con los empleados en las filas y los tipos de destajo en las columnas, donde cada celda muestra la cantidad y el valor que esa persona acumuló en el rango de fechas seleccionado.
 
 Para ingresar al reporte:
 
@@ -22,6 +22,8 @@ Para ingresar al reporte:
 **Parametros**:
 
 - Rango de fechas.
+- Ubicación.
+- Columna de ubicación (por ubicación del destajo o por la ubicación actual del empleado).
 
 **Opcion de exportacion**: descarga en Excel (XLS).
 

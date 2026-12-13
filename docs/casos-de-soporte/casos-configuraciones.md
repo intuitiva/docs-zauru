@@ -9,7 +9,7 @@ sidebar_position: 15
 Para acceder a las configuraciones:
 
 1. Ir a **"Soporte"**.
-2. Seleccionar **"Configuraciones"** (o acceder a `/support/support_settings/new`).
+2. Seleccionar **"Configuraciones"** (o acceder a `/support/settings/support_settings/new`).
 
 <figure>
 
@@ -49,7 +49,7 @@ Cuando el cliente reciba el correo con el resumen de su caso, conviene que el re
 
 ### Direccion de Respuesta (Reply-To)
 
-- **Reply-To**: Direccion de correo a la que el cliente podra responder. Si se deja vacio, se usa la direccion del remitente.
+- **Reply-To**: Direccion de correo a la que el cliente podra responder. Si se deja vacio, se usa la direccion del responsable del caso o, si el responsable no tiene correo, `info@zauru.com`.
 
 ### CC al Responsable
 
@@ -63,8 +63,8 @@ Cuando el cliente reciba el correo con el resumen de su caso, conviene que el re
 
 ### Copias del Correo
 
-- **CC**: Direcciones de correo adicionales que recibiran copia del correo (separadas por comas).
-- **BCC**: Direcciones de correo que recibiran copia oculta del correo (separadas por comas).
+- **CC**: Direccion de correo adicional que recibira copia del correo.
+- **BCC**: Direccion de correo que recibira copia oculta del correo.
 
 ## Guardar Configuraciones
 

@@ -21,13 +21,13 @@ Para generar el reporte:
 
 2. Seleccionar "Detalle de envios desde produccion".
 3. Seleccionar el mes y año.
-4. Presionar "Generar reporte".
+4. Presionar "Cambiar".
 
 **Filtros**:
 
 - **Mes y año**: periodo a consultar.
 
-**Columnas**: producto, cantidad, fecha de entrega, proveedor, bodega destino, empleado que reservo, referencia del envio.
+**Columnas**: ID, número de reserva, proveedor, referencia del envio, requiere transporte, fecha de entrega, bodega destino, empleado que reservo, codigo del producto, producto, cantidad, referencia del movimiento.
 
 **Exportacion**: disponible en formato XLS.
 

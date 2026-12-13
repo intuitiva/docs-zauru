@@ -25,7 +25,7 @@ e. Agregue productos o servicios con el código de barras o el código manual.
 
 f. Si no usa códigos, seleccione los productos o servicios de la lista y especifique la cantidad.
 
-Presione "Guardar".
+Presione "Guardar" (el botón aparece como "Imprimir" si el punto de venta tiene una plantilla de impresión configurada).
 
 <figure>
 
@@ -54,17 +54,15 @@ Para modificar un caso sin cerrar:
 Puede modificar los siguientes campos:
 
 - **Síntoma**: motivo del caso.
-- **Diagnóstico**: observaciones del técnico.
-- **Solución**: trabajo realizado.
-- **Productos y servicios**: agregue o quite líneas del caso.
-- **Descuento**: descuento global del caso.
+- **Cliente**: nombre del cliente al que se emitirá la factura o el recibo.
+- **Números de serie**: número de serie del equipo.
 - **Garantía**: marque si el caso está cubierto por garantía.
-- **Cortesía**: marque si el caso no tiene costo.
-- **Crítico**: marque si el caso es urgente.
-- **Fecha esperada de cierre**: fecha en que se espera cerrar el caso.
-- **Etiquetas (Tags)**: categorías del caso.
+- **Sujeto a impuestos**: marque si el caso se factura con impuestos.
+- **Productos y servicios**: agregue o quite líneas del caso.
+- **Descuento**: descuento global del caso (si hay descuentos configurados).
+- **Imagen**: adjunte una imagen del equipo (si está habilitado).
 
-Presione "Guardar".
+Presione "Guardar" (el botón aparece como "Imprimir" si el punto de venta tiene una plantilla de impresión configurada).
 
 ## Cerrar un caso
 
@@ -74,7 +72,7 @@ Una vez completado el servicio técnico:
 2. Seleccionar "Casos".
 3. Seleccionar el icono de "Cerrar" en el caso que desea cerrar.
 
-El sistema pedirá confirmación. Una vez cerrado, el caso no se puede editar.
+El caso se cierra de inmediato. Una vez cerrado, deja de aparecer en el listado de casos abiertos y ya no se puede modificar desde el punto de venta.
 
 **Nota**: Si el caso tiene una factura asociada, cóbrela antes de cerrarlo.
 

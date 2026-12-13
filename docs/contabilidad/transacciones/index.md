@@ -4,7 +4,7 @@ sidebar_label: "Transacciones"
 sidebar_position: 0
 ---
 
-Cada vez que entra o sale dinero sin pasar por una venta o una compra —un ajuste, un gasto menor, un traslado entre cuentas—, necesita una transacción contable que lo registre. La transacción es el único documento que mueve los saldos entre cuentas: por ser un sistema de partida doble, el dinero no aparece ni desaparece, tiene que proceder de alguna cuenta para acreditarse en otra cuenta.
+Cada vez que entra o sale dinero sin pasar por una venta o una compra —un ajuste, un gasto menor, un traslado entre cuentas—, necesita una transacción contable que lo registre. La transacción es el documento con el que se mueven los saldos entre cuentas: por ser un sistema de partida doble, el dinero no aparece ni desaparece, tiene que proceder de alguna cuenta para acreditarse en otra cuenta.
 
 ## Tutoriales
 
@@ -29,14 +29,14 @@ El listado de transacciones permite:
 <figcaption><a href="https://app.zauru.com/accounting/entries">{"https://app.zauru.com/accounting/entries"}</a></figcaption>
 </figure>
 
-- Filtrar por tipo: **Ingresos**, **Egresos**, **Transferencias** o **Todos**.
+- Filtrar por tipo: **Todos**, **Ingresos**, **Salidas** o **Transferencias**.
 - Filtrar por etiqueta (tag) usando la nube de etiquetas.
 - Filtrar por rango de fechas (fecha de transaccion o fecha de creacion).
 - Buscar por texto (referencia, numero de documento, beneficiario, etc.).
 
 ### Busqueda en el listado
 
-Al escribir en el cuadro de busqueda del listado de transacciones, el sistema bloquea el campo de busqueda mientras se esta ejecutando la busqueda. Esto evita que se lancen busquedas superpuestas o fragmentadas cuando se escribe rapido, y le da resultados de filtrado mas confiables.
+Al presionar Enter en el cuadro de busqueda del listado de transacciones, el sistema bloquea el campo mientras se esta ejecutando la busqueda. Esto evita que se lancen busquedas superpuestas y le da resultados de filtrado mas confiables. Si repite la misma busqueda en menos de 20 segundos, el sistema la omite; espere unos segundos antes de repetirla.
 
 <figure>
 
@@ -61,19 +61,20 @@ Puede crear una transacción desde "Transacciones" o "Cuentas" y acreditar o deb
 ### Campos de la transaccion
 
 - **Beneficiario**: persona o empresa asociada a la transaccion. Puede crear un nuevo beneficiario desde el mismo formulario.
-- **Contrato**: opcional, asociar la transaccion a un contrato existente.
-- **Imprimible**: marcar si desea poder imprimir la transaccion como cheque o comprobante.
-- **Restriccion de endoso**: para cheques que requieren endoso restringido.
+- **Contrato**: se asigna automaticamente cuando la transaccion se crea desde un contrato; no es un campo del formulario.
+- **Generar Impresión**: marcar si desea poder imprimir la transaccion como cheque o comprobante.
+- **No Negociable**: para cheques que requieren endoso restringido. Solo aparece cuando marca "Generar Impresión".
 - **Referencia**: texto para identificar la transaccion en listados.
 - **Factura**: numero de factura asociada.
 - **Fecha de factura**: fecha de emision de la factura.
 - **Fecha**: fecha de la transaccion contable.
 - **Cuenta principal**: cuenta desde donde sale o entra el dinero.
-- **Centro de costo**: proyecto o departamento al que se asigna la transaccion.
-- **Tipo de documento fuente mensual**: numeracion secuencial del mes.
+- **Centro de costo**: proyecto o departamento al que se asigna la transaccion. Solo aparece si la empresa tiene centros de costo activos.
+- **Tipo de Documento Origen**: origen de la transaccion; con "Otros (Manual)" se habilita la póliza.
+- **Póliza**: numeracion secuencial del mes; solo aparece cuando el tipo de documento origen es "Otros (Manual)".
 - **Monto**: cantidad de la transaccion.
-- **Splits (desgloses)**: permite distribuir el monto entre multiples cuentas. Se pueden agregar mas filas con los botones "+", "+2" o "+5".
-- **IVA**: el boton "+IVA" agrega automaticamente un split con el calculo del IVA, basado en la configuracion de la entidad.
+- **Splits (desgloses)**: permite distribuir el monto entre multiples cuentas. Se pueden agregar mas filas con el boton "+".
+- **IVA**: el boton "+IVA" agrega automaticamente un split con el calculo del IVA, basado en la configuracion de la entidad; solo aparece si la entidad tiene configurada su cuenta de IVA.
 - **Etiquetas**: tags para clasificar la transaccion.
 - **Delegados**: usuarios a quienes se les asigna seguimiento de la transaccion.
 - **Razon de tarea**: motivo de la delegacion.
@@ -83,15 +84,15 @@ Puede crear una transacción desde "Transacciones" o "Cuentas" y acreditar o deb
 
 ### Ordenes de compra asociadas
 
-Al crear una transaccion, puede asociarla a una orden de compra, lo que vincula el pago con la compra.
+Al crear una transaccion desde una orden de compra con el boton "Asociar nueva transacción", el pago queda vinculado con la compra.
 
 ### Notas de credito asociadas
 
-Tambien se puede asociar una transaccion a una nota de credito para registrar su aplicacion.
+Tambien se puede crear la transaccion desde una nota de credito con el boton "Asociar nueva transacción" para registrar su aplicacion.
 
 ### Planillas asociadas
 
-Las transacciones pueden vincularse a planillas de sueldos para registrar el pago de salarios.
+Las transacciones pueden vincularse a planillas de sueldos para registrar el pago de salarios: cree la transaccion desde la planilla con el boton "Asociar nueva transacción".
 
 ### Previsualizacion
 
@@ -109,7 +110,7 @@ Al editar una transaccion se genera una bitacora del historial de la misma en el
 </figure>
 
 - El numero de revision.
-- El tipo de operacion (creacion, edicion, verificacion, auditoria).
+- El tipo de operacion (creacion, edicion o borrado).
 - La fecha y hora del cambio.
 - Los valores anteriores de cada campo.
 
@@ -119,28 +120,27 @@ El formulario es igual que al crear una transaccion. Al guardar se registra auto
 
 ## Borrar una transaccion
 
-El borrar una transaccion la eliminara del sistema permanentemente, devolviendo los saldos a las cuentas pertinentes. Si se quiere anular una transaccion pero que no se elimine de la contabilidad, necesita editarla y colocar los montos a cero.
+El borrar una transaccion la eliminara del sistema permanentemente, devolviendo los saldos a las cuentas pertinentes. Solo se puede borrar si no esta verificada, auditada ni conciliada, y si la fecha no cae en un periodo cerrado. Si se quiere anular una transaccion pero que no se elimine de la contabilidad, necesita editarla y colocar los montos a cero.
 
 ## Verificar una transaccion
 
-La verificacion bloquea una transaccion para que no pueda ser editada ni borrada. Es util cuando ya se ha conciliado contra un estado de cuenta o cuando se ha cerrado el periodo contable.
+La verificacion marca la transaccion como conciliada contra el estado de cuenta: una transaccion verificada no se puede borrar, pero si editar. Para bloquear tambien la edicion, use la auditoria.
 
 Para verificar una transaccion:
-1. Abra el detalle de la transaccion.
-2. Haga clic en el boton "Verificar".
+1. Vaya a "Contabilidad" y abra la cuenta del movimiento.
+2. En el listado de movimientos de la cuenta (o en "Balance"), haga clic en "Verificar" dentro de la columna "V?" de la transaccion.
 
-La transaccion mostrara un icono de verificacion y ya no podra ser modificada.
+La transaccion mostrara un icono de verificacion y ya no podra borrarse.
 
 ## Auditar una transaccion
 
 La auditoria es un segundo nivel de bloqueo. Una transaccion auditada no puede ser:
 - Editada
 - Borrada
-- Des-verificada
 
 Para auditar una transaccion:
-1. Abra el detalle de la transaccion.
-2. Haga clic en el boton "Auditar".
+1. Vaya a "Contabilidad" y abra la cuenta del movimiento.
+2. En el listado de movimientos de la cuenta (o en "Balance"), haga clic en "Auditar" dentro de la columna "A?" de la transaccion.
 
 La transaccion mostrara un icono de auditoria. Una vez auditada, solo puede ser leida.
 
@@ -148,21 +148,21 @@ La transaccion mostrara un icono de auditoria. Una vez auditada, solo puede ser 
 
 ### Impresion individual
 
-Desde el detalle de la transaccion, haga clic en "Imprimir". El sistema abrira una vista de impresion usando la plantilla configurada para el tipo de documento. Puede imprimir como:
+Desde el detalle de la transaccion, haga clic en el boton de impresion de la plantilla que desea usar (por ejemplo, "Imprimir como Cheque"). El sistema abrira una vista de impresion usando esa plantilla. Puede imprimir como:
 - Cheque
 - Contrasena de pago
 - Comprobante contable
 
 ### Impresion multiple
 
-Permite imprimir varias transacciones a la vez:
-1. En el listado de transacciones, marque las que desea imprimir.
-2. Haga clic en "Imprimir seleccionados".
-3. Se abrira una vista con todas las transacciones seleccionadas.
+La impresion multiple se realiza desde el reporte de activos imprimibles por correlativo, no desde el listado de transacciones:
+1. Abra el reporte y elija el activo, el prefijo y el rango de correlativos.
+2. Al pie del listado aparecen los botones de impresion, uno por cada plantilla configurada.
+3. Haga clic en el boton de la plantilla con la que desea imprimir.
 
 ### Descargar PDF multiple
 
-Similar a la impresion multiple, pero genera un archivo PDF para descargar en lugar de mostrar en pantalla. Util para archivar o enviar por correo.
+En el mismo reporte, junto a cada boton de impresion aparece el de descarga en PDF, que genera un archivo para archivar o enviar por correo.
 
 Con esto ya domina el documento más importante de la contabilidad: cada movimiento de su empresa puede quedar registrado, revisado y respaldado en papel o en PDF.
 
@@ -541,7 +541,7 @@ curl -v \
   https://app.zauru.com/accounting/entries/1.json
 ```
 
-Esto devolverá un JSON similar a este:
+Si la validacion falla, devolvera un JSON con los errores:
 ```json
 {
   "amount": [
@@ -623,22 +623,7 @@ curl -v \
   https://app.zauru.com/accounting/monthly_entry_source_doc_types/1.json
 ```
 
-Esto devolverá un JSON similar a este:
-```json
-{
-  "id": "228408",
-  "zid": "40",
-  "entity_id": "1303",
-  "user_id": "1",
-  "source_doc_type": "3",
-  "reference": null,
-  "month": "6",
-  "year": "2026",
-  "entries_count": "4",
-  "created_at": "2026-05-29 03:00:44.112386",
-  "updated_at": "2026-05-29 03:00:44.112386"
-}
-```
+La respuesta es un arreglo con las cuentas afectadas por las transacciones de ese tipo de documento.
 
 ### Consultar las transacciones de un tipo de documento fuente mensual
 ```bash
@@ -650,22 +635,7 @@ curl -v \
   https://app.zauru.com/accounting/monthly_entry_source_doc_types/1/show_entries.json
 ```
 
-Esto devolverá un JSON similar a este:
-```json
-{
-  "id": "228408",
-  "zid": "40",
-  "entity_id": "1303",
-  "user_id": "1",
-  "source_doc_type": "3",
-  "reference": null,
-  "month": "6",
-  "year": "2026",
-  "entries_count": "4",
-  "created_at": "2026-05-29 03:00:44.112386",
-  "updated_at": "2026-05-29 03:00:44.112386"
-}
-```
+La respuesta es un arreglo con las transacciones del tipo de documento fuente mensual.
 
 ### Obtener el formulario de nuevo tipo de documento fuente mensual
 ```bash

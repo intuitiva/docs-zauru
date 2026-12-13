@@ -20,14 +20,14 @@ Los pasos para importar los movimientos de un envío son:
 1. Ir a "Inventarios".
 2. Seleccionar "Reservaciones".
 3. Abrir la reservación cuyos movimientos desea reemplazar.
-4. Seleccionar "Reemplazar items de un envío.
+4. Seleccionar "Reemplazar items de un envío".
 
 Se abre el formulario de importación de datos, con el tipo de documento "Reemplazar items de un envío" y el envío origen ya seleccionados. El formulario muestra la bodega origen y la bodega destino del envío.
 
 5. Descargar la plantilla de Excel desde el enlace de descarga.
 6. Completar la plantilla con los items y cantidades del envío.
-7. Seleccionar el archivo en el campo "Archivo.
-8. Presionar "Crear".
+7. Seleccionar el archivo en el campo "Archivo".
+8. Presionar "Crear importación de datos".
 
 El archivo debe estar en formato `.xlsx` o `.csv`.
 
@@ -46,14 +46,13 @@ Al importar, Zauru elimina todos los movimientos existentes del envío y los ree
 
 Los campos disponibles para el tipo "Reemplazar items de un envío" son los campos del movimiento más identificadores del item:
 
-- **item_id**: ID del item.
-- **item_code**: código del item.
-- **ean13**: código de barras del item.
-- **code**: código alternativo del item.
 - **zid**: identificador interno del item.
+- **code**: código del item.
+- **ean13**: código de barras del item.
 - **booked_quantity**: cantidad reservada.
 - **reference**: referencia del movimiento.
 - **serial_name**: nombre del número de serie, para items identificables.
 - **lot_name**: nombre del lote, para items perecederos.
-- **lot_id**: ID del lote.
-- **serial_id**: ID del número de serie.
+- **entity_id**: identificador interno de la entidad.
+
+Cada fila debe incluir al menos uno de `zid`, `code` o `ean13` para identificar el item.

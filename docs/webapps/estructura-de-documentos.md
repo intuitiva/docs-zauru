@@ -51,7 +51,7 @@ Esto devolverá un JSON similar a este:
 }
 ```
 
-### Ordenes de Compra
+### Órdenes de Compra
 ```bash
 curl -v \
   -H "Accept: application/json" \
@@ -108,7 +108,7 @@ Esto devolverá un JSON similar a este:
   },
   "payee_id": {
     "type": "integer",
-    "required": true,
+    "required": false,
     "default": null
   },
   ...
@@ -135,7 +135,7 @@ Esto devolverá un JSON similar a este:
   },
   "payee_id": {
     "type": "integer",
-    "required": true,
+    "required": false,
     "default": null
   },
   ...
@@ -162,7 +162,7 @@ Esto devolverá un JSON similar a este:
   },
   "payee_id": {
     "type": "integer",
-    "required": true,
+    "required": false,
     "default": null
   },
   ...
@@ -187,7 +187,7 @@ Esto devolverá un JSON similar a este:
     "required": false,
     "default": null
   },
-  "payee_id": {
+  "client_id": {
     "type": "integer",
     "required": true,
     "default": null

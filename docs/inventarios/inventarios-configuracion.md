@@ -33,7 +33,7 @@ Cada opción se explica a continuación con su recomendación, para que decida c
 
 **Valores**:
 - **Activado**: Los usuarios pueden cambiar el tipo de producto de un ítem existente.
-- **Desactivado**: El tipo de producto no se puede modificar una vez creado el ítem.
+- **Desactivado**: El tipo de producto se bloquea cuando el ítem ya tiene movimientos en envíos activos; en un ítem sin movimientos todavía se puede cambiar.
 
 **Recomendación**: Se recomienda mantener esta opción desactivada para evitar cambios accidentales que puedan causar inconsistencias en el inventario, especialmente si el ítem ya tiene movimientos, números de serie o lotes asociados.
 
@@ -73,15 +73,15 @@ Si la opción de asientos contables está activada, debe configurar las cuentas 
 
 #### Para envíos de entrada (ingreso de productos encontrados en auditoría)
 
-- **Cuenta contable origen (from)**: Cuenta desde la cual se debita el monto del ajuste de entrada. Típicamente una cuenta de ajuste de inventario o cuenta puente.
+- **Cuenta contable origen (from)**: Cuenta que se acredita con el monto del ajuste de entrada. Típicamente una cuenta de ajuste de inventario o cuenta puente. Si el producto tiene configurada una cuenta de gasto, se utilizará esa cuenta en lugar de la configurada aquí.
 
-- **Cuenta contable destino (to)**: Cuenta a la cual se acredita el monto del ajuste de entrada. Típicamente la cuenta de inventario del producto. Si el producto tiene configurada una cuenta de inventario específica (`inventory_account_id`), se utilizará esa cuenta en lugar de la configurada aquí.
+- **Cuenta contable destino (to)**: Cuenta que se debita con el monto del ajuste de entrada. Típicamente la cuenta de inventario del producto. Si el producto tiene configurada una cuenta de inventario específica (`inventory_account_id`), se utilizará esa cuenta en lugar de la configurada aquí.
 
 #### Para envíos de salida (egreso de productos faltantes en auditoría)
 
-- **Cuenta contable origen (from)**: Cuenta desde la cual se debita el monto del ajuste de salida. Típicamente la cuenta de inventario del producto. Si el producto tiene configurada una cuenta de inventario específica, se utilizará esa cuenta.
+- **Cuenta contable origen (from)**: Cuenta que se acredita con el monto del ajuste de salida. Típicamente la cuenta de inventario del producto. Si el producto tiene configurada una cuenta de inventario específica, se utilizará esa cuenta.
 
-- **Cuenta contable destino (to)**: Cuenta a la cual se acredita el monto del ajuste de salida. Típicamente una cuenta de costo de ventas, merma o ajuste de inventario.
+- **Cuenta contable destino (to)**: Cuenta que se debita con el monto del ajuste de salida. Típicamente una cuenta de costo de ventas, merma o ajuste de inventario. Si el producto tiene configurada una cuenta de gasto, se utilizará esa cuenta en lugar de la configurada aquí.
 
 #### ¿Cómo funciona el asiento contable?
 
@@ -97,8 +97,8 @@ Cuando se genera un envío de ajuste desde una auditoría:
 
 **Ejemplo**: Si en la auditoría se encontraron 5 unidades extra del Producto A con costo promedio de $10:
 - Se crea un asiento de entrada por $50 (5 × $10).
-- Se debita de la cuenta origen configurada.
-- Se acredita a la cuenta de inventario del producto (o la cuenta destino configurada).
+- Se acredita en la cuenta origen configurada.
+- Se debita en la cuenta de inventario del producto (o la cuenta destino configurada).
 
 **Nota**: Si un producto no tiene un costo promedio mayor a cero, no se genera asiento contable para ese movimiento, ya que el monto sería cero.
 
@@ -119,7 +119,7 @@ curl -v \
 
 Esto devolverá un JSON similar a este:
 ```json
-{}
+false
 ```
 
 ### Guardar la configuración de inventarios
@@ -144,7 +144,4 @@ curl -v \
   https://app.zauru.com/inventories/inventories_settings.json
 ```
 
-Esto devolverá un JSON similar a este:
-```json
-{}
-```
+En caso de éxito, retorna un código HTTP `204 No Content` (sin cuerpo).

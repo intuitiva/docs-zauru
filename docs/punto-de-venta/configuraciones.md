@@ -25,7 +25,7 @@ Le apareceran las opciones de configuraciones para el punto de venta, organizada
 
 a. **Cliente predeterminado para facturas y ordenes**: Seleccione un cliente que se asignara automaticamente cada vez que se cree una nueva factura u orden de venta.
 
-b. **Agencia predeterminada para facturas y ordenes**: Seleccione la agencia (punto de venta) predeterminada donde se emitiran las facturas y ordenes. Si el empleado tiene una agencia asignada, esta tendra prioridad.
+b. **Agencia predeterminada para facturas y ordenes**: Seleccione la agencia (punto de venta) predeterminada donde se emitiran las facturas y ordenes. Si define una agencia aqui, esta tiene prioridad sobre la agencia asignada al empleado.
 
 c. **Sujeto a impuestos por defecto (facturas y ordenes)**: Active esta opcion si desea que cada nueva factura u orden de venta este sujeta a impuestos de forma predeterminada. Puede desactivar la visibilidad de esta opcion para que el vendedor no la modifique.
 
@@ -53,11 +53,11 @@ m. **Ordenar productos por disponibilidad en lugar de nombre**: Active esta opci
 
 n. **Mostrar codigo en lugar de nombre**: Active esta opcion para que se muestre el codigo del producto en lugar del nombre al crear facturas.
 
-o. **Mostrar referencia en facturas nuevas**: Active esta opcion para que el campo de referencia este visible al crear una nueva factura.
+o. **Mostrar referencia en facturas nuevas**: Active esta opcion para que el campo de referencia de cada linea este visible al crear una nueva factura.
 
 p. **No mostrar impresion de factura**: Active esta opcion si NO desea que se muestre la pantalla de impresion automaticamente despues de crear una factura.
 
-q. **Mostrar boton "agregar por codigo"**: Active esta opcion para que aparezca un boton que permita agregar productos por codigo en facturas, ordenes, casos y compras.
+q. **Mostrar boton "agregar por codigo"**: Active esta opcion para que aparezca un boton que permita agregar productos por codigo en facturas y ordenes de venta.
 
 r. **Mostrar precios de la ultima emision para el cliente**: Active esta opcion para mostrar los precios de la ultima factura emitida al mismo cliente como referencia.
 
@@ -115,7 +115,7 @@ ap. **Termino de cargo por agencia**: Para cada agencia de compras, configure un
 
 aq. **Metodo de descargo predeterminado por agencia**: Para cada agencia, configure el metodo de descargo (forma de pago a proveedores) predeterminado.
 
-ar. **No establecer transito en destino**: Para cada agencia de compras, configure si desea que NO se genere un transito automatico al recibir productos hacia esa agencia.
+ar. **No establecer transito en destino**: Para cada agencia de destino, configure si desea que las reservas dirigidas a esa agencia no generen un envio en transito, de modo que se entreguen directamente.
 
 ## Seccion: Traslados
 
@@ -127,7 +127,7 @@ at. **Ocultar otras agencias en solicitudes de traslado**: Para cada agencia, pu
 
 au. **Filtrar agencias por categoria en reservas**: Active esta opcion para que al crear una reserva solo se muestren las agencias de la misma categoria que la agencia de origen.
 
-av. **Mostrar boton "agregar por codigo" en reservas**: Active esta opcion para mostrar el boton de agregar productos por codigo al crear reservas.
+av. **Mostrar boton "agregar por codigo" en envios**: Active esta opcion para mostrar el boton de agregar productos por codigo al editar los envios.
 
 aw. **Busqueda de clientes en servicio externo**: Active esta opcion para permitir la busqueda de clientes utilizando un servicio externo de almacenamiento de documentos (factura electronica) en facturas, ordenes y casos.
 

@@ -28,7 +28,7 @@ En el siguiente ejemplo se mostrara como devolver recepciones de orden de compra
 
 Al seleccionar la opción "Detalles" seguir los siguientes pasos:
 
-5. Ubique en "Detalles" el segmento de: __Recepciones asociadas__, e identifique cuál recepción es la que desea devolver y Seleccione la opción "__Devolver__".
+4. Ubique en "Detalles" el segmento de: __Recepciones asociadas__, e identifique cuál recepción es la que desea devolver y Seleccione la opción "__Devolver__".
 
 <figure>
 
@@ -48,7 +48,7 @@ Al devolver la orden de compra automáticamente se regresará el producto de su 
 <figcaption><a href="https://app.zauru.com/purchases/purchase_orders">{"https://app.zauru.com/purchases/purchase_orders"}</a></figcaption>
 </figure>
 
-Puede repetir los pasos 1 al 5 para anular todas las recepciones que tenga la Orden de Compra.
+Puede repetir los pasos 1 al 4 para anular todas las recepciones que tenga la Orden de Compra.
 
 Con la devolución hecha, su inventario vuelve a reflejar únicamente la mercadería que de verdad tiene en bodega, y la cuenta con el proveedor se corrige. Si el proveedor le repone la mercadería más adelante, puede crear una nueva recepción sobre la misma orden; y si le emite una nota de crédito, puede registrarla para cerrar la compra sin cabos sueltos.
 
@@ -63,6 +63,8 @@ curl -v \
   -H "X-User-Token: XSDFKK09238487DLFS" \
   https://app.zauru.com/purchases/purchase_orders/1/rebound.json
 ```
+
+Esta llamada solo devuelve la orden si no tiene recepciones recibidas; si la orden ya tiene una recepción recibida, use la llamada siguiente para devolver una recepción específica.
 
 ### Devolver una recepción específica
 Cuando una orden de compra tiene varias recepciones, puede devolver una recepción en particular. Reemplaze el `purchase_order_id` por el ID de la orden de compra y el `1` por el ID de la recepción que desea devolver.

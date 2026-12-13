@@ -4,7 +4,7 @@ sidebar_label: "Incidencias por Tipo entre Fechas"
 sidebar_position: 21
 ---
 
-Si necesita revisar de un vistazo todas las incidencias de un periodo, agrupadas por tipo, este reporte se las presenta ordenadas y listas para analizar. Es útil, por ejemplo, para saber cuántos descuentos por falta o retardo hubo en la quincena o para preparar la información que le pida su auditor o su contador. Muestra para cada incidencia: empleado, fecha, tipo, cantidad y descuento aplicado.
+Si necesita revisar de un vistazo todas las incidencias de un tipo en un periodo, este reporte se las presenta ordenadas y listas para analizar. Es útil, por ejemplo, para saber cuántos descuentos por falta o retardo hubo en la quincena o para preparar la información que le pida su auditor o su contador. Muestra para cada incidencia: empleado, fecha, monto a descontar y notas; el tipo de incidencia se elige en el filtro.
 
 Para ingresar al reporte:
 
@@ -21,6 +21,7 @@ Para ingresar al reporte:
 
 **Parametros**:
 
+- Tipo de incidencia.
 - Rango de fechas.
 
 **Opcion de exportacion**: descarga en Excel (XLS).

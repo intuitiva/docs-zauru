@@ -117,7 +117,7 @@ Puede exportar el listado de lotes y sus existencias a formato Excel:
 
 1. Ir a "Inventarios".
 2. Seleccionar "Lotes".
-3. Seleccionar "Exportar lotes".
+3. Seleccionar "Exportar a Excel".
 
 Esto descargará un archivo XLS con todos los lotes, productos, fechas de expiración y existencias por bodega.
 
@@ -147,7 +147,7 @@ Si necesita eliminar todas las existencias de lotes en una bodega (por ejemplo, 
 
 1. Ir a "Inventarios".
 2. Seleccionar "Lotes".
-3. Seleccionar la opción "Vaciar existencias de lote".
+3. Seleccionar la opción "Vaciar".
 
 Esta acción eliminará todas las existencias de lotes y se ejecuta de forma asíncrona en segundo plano. Utilice esta función con precaución ya que los datos no se pueden recuperar.
 

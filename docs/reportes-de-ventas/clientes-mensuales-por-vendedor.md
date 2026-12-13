@@ -4,7 +4,7 @@ sidebar_label: "Clientes Mensuales del Vendedor"
 sidebar_position: 1
 ---
 
-Cuando llega la quincena y hay que calcular las comisiones de los vendedores, lo primero que se necesita saber es cuánto vendió cada uno. Este reporte le da la suma de todas las facturas del vendedor que usted elija, con el detalle de las que ya se pagaron y de las que siguen pendientes.
+Cuando llega la quincena y hay que calcular las comisiones de los vendedores, lo primero que se necesita saber es cuánto vendió cada uno. Este reporte le da la suma de las facturas del vendedor que usted elija, con el monto facturado y el saldo pendiente de cada cliente.
 
 Para ingresar al reporte es necesario realizar lo siguiente:
 
@@ -30,10 +30,12 @@ Para ingresar al reporte es necesario realizar lo siguiente:
 </figure>
 
 
-Luego hay que elegir el mes, año y de que vendedor se quiere ver la información. Aparecerán las facturas y la cantidad de las facturas que se han pagado y cuales no se han pagado aun.
+Luego hay que elegir el mes, el año, la cantidad de meses y de qué vendedor se quiere ver la información. Aparecerán los clientes de cada vendedor con sus facturas, sus notas de crédito, el monto facturado y el monto pendiente de pago.
 
 El reporte muestra el detalle de ventas mensuales por vendedor con desglose de facturas, órdenes y notas de crédito. Permite:
 
 - Seleccionar vendedores específicos.
-- Filtrar por rango de fechas.
+- Filtrar por mes, año y cantidad de meses.
+- Elegir el tipo de documento: facturas, pedidos o ambos.
 - Incluir o excluir IVA.
+- Incluir o excluir notas de crédito.

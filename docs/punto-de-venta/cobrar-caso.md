@@ -28,7 +28,7 @@ c. Coloque la cantidad que se esta cobrando en el método de pago especificado.
 
 * Si el cliente pago en dos métodos de pago, digamos efectivo y tarjeta de crédito, presione el mas para especificar el otro método de pago y la cantidad que pago en ese método de pago.
 
-Presione “Crear pago”.
+Presione “Guardar” (el botón aparece como “Imprimir” si el punto de venta tiene una plantilla de impresión configurada).
 
 <figure>
 

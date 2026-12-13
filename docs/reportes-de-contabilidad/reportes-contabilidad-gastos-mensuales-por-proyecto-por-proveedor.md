@@ -10,7 +10,7 @@ Para ingresar a este reporte es necesario seguir las siguientes instrucciones:
 
 1. Hacer click al Módulo de Contabilidad
 2. Ingresar a Reportes
-3. Seleccionar Gastos Mensuales por Proyectos por Proveedor
+3. Seleccionar Gastos Mensuales por Proyecto por Proveedor
 
 <figure>
 

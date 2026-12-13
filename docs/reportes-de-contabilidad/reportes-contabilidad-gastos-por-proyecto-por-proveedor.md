@@ -10,7 +10,7 @@ Para ingresar a este reporte es necesario seguir las siguientes instrucciones:
 
 1. Hacer click al Módulo de Contabilidad
 2. Ingresar a Reportes
-3. Seleccionar Gastos por Proyectos por Proveedor
+3. Seleccionar Gastos por Proyecto por Proveedor
 
 <figure>
 
@@ -20,7 +20,7 @@ Para ingresar a este reporte es necesario seguir las siguientes instrucciones:
 </figure>
 
 
-Al seleccionar el proyecto, se verá enlistada toda la información de los gastos que se han realizado con el proveedor seleccionado.
+Al seleccionar el proyecto, se verá la lista de proveedores con el monto gastado en cada uno.
 
 <figure>
 

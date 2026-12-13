@@ -33,17 +33,19 @@ d. En el campo de argumentos puede especificar parámetros adicionales para el r
 
 e. Configuración de repetición:
 
-- **Repetir cada hora:** Seleccione la hora del día en que se enviará el reporte diariamente (formato 24 horas). Por ejemplo: 8 para las 8:00 AM.
+- **Repetir diariamente:** Seleccione la hora del día en que se enviará el reporte (formato 24 horas, de 0 a 23). Por ejemplo: 8 para las 8:00 AM.
 
-- **Repetir cada semana:** Seleccione el día de la semana en que se enviará el reporte (0=Domingo, 1=Lunes, ..., 6=Sábado).
+- **Repetir cada semana:** Seleccione el día de la semana en que se enviará el reporte.
 
-- **Repetir cada mes:** Seleccione el día del mes en que se enviará el reporte (1-31).
+- **Repetir cada mes:** Seleccione el día del mes en que se enviará el reporte (1-28).
 
-f. **Zoom:** Ajuste el nivel de zoom del reporte PDF generado.
+Solo puede configurar una de las tres frecuencias; si completa más de una, el reporte no se guarda.
+
+f. **Zoom:** Ajuste el nivel de zoom del reporte PDF generado (80, 90, 100, 110 o 120 %).
 
 g. **Orientación:** Seleccione la orientación de la página: Vertical (Portrait) u Horizontal (Landscape).
 
-h. **Tamaño de Página:** Seleccione el tamaño de página: Carta (Letter), Oficio (Legal), A4, etc.
+h. **Tamaño de Página:** Seleccione el tamaño de página: Carta (Letter), Oficio (Legal), A4 o B5.
 
 i. **Asunto del correo:** Especifique el asunto que llevará el correo electrónico al ser enviado.
 
@@ -80,7 +82,7 @@ Zauru también le permite enviar reportes de forma inmediata sin necesidad de pr
 
 ### Envío Inmediato a Usted Mismo
 
-Esta funcionalidad está disponible desde cualquier reporte del sistema y le permite enviarse el reporte actual a su correo electrónico en formato PDF. Los parámetros del reporte se toman de la vista actual, incluyendo los filtros aplicados.
+Esta funcionalidad está disponible en algunos reportes del sistema y le permite enviarse el reporte actual a su correo electrónico en formato PDF. Los parámetros del reporte se toman de la vista actual, incluyendo los filtros aplicados.
 
 ### Envío Inmediato a un Beneficiario
 
@@ -93,7 +95,7 @@ Esta funcionalidad le permite enviar un reporte directamente al correo electrón
 - **Asunto:** El asunto del correo electrónico (opcional, por defecto "Reporte desde Zauru").
 - **Cuerpo del mensaje:** Un texto adicional que se incluirá en el cuerpo del correo (opcional).
 
-Con el reporte entregable configurado y probado, su información llegará sola a quien la necesita. Puede crear tantos como quiera — uno diario para el gerente, uno mensual para el contador — y ajustarlos en cualquier momento; para envíos puntuales, la opción de envío inmediato siempre está a la mano.
+Con el reporte entregable configurado y probado, su información llegará sola a quien la necesita. Puede crear tantos como quiera — uno diario para el gerente, uno mensual para el contador — y ajustarlos en cualquier momento; para envíos puntuales, use la opción de envío inmediato en los reportes que la incluyen.
 
 ## API (llamadas desde sistemas externos)
 
@@ -168,27 +170,7 @@ curl -v \
   https://app.zauru.com/settings/deliverable_reports/1.json
 ```
 
-Esto devolverá un JSON similar a este:
-```json
-{
-  "id": "27",
-  "operation_id": "548",
-  "arguments": null,
-  "repeat_daily_hour": null,
-  "repeat_weekly_day": null,
-  "repeat_monthly_day": null,
-  "entity_id": "926",
-  "user_id": "2374",
-  "created_at": "2024-09-06 21:40:52.542419",
-  "updated_at": "2024-09-06 21:40:52.542419",
-  "zoom": "100",
-  "orientation": "Landscape",
-  "page_size": "Letter",
-  "subject": null,
-  "zid": "1",
-  "active": true
-}
-```
+En caso de éxito, retorna un código HTTP `200 OK` (sin cuerpo).
 
 ### Eliminar reporte entregable
 
@@ -215,12 +197,7 @@ curl -v \
   https://app.zauru.com/settings/deliverable_reports/1/send_email.json
 ```
 
-Esto devolverá un JSON similar a este:
-```json
-{
-  "status": "ok"
-}
-```
+Esto devolverá un JSON con la clave `notice`, que contiene el mensaje de confirmación del envío. Si el envío falla, la misma clave contiene el mensaje de error.
 
 ### Envío inmediato a usted mismo
 

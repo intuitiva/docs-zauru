@@ -31,7 +31,7 @@ Le aparecerán las opciones para crear una nueva factura. Luego de llenar los ca
 
 
 
-Luego de crear la factura, le parecerá un mensaje de éxito en la pantalla y se mostraran los detalles de la factura. Podrá encontrar los proyectos asociados a la factura, esta transacción de venta se vera reflejada en el balance del proyecto.
+Luego de crear la factura, le aparecerá un mensaje de éxito en la pantalla y se mostrarán los detalles de la factura. Podrá encontrar los proyectos asociados a la factura, esta transacción de venta se verá reflejada en el balance del proyecto.
 
 <figure>
 

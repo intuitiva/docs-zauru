@@ -21,13 +21,13 @@ Los pasos para desactivar un usuario son los siguientes:
 
 Le aparecerán las opciones para editar el usuario a desactivar:
 
-1. ¿Activa?*
-2. ¿Solo Lectura?*
-3. Usuario
-4. rol
+1. ¿Activa?
+2. ¿Solo Lectura?
+3. Usuario*
+4. Rol*
 5. Notas
 
-Para desactivar únicamente necesita quitar la opción de ¿Activa?, dejando el cuadro en blanco y presionar el botón de __Actualizar suscripción__.
+Para desactivar únicamente necesita seleccionar la opción “No” en ¿Activa? y presionar el botón de __Actualizar suscripción__.
 
 <figure>
 
@@ -36,7 +36,7 @@ Para desactivar únicamente necesita quitar la opción de ¿Activa?, dejando el 
 <figcaption><a href="https://app.zauru.com/access_control/subscriptions/:id/edit">{"https://app.zauru.com/access_control/subscriptions/:id/edit"}</a></figcaption>
 </figure>
 
-Con el cuadro de ¿Activa? en blanco, el usuario ya no podrá ingresar a Zauru. Si más adelante esa persona vuelve a su equipo, el proceso es igual de sencillo: edite su suscripción, marque de nuevo la casilla y presione el botón Actualizar suscripción.
+Con ¿Activa? en “No”, el usuario ya no podrá ingresar a Zauru. Si más adelante esa persona vuelve a su equipo, el proceso es igual de sencillo: edite su suscripción, seleccione de nuevo “Sí” en ¿Activa? y presione el botón Actualizar suscripción.
 
 ## API (llamadas desde sistemas externos)
 

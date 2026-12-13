@@ -4,14 +4,14 @@ sidebar_label: "Pagos Pendientes por Etiqueta de Cliente y Vendedor"
 sidebar_position: 62
 ---
 
-Si organiza a sus clientes con etiquetas, como «zona 1» o «crédito especial», y cada vendedor responde por sus cuentas, este reporte le dice en segundos cuánto queda pendiente de cobrar por cada etiqueta y por cada vendedor. Es ideal para repartir la cobranza del día o para entregarle a cada vendedor su propia lista.
+Si organiza a sus clientes con etiquetas, como «zona 1» o «crédito especial», y cada vendedor responde por sus cuentas, este reporte le dice en segundos cuánto queda pendiente de cobrar a los clientes de la etiqueta que elija, con la opción de limitarlo a un solo vendedor. Es ideal para repartir la cobranza del día o para entregarle a cada vendedor su propia lista.
 
 Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
 3. Seleccionar "Pagos Pendientes por Etiqueta de Cliente y Vendedor".
-4. Seleccionar las etiquetas a filtrar.
+4. Seleccionar la etiqueta de cliente y, si lo desea, el vendedor y el tipo de documento.
 
 Así puede organizar la cobranza por etiqueta o por vendedor y saber exactamente dónde concentrarse.
 

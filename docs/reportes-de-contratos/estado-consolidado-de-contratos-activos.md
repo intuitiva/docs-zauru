@@ -10,7 +10,7 @@ sidebar_position: 1
 - Total de Cuotas y Cuota Actual.
 - Monto Total del contrato.
 - Cantidad de cuotas no generadas y su monto.
-- Cantidad y monto de documentos en cada estado de flujo de trabajo (Borrador, Ordenado, Autorizado, Pagado, etc.).
+- Cantidad y monto de los documentos generados, en columnas por estado del flujo de trabajo del tipo elegido (por ejemplo, Ordenes, Facturas Impagas, Facturas Pagadas y Anuladas cuando el tipo de documento es Orden).
 
 Para ingresar al reporte:
 
@@ -88,7 +88,7 @@ Esto devolverá un JSON similar a este:
       "fees": 6,
       "current_fee": 6,
       "total_amount": 300.0,
-      "not_generated": null,
+      "not_generated": 0,
       "not_generated_amount": 0.0,
       "workflows": {
         "orders": {"quantity": 1, "amount": 150.0},

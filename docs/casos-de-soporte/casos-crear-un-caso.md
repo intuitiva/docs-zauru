@@ -24,11 +24,11 @@ Le apareceran las opciones para crear un nuevo caso, los campos que debe llenar 
 
 a. Coloque una breve **referencia** sobre el caso que esta creando.
 
-b. Si necesita registrar un **numero de serie**, coloquelo aqui. Para que le aparezcan los numeros de serie disponibles, primero debe seleccionar el cliente y luego **refrescar** la pantalla.
+b. Si necesita registrar un **numero de serie**, escribalo aqui: mientras escribe apareceran las coincidencias disponibles.
 
-c. Coloque si el caso es por **garantia** o por **cortesia**. La diferencia entre Garantia y Cortesia es que la garantia cubre los costos de reparacion o reemplazo por defectos de fabrica, mientras que la cortesia es una atencion gratuita por decision comercial. Si el caso no es ni garantia ni cortesia, se generara una **factura automatica** al crear el caso.
+c. Coloque si el caso es por **garantia** o por **cortesia**. La diferencia entre Garantia y Cortesia es que la garantia cubre los costos de reparacion o reemplazo por defectos de fabrica, mientras que la cortesia es una atencion gratuita por decision comercial. Si el caso tiene suministros o un monto distinto de cero, se generara una **factura automatica** al crear el caso; en garantia o cortesia la factura se genera con descuento del 100%.
 
-d. Si el caso es **critico**, marque la casilla correspondiente para priorizarlo en el listado.
+d. Si el caso es **critico**, seleccione la prioridad **alta** para destacarlo en el listado.
 
 e. Coloque la **fecha** en que se emite el caso.
 
@@ -42,7 +42,7 @@ i. Seleccione el **termino de pago** acordado con el cliente. Los terminos dispo
 
 j. Coloque el **sintoma** por el cual se esta creando el caso.
 
-k. Coloque la **prioridad** del caso, esto solo servira de referencia.
+k. La **prioridad** del caso (**alta** o **baja**) solo sirve de referencia.
 
 l. Coloque al **responsable** por atender el caso. Solo apareceran empleados marcados como agentes de soporte.
 
@@ -50,11 +50,11 @@ m. Coloque **quien vendio** el producto o servicio.
 
 n. Coloque el **punto de soporte** (agencia/taller) en donde sera atendido el caso.
 
-o. Si el caso esta relacionado a un **contrato**, seleccionelo del listado.
+o. Si el caso se abre desde un **contrato**, quedara asociado automaticamente a ese contrato.
 
 p. **Etiquetas (Tags)**: Puede asignar una o varias etiquetas al caso para categorizarlo y facilitar su busqueda posterior.
 
-q. **Contrato**: Si el cliente tiene un contrato activo, puede asociar el caso a dicho contrato.
+q. **Contrato**: la asociacion se toma del contrato desde el que se crea el caso; el formulario del caso no incluye un selector de contrato.
 
 r. En los **Detalles** del caso debe colocar el producto o servicio que se dara al cliente, la cantidad y el precio unitario. Para agregar otra linea presione "+". Tambien puede:
    - Agregar paquetes (bundles) seleccionando un item cuyo codigo empiece con "b".

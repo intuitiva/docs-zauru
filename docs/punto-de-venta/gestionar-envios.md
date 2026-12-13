@@ -34,14 +34,14 @@ a. **Ver detalle**: Haga click sobre un envio para ver sus productos, cantidades
 
 b. **Recibir/Entregar**: Registre la entrega de los productos cuando llegan a su destino.
 
-c. **Imprimir**: Imprima el documento de envio utilizando las plantillas configuradas.
+c. **Imprimir**: Abra el detalle del envio para imprimir el documento con las plantillas configuradas.
 
 ## Entregar un envio (recepcion de transito)
 
 Cuando un envio llega a su destino, debe registrar la entrega para que los productos ingresen al inventario de la agencia destino. Los pasos son:
 
 1. En el listado de envios, localice el envio que desea entregar.
-2. Haga click en el boton de "Editar" o "Entregar".
+2. Haga click en el icono del camion ("Entregar").
 
 Le aparecera el formulario de entrega con los productos del envio. Para cada producto:
 

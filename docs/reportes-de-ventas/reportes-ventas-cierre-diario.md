@@ -20,7 +20,7 @@ Para ingresar es necesario hacer lo siguiente:
 </figure>
 
 
-Después de seleccionar el día, aparecerán dos cuadros. El primero es el cuadro de ventas que las facturas, al cliente que se le vendió, el método de pago que utilizo y el total de la venta.
+Después de seleccionar el día, aparecerán dos cuadros. El primero es el cuadro de ventas con las facturas, el cliente al que se le vendió, el término de pago que utilizó y el total de la venta.
 
 El segundo cuadro aparecerá la información de los pagos que se recibieron ese día, con la respectiva información de la factura que se pagó.
 
@@ -31,7 +31,7 @@ El segundo cuadro aparecerá la información de los pagos que se recibieron ese 
 <figcaption><a href="https://app.zauru.com/sales/reports/daily_close">{"https://app.zauru.com/sales/reports/daily_close"}</a></figcaption>
 </figure>
 
-El reporte de cierre diario incluye facturas, órdenes, pagos y facturas anuladas agrupados por vendedor y punto de venta. Permite seleccionar si se usa la fecha de emisión o la fecha de creación.
+El reporte de cierre diario incluye facturas, órdenes, pagos y facturas anuladas, filtrados por vendedor y punto de venta. Permite seleccionar si se usa la fecha de emisión o la fecha de creación; esta última también incluye las órdenes.
 
 ## API (llamadas desde sistemas externos)
 

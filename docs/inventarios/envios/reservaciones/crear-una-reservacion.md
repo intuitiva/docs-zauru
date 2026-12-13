@@ -39,7 +39,7 @@ Los campos del formulario son:
 - **Entrega Estimada**: fecha prevista de entrega en la bodega destino.
 - **Origen**: bodega desde donde salen los productos. Si las opciones no se actualizan al cambiar la bodega, presionar "Refrescar".
 - **Destino**: bodega hacia donde van los productos.
-- **Carga**: lista de items con su cantidad. Presionar "+" para agregar una fila, "+2" para dos filas o "+5" para cinco filas.
+- **Carga**: lista de items con su cantidad. Presionar "+" para agregar una fila, "+2" para dos filas o "+5" para cinco filas; también hay botones "+10" y "+20".
 - **Imagen**: foto del envío.
 - **Etiquetas**: etiquetas para categorizar y filtrar el envío.
 - **Memo**: notas internas.
@@ -78,7 +78,7 @@ Al crear una reservación puede vincularla con un contrato, una factura, una ord
 
 ### Botones Vista Previa y Refrescar
 
-- **Vista Previa**: muestra una vista previa del envío sin crearlo, para revisar los detalles antes de confirmar.
+- **Vista Previa**: valida y vuelve a mostrar el formulario del envío sin crearlo, para revisar los detalles antes de confirmar.
 - **Refrescar**: actualiza los datos del formulario, útil tras cambiar la bodega origen para que se refresquen los items y series disponibles.
 
 ## Editar una reservación
@@ -88,7 +88,7 @@ Mientras el envío esté en estado de Reservación puede editarlo. Una vez despa
 1. Ir a "Inventarios".
 2. Seleccionar "Reservaciones".
 3. Buscar la reservación que desea editar.
-4. Seleccionar "Editar.
+4. Seleccionar "Editar".
 
 Podrá modificar la referencia, fechas, transportista, items, cantidades, etiquetas, imagen y notas.
 
@@ -97,7 +97,7 @@ Podrá modificar la referencia, fechas, transportista, items, cantidades, etique
 1. Ir a "Inventarios".
 2. Seleccionar "Reservaciones".
 3. Buscar la reservación que desea imprimir.
-4. Seleccionar "Imprimir.
+4. Seleccionar "Imprimir".
 
 El documento incluye referencia, fechas, productos, cantidades y bodegas origen y destino.
 

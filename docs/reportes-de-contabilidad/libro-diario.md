@@ -11,7 +11,7 @@ El libro diario lo puede encontrar en:
 1. “Contabilidad”.
 2. “Transacciones”.
 
-Aquí podrá encontrar todas las operaciones de la empresa, incluyendo compras, ventas, pagos, gastos e ingresos. Los transacciones pueden ser ordenadas por ID de creación, Referencia, fecha, por nombre del beneficiario, por cuenta o por cantidad.
+Aquí podrá encontrar todas las operaciones de la empresa, incluyendo compras, ventas, pagos, gastos e ingresos. Las transacciones pueden ser ordenadas por ID de creación, referencia, fecha, nombre del beneficiario, cuenta o cantidad.
 
 <figure>
 
@@ -20,29 +20,29 @@ Aquí podrá encontrar todas las operaciones de la empresa, incluyendo compras, 
 <figcaption><a href="https://app.zauru.com/accounting/entries">{"https://app.zauru.com/accounting/entries"}</a></figcaption>
 </figure>
 
-Es el registro cronologico de todas las transacciones contables del mes y la base de la contabilidad, ya que permite verificar que todas las partidas esten cuadradas.
+Es el registro cronologico de todas las transacciones contables y la base de la contabilidad, ya que permite verificar que todas las partidas esten cuadradas.
 
 **Parametros**:
 
-- **Mes y año**: mes a reportar.
+- **Desde** y **Hasta**: rango de fechas; puede filtrar por fecha del asiento o por fecha de creación.
+- **Etiqueta** y **tipo de transacción**: opcionales, para acotar el listado (Todos, Ingresos, Egresos o Transferencias).
 
 **Informacion por transaccion**:
 
-- Numero de documento.
+- ID y numero de partida.
+- Referencia.
 - Fecha.
 - Beneficiario.
-- Cuenta debitada.
-- Cuenta acreditada.
+- Cuenta de origen y cuenta de destino.
 - Monto.
-- Debe/Haber en moneda local y extranjera.
-- Referencia.
-- Numero de factura.
+- Estado de auditoria, verificacion y conciliacion.
 
 **Versiones**:
 
-- **Libro diario estandar**: navegable con DataTables, permite busqueda y paginacion.
-- **Libro diario consolidado**: agrupa por tipo de documento y cuenta.
-- **Descarga Excel**: genera archivo Excel del libro diario completo.
+- **Transacciones**: listado navegable con DataTables, con busqueda y paginacion.
+- **Libro diario**: reporte mensual en Contabilidad > Reportes > Libro Diario. Muestra una fila por partida y una fila por cada cuenta afectada, con fecha, referencia, codigo y nombre de la cuenta, concepto, debe, haber, segunda moneda y tipo de cambio. Se filtra por mes y año.
+- **Libro diario consolidado**: reporte aparte, en Contabilidad > Reportes > Libro Diario Consolidado, que agrupa por tipo de documento y cuenta.
+- **Descarga Excel**: el reporte Libro Diario genera un archivo Excel del mes; la generacion se procesa en segundo plano.
 
 Con estas versiones podrá revisar el mes a su ritmo y descargar el detalle completo para compartirlo con su contador.
 

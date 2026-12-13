@@ -55,7 +55,6 @@ j. En este campo debe seleccionar las responsabilidades o el uso de esta agencia
 - Bodega: Una agencia en donde almacena su producto.
 - Punto de Venta: Una agencia donde vende sus productos o servicios.
 - Taller: Una agencia donde usted da algún tipo de soporte o garantía de sus productos.
-- Fábrica: Una agencia donde produce su producto.
 
 k. Marque esta opción si la agencia se utilizará para emitir cotizaciones (Quote).
 
@@ -124,9 +123,11 @@ Le deberán aparecer las opciones para crear una nueva categoría de agencias, l
 
 1. Colocar el nombre de la Categoría.
 
-2. Puede colocar una descripción de la Categoría.
+2. Puede seleccionar un empleado como supervisor de la Categoría.
 
-3. Presionar el botón de __Crear categoría de agencia__.
+3. Puede colocar una descripción de la Categoría.
+
+4. Presionar el botón de __Crear categoría de agencia__.
 
 <figure>
 
@@ -327,7 +328,7 @@ curl -v \
   https://app.zauru.com/settings/agencies/1.json
 ```
 
-En caso de exito, retorna un codigo HTTP `204 No Content` (sin cuerpo).
+En caso de exito, retorna un codigo HTTP `200 OK` (sin cuerpo).
 
 ### API de Categorías de Agencias
 

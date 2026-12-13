@@ -32,7 +32,7 @@ Los pasos para crear un presupuesto mensual son los siguientes:
 <figcaption><a href="https://app.zauru.com/accounting/budgets">{"https://app.zauru.com/accounting/budgets"}</a></figcaption>
 </figure>
 
-3. Seleccionar la pestana "Mensuales".
+3. Confirmar que esta seleccionada la pestana "Presupuestos" (la primera del listado).
 4. Seleccionar "Nuevo Presupuesto".
 
 <figure>
@@ -44,10 +44,10 @@ Los pasos para crear un presupuesto mensual son los siguientes:
 
 ### Campos del presupuesto
 
-- **Es ingreso**: active esta opcion si es un presupuesto de ingresos. Por defecto es un presupuesto de gastos.
+- **Tipo de presupuesto**: indique si es un presupuesto de ingresos o de gastos. Por defecto es un presupuesto de gastos.
 - **Mes y ano**: periodo que cubre el presupuesto.
 - **Referencia**: texto opcional para identificar el presupuesto.
-- **Extras**: monto adicional para imprevistos o margen (afecta el total pero no se distribuye en cuentas).
+- **Otros**: monto adicional para imprevistos o margen (afecta el total pero no se distribuye en cuentas).
 - **Detalle del presupuesto**: para cada rubro especifica:
   - **Cuenta**: cuenta contable individual, o grupo de cuenta (para agrupar varias cuentas).
   - **Monto**: cantidad presupuestada para ese rubro.
@@ -57,7 +57,7 @@ Los pasos para crear un presupuesto mensual son los siguientes:
 
 ### Agregar mas rubros
 
-Use los botones "+" para agregar un rubro adicional, "+2" para agregar dos rubros a la vez, o "+5" para agregar cinco.
+Use el boton "+" al final de la ultima fila para agregar un rubro adicional (se agrega uno por cada clic).
 
 ### Ver el presupuesto ejecutado
 
@@ -72,7 +72,7 @@ Al ver el detalle de un presupuesto, el sistema muestra:
 
 - **Agrupado**: cuentas que estan en el presupuesto, comparando el monto presupuestado vs. el monto ejecutado (gastos reales del mes).
 - **No agrupado**: gastos o ingresos del mes en cuentas que no estan incluidas en el presupuesto.
-- **Extras**: monto de imprevistos configurado.
+- **Otros**: monto de imprevistos configurado.
 - **Total presupuestado**: suma de todos los rubros mas extras.
 - **Total ejecutado**: suma de todos los gastos/ingresos reales del mes.
 
@@ -107,7 +107,7 @@ Para copiar un presupuesto al mes siguiente:
 1. En el listado de presupuestos, ubique el presupuesto que desea duplicar.
 2. Haga clic en "Duplicar".
 
-El sistema creara una copia exacta del presupuesto en el mes siguiente disponible (sin presupuesto existente) para el mismo tipo (ingreso o gasto). Esto es especialmente util para presupuestos que se mantienen similares mes a mes.
+El sistema creara una copia del presupuesto en el mes siguiente al ultimo mes que tenga presupuesto del mismo tipo (ingreso o gasto). Esto es especialmente util para presupuestos que se mantienen similares mes a mes.
 
 ## Presupuesto por etiqueta (Tagged Budget)
 
@@ -160,9 +160,9 @@ Por ejemplo, si tiene una categoria "Proyectos" con etiquetas "Proyecto A", "Pro
 
 ### Campos
 
-- **Es ingreso**: si es presupuesto de ingresos o gastos.
+- **Tipo de presupuesto**: indique si es de ingresos o de gastos.
 - **Categoria de etiqueta**: la categoria de etiquetas a presupuestar.
-- **Extras**: monto adicional para imprevistos.
+- **Otros**: monto adicional para imprevistos.
 - **Detalle**: cada linea del presupuesto puede ser:
   - Una etiqueta especifica (tag) con su monto.
   - Una subcategoria de etiquetas con su monto (abarca todas las etiquetas dentro de esa subcategoria).

@@ -4,7 +4,7 @@ sidebar_label: "Pagos Pendientes Agrupados por Vendedor y Cliente"
 sidebar_position: 58
 ---
 
-Si le toca revisar la cartera de todo el equipo, este reporte se la ordena por persona. Agrupa los pagos pendientes primero por vendedor y luego por cliente, para que cada quien vea de un vistazo qué le falta por cobrar.
+Si le toca revisar la cartera de todo el equipo, este reporte se la ordena por persona. Filtre por vendedor y obtendrá los pagos pendientes agrupados por cliente, con los datos de contacto de cada uno y el detalle de sus facturas abiertas.
 
 Para ingresar al reporte:
 

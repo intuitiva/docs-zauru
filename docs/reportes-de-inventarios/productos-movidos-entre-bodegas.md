@@ -10,7 +10,7 @@ Para generar el reporte:
 
 1. Ir a "Inventarios" > "Reportes".
 2. Seleccionar "Productos movidos entre bodegas".
-3. Seleccionar las bodegas y el tipo de fecha.
+3. Seleccionar la bodega origen, la bodega destino, la fecha de inicio, la cantidad de dias y el tipo de fecha.
 
 <figure>
 
@@ -24,9 +24,13 @@ Para generar el reporte:
 **Filtros**:
 
 - **Bodega origen**: bodega desde donde salen los productos.
-- **Bodega destino**: bodega hacia donde van los productos.
-- **Tipo de fecha**: fecha de entrega (delivered_at) o fecha planificada de entrega (planned_delivery).
+- **Bodega destino**: bodega hacia donde van los productos, o todas.
+- **Fecha de inicio**: primer dia del periodo a consultar.
+- **Dias**: cantidad de dias a mostrar, de 1 a 31.
+- **Tipo de fecha**: fecha de entrega (automatica) o fecha planificada de entrega (manual).
 
-**Columnas**: dia, producto, cantidad movida.
+**Columnas**: categoria, producto, una columna por cada dia del periodo con la cantidad movida, total de cantidad y costo total.
+
+**Exportacion**: disponible en formato XLS.
 
 Con este detalle día a día, las transferencias internas dejan de ser una duda y pasan a ser un registro confiable.

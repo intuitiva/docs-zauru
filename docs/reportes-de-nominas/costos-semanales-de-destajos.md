@@ -4,7 +4,7 @@ sidebar_label: "Costos Semanales de Destajos"
 sidebar_position: 2
 ---
 
-¿Cuánto le está costando cada tipo de destajo semana a semana? Si quiere identificar qué tareas pesan más en el gasto o comparar una semana contra la anterior, este reporte le agrupa el costo de los destajos por tipo de tarea para cada semana del rango que elija.
+¿Cuánto le está costando cada tipo de destajo semana a semana? Si quiere identificar qué tareas pesan más en el gasto o comparar una semana contra la anterior, este reporte le agrupa el costo de los destajos por tipo de tarea para la semana que elija.
 
 Para ingresar al reporte:
 
@@ -21,6 +21,9 @@ Para ingresar al reporte:
 
 **Parametros**:
 
-- Rango de fechas.
+- Semana.
+- Ubicación.
+
+**Opcion de exportacion**: descarga en Excel (XLS).
 
 Es una forma sencilla de ver hacia dónde se va el dinero de sus destajos y planear con calma las próximas semanas.

@@ -33,7 +33,7 @@ Si quiere saber en todo momento cuánto dinero entra, cuánto sale y dónde est�
 
 9. **[Conciliación bancaria](/contabilidad/conciliacion-bancaria)**: comparación entre el estado de cuenta del banco y los registros en Zauru, identificando cheques en circulación y partidas no registradas. Permite cerrar conciliaciones y generar reportes.
 10. **[Enlazar partidas (reconciliar)](/contabilidad/reconciliar-partidas)**: vinculación de transacciones relacionadas (ej. factura con su pago) para llevar un control detallado de cuentas por cobrar y por pagar.
-11. **[Verificar partidas contables](/contabilidad/verificar-partidas-contables)**: marcado de transacciones como verificadas para evitar su edición o borrado posterior, facilitando la auditoría contra estados de cuenta.
+11. **[Verificar partidas contables](/contabilidad/verificar-partidas-contables)**: marcado de transacciones como verificadas para evitar su borrado posterior, facilitando la auditoría contra estados de cuenta.
 
 ## Presupuestos
 

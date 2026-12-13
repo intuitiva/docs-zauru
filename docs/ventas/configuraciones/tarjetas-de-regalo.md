@@ -4,7 +4,7 @@ sidebar_label: "Tarjetas de Regalo"
 sidebar_position: 5
 ---
 
-Piense en el cliente que quiere regalar algo pero prefiere que el agasajado elija, o en la temporada en la que todos buscan un detalle para regalar: ahí entran las tarjetas de regalo, que permiten a los clientes adquirir un saldo prepagado que puede ser utilizado posteriormente como método de pago en facturas y órdenes de venta. Este tutorial le muestra cómo configurar los tipos de tarjeta de regalo y cómo administrar las tarjetas emitidas.
+Piense en el cliente que quiere regalar algo pero prefiere que el agasajado elija, o en la temporada en la que todos buscan un detalle para regalar: ahí entran las tarjetas de regalo, que permiten a los clientes adquirir un saldo prepagado que se puede canjear como descuento en facturas y órdenes de venta. Este tutorial le muestra cómo configurar los tipos de tarjeta de regalo y cómo administrar las tarjetas emitidas.
 
 ---
 
@@ -28,12 +28,12 @@ Para consultar la lista de tipos de tarjeta de regalo:
 </figure>
 
 En esta vista podrá ver:
-- El nombre del tipo de tarjeta.
-- El valor fijo configurado (si aplica).
-- La moneda en la que opera.
-- El código del tipo de tarjeta.
-- El estado (activo/inactivo).
-- El stock disponible del ítem asociado en bodega.
+- El **nombre** del tipo de tarjeta.
+- El **valor fijo** configurado o la indicación de que el valor es variable.
+- El **código** del tipo de tarjeta.
+- El **estado** (activo/inactivo).
+- El **ítem asociado**.
+- El **stock** disponible del ítem asociado en bodega.
 
 ### Crear un Nuevo Tipo de Tarjeta de Regalo
 
@@ -55,7 +55,7 @@ a. **Activo**: Marque esta opción para que el tipo de tarjeta esté disponible 
 
 b. **Nombre**: Coloque el nombre del tipo de tarjeta de regalo (ej. "Gift Card Navideña", "Tarjeta de Regalo Corporativa").
 
-c. **Ítem asociado**: Seleccione el ítem/producto que representa físicamente la tarjeta de regalo. Este ítem debe ser de tipo **no vendible** y **almacenable** (product_type: 1), y debe estar previamente creado en el módulo de inventario.
+c. **Ítem asociado**: Seleccione el ítem/producto que representa físicamente la tarjeta de regalo. Este ítem debe ser **no vendible**, **almacenable** y de tipo producto normal, y debe estar previamente creado en el módulo de inventario.
 
 d. **Código**: Coloque un código único para identificar el tipo de tarjeta de regalo.
 
@@ -106,7 +106,8 @@ Las tarjetas de regalo pueden filtrarse por estado:
 - **Todas**: Muestra todas las tarjetas sin filtrar.
 
 Para cada tarjeta se muestra:
-- El número de identificación (ID).
+- El ID.
+- El código de la tarjeta.
 - El tipo de tarjeta de regalo.
 - El saldo actual disponible.
 - La fecha de creación.
@@ -132,29 +133,28 @@ En la página de detalles podrá ver:
 <figcaption><a href="https://app.zauru.com/sales/gift_cards/:id">{"https://app.zauru.com/sales/gift_cards/:id"}</a></figcaption>
 </figure>
 
-### Consultar Saldo de una Tarjeta de Regalo (Lookup)
+### Consultar Saldo de una Tarjeta de Regalo
 
-Para consultar rápidamente el saldo y estado de una tarjeta de regalo por su número de identificación:
+La consulta de saldo se hace al momento de canjear la tarjeta en una factura u orden de venta:
 
-1. Ir a **"Ventas"** > **"Tarjetas de Regalo"**.
-2. Utilizar el campo de búsqueda por número de identificación.
+1. Abra el detalle de la factura u orden de venta.
+2. Presione **"Canjear tarjeta de regalo"**.
+3. Escriba el número de identificación de la tarjeta y presione **"Validar"**.
 
-El sistema retornará la información de la tarjeta si es válida:
-- Número de identificación.
-- Saldo disponible.
-- Tipo de tarjeta de regalo.
-- Factura original.
-
-Si la tarjeta no es válida, se mostrará un mensaje indicando el motivo (tarjeta no encontrada, anulada, sin saldo, no emitida).
+El sistema mostrará el **tipo de tarjeta de regalo** y el **saldo disponible** si la tarjeta es válida. Si la tarjeta no es válida, se mostrará un mensaje indicando el motivo (tarjeta no encontrada, anulada, sin saldo, no emitida).
 
 ### Redimir una Tarjeta de Regalo
 
-Para redimir (usar) una tarjeta de regalo como método de pago en una factura:
+Para redimir (usar) una tarjeta de regalo en una factura u orden de venta:
 
-1. Al momento de crear un pago para una factura u orden de venta, seleccione un método de pago configurado para aceptar tarjetas de regalo.
-2. Durante el proceso de pago, el sistema aplicará automáticamente el saldo de la tarjeta de regalo si corresponde.
+1. Abra el detalle de la factura u orden de venta y ubique la fila de descuento por tarjeta de regalo.
+2. Presione **"Canjear tarjeta de regalo"**.
+3. Escriba el número de identificación de la tarjeta y presione **"Validar"**.
+4. Indique el **monto a canjear** (no puede superar el saldo disponible) y presione **"Aplicar"**.
 
-Con esto, la tarjeta de regalo fluye de punta a punta: se configura el tipo, se emite automáticamente al venderla y se redime cuando el cliente la usa para pagar. Cualquier duda sobre el saldo de una tarjeta se resuelve al instante con la búsqueda por número de identificación.
+El saldo se descuenta del total de la factura y la tarjeta queda registrada como descuento en el documento.
+
+Con esto, la tarjeta de regalo fluye de punta a punta: se configura el tipo, se emite automáticamente al venderla y se redime cuando el cliente la usa para pagar. Cualquier duda sobre el saldo de una tarjeta se resuelve al instante validando su número de identificación al momento de canjearla.
 
 ---
 
@@ -200,10 +200,7 @@ curl -v \
   https://app.zauru.com/sales/settings/gift_card_types/1.json
 ```
 
-Esto devolverá un JSON similar a este:
-```json
-{}
-```
+Esto devolverá un JSON con los datos del tipo de tarjeta, con la misma estructura del ejemplo anterior.
 
 ### Obtener plantilla para crear un tipo de tarjeta de regalo
 ```bash
@@ -290,10 +287,7 @@ curl -v \
   https://app.zauru.com/sales/settings/gift_card_types/1.json
 ```
 
-Esto devolverá un JSON similar a este:
-```json
-{}
-```
+En caso de éxito, retorna un código HTTP `204 No Content` (sin cuerpo).
 
 ### Eliminar un tipo de tarjeta de regalo
 ```bash
@@ -351,7 +345,4 @@ curl -v \
   https://app.zauru.com/sales/gift_cards/1.json
 ```
 
-Esto devolverá un JSON similar a este:
-```json
-{}
-```
+Esto devolverá un JSON con los datos de la tarjeta de regalo.

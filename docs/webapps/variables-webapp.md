@@ -16,7 +16,7 @@ El listado de variables es el siguiente:
 
 ## Nueva variable para webapp
 
-Hay campos adicionales que pueden servir para tipificar el valor de la variable, los únicos campos oblicagorios son nombre, clase y valor.
+Hay campos adicionales que pueden servir para tipificar el valor de la variable; los únicos campos obligatorios son nombre y clase.
 <figure>
 
 ![webapp vars new](/img/webapps/variables-webapp-2.png)
@@ -220,7 +220,18 @@ curl -v \
   https://app.zauru.com/apps/webapp_vars/3/edit.json
 ```
 
-Esto devolverá un JSON similar a este:
+Esto devolverá un JSON similar a este, con los datos de la variable:
 ```json
-{}
+{
+  "created_at": "2019-07-16T20:05:49Z",
+  "creator": "Programador Estrella",
+  "description": "otra prueba mas",
+  "entity_id": 1,
+  "id": 3,
+  "kind": "Entero",
+  "name": "tercera_variable_v2",
+  "updated_at": "2019-07-16T20:06:12Z",
+  "user_id": null,
+  "value": "122334"
+}
 ```

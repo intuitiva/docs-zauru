@@ -6,10 +6,10 @@ unlisted: true
 
 Pagos recibidos, saldos pendientes, aging, cobradores y cheques.
 
-- **[Pagos Mensuales por Vendedor](/reportes-de-ventas/pagos-mensuales-por-vendedor)**: Agrupa por vendedor los pagos recibidos en el mes.
+- **[Pagos Mensuales por Vendedor](/reportes-de-ventas/pagos-mensuales-por-vendedor)**: Agrupa por vendedor los pagos recibidos en el rango de fechas elegido.
 - **[Pagos por Cobrador (Charger)](/reportes-de-ventas/pagos-por-cobrador)**: Muestra los pagos procesados por cada cobrador en un rango de fechas.
 - **[Ítems Mensuales Pagados](/reportes-de-ventas/items-mensuales-pagados)**: Analiza mes a mes los ítems de facturas ya pagadas.
-- **[Pagos Pendientes de Clientes (Aging)](/reportes-de-ventas/pagos-pendientes-de-clientes-aging)**: Segmenta los saldos pendientes por antigüedad: 0-30, 31-60, 61-90 y más de 90 días.
+- **[Pagos Pendientes de Clientes (Aging)](/reportes-de-ventas/pagos-pendientes-de-clientes-aging)**: Segmenta los saldos pendientes por antigüedad en tramos configurables alrededor de la fecha de hoy (por defecto, tramos de 15 días).
 - **[Pagos Pendientes Detallados de Clientes](/reportes-de-ventas/pagos-pendientes-detallados-de-clientes)**: Muestra una fila por factura pendiente, con los datos del cliente y su antigüedad.
 - **[Pagos Pendientes de Clientes a una Fecha](/reportes-de-ventas/pagos-pendientes-de-clientes-a-una-fecha)**: Reconstruye el aging de pagos pendientes a la fecha elegida.
 - **[Pagos Pendientes de Clientes Incluyendo Órdenes](/reportes-de-ventas/pagos-pendientes-de-clientes-incluyendo-ordenes)**: Suma las órdenes de venta no facturadas a los pagos pendientes de clientes.
@@ -22,7 +22,7 @@ Pagos recibidos, saldos pendientes, aging, cobradores y cheques.
 - **[Pagos Pendientes por Etiqueta de Cliente y Vendedor](/reportes-de-ventas/pagos-pendientes-por-etiqueta-de-cliente-y-vendedor)**: Agrupa los pagos pendientes por etiqueta de cliente y vendedor.
 - **[Pagos Diarios por Método de Pago](/reportes-de-ventas/pagos-diarios-por-metodo-de-pago)**: Muestra los pagos de cada día del mes, separados por método de pago.
 - **[Métodos de Pago por Cobrador en Fecha](/reportes-de-ventas/metodos-de-pago-por-cobrador-en-fecha)**: Muestra los métodos de pago utilizados por cada cobrador en un rango de fechas.
-- **[Detalle de Ventas con Pagos](/reportes-de-ventas/detalle-de-ventas-con-pagos)**: Cruza cada venta con sus pagos y muestra el estado de cada factura.
+- **[Detalle de Ventas con Pagos](/reportes-de-ventas/detalle-de-ventas-con-pagos)**: Cruza cada venta con sus ítems y los métodos de pago asociados a cada factura.
 - **[Reporte de Cheques](/reportes-de-ventas/reporte-de-cheques)**: Muestra los cheques pendientes de cobro y su estado.
 - **[Montos de Facturas en Aging Detallado](/reportes-de-ventas/montos-de-facturas-en-aging-detallado)**: Desglosa por antigüedad los montos de las facturas pendientes.
 - **[Subtotales en Aging Detallado](/reportes-de-ventas/subtotales-en-aging-detallado)**: Organiza la cartera en tramos de tiempo con subtotales por categoría.

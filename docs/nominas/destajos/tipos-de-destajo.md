@@ -24,16 +24,18 @@ Para gestionar tipos de destajo:
 </figure>
 
 - **Activo**: marcar para que este disponible.
+- **Código**: código del tipo de destajo (obligatorio).
 - **Nombre**: nombre del tipo de destajo (ej. "Corte de cafe", "Siembra", "Limpieza de terreno").
 - **Valor**: pago por unidad de trabajo realizada.
 - **Unidad de medida**: unidad en que se mide el trabajo (ej. "quintal", "tarea", "hectarea", "unidad").
+- **Descripción**: texto libre para detallar la tarea.
 - **Cuenta contable**: cuenta de gasto asociada al destajo.
 - **Grupo de tipo de destajo**: agrupacion para organizacion y reportes.
 - **Incluye bonificacion**: si se marca, el valor del destajo ya incluye la bonificacion mensual.
 - **Forzar bonificacion de semana completa**: si se marca, fuerza el calculo de bonificacion para empleados que completan la semana laboral completa con destajos.
 - **Es hora extra**: si se marca, el destajo se considera como pago de horas extra.
 
-3. Hacer clic en **"Guardar"**.
+3. Hacer clic en **"Crear tipo de destajo"**.
 
 ## Exportar tipos de destajo
 

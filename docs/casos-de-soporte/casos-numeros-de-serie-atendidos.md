@@ -17,7 +17,7 @@ Para registrar un numero de serie cuando usted crea un caso, primero debe coloca
 <figcaption><a href="https://app.zauru.com/support/cases/new">{"https://app.zauru.com/support/cases/new"}</a></figcaption>
 </figure>
 
-Luego de refrescar, podra seleccionar el numero de serie del producto que el cliente compro. Solo le apareceran los numeros de serie que ese cliente haya comprado.
+Luego de refrescar, podra seleccionar el numero de serie del producto que el cliente compro. El buscador le muestra los numeros de serie que ya fueron vendidos y se encuentran en la bodega de los clientes.
 
 <figure>
 
@@ -50,7 +50,6 @@ Para ver el registro de los numeros de serie atendidos debera seleccionar **"Num
 
 En este listado podra ver:
 - **Numero de Serie** (ID interno)
-- **Orden** asociada
 - **Nombre** del numero de serie
 - **Item** (producto) asociado
 - **Descripcion**
@@ -71,27 +70,14 @@ Para ver el detalle de un numero de serie atendido:
 <figcaption><a href="https://app.zauru.com/support/serials_attended/:id">{"https://app.zauru.com/support/serials_attended/:id"}</a></figcaption>
 </figure>
 
-En la pagina de detalle podra ver:
+En la pagina de detalle podra ver los datos del numero de serie y, debajo, el listado de todos los casos de soporte en los que este numero de serie ha sido atendido. En cada fila, ademas de los datos del caso, se muestra:
 
-### Casos Asociados
-
-Listado de todos los casos de soporte en los que este numero de serie ha sido atendido.
-
-### Costo de Suministros por Caso
-
-Para cada caso, se muestra el **costo de los suministros** (productos) utilizados, calculado a partir del costo promedio de los items facturados.
-
-### Costo de Horas de Agentes por Caso
-
-Para cada caso, se muestra el **costo de las horas de trabajo** de los agentes de soporte, calculado como:
-
-- Horas ordinarias x tarifa horaria ordinaria
-- + Horas extraordinarias diurnas x tarifa horaria diurna
-- + Horas extraordinarias nocturnas x tarifa horaria nocturna
-
-### Total de Ordenes de Compra por Caso
-
-Para cada caso, se muestra el **total de las ordenes de compra** asociadas.
+- **Costo de Suministros**: costo de los suministros (productos) utilizados, calculado a partir del costo promedio de los items facturados.
+- **Costo de Horas**: costo de las horas de trabajo de los agentes de soporte, calculado como:
+  - Horas ordinarias x tarifa horaria ordinaria
+  - + Horas extraordinarias diurnas x tarifa horaria diurna
+  - + Horas extraordinarias nocturnas x tarifa horaria nocturna
+- **Total de Ordenes de Compra**: total de las ordenes de compra asociadas al caso.
 
 Esta informacion le permite evaluar el costo total de atencion de un numero de serie a lo largo de su vida util.
 

@@ -15,4 +15,4 @@ sidebar_position: 0
 - **[Categorías de etiquetas](/reportes-de-contabilidad/grupo-categorias-de-etiquetas)**: Resultados consolidados por categoría de etiqueta.
 - **[Beneficiarios](/reportes-de-contabilidad/grupo-beneficiarios)**: Movimientos y pagos pendientes de proveedores o clientes en una cuenta.
 - **[General](/reportes-de-contabilidad/grupo-general)**: Activos correlativos imprimibles para ubicar comprobantes.
-- **[Auditoría del sistema](/reportes-de-contabilidad/grupo-auditoria-del-sistema)**: Verificación de transacciones creadas en el mes.
+- **[Auditoría del sistema](/reportes-de-contabilidad/grupo-auditoria-del-sistema)**: Transacciones de una cuenta en el mes, con su estado de verificación y su saldo.

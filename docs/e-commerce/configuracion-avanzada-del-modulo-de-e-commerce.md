@@ -16,7 +16,7 @@ Si ya preparó Zauru para conectarlo a su tienda en línea, este es el siguiente
 ## Parámetros de configuración
 
 ### Método de pago predeterminado
-El método de pago que se asignará automáticamente al pago que se genera cuando se procesa un pedido de e-commerce. Se selecciona de la lista de métodos de pago activos de la entidad.
+El método de pago que se asignará al pago que se genera cuando se procesa un pedido de e-commerce, siempre que el pedido no indique un método de pago propio. Se selecciona de la lista de métodos de pago activos de la entidad.
 
 Este valor se almacena en la variable `ecommerce_payment_method_id`.
 
@@ -42,9 +42,14 @@ El empleado vendedor que se asignará a las órdenes de venta generadas desde pe
 Este valor se almacena en la variable `ecommerce_seller_id`.
 
 ### Forzar que los pedidos requieran envío
-Cuando se activa esta opción, todos los pedidos de e-commerce requerirán que se generen envíos entre bodegas antes de poder crear la orden de venta, incluso si la bodega de origen y destino son la misma. Esto es útil para mantener trazabilidad del movimiento de inventario.
+Cuando se activa esta opción, todas las órdenes de venta generadas desde pedidos de e-commerce quedarán marcadas como que requieren envío, aunque la bodega de origen y la de destino sean la misma. Esto es útil para mantener trazabilidad del movimiento de inventario.
 
 Este valor se almacena en la variable `ecommerce_force_needs_delivery` como booleano (`"1"` = activado, `"0"` = desactivado).
+
+### Entregar automáticamente los envíos de abastecimiento
+Los envíos que se generan entre bodegas para abastecer la bodega de despacho se registran y, con esta opción activada, se entregan de inmediato. Si se deja desactivada, los envíos quedan registrados sin entregar.
+
+Este valor se almacena en la variable `ecommerce_auto_deliver_stock_shipments` como booleano (`"1"` = activado, `"0"` = desactivado).
 
 ### Permitir pagos sin confirmar
 Cuando se activa esta opción, los pagos que se generen al procesar un pedido de e-commerce se registrarán sin necesidad de estar confirmados. Esto permite que el flujo de procesamiento no se detenga esperando confirmación bancaria.

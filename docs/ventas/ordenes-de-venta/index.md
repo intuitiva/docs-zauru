@@ -86,7 +86,7 @@ e. Regalar
 
 f. Cobrar
 
-g. Emitir factura rápida: genera la factura de inmediato con la fecha del día, sin pasar por el formulario de factura.
+g. Emitir factura rápida: aparece en los detalles de la orden (no en el listado) y genera la factura de inmediato con la fecha del día, sin pasar por el formulario de factura.
 
 <figure>
 
@@ -113,7 +113,7 @@ Para marcar una orden de venta como regalo:
 1. Ir a **"Ventas"** > **"Órdenes"**.
 2. Hacer click sobre **"Regalar"** en la orden.
 
-Esto marcará la orden como regalo y se reflejará en la factura resultante.
+Esto emite la orden como factura con un descuento del 100 %, es decir, con total cero.
 
 ### Exportar Órdenes de Venta
 
@@ -121,7 +121,7 @@ Puede exportar todas las órdenes de venta abiertas a formato XLS desde el lista
 
 ### Exportación Consolidada de Órdenes
 
-Además de la exportación estándar, Zauru permite generar una exportación consolidada de órdenes de venta en formato XLS desde la vista de órdenes. Esta exportación agrupa las órdenes por criterios específicos y es útil para análisis y reportes operativos.
+Además de la exportación estándar, Zauru permite generar una exportación consolidada en formato XLS desde los detalles de una orden que forma parte de una consolidación (ver [Consolidar Ordenes](/ventas/consolidad-ordenes)). Esta exportación incluye el detalle de las órdenes que integran la consolidación y es útil para análisis y reportes operativos.
 
 ### Consultar Órdenes Anuladas
 

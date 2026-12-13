@@ -18,9 +18,8 @@ El detalle muestra:
 
 ### Resumen de la nómina
 
-- Fechas de inicio y fin de la nómina.
-- Días pagados en el periodo.
-- Tipo de calendario de pago.
+- **Fechas de inicio y fin de la nómina.**
+- **Días pagados en el periodo** y **tipo de calendario de pago** (solo en nóminas de ciclo regular; las nóminas fuera de ciclo no muestran estos dos datos).
 
 ### Datos del empleado
 
@@ -38,8 +37,8 @@ Tabla principal con el desglose completo de la nómina individual. Cada fila mue
 **Componentes fijos** (para nóminas en ciclo regular):
 
 - **Salario**: monto del salario base del periodo. Para frecuencia semanal y catorcenal, muestra también los días con destajo bonificado.
-- **Horas extra**: monto por horas extra trabajadas, con la cantidad de horas y la tarifa horaria.
-- **Jornada nocturna**: monto por horas nocturnas trabajadas, con la cantidad de horas y la tarifa horaria.
+- **Horas extra**: monto por horas extra trabajadas, con la cantidad de horas y la referencia.
+- **Jornada nocturna**: monto por horas nocturnas trabajadas, con la cantidad de horas y la referencia.
 - **Bonificación**: monto de la bonificación mensual obligatoria (si está habilitada para el puesto).
 - **Comisiones por ventas**: monto de comisiones (si están habilitadas para el puesto).
 
@@ -136,7 +135,7 @@ Usar los botones **"+"**, **"+2"** y **"+5"** para agregar filas de beneficios o
 4. En **"Información Adicional"**, agregar un **"Memo"** si hace falta.
 5. Hacer clic en **"Crear Planillas"**.
 
-Al guardar, el sistema calcula todos los montos a partir del contrato, los beneficios, las deducciones y los incidentes, y genera las partidas contables correspondientes (salvo que la configuración **"NO generar partidas contables en Nóminas"** esté activa).
+Al guardar, el sistema calcula todos los montos a partir del contrato, los beneficios, las deducciones y los incidentes. Las partidas contables se generan al aprobar o pagar la nómina del periodo (salvo que la configuración **"NO generar partidas contables en Nóminas"** esté activa).
 
 ## Editar una nómina individual
 

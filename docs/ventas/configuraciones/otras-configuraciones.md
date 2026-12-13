@@ -78,7 +78,7 @@ Las variables configurables incluyen:
 - **Política de generación de órdenes de producción**: Define cuándo se generan órdenes de producción.
 - **Precios finales editables en precios unitarios flexibles**: Permite editar el precio final al facturar.
 - **Deshabilitar validación de crédito suficiente**: Permite emitir facturas por sobre el límite de crédito.
-- **Habilitar validación de costo vs precio**: Alerta cuando el precio de venta es menor al costo.
+- **Habilitar validación de costo vs precio**: Impide emitir la factura cuando el costo es menor al precio.
 - **Habilitar etiquetas en detalles de factura**: Permite agregar tags en las líneas de la factura.
 - **Ocultar parámetro de sujeto a impuestos**: Oculta la opción de factura sujeta a impuestos.
 - **Valor predeterminado de sujeto a impuestos**: Define si las facturas nuevas son sujetas a impuestos por defecto.
@@ -110,12 +110,12 @@ Las variables configurables incluyen:
 - **Usuario, contraseña y contraseña extra**: Credenciales para el servicio FEL.
 - **Usuario, contraseña y contraseña extra (pruebas)**: Credenciales para modo prueba.
 - **Certificado PFX y contraseña**: Firma electrónica para facturación.
-- **Ajuste de número de secuencia**: Para ajustar la numeración en El Salvador.
+- **Ajuste de número de secuencia**: Para ajustar la numeración en El Salvador, Costa Rica y República Dominicana.
 - **Habilitar pruebas de contingencia**: Permite probar el modo contingencia.
 - **Registrar pago por IVA retenido**: Activa registro de pagos de IVA retenido.
 - **Método de pago para IVA retenido**: Método para pagos de IVA retenido.
 - **Campos extra 1-7**: Campos adicionales para requerimientos específicos del certificador.
-- **Prorratear descuentos de línea**: Distribuye descuentos entre líneas de la factura.
+- **Prorratear descuentos de línea**: Distribuye descuentos entre líneas de la factura (disponible en empresas de Guatemala).
 - **Código de escenario exento**: Para facturación de ítems exentos (medicinas, vehículos).
 - **Código de escenario de cliente exento**: Para clientes exentos (maquilas, zonas francas).
 - **Manipulación de XML antes del envío**: Opciones de transformación del XML.

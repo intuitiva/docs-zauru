@@ -4,7 +4,7 @@ sidebar_label: "Ítems Vendidos entre Fechas"
 sidebar_position: 25
 ---
 
-Cuando su jefe pide las cifras del mes, este reporte le da el detalle completo de todo lo vendido en el rango de fechas que usted elija. Incluye cantidades, precios, costos y márgenes por ítem, para que sepa no solo cuánto vendió, sino cuánto ganó.
+Cuando su jefe pide las cifras del mes, este reporte le da el detalle completo de todo lo vendido en el rango de fechas que usted elija. Incluye cantidades, precios y ventas por ítem, y muestra el total vendido, el costo total y el margen bruto del período, para que sepa no solo cuánto vendió, sino cuánto ganó.
 
 Para ingresar al reporte:
 

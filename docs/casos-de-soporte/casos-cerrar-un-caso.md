@@ -21,7 +21,7 @@ Al cerrar el caso, el sistema automaticamente:
 - Cambia el estado del caso a **cerrado**.
 - Registra la **fecha de cierre** (`closed_at`).
 - Registra al **usuario que cerro** el caso (`closer_id`).
-- Si las facturas del caso aun no han sido emitidas, permanecen en estado no emitido.
+- Las facturas del caso que aun no se han emitido se emiten automaticamente al cerrarlo.
 
 Le aparecera un mensaje de exito en la pantalla, y ahora el caso lo podra encontrar en **"Casos Cerrados"**.
 
@@ -32,7 +32,7 @@ Le aparecera un mensaje de exito en la pantalla, y ahora el caso lo podra encont
 <figcaption><a href="https://app.zauru.com/support/closed_cases">{"https://app.zauru.com/support/closed_cases"}</a></figcaption>
 </figure>
 
-Con el caso cerrado, su equipo ya no se confundirá con atenciones que en realidad terminaron. Si el caso dejó facturas sin emitir, el siguiente paso natural es facturarlas y cobrarlas; de lo contrario, el caso queda archivado y listo para consultarse en el historial de casos cerrados.
+Con el caso cerrado, su equipo ya no se confundirá con atenciones que en realidad terminaron. Las facturas del caso quedan emitidas y, si tienen saldo, pendientes de cobro; el caso queda archivado y listo para consultarse en el historial de casos cerrados.
 
 ## API (llamadas desde sistemas externos)
 

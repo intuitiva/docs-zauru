@@ -4,7 +4,7 @@ sidebar_label: "Importaciones de Datos"
 sidebar_position: 10
 ---
 
-Cuando comienza a usar Zauru, es normal llegar con cientos de productos, clientes o empleados ya registrados en hojas de Excel. Las importaciones de datos le permiten subirlos de forma masiva desde archivos CSV o XLS, con un sistema de mapeo flexible que le permite indicar qué columna de su archivo corresponde a qué campo de Zauru. Además, puede validar cada fila antes de importarla definitivamente, para corregir errores sin ensuciar su información.
+Cuando comienza a usar Zauru, es normal llegar con cientos de productos, clientes o empleados ya registrados en hojas de Excel. Las importaciones de datos le permiten subirlos de forma masiva desde archivos Excel (XLSX) o CSV, con un sistema de mapeo flexible que le permite indicar qué columna de su archivo corresponde a qué campo de Zauru. Además, puede validar cada fila antes de importarla definitivamente, para corregir errores sin ensuciar su información.
 
 ## Tipos de Documentos Soportados para Importación
 
@@ -21,6 +21,9 @@ Zauru soporta la importación de los siguientes tipos de documentos:
 - **Crear Contratos de Trabajo:** Importa contratos de trabajo para empleados existentes.
 - **Crear Empleados y Contratos de Trabajo:** Importa empleados nuevos junto con sus contratos de trabajo.
 - **Crear Gastos:** Importa gastos (detalles de órdenes de compra con cuentas contables).
+- **Crear Incidentes:** Importa incidentes de nómina (llegadas tarde, ausencias, adelantos) para empleados existentes.
+- **Crear Paquetes con Precios:** Importa paquetes (conjuntos de productos) con sus precios de venta.
+- **Actualizar Paquetes:** Actualiza campos de paquetes existentes.
 
 ## Nueva Importación de Datos
 
@@ -41,13 +44,13 @@ Le deberán aparecer las opciones para crear una nueva importación:
 
 a. Seleccione el tipo de documento que desea importar de la lista desplegable.
 
-b. Si el tipo de documento lo requiere (por ejemplo, "Reemplazar Movimientos" o "Reemplazar Detalles de Órdenes de Compra"), deberá seleccionar el objeto padre al que se asociarán los datos importados.
+b. Si el tipo de documento lo requiere (por ejemplo, "Reemplazar Movimientos" o "Reemplazar Detalles de Órdenes de Compra"), inicie la importación desde el documento correspondiente (el envío o la orden de compra) usando su enlace de importación; el objeto padre al que se asociarán los datos aparecerá indicado en esta pantalla.
 
-c. Adjunte el archivo Excel (CSV o XLS) que contiene los datos a importar.
+c. Adjunte el archivo Excel (XLSX) o CSV que contiene los datos a importar.
 
 d. Puede agregar una nota o memo para identificar esta importación.
 
-e. Presione "Crear Data import" para iniciar el proceso.
+e. Presione "Crear importación de datos" para iniciar el proceso.
 
 <figure>
 
@@ -60,11 +63,11 @@ e. Presione "Crear Data import" para iniciar el proceso.
 
 ## Mapeo de Columnas
 
-Después de crear la importación, Zauru procesará el archivo y le mostrará una tabla con las primeras filas de datos y un panel para mapear las columnas de su archivo a los campos de Zauru.
+Después de crear la importación, Zauru preparará el archivo en segundo plano: mientras tanto verá un aviso de que la importación se está preparando y, cuando termine, la pantalla mostrará una tabla con las filas de datos y una lista desplegable de mapeo en el encabezado de cada columna.
 
 Los pasos para mapear las columnas son:
 
-1. Para cada columna de su archivo, seleccione en el panel derecho el campo de Zauru al que corresponde.
+1. Para cada columna de su archivo, seleccione en el encabezado de esa columna el campo de Zauru al que corresponde.
 
 2. Todos los campos disponibles para el tipo de documento seleccionado aparecerán en la lista desplegable.
 
@@ -79,15 +82,15 @@ Los pasos para mapear las columnas son:
 <figcaption><a href="https://app.zauru.com/settings/data_imports/:id/edit_data">{"https://app.zauru.com/settings/data_imports/:id/edit_data"}</a></figcaption>
 </figure>
 
-Una vez mapeadas las columnas, presione "Actualizar Data import" para guardar la configuración de mapeo.
+El mapeo de cada columna se guarda automáticamente al seleccionarlo; no hay que presionar ningún botón para guardarlo.
 
 ## Gestión de Datos
 
 En la vista de edición de datos usted podrá:
 
-1. **Validar filas individualmente:** Cada fila puede ser validada para verificar que los datos cumplen con las reglas del modelo. Las filas validadas aparecerán marcadas.
+1. **Validar filas:** Presione "Validar" para validar todas las filas pendientes. Las filas válidas se marcan y las que tienen errores muestran el mensaje correspondiente.
 
-2. **Importar filas individualmente:** Una vez validada una fila, puede importarla para crear o actualizar el registro en Zauru.
+2. **Importar filas:** Una vez validadas, presione "Importar" para crear o actualizar los registros en Zauru. El botón procesa las filas validadas.
 
 3. **Editar datos de filas:** Puede modificar los valores de cualquier celda antes de importar.
 
@@ -112,11 +115,11 @@ El flujo de trabajo recomendado para una importación exitosa es:
 
 2. Mapee las columnas de su archivo a los campos de Zauru.
 
-3. Valide las filas una por una para detectar errores. Las filas con errores mostrarán los mensajes correspondientes para que pueda corregirlos.
+3. Presione "Validar" para validar las filas pendientes y detectar errores. Las filas con errores mostrarán los mensajes correspondientes para que pueda corregirlos.
 
 4. Corrija los datos de las filas que tengan errores.
 
-5. Importe las filas validadas una por una o en lote.
+5. Presione "Importar" para importar las filas validadas.
 
 6. Verifique en el módulo correspondiente que los datos se hayan importado correctamente.
 
@@ -339,7 +342,7 @@ curl -v \
 Esto devolverá un JSON similar a este:
 ```json
 {
-  "status": "ok"
+  "updated": true
 }
 ```
 
@@ -359,7 +362,8 @@ curl -v \
 Esto devolverá un JSON similar a este:
 ```json
 {
-  "status": "ok"
+  "valid": true,
+  "update": false
 }
 ```
 
@@ -379,7 +383,7 @@ curl -v \
 Esto devolverá un JSON similar a este:
 ```json
 {
-  "status": "ok"
+  "deleted": true
 }
 ```
 
@@ -399,7 +403,9 @@ curl -v \
 Esto devolverá un JSON similar a este:
 ```json
 {
-  "status": "ok"
+  "imported": true,
+  "updated": false,
+  "object": {}
 }
 ```
 
@@ -419,7 +425,7 @@ curl -v \
 Esto devolverá un JSON similar a este:
 ```json
 {
-  "status": "ok"
+  "deleted": true
 }
 ```
 

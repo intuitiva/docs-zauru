@@ -4,7 +4,7 @@ sidebar_label: "Invitaciones"
 sidebar_position: 3
 ---
 
-Cuando contrata a un nuevo vendedor, cajero o bodeguero, el primer paso para darle acceso a Zauru es enviarle una invitación a su correo. Zauru utiliza el sistema de invitaciones porque necesita asegurarse de que el usuario tenga un correo electrónico válido, para poder comunicarse con él en caso de que olvide la contraseña o de que su cuenta se bloquee por más de 5 intentos fallidos en el ingreso al sistema.
+Cuando contrata a un nuevo vendedor, cajero o bodeguero, el primer paso para darle acceso a Zauru es enviarle una invitación a su correo. Zauru utiliza el sistema de invitaciones porque necesita asegurarse de que el usuario tenga un correo electrónico válido, para poder comunicarse con él en caso de que olvide la contraseña o de que su cuenta se bloquee por más de 10 intentos fallidos en el ingreso al sistema.
 
 Para crear un nuevo usuario deberá enviar una invitación al correo electrónico del nuevo usuario, luego tendrá que suscribirlo para asignarle un rol (con permisos existentes) o crear un nuevo rol (con nuevos permisos). Los pasos para enviar una nueva invitación al sistema son los siguientes:
 

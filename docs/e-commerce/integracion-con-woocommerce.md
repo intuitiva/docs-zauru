@@ -102,6 +102,6 @@ WooComerce puede crear una notificación a travez de un [webhook](https://docs.w
 Cuando un cliente coloca un pedido en WooCommerce, todos los datos de la orden se van a trasladar al módulo de e-commerce en la acción de "solicitudes de e-commerce" que es el motor para revisar lo que entró desde WooCommerce y para generar los procesos necesarios para registrar la orden de venta y pago del pedido.
 
 ### Webhook para anulaciones
-Adicionalmente, se puede configurar un webhook para cuando un producto es anulado o eliminado en WooCommerce (`webhook_url_when_voiding`), permitiendo que Zauru reciba notificaciones de estos eventos y pueda tomar acciones correspondientes.
+Adicionalmente, se puede configurar un webhook para cuando una solicitud de e-commerce se anula en Zauru (`webhook_url_when_voiding`). Zauru envía a esa URL una notificación con los datos de la solicitud original, de modo que el sistema externo pueda tomar las acciones correspondientes.
 
 Con estos dos subsistemas en marcha, su catálogo y sus pedidos viajan solos entre WooCommerce y Zauru, y usted puede dedicar su tiempo a vender en lugar de a registrar. Si todavía falta la parte técnica, el siguiente paso es revisar las tareas del implementador para dejar la conexión lista y probarla con una compra de prueba.

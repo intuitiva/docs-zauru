@@ -33,15 +33,15 @@ Para consultar los precios sugeridos de sus items y paquetes:
 En el listado de items podrá ver:
 
 - El nombre y código del item.
-- La categoria del item.
 - El precio actual en cada listado de precios configurado.
 - La moneda del precio.
+- La fecha de la última actualización del precio público.
 
 La tabla cuenta con búsqueda integrada por texto, que busca tanto en el nombre y código del item como en el nombre de los listados de precios. Los resultados se muestran paginados de 40 registros por página. Puede ordenar por ZID, código o nombre del item.
 
 ### Pestaña de Paquetes
 
-La pestaña de paquetes funciona de manera similar a la de items, pero muestra los paquetes (bundles) activos con sus precios sugeridos. La búsqueda y paginación funcionan de la misma manera. Puede ordenar por ID, código o nombre del paquete.
+La pestaña de paquetes funciona de manera similar a la de items, pero muestra los paquetes (bundles) activos con sus precios sugeridos. La paginación funciona de la misma manera; la búsqueda filtra por código, nombre, código de barras, descripción y categoría del paquete. Puede ordenar por ID, código o nombre del paquete.
 
 ## Ver Detalles de un Precio Sugerido
 
@@ -76,7 +76,7 @@ Si desea crear un precio sugerido para un item o paquete de forma manual:
 
 1. Ir a **"Ventas"**.
 2. Seleccionar **"Precios Sugeridos"**.
-3. Seleccionar **"Nuevo"**.
+3. En la fila del item o paquete, presione el botón **"+"** (Nuevo precio).
 
 <figure>
 
@@ -85,7 +85,7 @@ Si desea crear un precio sugerido para un item o paquete de forma manual:
 <figcaption><a href="https://app.zauru.com/sales/suggested_prices/new">{"https://app.zauru.com/sales/suggested_prices/new"}</a></figcaption>
 </figure>
 
-Los campos necesarios son:
+Los campos del formulario son:
 
 a. **Item o Paquete**: Seleccione el item o paquete al que desea asignar el precio. Los paquetes se identifican con el prefijo "b" en el código (ej. "b123"). Los items aparecen agrupados por categoria y también se muestran items sin categoria.
 
@@ -93,13 +93,17 @@ b. **Listado de precios**: Seleccione el listado de precios al que pertenecerá 
 
 c. **Moneda**: Seleccione la moneda del precio.
 
-d. **Monto**: Coloque el precio de venta sugerido.
+d. **Precio unitario**: Coloque el precio de venta sugerido.
 
 e. **Precio flexible**: Marque esta opción si desea que el precio pueda ser modificado al momento de facturar.
 
 f. **Fecha de expiración**: Aparece solo si marcó "Precio flexible". Indica hasta qué fecha el precio podrá modificarse al facturar; vencida la fecha, el precio queda fijo en su monto. Ver [Precios flexibles con fecha de expiración](#precios-flexibles-con-fecha-de-expiración) para el detalle completo.
 
 g. **Notas**: Coloque notas adicionales sobre el precio.
+
+h. **Margen estimado**: Margen esperado del precio en puntos porcentuales (opcional; si se deja vacío, el precio se guarda sin margen estimado).
+
+i. **Margen mínimo**: Margen mínimo aceptado para el precio en puntos porcentuales (opcional).
 
 Para guardar presione **"Crear Precio"**.
 
@@ -115,6 +119,8 @@ Zauru permite pre-llenar el formulario de creación de precios pasando parámetr
 | `b` | ID del paquete (bundle) |
 | `c` | ID de la moneda |
 | `f` | Precio flexible (use "f" para activarlo) |
+| `m` | Margen estimado |
+| `mm` | Margen mínimo |
 
 Ejemplo de URL con pre-llenado:
 ```
@@ -131,22 +137,21 @@ Un precio flexible es aquel que puede modificarse al momento de facturar. Un pre
 
 Cómo funciona:
 
-- La función debe estar habilitada en la empresa mediante la variable de configuración `flexible_price_expiration_date`. Si no lo está, Zauru descarta la fecha al crear el precio y este queda como precio flexible sin expiración.
 - El campo "Fecha de expiración" solo aplica a precios flexibles. Si el precio no es flexible, el sistema elimina la fecha aunque se haya indicado.
 - Si el precio tiene fecha de expiración, el monto es obligatorio. Un precio flexible sin fecha de expiración es el único caso en que el monto puede quedar vacío.
 - Cuando la fecha de expiración llega (fecha menor o igual al día actual), una tarea programada diaria marca el precio como no flexible. El precio no se elimina ni cambia de monto: solo deja de poder modificarse al facturar.
 - La fecha de expiración se muestra en el detalle del precio y en la columna "Fecha de expiración flexible" del historial.
-- En la importación de Excel, la fecha se indica en la columna `flexible_price_expiration`.
+- En la importación de Excel, la fecha se indica en la columna `flexible_price_expiration` (en la importación de items, la columna lleva el prefijo `price_`).
 - En el API, la fecha viaja en el campo `expiration_date` de los JSON de precios sugeridos.
 
 ## Desactivar un Precio Sugerido
 
 Para desactivar un precio sugerido (no se elimina, solo se marca como no vigente):
 
-1. En el listado de precios sugeridos, localice el precio que desea desactivar.
+1. En el listado de precios sugeridos, localice el precio que desea desactivar y haga click sobre él para abrir su detalle.
 2. Haga click sobre **"Destruirlo"**.
 
-Esto alterna la marca de `current` del precio a `false`, por lo que ya no será el precio vigente. El nuevo precio activo será el siguiente en el historial (si existe). El historial de precios se mantiene para referencia. Este mecanismo de soft-delete permite mantener trazabilidad completa de los cambios de precios.
+Esto alterna la marca de `current` del precio a `false`, por lo que ya no será el precio vigente y el item o paquete quedará sin precio en ese listado hasta que registre uno nuevo. El historial de precios se mantiene para referencia. Este mecanismo de soft-delete permite mantener trazabilidad completa de los cambios de precios.
 
 Después de desactivar, será redirigido automáticamente al listado correspondiente (items o paquetes) según el tipo de precio desactivado.
 
@@ -167,7 +172,7 @@ Desde la pestaña de paquetes, puede exportar los precios de los bundles activos
 
 ### Exportar Precios de Items a JSON
 
-La exportación a JSON de items retorna un arreglo con todos los items activos y vendibles que tienen precio en el listado de precios general (sin `price_list_id`). Incluye:
+La exportación a JSON de items retorna un arreglo con todos los items que tienen precio en el listado de precios general (sin `price_list_id`). Incluye:
 
 - Datos del item (excepto imágenes, timestamps).
 - Etiquetas (tags) del item.
@@ -219,7 +224,7 @@ Cada celda contiene pares `identificador:cantidad` separados por punto y coma. S
 
 Reglas de la composición:
 
-- El paquete debe incluir al menos un item o una categoría; si no, la fila reporta "Debe incluir al menos un item o categoría".
+- En **"Crear Paquetes con Precios"**, el paquete debe incluir al menos un item o una categoría; si no, la fila reporta "Debe incluir al menos un item o categoría".
 - Si un identificador no existe, la fila reporta "El item no existe" o "La categoría no existe", indicando la columna.
 
 #### Precio del paquete
@@ -236,7 +241,7 @@ Si la fila incluye la columna `amount`, al importarla se crea el precio sugerido
 
 Si la moneda o la lista de precios indicadas no existen, la fila no se importa y reporta "La moneda no existe" o "La lista de precios no existe".
 
-Las mismas columnas de precio aplican a la importación de items con "Actualizar Ítems".
+Las mismas columnas de precio aplican a la importación de items con "Actualizar Ítems", con el prefijo `price_`: `price_amount`, `price_currency_code`, `price_price_list_name`, `price_flexible_price`, `price_flexible_price_expiration`, `price_estimated_margin`, `price_minimum_margin`, etc.
 
 #### Plantilla
 

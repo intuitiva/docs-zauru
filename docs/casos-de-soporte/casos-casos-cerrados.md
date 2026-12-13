@@ -13,11 +13,12 @@ Los pasos para ver los casos cerrados son:
 1. Ir a **"Soporte"**.
 2. Seleccionar **"Casos Cerrados"**.
 
-Le aparecera el listado de todos los casos que ya fueron cerrados. El listado muestra las mismas columnas que los casos abiertos:
+Le aparecera el listado de todos los casos que ya fueron cerrados. El listado muestra las siguientes columnas:
 
 - **ID** del caso
+- **Numero de Caso**
 - **Referencia** del caso
-- **Fecha** de creacion
+- **Fecha** de recepcion
 - **Fecha de cierre**
 - **Numero de Serie** asociado (si aplica)
 - **Sintoma** reportado
@@ -37,7 +38,7 @@ Al igual que en los casos abiertos, puede aplicar filtros:
 
 ### Filtro por Rango de Fechas
 
-Use los campos **"Desde"** y **"Hasta"** para filtrar por la fecha de creacion del caso.
+Use los campos **"Desde"** y **"Hasta"** para filtrar por la fecha de recepcion del caso.
 
 ### Filtro por Responsable
 
@@ -45,7 +46,7 @@ Seleccione un responsable del listado desplegable. Solo apareceran empleados que
 
 ### Filtro por Etiquetas (Tags)
 
-Use la nube de etiquetas en la barra lateral para filtrar los casos cerrados por etiqueta.
+Use la nube de etiquetas del panel **Etiquetas**, sobre el listado, para filtrar los casos cerrados por etiqueta.
 
 ### Busqueda por ID de Caso
 
@@ -56,11 +57,10 @@ Busque un caso especifico por su numero de ID.
 Para cada caso cerrado, tiene disponibles las siguientes acciones:
 
 - **Verificar** (icono de ojo): Abre la pagina de detalles del caso.
-- **Eliminar** (icono de basurero): Borra el caso cerrado (con las mismas consideraciones que un caso abierto).
 
 ## Ver Detalles de un Caso Cerrado
 
-Al hacer click en **"Verificar"**, vera la misma pagina de detalles que en un caso abierto, con toda la informacion del caso: suministros, horas de agentes, facturas, ordenes de compra, bitacora y formularios.
+Al hacer click en **"Verificar"**, vera la misma pagina de detalles que en un caso abierto, con toda la informacion del caso: suministros, horas de agentes, facturas, ordenes de compra y formularios.
 
 Con el historial a la mano, podrá responder en minutos cuando un cliente pregunte cuándo fue la última vez que se atendió su equipo o qué se le cobró. Para atender los pendientes del día, el siguiente paso natural es volver al listado de casos abiertos.
 

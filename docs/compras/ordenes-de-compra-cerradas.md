@@ -22,8 +22,7 @@ Los pasos para ver las ordenes de compra cerradas son los siguientes:
 
 Le aparecera un listado con todas las ordenes de compra que han sido recibidas y pagadas. En este listado puede:
 
-- Filtrar por fecha, proveedor, agencia, comprador y otros criterios.
-- Buscar por numero de orden, referencia o factura.
+- Filtrar por numero de orden, referencia, factura, origen, proveedor o agencia.
 - Ordenar por cualquiera de las columnas mostradas.
 
 ## Ver detalles de una orden de compra cerrada
@@ -125,14 +124,14 @@ Al terminar de editar, presione "Actualizar" para guardar los cambios.
 
 ## Reabrir una orden de compra cerrada
 
-Si necesita modificar una orden de compra cerrada mas alla de lo que permite la edicion limitada, puede reabrirla. Esto devolvera la orden de compra al listado de ordenes activas.
+Si necesita modificar una orden de compra cerrada mas alla de lo que permite la edicion limitada, puede reabrirla devolviendo su recepcion. Esto anulara la recepcion y devolvera la orden de compra al listado de ordenes activas.
 
 Los pasos para reabrir una orden de compra cerrada son:
 
 1. Ir a "Compras".
 2. Seleccionar "Ordenes de Compra Cerradas".
 3. Seleccionar "Detalles" en la orden que desea reabrir.
-4. Seleccionar "Reabrir Orden de Compra".
+4. En "Recepciones asociadas", seleccione "Devolver" en la recepcion de la orden.
 
 <figure>
 
@@ -143,7 +142,7 @@ Los pasos para reabrir una orden de compra cerrada son:
 <figcaption><a href="https://app.zauru.com/purchases/closed_purchase_orders/:id">{"https://app.zauru.com/purchases/closed_purchase_orders/:id"}</a></figcaption>
 </figure>
 
-Le aparecera un mensaje de exito notificandole que la orden de compra fue reabierta exitosamente. La orden de compra volvera a aparecer en el listado de ordenes de compra activas.
+Le aparecera un mensaje de exito notificandole que la orden de compra fue devuelta exitosamente. La orden de compra volvera a aparecer en el listado de ordenes de compra activas.
 
 ## API (llamadas desde sistemas externos)
 

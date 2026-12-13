@@ -22,6 +22,6 @@ Para ingresar a este reporte:
 **Parametros**:
 
 - **Etiqueta**.
-- Opcionalmente por mes y año.
+- El reporte acumula todos los movimientos de la etiqueta elegida; no tiene filtro por mes ni por año.
 
 Útil para comparar proveedores del mismo rubro y decidir dónde le conviene comprar.

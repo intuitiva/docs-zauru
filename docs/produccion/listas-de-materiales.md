@@ -32,16 +32,18 @@ b. **Bodega por Defecto para Producto Terminado**: Seleccione la bodega donde se
 c. **Detalles (Materias Primas)**: Agregue las materias primas necesarias para fabricar el producto. Por cada materia prima debe especificar:
    - **Item**: El item de inventario que se consumira como materia prima.
    - **Cantidad**: La cantidad requerida del item para producir una unidad del producto terminado.
-   - **Bodega**: La bodega fisica desde donde se tomara la materia prima.
+   - **Descripcion**: Un texto libre para identificar o detallar la linea.
 
    Para agregar mas lineas de detalle, presione el boton **"+"**, **"+2"** o **"+5"** segun la cantidad de filas que desee agregar.
 
 d. **Subproductos**: Si su proceso de manufactura genera subproductos, puede definirlos en esta seccion. Por cada subproducto debe especificar:
    - **Item**: El item que se generara como subproducto.
    - **Cantidad Esperada**: La cantidad que se espera obtener del subproducto por cada unidad de producto terminado.
-   - **Bodega**: La bodega donde se recibira el subproducto.
+   - **Referencia**: Un texto libre para identificar el subproducto.
 
    Al igual que con las materias primas, use los botones **"+"**, **"+2"** o **"+5"** para agregar filas de subproductos.
+
+El formulario incluye tambien los campos **Activo**, **Duracion Esperada en Segundos** (por unidad), **Tamano de Produccion por Defecto**, **Requiere Maquina** (con **Maquina por Defecto**, obligatoria cuando se activa), **Permite Desensamblaje** y **Descripcion**.
 
 <figure>
 
@@ -91,7 +93,7 @@ Le aparecera un mensaje de exito notificandole que la lista de materiales fue ac
 
 ## Eliminar una lista de materiales
 
-Solo puede eliminar una lista de materiales que no tenga ordenes de produccion asociadas. Para eliminarla:
+Solo puede eliminar una lista de materiales que no tenga ordenes de produccion ni ordenes de desensamblaje asociadas. Para eliminarla:
 
 1. Ir a **"Produccion"**.
 2. Seleccionar **"Listas de Materiales"**.
@@ -102,7 +104,7 @@ Confirme la eliminacion cuando se le solicite. Le aparecera un mensaje de exito 
 
 ## Vista previa de la lista de materiales
 
-Mientras esta creando o editando una lista de materiales, puede presionar **"Previsualizar"** para ver como quedara la lista antes de guardarla. Esto es util para revisar que todas las cantidades y asignaciones sean correctas.
+Mientras esta creando o editando una lista de materiales, puede presionar **"Refrescar"** para validar el formulario y volver a mostrarlo con los valores ingresados, sin guardar la lista. Esto es util para revisar que todas las cantidades y asignaciones sean correctas.
 
 Con sus listas de materiales creadas y revisadas, ya tiene la base de todo el flujo de manufactura. El siguiente paso natural es planificar ordenes de produccion que usen esas recetas, asignar un responsable y poner la corrida en marcha.
 

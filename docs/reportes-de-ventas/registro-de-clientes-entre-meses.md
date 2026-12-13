@@ -4,14 +4,14 @@ sidebar_label: "Registro de Clientes entre Meses"
 sidebar_position: 38
 ---
 
-¿Su cartera de clientes está creciendo o se le está escapando? Este reporte compara dos meses y le muestra quiénes son clientes nuevos, quiénes se mantuvieron y quiénes se fueron. Es la forma más rápida de saber si sus esfuerzos de venta están rindiendo frutos.
+¿Quiere revisar el historial de un cliente en un periodo? Este reporte le muestra los documentos y los pagos de un cliente a partir del mes que elija, a lo largo de la cantidad de meses que indique, con el saldo acumulado después de cada movimiento.
 
 Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
 3. Seleccionar "Registro de Clientes entre Meses".
-4. Seleccionar los dos meses a comparar.
+4. Seleccionar el cliente, el mes, el año y la cantidad de meses a consultar.
 
 <figure>
 
@@ -20,6 +20,6 @@ Para ingresar al reporte:
 <figcaption><a href="https://app.zauru.com/sales/reports/record_of_clients_between_months">{"https://app.zauru.com/sales/reports/record_of_clients_between_months"}</a></figcaption>
 </figure>
 
-Incluye opción de exportar a PDF.
+Incluye opción de exportar a Excel; para enviarlo en PDF por correo existe la versión PDF del reporte.
 
-Con esta comparativa puede reaccionar a tiempo: contactar a los clientes que se alejan y dar seguimiento a los que llegaron.
+Con este historial puede reaccionar a tiempo: detectar saldos que se acumulan y dar seguimiento a los pagos de cada cliente.

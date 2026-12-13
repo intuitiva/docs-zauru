@@ -49,7 +49,7 @@ Con esto su proyecto ya está creado y listo para recibir transacciones. El sigu
 
 ## API (llamadas desde sistemas externos)
 
-### obtener proyecto disponibles
+### obtener proyectos disponibles
 ```bash
 curl -v \
   -H "Accept: application/json" \
@@ -203,28 +203,7 @@ curl -v \
   https://app.zauru.com/settings/tags/1.json
 ```
 
-Esto devolverá un JSON similar a este:
-```json
-{
-  "id": "13545",
-  "zid": "268",
-  "name": "PUERTA Y AEREOS",
-  "description": null,
-  "entity_id": "1303",
-  "updater_id": "1274",
-  "created_at": "2026-05-19 11:27:06.679021",
-  "updated_at": "2026-05-19 11:27:06.679021",
-  "tagging_entries_count": "5",
-  "tagging_shipments_count": "5",
-  "tagging_invoices_count": "1",
-  "tagging_payments_count": "0",
-  "taggings_count": "0",
-  "active": true,
-  "image": null,
-  "tag_category_id": "3257",
-  "pdf": null
-}
-```
+En caso de éxito, retorna un código HTTP `204 No Content` (sin cuerpo).
 
 ### eliminar proyecto
 ```bash
