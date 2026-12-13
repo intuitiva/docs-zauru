@@ -7,7 +7,8 @@
   "scripts": {
     "import": "node import_tutorials.mjs",
     "search": "node search_tutorials.mjs",
-    "test": "node test_rag.mjs"
+    "test": "node test_rag.mjs",
+    "test:units": "node test/run_units.mjs"
   },
   "dependencies": {
     "pg": "^8.16.3"

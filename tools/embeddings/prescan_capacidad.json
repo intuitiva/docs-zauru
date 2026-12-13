@@ -1,0 +1,1376 @@
+{
+  "docsConProblema": [
+    {
+      "relPath": "compras/registrar-facturas-especiales-a-proveedores.md",
+      "causa": "unidad api-llamadas-desde-sistemas-externos/obtener-ordenes-de-compra-para-un-consolidado-de-factura-especial ≈ 2298 tokens > 2040"
+    },
+    {
+      "relPath": "contratos/contratos-activos.md",
+      "causa": "unidad api-llamadas-desde-sistemas-externos/listar-contratos-anulados ≈ 2104 tokens > 2040"
+    },
+    {
+      "relPath": "contratos/contratos-preliminares.md",
+      "causa": "unidad api-llamadas-desde-sistemas-externos/listar-contratos-preliminares ≈ 2330 tokens > 2040"
+    },
+    {
+      "relPath": "e-commerce/recepcion-de-solicitudes-de-e-commerce-pedidos.md",
+      "causa": "unidad api-llamadas-desde-sistemas-externos/ver-solicitudes-anuladas ≈ 2739 tokens > 2040"
+    },
+    {
+      "relPath": "punto-de-venta/crear-orden-de-venta.md",
+      "causa": "unidad api-llamadas-desde-sistemas-externos/ver-orden-de-venta ≈ 3073 tokens > 2040"
+    },
+    {
+      "relPath": "ventas/facturas-electronicas-en-guatemala.md",
+      "causa": "unidad api-llamadas-desde-sistemas-externos/exportar-respuestas-certificadas-de-facturas-y-notas-de-crédito ≈ 3860 tokens > 2040"
+    },
+    {
+      "relPath": "ventas/facturas-pagadas.md",
+      "causa": "unidad api-llamadas-desde-sistemas-externos/ver-detalle-de-una-factura-pagada ≈ 3989 tokens > 2040"
+    },
+    {
+      "relPath": "ventas/facturas/index.md",
+      "causa": "unidad api-llamadas-desde-sistemas-externos/obtener-plantilla-para-crear-una-factura ≈ 2755 tokens > 2040"
+    },
+    {
+      "relPath": "ventas/ordenes-de-venta/index.md",
+      "causa": "unidad api-llamadas-desde-sistemas-externos/obtener-detalle-de-la-orden-de-venta ≈ 3072 tokens > 2040"
+    }
+  ],
+  "docsOk": [
+    "casos-de-soporte/casos-abiertos.md",
+    "casos-de-soporte/casos-bitacora.md",
+    "casos-de-soporte/casos-casos-cerrados.md",
+    "casos-de-soporte/casos-cerrar-un-caso.md",
+    "casos-de-soporte/casos-clientes-con-series.md",
+    "casos-de-soporte/casos-configuraciones.md",
+    "casos-de-soporte/casos-crear-un-caso.md",
+    "casos-de-soporte/casos-detalles-del-caso.md",
+    "casos-de-soporte/casos-eliminar-un-caso.md",
+    "casos-de-soporte/casos-enviar-por-correo.md",
+    "casos-de-soporte/casos-facturar-un-caso.md",
+    "casos-de-soporte/casos-imprimir-y-descargar.md",
+    "casos-de-soporte/casos-metodos-de-contacto.md",
+    "casos-de-soporte/casos-numeros-de-serie-atendidos.md",
+    "casos-de-soporte/casos-rentabilidad.md",
+    "casos-de-soporte/index.md",
+    "compras/cargos-pagados.md",
+    "compras/configuracion-de-variables.md",
+    "compras/costo-real-de-la-orden-de-compra.md",
+    "compras/costos-totales-consolidados-costo-promedio-ponderado.md",
+    "compras/index.md",
+    "compras/metodos-de-pago.md",
+    "compras/ordenes-de-compra-cerradas.md",
+    "compras/ordenes-de-compra/cargos-adicionales-a-una-orden-de-compra-o-consolidado.md",
+    "compras/ordenes-de-compra/cargos-de-aranceles.md",
+    "compras/ordenes-de-compra/consolidar-varias-ordenes-de-compra.md",
+    "compras/ordenes-de-compra/crear-ordenes-de-compra.md",
+    "compras/ordenes-de-compra/devolver-orden-de-compra-recibida.md",
+    "compras/ordenes-de-compra/index.md",
+    "compras/ordenes-de-compra/pagar-ordenes-de-compra-y-cargos-adicionales.md",
+    "compras/ordenes-de-compra/recibir-los-productos-de-orden-de-compra.md",
+    "compras/preparacion-subir-costos-iniciales.md",
+    "compras/proveedores.md",
+    "compras/registrar-notas-de-credito-en-compras.md",
+    "compras/requisiciones-de-compra.md",
+    "compras/terminos-de-pago.md",
+    "compras/tipos-de-cargos.md",
+    "configuraciones-de-mi-usuario/cambiar-de-entidad-empresa.md",
+    "configuraciones-de-mi-usuario/cambiar-mi-contrasena.md",
+    "configuraciones-de-mi-usuario/index.md",
+    "configuraciones-de-mi-usuario/ingresar-a-zauru.md",
+    "configuraciones-de-mi-usuario/olvide-mi-contrasena.md",
+    "configuraciones-de-mi-usuario/se-bloqueo-mi-cuenta.md",
+    "contabilidad/beneficiarios.md",
+    "contabilidad/centro-de-costos.md",
+    "contabilidad/cierre-mensual-del-estado-de-resultados.md",
+    "contabilidad/conciliacion-bancaria.md",
+    "contabilidad/configuraciones.md",
+    "contabilidad/contabilidad-presupuestos-mensuales.md",
+    "contabilidad/cuentas-contables/grupos-de-cuentas.md",
+    "contabilidad/cuentas-contables/index.md",
+    "contabilidad/cuentas-contables/tipificar-las-cuentas-de-egresos-gastos-o-costos.md",
+    "contabilidad/cuentas-contables/tipificar-las-cuentas-patrimoniales.md",
+    "contabilidad/importaciones.md",
+    "contabilidad/index.md",
+    "contabilidad/liquidaciones.md",
+    "contabilidad/manejo-de-iva.md",
+    "contabilidad/reconciliar-partidas.md",
+    "contabilidad/transacciones/cheques-emitidos.md",
+    "contabilidad/transacciones/contrasenas-de-pago.md",
+    "contabilidad/transacciones/control-de-viaticos.md",
+    "contabilidad/transacciones/depositos-en-banco.md",
+    "contabilidad/transacciones/gastos-de-insumos.md",
+    "contabilidad/transacciones/index.md",
+    "contabilidad/transacciones/manejo-de-cajas-chicas.md",
+    "contabilidad/transacciones/pagar-salarios.md",
+    "contabilidad/transacciones/pagar-servicios-basicos.md",
+    "contabilidad/transacciones/pagar-y-cobrar-a-un-beneficiario.md",
+    "contabilidad/verificar-partidas-contables.md",
+    "contabilizacion-de-proyectos/index.md",
+    "contabilizacion-de-proyectos/proyectos-adjuntar-un-gasto-a-un-proyecto.md",
+    "contabilizacion-de-proyectos/proyectos-adjuntar-una-factura-a-un-proyecto.md",
+    "contabilizacion-de-proyectos/proyectos-balance-mensual.md",
+    "contabilizacion-de-proyectos/proyectos-crear-proyecto.md",
+    "contabilizacion-de-proyectos/proyectos-presupuestos-mensuales.md",
+    "contabilizacion-de-proyectos/proyectos-subproyectos.md",
+    "contratos/conceptos-de-contratos.md",
+    "contratos/configuracion-de-contratos.md",
+    "contratos/contratos-cerrados.md",
+    "contratos/formulas-de-contratos.md",
+    "contratos/index.md",
+    "crm/cotizaciones.md",
+    "crm/index.md",
+    "e-commerce/api-obtener-credenciales-por-url.md",
+    "e-commerce/configuracion-avanzada-del-modulo-de-e-commerce.md",
+    "e-commerce/configuracion-de-woocommerce-para-conectarlo-con-zauru.md",
+    "e-commerce/creacion-de-orden-o-pedido-con-el-api.md",
+    "e-commerce/gestion-de-sincronizaciones-woocommerce.md",
+    "e-commerce/index.md",
+    "e-commerce/integracion-con-woocommerce.md",
+    "e-commerce/preparacion-de-zauru-para-conectarlo-a-cualquier-tienda-en-linea.md",
+    "e-commerce/solicitar-los-items-disponibles-con-el-api.md",
+    "e-commerce/tareas-del-implementador-para-conectar-woocommerce-con-zauru.md",
+    "inventarios/envios/anulaciones.md",
+    "inventarios/envios/devoluciones.md",
+    "inventarios/envios/entregas.md",
+    "inventarios/envios/index.md",
+    "inventarios/envios/reemplazar-items-de-un-envio.md",
+    "inventarios/envios/reservaciones/crear-una-reservacion.md",
+    "inventarios/envios/reservaciones/index.md",
+    "inventarios/envios/reservaciones/reservacion-de-lotes.md",
+    "inventarios/envios/reservaciones/reservacion-de-numeros-de-serie.md",
+    "inventarios/envios/transitos.md",
+    "inventarios/existencias/existencias-de-items.md",
+    "inventarios/existencias/existencias-de-paquetes.md",
+    "inventarios/existencias/index.md",
+    "inventarios/index.md",
+    "inventarios/inventarios-auditoria-de-inventario.md",
+    "inventarios/inventarios-configuracion.md",
+    "inventarios/inventarios-existencia.md",
+    "inventarios/inventarios-lotes.md",
+    "inventarios/inventarios-numeros-de-serie.md",
+    "inventarios/inventarios-paquetes.md",
+    "inventarios/inventarios-punto-de-re-orden.md",
+    "inventarios/inventarios-solicitudes-de-traslado.md",
+    "nominas/configuraciones/beneficios-y-deducciones.md",
+    "nominas/configuraciones/configuraciones-generales-de-nomina.md",
+    "nominas/configuraciones/index.md",
+    "nominas/configuraciones/metodos-de-pago.md",
+    "nominas/configuraciones/puestos-de-trabajo.md",
+    "nominas/configuraciones/tipos-de-incidentes.md",
+    "nominas/configuraciones/tipos-de-tiempo-fuera-personal.md",
+    "nominas/contratos-de-trabajo.md",
+    "nominas/destajos/destajos-de-feriado.md",
+    "nominas/destajos/destajos-no-pagados.md",
+    "nominas/destajos/destajos-pagados.md",
+    "nominas/destajos/grupos-de-tipos-de-destajo.md",
+    "nominas/destajos/index.md",
+    "nominas/destajos/tipos-de-destajo.md",
+    "nominas/incidentes.md",
+    "nominas/index.md",
+    "nominas/nominas/index.md",
+    "nominas/nominas/nominas-individuales.md",
+    "nominas/nominas/nominas-no-pagadas.md",
+    "nominas/nominas/nominas-pagadas.md",
+    "nominas/tiempo-fuera-personal.md",
+    "permisos-de-acceso/contratos.md",
+    "permisos-de-acceso/desactivar-suscripciones.md",
+    "permisos-de-acceso/index.md",
+    "permisos-de-acceso/invitaciones.md",
+    "permisos-de-acceso/mis-pagos.md",
+    "permisos-de-acceso/permisos.md",
+    "permisos-de-acceso/registros-de-acceso.md",
+    "permisos-de-acceso/roles.md",
+    "permisos-de-acceso/suscripciones.md",
+    "primeros-pasos/agencias.md",
+    "primeros-pasos/beneficiarios.md",
+    "primeros-pasos/categorias-de-beneficiarios.md",
+    "primeros-pasos/categorias-de-empleados.md",
+    "primeros-pasos/categorizar-items.md",
+    "primeros-pasos/configuraciones-entidad.md",
+    "primeros-pasos/empleados.md",
+    "primeros-pasos/etiquetas.md",
+    "primeros-pasos/formatos-impresion.md",
+    "primeros-pasos/formularios.md",
+    "primeros-pasos/importaciones-de-datos.md",
+    "primeros-pasos/index.md",
+    "primeros-pasos/items.md",
+    "primeros-pasos/numeracion-automatica.md",
+    "primeros-pasos/proyectos.md",
+    "primeros-pasos/reportes-entregables.md",
+    "primeros-pasos/tipos-de-cambio.md",
+    "primeros-pasos/variaciones-de-items.md",
+    "produccion/configuraciones-de-produccion.md",
+    "produccion/index.md",
+    "produccion/listas-de-materiales.md",
+    "produccion/lotes-de-produccion-cerrados.md",
+    "produccion/lotes-de-produccion.md",
+    "produccion/ordenes-de-produccion-cerradas.md",
+    "produccion/ordenes-de-produccion-en-ejecucion.md",
+    "produccion/ordenes-de-produccion.md",
+    "produccion/ordenes-de-trabajo-cerradas.md",
+    "produccion/ordenes-de-trabajo.md",
+    "punto-de-venta/cobrar-caso.md",
+    "punto-de-venta/cobrar-una-factura-o-una-orden-de-venta.md",
+    "punto-de-venta/configuraciones.md",
+    "punto-de-venta/crear-caso.md",
+    "punto-de-venta/crear-compra.md",
+    "punto-de-venta/crear-factura.md",
+    "punto-de-venta/crear-reserva.md",
+    "punto-de-venta/gestionar-envios.md",
+    "punto-de-venta/index.md",
+    "punto-de-venta/recibir-compra.md",
+    "punto-de-venta/solicitar-traslado.md",
+    "reportes-de-casos-de-soporte/cierre-diario.md",
+    "reportes-de-casos-de-soporte/cierre-por-hora.md",
+    "reportes-de-casos-de-soporte/index.md",
+    "reportes-de-compras/categoria-de-item-de-compra-entre-fechas.md",
+    "reportes-de-compras/categorias-de-productos-comprados-entre-fechas.md",
+    "reportes-de-compras/categorias-de-productos-comprados-por-agencia-entre-fechas.md",
+    "reportes-de-compras/cierre-diario-de-compras.md",
+    "reportes-de-compras/costo-de-inventario-a-una-fecha.md",
+    "reportes-de-compras/costo-de-inventario-actual-metodo-peps.md",
+    "reportes-de-compras/costo-de-inventario-actual-por-agencia.md",
+    "reportes-de-compras/costo-inventario-actual.md",
+    "reportes-de-compras/cuentas-de-compras-entre-fechas.md",
+    "reportes-de-compras/estado-de-cuenta-de-proveedor-por-meses.md",
+    "reportes-de-compras/grupo-auditoria-del-sistema.md",
+    "reportes-de-compras/grupo-compras.md",
+    "reportes-de-compras/grupo-costos.md",
+    "reportes-de-compras/grupo-cuentas.md",
+    "reportes-de-compras/grupo-items.md",
+    "reportes-de-compras/grupo-proveedores.md",
+    "reportes-de-compras/index.md",
+    "reportes-de-compras/item-de-compra-entre-fechas.md",
+    "reportes-de-compras/items-de-compras-entre-fechas.md",
+    "reportes-de-compras/kardex-de-producto-entre-fechas.md",
+    "reportes-de-compras/movimientos-de-costo-de-inventario.md",
+    "reportes-de-compras/ordenes-de-compra-con-documentos-electronicos-por-mes.md",
+    "reportes-de-compras/ordenes-de-compra-entre-fechas.md",
+    "reportes-de-compras/ordenes-de-compra-por-comprador-por-mes.md",
+    "reportes-de-compras/ordenes-de-compra-recibidas-por-mes.md",
+    "reportes-de-compras/ordenes-de-compra-sin-costo-computado.md",
+    "reportes-de-compras/ordenes-de-compra-sin-recibir.md",
+    "reportes-de-compras/pagos-por-comprador-por-mes.md",
+    "reportes-de-compras/productos-comprados-a-proveedores-entre-fechas.md",
+    "reportes-de-compras/productos-comprados-entre-fechas.md",
+    "reportes-de-compras/proveedores-saldos-pendientes-a-una-fecha.md",
+    "reportes-de-compras/proveedores-saldos-pendientes-de-pago.md",
+    "reportes-de-compras/proveedores-saldos-pendientes-detallado.md",
+    "reportes-de-contabilidad/activos-correlativos-imprimibles.md",
+    "reportes-de-contabilidad/balance-de-cuenta-mensual.md",
+    "reportes-de-contabilidad/balance-general.md",
+    "reportes-de-contabilidad/balanza-de-comprobacion.md",
+    "reportes-de-contabilidad/estado-de-resultados-categorizado.md",
+    "reportes-de-contabilidad/estado-resultados.md",
+    "reportes-de-contabilidad/flujos-de-caja.md",
+    "reportes-de-contabilidad/gasto-por-cuenta-y-etiqueta.md",
+    "reportes-de-contabilidad/gastos-acumulados-por-etiqueta.md",
+    "reportes-de-contabilidad/gastos-agrupados-por-documento-fuente.md",
+    "reportes-de-contabilidad/gastos-etiquetados-a-proveedor.md",
+    "reportes-de-contabilidad/gastos-fiscales-mensuales.md",
+    "reportes-de-contabilidad/gastos-mensuales-por-etiqueta.md",
+    "reportes-de-contabilidad/gastos-mensuales-por-proveedor-y-cuenta.md",
+    "reportes-de-contabilidad/gastos-mensuales-por-proyecto.md",
+    "reportes-de-contabilidad/gastos-por-categoria-de-beneficiario.md",
+    "reportes-de-contabilidad/gastos-por-proveedor-y-etiqueta.md",
+    "reportes-de-contabilidad/grupo-auditoria-del-sistema.md",
+    "reportes-de-contabilidad/grupo-beneficiarios.md",
+    "reportes-de-contabilidad/grupo-categorias-de-etiquetas.md",
+    "reportes-de-contabilidad/grupo-estados-financieros-y-libros.md",
+    "reportes-de-contabilidad/grupo-etiquetas.md",
+    "reportes-de-contabilidad/grupo-gastos.md",
+    "reportes-de-contabilidad/grupo-general.md",
+    "reportes-de-contabilidad/grupo-proyectos.md",
+    "reportes-de-contabilidad/index.md",
+    "reportes-de-contabilidad/ingresos-etiquetados-de-cliente.md",
+    "reportes-de-contabilidad/libro-de-compras.md",
+    "reportes-de-contabilidad/libro-de-ventas-consolidado.md",
+    "reportes-de-contabilidad/libro-de-ventas-diario.md",
+    "reportes-de-contabilidad/libro-de-ventas.md",
+    "reportes-de-contabilidad/libro-diario.md",
+    "reportes-de-contabilidad/libro-mayor.md",
+    "reportes-de-contabilidad/movimientos-de-beneficiario-en-cuenta.md",
+    "reportes-de-contabilidad/movimientos-en-cuentas-de-proyecto.md",
+    "reportes-de-contabilidad/pagos-pendientes-de-un-beneficiario.md",
+    "reportes-de-contabilidad/reportes-contabilidad-categoria-de-gastos-por-proyecto.md",
+    "reportes-de-contabilidad/reportes-contabilidad-gasto-por-proyecto.md",
+    "reportes-de-contabilidad/reportes-contabilidad-gastos-agrupados-por-documento-por-proyecto.md",
+    "reportes-de-contabilidad/reportes-contabilidad-gastos-del-proveedor-agrupado-por-proyecto.md",
+    "reportes-de-contabilidad/reportes-contabilidad-gastos-mensuales-por-proyecto-por-proveedor.md",
+    "reportes-de-contabilidad/reportes-contabilidad-gastos-por-proyecto-por-proveedor.md",
+    "reportes-de-contabilidad/reportes-contabilidad-gastos-por-proyecto.md",
+    "reportes-de-contabilidad/reportes-contabilidad-ingresos-del-cliente-agrupado-por-proyecto.md",
+    "reportes-de-contabilidad/reportes-por-categoria-de-etiqueta.md",
+    "reportes-de-contabilidad/verificacion-de-transacciones-del-mes-de-creacion.md",
+    "reportes-de-contratos/contratos-con-generacion-pendiente.md",
+    "reportes-de-contratos/contratos-pendientes-de-cierre.md",
+    "reportes-de-contratos/contratos-por-vencer.md",
+    "reportes-de-contratos/estado-consolidado-de-contratos-activos.md",
+    "reportes-de-contratos/index.md",
+    "reportes-de-inventarios/balance-de-bodega-mensual-por-categoria-de-producto.md",
+    "reportes-de-inventarios/balance-de-bodega-mensual-por-proveedor.md",
+    "reportes-de-inventarios/balances-mensuales-en-bodega.md",
+    "reportes-de-inventarios/consumo-del-inventario-del-proveedor.md",
+    "reportes-de-inventarios/costos-de-envios-por-bodega-y-fecha.md",
+    "reportes-de-inventarios/detalle-de-envios-desde-produccion.md",
+    "reportes-de-inventarios/detalle-de-envios-hacia-produccion.md",
+    "reportes-de-inventarios/existencias-de-items-de-un-proveedor.md",
+    "reportes-de-inventarios/grupo-auditoria-del-sistema.md",
+    "reportes-de-inventarios/grupo-balances-de-bodega.md",
+    "reportes-de-inventarios/grupo-existencias.md",
+    "reportes-de-inventarios/grupo-movimientos.md",
+    "reportes-de-inventarios/grupo-produccion.md",
+    "reportes-de-inventarios/index.md",
+    "reportes-de-inventarios/movimientos-con-serial-o-lote-diferente.md",
+    "reportes-de-inventarios/producciones-mensuales-por-empleado.md",
+    "reportes-de-inventarios/producciones-mensuales.md",
+    "reportes-de-inventarios/productos-bajo-punto-de-re-orden.md",
+    "reportes-de-inventarios/productos-movidos-entre-bodegas.md",
+    "reportes-de-inventarios/ultimos-movimientos-por-bodega.md",
+    "reportes-de-nominas/altas-y-bajas-de-empleados-por-rango-de-fechas.md",
+    "reportes-de-nominas/cantidades-diarias-de-destajo-por-empleado-entre-fechas.md",
+    "reportes-de-nominas/contratos-por-vencer.md",
+    "reportes-de-nominas/costos-de-destajos-en-corrida-de-nomina.md",
+    "reportes-de-nominas/costos-semanales-de-destajos.md",
+    "reportes-de-nominas/destajos-empleados-por-fecha.md",
+    "reportes-de-nominas/destajos-sin-partida-contable.md",
+    "reportes-de-nominas/empleados-por-tarea-por-fecha.md",
+    "reportes-de-nominas/grupo-auditoria-del-sistema.md",
+    "reportes-de-nominas/grupo-corridas-de-nomina.md",
+    "reportes-de-nominas/grupo-destajos.md",
+    "reportes-de-nominas/grupo-incidencias.md",
+    "reportes-de-nominas/grupos-de-cuentas-y-cuentas-por-corrida-de-nomina.md",
+    "reportes-de-nominas/historial-de-nominas-de-empleado-entre-fechas-consolidado.md",
+    "reportes-de-nominas/historial-de-nominas-de-empleado-entre-fechas-detallado.md",
+    "reportes-de-nominas/incidencias-con-estado-por-empleado-entre-fechas.md",
+    "reportes-de-nominas/incidencias-no-descontadas-correctamente.md",
+    "reportes-de-nominas/incidencias-por-tipo-entre-fechas.md",
+    "reportes-de-nominas/index.md",
+    "reportes-de-nominas/libro-de-salarios-entre-fechas.md",
+    "reportes-de-nominas/nominas-diarias-por-corrida-de-nomina.md",
+    "reportes-de-nominas/nominas-por-corrida-de-nomina.md",
+    "reportes-de-nominas/nominas-sin-partida-contable.md",
+    "reportes-de-nominas/partidas-faltantes-en-destajos.md",
+    "reportes-de-nominas/tareas-por-empleado-consolidadas-por-tipo-de-destajo-por-fecha.md",
+    "reportes-de-nominas/tareas-por-empleado-por-fecha.md",
+    "reportes-de-nominas/total-de-costo-sin-conciliar.md",
+    "reportes-de-nominas/total-de-pago-sin-conciliar.md",
+    "reportes-de-nominas/totales-de-beneficios-y-deducciones-por-agencia-entre-fechas.md",
+    "reportes-de-nominas/valores-semanales-de-destajo-por-empleado.md",
+    "reportes-de-produccion/consolidado-de-detalles-de-ordenes-de-trabajo-por-etiqueta.md",
+    "reportes-de-produccion/consolidado-de-materias-primas-para-ordenes-planificadas.md",
+    "reportes-de-produccion/eficiencia-de-ordenes-de-produccion.md",
+    "reportes-de-produccion/grupo-materias-primas.md",
+    "reportes-de-produccion/grupo-ordenes-de-produccion.md",
+    "reportes-de-produccion/grupo-ordenes-de-trabajo.md",
+    "reportes-de-produccion/index.md",
+    "reportes-de-produccion/ordenes-de-produccion-finalizadas-por-responsable.md",
+    "reportes-de-produccion/productos-terminados-por-responsable.md",
+    "reportes-de-puntos-de-venta/cierre-diario-consolidado.md",
+    "reportes-de-puntos-de-venta/cierre-diario-de-productos.md",
+    "reportes-de-puntos-de-venta/cierre-diario-resumido.md",
+    "reportes-de-puntos-de-venta/cierre-diario.md",
+    "reportes-de-puntos-de-venta/grupo-compras.md",
+    "reportes-de-puntos-de-venta/grupo-ventas.md",
+    "reportes-de-puntos-de-venta/index.md",
+    "reportes-de-puntos-de-venta/mis-facturas.md",
+    "reportes-de-puntos-de-venta/productos-comprados-entre-fechas.md",
+    "reportes-de-puntos-de-venta/productos-vendidos-en-el-dia.md",
+    "reportes-de-puntos-de-venta/ventas-mensuales-por-vendedor-y-categoria-de-cliente.md",
+    "reportes-de-ventas/almacenamiento-consolidado-de-facturas-electronicas.md",
+    "reportes-de-ventas/almacenamiento-de-facturas-electronicas.md",
+    "reportes-de-ventas/almacenamiento-de-pagos-electronicos.md",
+    "reportes-de-ventas/asientos-contables-de-ventas-diarias-consolidados.md",
+    "reportes-de-ventas/balance-detallado-de-cuentas-por-cobrar.md",
+    "reportes-de-ventas/bundles-de-categoria-vendidos-por-item.md",
+    "reportes-de-ventas/categoria-de-item-por-cliente.md",
+    "reportes-de-ventas/cierre-diario-de-items.md",
+    "reportes-de-ventas/cierre-diario-resumido.md",
+    "reportes-de-ventas/cierre-por-hora.md",
+    "reportes-de-ventas/clientes-con-pagos-vencidos.md",
+    "reportes-de-ventas/clientes-mensuales-por-vendedor.md",
+    "reportes-de-ventas/comisiones-de-vendedores-por-proveedor.md",
+    "reportes-de-ventas/contribucion-de-clientes-a-las-ventas.md",
+    "reportes-de-ventas/contribucion-de-items-a-las-ventas.md",
+    "reportes-de-ventas/costos-de-items-en-facturas-en-una-fecha.md",
+    "reportes-de-ventas/detalle-de-almacenamiento-de-facturas-electronicas.md",
+    "reportes-de-ventas/detalle-de-facturas-de-bundle-dinamico.md",
+    "reportes-de-ventas/detalle-de-ventas-con-costos.md",
+    "reportes-de-ventas/detalle-de-ventas-con-pagos.md",
+    "reportes-de-ventas/documentos-emitidos-en-contingencia.md",
+    "reportes-de-ventas/documentos-emitidos-por-cliente.md",
+    "reportes-de-ventas/estado-de-cuenta-del-cliente.md",
+    "reportes-de-ventas/exportar-respuestas-certificadas.md",
+    "reportes-de-ventas/facturas-con-envios-anulados.md",
+    "reportes-de-ventas/facturas-mensuales-por-item.md",
+    "reportes-de-ventas/facturas-por-transportista.md",
+    "reportes-de-ventas/facturas-sin-asiento-contable-de-ventas.md",
+    "reportes-de-ventas/facturas-sin-envio.md",
+    "reportes-de-ventas/grupo-auditoria-del-sistema.md",
+    "reportes-de-ventas/grupo-categorias-de-items.md",
+    "reportes-de-ventas/grupo-clientes.md",
+    "reportes-de-ventas/grupo-contribuciones.md",
+    "reportes-de-ventas/grupo-documentos.md",
+    "reportes-de-ventas/grupo-inventario-de-proveedores.md",
+    "reportes-de-ventas/grupo-items.md",
+    "reportes-de-ventas/grupo-pagos-y-cuentas-por-cobrar.md",
+    "reportes-de-ventas/grupo-paquetes.md",
+    "reportes-de-ventas/grupo-puntos-de-venta.md",
+    "reportes-de-ventas/grupo-transportistas.md",
+    "reportes-de-ventas/grupo-vendedores.md",
+    "reportes-de-ventas/index.md",
+    "reportes-de-ventas/item-mensual.md",
+    "reportes-de-ventas/item-por-cliente-con-alcance-de-factura.md",
+    "reportes-de-ventas/item-por-cliente.md",
+    "reportes-de-ventas/item-por-termino-de-pago-y-punto-de-venta.md",
+    "reportes-de-ventas/item-semanal.md",
+    "reportes-de-ventas/items-activos-vendidos-con-clientes.md",
+    "reportes-de-ventas/items-consolidados-de-ordenes.md",
+    "reportes-de-ventas/items-mensuales-de-proveedores-por-vendedor.md",
+    "reportes-de-ventas/items-mensuales-pagados.md",
+    "reportes-de-ventas/items-no-entregados-de-envios.md",
+    "reportes-de-ventas/items-no-entregados-de-ordenes.md",
+    "reportes-de-ventas/items-ordenados-diariamente-por-cliente.md",
+    "reportes-de-ventas/items-ordenados-por-cliente.md",
+    "reportes-de-ventas/items-por-cliente.md",
+    "reportes-de-ventas/items-vendidos-entre-fechas.md",
+    "reportes-de-ventas/metodos-de-pago-por-cobrador-en-fecha.md",
+    "reportes-de-ventas/mis-clientes.md",
+    "reportes-de-ventas/mis-facturas-vendedor-actual.md",
+    "reportes-de-ventas/montos-de-facturas-en-aging-detallado.md",
+    "reportes-de-ventas/numeros-de-factura-duplicados.md",
+    "reportes-de-ventas/ordenes-diarias-por-punto-de-venta.md",
+    "reportes-de-ventas/ordenes-mensuales-por-punto-de-venta.md",
+    "reportes-de-ventas/pagos-diarios-por-metodo-de-pago.md",
+    "reportes-de-ventas/pagos-mensuales-por-vendedor.md",
+    "reportes-de-ventas/pagos-pendientes-agrupados-por-vendedor-y-cliente.md",
+    "reportes-de-ventas/pagos-pendientes-de-clientes-a-una-fecha.md",
+    "reportes-de-ventas/pagos-pendientes-de-clientes-aging.md",
+    "reportes-de-ventas/pagos-pendientes-de-clientes-incluyendo-ordenes.md",
+    "reportes-de-ventas/pagos-pendientes-de-un-cliente.md",
+    "reportes-de-ventas/pagos-pendientes-detallados-de-clientes.md",
+    "reportes-de-ventas/pagos-pendientes-por-categoria-de-cliente.md",
+    "reportes-de-ventas/pagos-pendientes-por-etiqueta-de-cliente-y-vendedor.md",
+    "reportes-de-ventas/pagos-pendientes-por-vendedor.md",
+    "reportes-de-ventas/pagos-por-cobrador.md",
+    "reportes-de-ventas/pagos-por-metodo-de-pago-agrupados-por-vendedor.md",
+    "reportes-de-ventas/pagos-vencidos-de-un-cliente.md",
+    "reportes-de-ventas/paquete-mensual.md",
+    "reportes-de-ventas/paquetes-vendidos-entre-fechas.md",
+    "reportes-de-ventas/registro-de-clientes-entre-meses.md",
+    "reportes-de-ventas/reporte-de-cheques.md",
+    "reportes-de-ventas/reporte-ventas-consumo-del-inventario-del-proveedor.md",
+    "reportes-de-ventas/reportes-distribuidora-clientes-mensuales-del-punto-de-venta.md",
+    "reportes-de-ventas/reportes-distribuidoras-cierre-por-producto-diario.md",
+    "reportes-de-ventas/reportes-ventas-cierre-diario-consolidado.md",
+    "reportes-de-ventas/reportes-ventas-cierre-diario.md",
+    "reportes-de-ventas/reportes-ventas-existencias-de-items-de-un-proveedor.md",
+    "reportes-de-ventas/reportes-ventas-item-por-proveedor-mensual.md",
+    "reportes-de-ventas/subtotales-en-aging-detallado.md",
+    "reportes-de-ventas/variacion-entre-facturas-y-envios.md",
+    "reportes-de-ventas/ventas-agrupadas-de-items-por-vendedor.md",
+    "reportes-de-ventas/ventas-con-costos-resumen.md",
+    "reportes-de-ventas/ventas-de-items-por-vendedor.md",
+    "reportes-de-ventas/ventas-mensuales-de-items.md",
+    "reportes-de-ventas/ventas-mensuales-por-punto-de-venta-y-categoria-de-cliente.md",
+    "reportes-de-ventas/ventas-mensuales-por-vendedor-resumen.md",
+    "reportes-de-ventas/ventas-mensuales-por-vendedor-y-categoria-de-cliente.md",
+    "reportes-de-ventas/ventas-mensuales-por-vendedor-y-categoria-de-item.md",
+    "reportes-de-ventas/ventas-mensuales-por-vendedor-y-termino-de-pago.md",
+    "reportes-de-ventas/ventas-mensuales-por-vendedor-y-tipo-de-item.md",
+    "ventas/anular-una-factura-o-recibo.md",
+    "ventas/clientes.md",
+    "ventas/cobrar-facturas.md",
+    "ventas/cobrar-mas-de-lo-que-dice-la-factura.md",
+    "ventas/cobros-sin-confirmar.md",
+    "ventas/configuraciones/configuraciones-de-gateway.md",
+    "ventas/configuraciones/descuentos.md",
+    "ventas/configuraciones/index.md",
+    "ventas/configuraciones/listados-de-precios.md",
+    "ventas/configuraciones/metodos-de-pago.md",
+    "ventas/configuraciones/operaciones-de-gateway.md",
+    "ventas/configuraciones/otras-configuraciones.md",
+    "ventas/configuraciones/tarjetas-de-regalo.md",
+    "ventas/configuraciones/terminos-de-pago.md",
+    "ventas/consolidad-ordenes.md",
+    "ventas/emitir-notas-de-credito.md",
+    "ventas/facturas-electronicas-en-contingencia-en-guatemala.md",
+    "ventas/facturas-no-fiscales-recibos.md",
+    "ventas/facturas-provisionales.md",
+    "ventas/importar-facturas-no-pagadas.md",
+    "ventas/index.md",
+    "ventas/precios-sugeridos.md",
+    "ventas/redimir-nota-de-credito-en-una-factura.md",
+    "ventas/tarjetas-de-credito.md",
+    "ventas/ventas-cobrar-un-anticipo.md",
+    "ventas/ventas-impresion-notas-de-credito.md",
+    "webapps/estructura-de-documentos.md",
+    "webapps/graphql.md",
+    "webapps/incrustar-webapps.md",
+    "webapps/index.md",
+    "webapps/sincronizacion-de-aplicaciones.md",
+    "webapps/tablas-dinamicas-webapp-tables.md",
+    "webapps/variables-webapp.md"
+  ],
+  "candidatosPiloto": [
+    {
+      "relPath": "casos-de-soporte/casos-abiertos.md",
+      "unidades": 11,
+      "maxTokens": 975
+    },
+    {
+      "relPath": "casos-de-soporte/casos-bitacora.md",
+      "unidades": 5,
+      "maxTokens": 444
+    },
+    {
+      "relPath": "casos-de-soporte/casos-casos-cerrados.md",
+      "unidades": 12,
+      "maxTokens": 314
+    },
+    {
+      "relPath": "casos-de-soporte/casos-clientes-con-series.md",
+      "unidades": 8,
+      "maxTokens": 222
+    },
+    {
+      "relPath": "casos-de-soporte/casos-configuraciones.md",
+      "unidades": 13,
+      "maxTokens": 201
+    },
+    {
+      "relPath": "casos-de-soporte/casos-crear-un-caso.md",
+      "unidades": 7,
+      "maxTokens": 1452
+    },
+    {
+      "relPath": "casos-de-soporte/casos-detalles-del-caso.md",
+      "unidades": 11,
+      "maxTokens": 710
+    },
+    {
+      "relPath": "casos-de-soporte/casos-eliminar-un-caso.md",
+      "unidades": 4,
+      "maxTokens": 281
+    },
+    {
+      "relPath": "casos-de-soporte/casos-enviar-por-correo.md",
+      "unidades": 4,
+      "maxTokens": 276
+    },
+    {
+      "relPath": "casos-de-soporte/casos-facturar-un-caso.md",
+      "unidades": 7,
+      "maxTokens": 731
+    },
+    {
+      "relPath": "casos-de-soporte/casos-imprimir-y-descargar.md",
+      "unidades": 6,
+      "maxTokens": 192
+    },
+    {
+      "relPath": "casos-de-soporte/casos-metodos-de-contacto.md",
+      "unidades": 12,
+      "maxTokens": 277
+    },
+    {
+      "relPath": "casos-de-soporte/casos-numeros-de-serie-atendidos.md",
+      "unidades": 14,
+      "maxTokens": 477
+    },
+    {
+      "relPath": "casos-de-soporte/casos-rentabilidad.md",
+      "unidades": 8,
+      "maxTokens": 166
+    },
+    {
+      "relPath": "compras/cargos-pagados.md",
+      "unidades": 7,
+      "maxTokens": 705
+    },
+    {
+      "relPath": "compras/configuracion-de-variables.md",
+      "unidades": 18,
+      "maxTokens": 238
+    },
+    {
+      "relPath": "compras/costo-real-de-la-orden-de-compra.md",
+      "unidades": 4,
+      "maxTokens": 630
+    },
+    {
+      "relPath": "compras/costos-totales-consolidados-costo-promedio-ponderado.md",
+      "unidades": 6,
+      "maxTokens": 470
+    },
+    {
+      "relPath": "compras/metodos-de-pago.md",
+      "unidades": 7,
+      "maxTokens": 447
+    },
+    {
+      "relPath": "compras/ordenes-de-compra-cerradas.md",
+      "unidades": 9,
+      "maxTokens": 1179
+    },
+    {
+      "relPath": "compras/ordenes-de-compra/cargos-adicionales-a-una-orden-de-compra-o-consolidado.md",
+      "unidades": 9,
+      "maxTokens": 705
+    },
+    {
+      "relPath": "compras/ordenes-de-compra/cargos-de-aranceles.md",
+      "unidades": 6,
+      "maxTokens": 832
+    },
+    {
+      "relPath": "compras/ordenes-de-compra/consolidar-varias-ordenes-de-compra.md",
+      "unidades": 9,
+      "maxTokens": 1174
+    },
+    {
+      "relPath": "compras/ordenes-de-compra/crear-ordenes-de-compra.md",
+      "unidades": 13,
+      "maxTokens": 1067
+    },
+    {
+      "relPath": "compras/ordenes-de-compra/pagar-ordenes-de-compra-y-cargos-adicionales.md",
+      "unidades": 11,
+      "maxTokens": 587
+    },
+    {
+      "relPath": "compras/ordenes-de-compra/recibir-los-productos-de-orden-de-compra.md",
+      "unidades": 6,
+      "maxTokens": 570
+    },
+    {
+      "relPath": "compras/preparacion-subir-costos-iniciales.md",
+      "unidades": 10,
+      "maxTokens": 709
+    },
+    {
+      "relPath": "compras/proveedores.md",
+      "unidades": 11,
+      "maxTokens": 1342
+    },
+    {
+      "relPath": "compras/registrar-notas-de-credito-en-compras.md",
+      "unidades": 11,
+      "maxTokens": 503
+    },
+    {
+      "relPath": "compras/requisiciones-de-compra.md",
+      "unidades": 19,
+      "maxTokens": 577
+    },
+    {
+      "relPath": "compras/terminos-de-pago.md",
+      "unidades": 6,
+      "maxTokens": 764
+    },
+    {
+      "relPath": "compras/tipos-de-cargos.md",
+      "unidades": 6,
+      "maxTokens": 492
+    },
+    {
+      "relPath": "configuraciones-de-mi-usuario/index.md",
+      "unidades": 5,
+      "maxTokens": 1320
+    },
+    {
+      "relPath": "contabilidad/beneficiarios.md",
+      "unidades": 18,
+      "maxTokens": 761
+    },
+    {
+      "relPath": "contabilidad/centro-de-costos.md",
+      "unidades": 21,
+      "maxTokens": 208
+    },
+    {
+      "relPath": "contabilidad/cierre-mensual-del-estado-de-resultados.md",
+      "unidades": 10,
+      "maxTokens": 235
+    },
+    {
+      "relPath": "contabilidad/conciliacion-bancaria.md",
+      "unidades": 20,
+      "maxTokens": 442
+    },
+    {
+      "relPath": "contabilidad/configuraciones.md",
+      "unidades": 17,
+      "maxTokens": 358
+    },
+    {
+      "relPath": "contabilidad/contabilidad-presupuestos-mensuales.md",
+      "unidades": 37,
+      "maxTokens": 507
+    },
+    {
+      "relPath": "contabilidad/cuentas-contables/grupos-de-cuentas.md",
+      "unidades": 12,
+      "maxTokens": 332
+    },
+    {
+      "relPath": "contabilidad/cuentas-contables/index.md",
+      "unidades": 22,
+      "maxTokens": 589
+    },
+    {
+      "relPath": "contabilidad/cuentas-contables/tipificar-las-cuentas-de-egresos-gastos-o-costos.md",
+      "unidades": 10,
+      "maxTokens": 522
+    },
+    {
+      "relPath": "contabilidad/cuentas-contables/tipificar-las-cuentas-patrimoniales.md",
+      "unidades": 6,
+      "maxTokens": 234
+    },
+    {
+      "relPath": "contabilidad/importaciones.md",
+      "unidades": 14,
+      "maxTokens": 592
+    },
+    {
+      "relPath": "contabilidad/index.md",
+      "unidades": 12,
+      "maxTokens": 481
+    },
+    {
+      "relPath": "contabilidad/liquidaciones.md",
+      "unidades": 9,
+      "maxTokens": 737
+    },
+    {
+      "relPath": "contabilidad/manejo-de-iva.md",
+      "unidades": 8,
+      "maxTokens": 833
+    },
+    {
+      "relPath": "contabilidad/reconciliar-partidas.md",
+      "unidades": 7,
+      "maxTokens": 999
+    },
+    {
+      "relPath": "contabilidad/transacciones/cheques-emitidos.md",
+      "unidades": 4,
+      "maxTokens": 778
+    },
+    {
+      "relPath": "contabilidad/transacciones/control-de-viaticos.md",
+      "unidades": 6,
+      "maxTokens": 919
+    },
+    {
+      "relPath": "contabilidad/transacciones/index.md",
+      "unidades": 32,
+      "maxTokens": 837
+    },
+    {
+      "relPath": "contabilidad/transacciones/manejo-de-cajas-chicas.md",
+      "unidades": 6,
+      "maxTokens": 984
+    },
+    {
+      "relPath": "contabilidad/transacciones/pagar-salarios.md",
+      "unidades": 4,
+      "maxTokens": 776
+    },
+    {
+      "relPath": "contabilidad/transacciones/pagar-servicios-basicos.md",
+      "unidades": 6,
+      "maxTokens": 1114
+    },
+    {
+      "relPath": "contabilidad/verificar-partidas-contables.md",
+      "unidades": 9,
+      "maxTokens": 1089
+    },
+    {
+      "relPath": "contabilizacion-de-proyectos/proyectos-crear-proyecto.md",
+      "unidades": 6,
+      "maxTokens": 648
+    },
+    {
+      "relPath": "contabilizacion-de-proyectos/proyectos-presupuestos-mensuales.md",
+      "unidades": 7,
+      "maxTokens": 688
+    },
+    {
+      "relPath": "contabilizacion-de-proyectos/proyectos-subproyectos.md",
+      "unidades": 7,
+      "maxTokens": 455
+    },
+    {
+      "relPath": "contratos/conceptos-de-contratos.md",
+      "unidades": 8,
+      "maxTokens": 731
+    },
+    {
+      "relPath": "contratos/configuracion-de-contratos.md",
+      "unidades": 6,
+      "maxTokens": 160
+    },
+    {
+      "relPath": "contratos/contratos-cerrados.md",
+      "unidades": 9,
+      "maxTokens": 235
+    },
+    {
+      "relPath": "crm/cotizaciones.md",
+      "unidades": 24,
+      "maxTokens": 1080
+    },
+    {
+      "relPath": "e-commerce/api-obtener-credenciales-por-url.md",
+      "unidades": 10,
+      "maxTokens": 263
+    },
+    {
+      "relPath": "e-commerce/configuracion-avanzada-del-modulo-de-e-commerce.md",
+      "unidades": 12,
+      "maxTokens": 238
+    },
+    {
+      "relPath": "e-commerce/configuracion-de-woocommerce-para-conectarlo-con-zauru.md",
+      "unidades": 7,
+      "maxTokens": 214
+    },
+    {
+      "relPath": "e-commerce/creacion-de-orden-o-pedido-con-el-api.md",
+      "unidades": 7,
+      "maxTokens": 722
+    },
+    {
+      "relPath": "e-commerce/gestion-de-sincronizaciones-woocommerce.md",
+      "unidades": 26,
+      "maxTokens": 817
+    },
+    {
+      "relPath": "e-commerce/index.md",
+      "unidades": 5,
+      "maxTokens": 457
+    },
+    {
+      "relPath": "e-commerce/integracion-con-woocommerce.md",
+      "unidades": 11,
+      "maxTokens": 1088
+    },
+    {
+      "relPath": "e-commerce/preparacion-de-zauru-para-conectarlo-a-cualquier-tienda-en-linea.md",
+      "unidades": 9,
+      "maxTokens": 476
+    },
+    {
+      "relPath": "e-commerce/solicitar-los-items-disponibles-con-el-api.md",
+      "unidades": 9,
+      "maxTokens": 660
+    },
+    {
+      "relPath": "e-commerce/tareas-del-implementador-para-conectar-woocommerce-con-zauru.md",
+      "unidades": 5,
+      "maxTokens": 1358
+    },
+    {
+      "relPath": "inventarios/envios/anulaciones.md",
+      "unidades": 4,
+      "maxTokens": 244
+    },
+    {
+      "relPath": "inventarios/envios/devoluciones.md",
+      "unidades": 4,
+      "maxTokens": 240
+    },
+    {
+      "relPath": "inventarios/envios/entregas.md",
+      "unidades": 16,
+      "maxTokens": 350
+    },
+    {
+      "relPath": "inventarios/envios/index.md",
+      "unidades": 5,
+      "maxTokens": 257
+    },
+    {
+      "relPath": "inventarios/envios/reemplazar-items-de-un-envio.md",
+      "unidades": 4,
+      "maxTokens": 204
+    },
+    {
+      "relPath": "inventarios/envios/reservaciones/crear-una-reservacion.md",
+      "unidades": 12,
+      "maxTokens": 650
+    },
+    {
+      "relPath": "inventarios/envios/transitos.md",
+      "unidades": 7,
+      "maxTokens": 377
+    },
+    {
+      "relPath": "inventarios/existencias/existencias-de-items.md",
+      "unidades": 14,
+      "maxTokens": 721
+    },
+    {
+      "relPath": "inventarios/existencias/existencias-de-paquetes.md",
+      "unidades": 10,
+      "maxTokens": 404
+    },
+    {
+      "relPath": "inventarios/inventarios-auditoria-de-inventario.md",
+      "unidades": 24,
+      "maxTokens": 489
+    },
+    {
+      "relPath": "inventarios/inventarios-configuracion.md",
+      "unidades": 13,
+      "maxTokens": 334
+    },
+    {
+      "relPath": "inventarios/inventarios-lotes.md",
+      "unidades": 21,
+      "maxTokens": 445
+    },
+    {
+      "relPath": "inventarios/inventarios-numeros-de-serie.md",
+      "unidades": 23,
+      "maxTokens": 435
+    },
+    {
+      "relPath": "inventarios/inventarios-paquetes.md",
+      "unidades": 18,
+      "maxTokens": 1129
+    },
+    {
+      "relPath": "inventarios/inventarios-punto-de-re-orden.md",
+      "unidades": 10,
+      "maxTokens": 582
+    },
+    {
+      "relPath": "inventarios/inventarios-solicitudes-de-traslado.md",
+      "unidades": 23,
+      "maxTokens": 759
+    },
+    {
+      "relPath": "nominas/configuraciones/beneficios-y-deducciones.md",
+      "unidades": 18,
+      "maxTokens": 880
+    },
+    {
+      "relPath": "nominas/configuraciones/configuraciones-generales-de-nomina.md",
+      "unidades": 11,
+      "maxTokens": 486
+    },
+    {
+      "relPath": "nominas/configuraciones/metodos-de-pago.md",
+      "unidades": 10,
+      "maxTokens": 443
+    },
+    {
+      "relPath": "nominas/configuraciones/puestos-de-trabajo.md",
+      "unidades": 13,
+      "maxTokens": 810
+    },
+    {
+      "relPath": "nominas/configuraciones/tipos-de-incidentes.md",
+      "unidades": 10,
+      "maxTokens": 609
+    },
+    {
+      "relPath": "nominas/configuraciones/tipos-de-tiempo-fuera-personal.md",
+      "unidades": 9,
+      "maxTokens": 438
+    },
+    {
+      "relPath": "nominas/contratos-de-trabajo.md",
+      "unidades": 29,
+      "maxTokens": 931
+    },
+    {
+      "relPath": "nominas/destajos/destajos-de-feriado.md",
+      "unidades": 4,
+      "maxTokens": 366
+    },
+    {
+      "relPath": "nominas/destajos/destajos-no-pagados.md",
+      "unidades": 15,
+      "maxTokens": 976
+    },
+    {
+      "relPath": "nominas/destajos/destajos-pagados.md",
+      "unidades": 7,
+      "maxTokens": 165
+    },
+    {
+      "relPath": "nominas/destajos/grupos-de-tipos-de-destajo.md",
+      "unidades": 9,
+      "maxTokens": 442
+    },
+    {
+      "relPath": "nominas/destajos/tipos-de-destajo.md",
+      "unidades": 11,
+      "maxTokens": 692
+    },
+    {
+      "relPath": "nominas/index.md",
+      "unidades": 9,
+      "maxTokens": 407
+    },
+    {
+      "relPath": "nominas/nominas/nominas-individuales.md",
+      "unidades": 21,
+      "maxTokens": 1138
+    },
+    {
+      "relPath": "nominas/nominas/nominas-no-pagadas.md",
+      "unidades": 33,
+      "maxTokens": 855
+    },
+    {
+      "relPath": "nominas/nominas/nominas-pagadas.md",
+      "unidades": 12,
+      "maxTokens": 905
+    },
+    {
+      "relPath": "nominas/tiempo-fuera-personal.md",
+      "unidades": 32,
+      "maxTokens": 1102
+    },
+    {
+      "relPath": "permisos-de-acceso/contratos.md",
+      "unidades": 8,
+      "maxTokens": 924
+    },
+    {
+      "relPath": "permisos-de-acceso/invitaciones.md",
+      "unidades": 5,
+      "maxTokens": 563
+    },
+    {
+      "relPath": "permisos-de-acceso/mis-pagos.md",
+      "unidades": 5,
+      "maxTokens": 199
+    },
+    {
+      "relPath": "permisos-de-acceso/roles.md",
+      "unidades": 6,
+      "maxTokens": 492
+    },
+    {
+      "relPath": "permisos-de-acceso/suscripciones.md",
+      "unidades": 9,
+      "maxTokens": 460
+    },
+    {
+      "relPath": "primeros-pasos/agencias.md",
+      "unidades": 15,
+      "maxTokens": 982
+    },
+    {
+      "relPath": "primeros-pasos/beneficiarios.md",
+      "unidades": 26,
+      "maxTokens": 1345
+    },
+    {
+      "relPath": "primeros-pasos/categorias-de-beneficiarios.md",
+      "unidades": 8,
+      "maxTokens": 421
+    },
+    {
+      "relPath": "primeros-pasos/categorias-de-empleados.md",
+      "unidades": 6,
+      "maxTokens": 337
+    },
+    {
+      "relPath": "primeros-pasos/categorizar-items.md",
+      "unidades": 18,
+      "maxTokens": 526
+    },
+    {
+      "relPath": "primeros-pasos/configuraciones-entidad.md",
+      "unidades": 12,
+      "maxTokens": 187
+    },
+    {
+      "relPath": "primeros-pasos/empleados.md",
+      "unidades": 14,
+      "maxTokens": 1174
+    },
+    {
+      "relPath": "primeros-pasos/etiquetas.md",
+      "unidades": 15,
+      "maxTokens": 654
+    },
+    {
+      "relPath": "primeros-pasos/formatos-impresion.md",
+      "unidades": 19,
+      "maxTokens": 1153
+    },
+    {
+      "relPath": "primeros-pasos/formularios.md",
+      "unidades": 21,
+      "maxTokens": 595
+    },
+    {
+      "relPath": "primeros-pasos/importaciones-de-datos.md",
+      "unidades": 19,
+      "maxTokens": 785
+    },
+    {
+      "relPath": "primeros-pasos/items.md",
+      "unidades": 25,
+      "maxTokens": 1038
+    },
+    {
+      "relPath": "primeros-pasos/numeracion-automatica.md",
+      "unidades": 6,
+      "maxTokens": 1362
+    },
+    {
+      "relPath": "primeros-pasos/proyectos.md",
+      "unidades": 16,
+      "maxTokens": 651
+    },
+    {
+      "relPath": "primeros-pasos/reportes-entregables.md",
+      "unidades": 13,
+      "maxTokens": 699
+    },
+    {
+      "relPath": "primeros-pasos/tipos-de-cambio.md",
+      "unidades": 6,
+      "maxTokens": 527
+    },
+    {
+      "relPath": "primeros-pasos/variaciones-de-items.md",
+      "unidades": 7,
+      "maxTokens": 241
+    },
+    {
+      "relPath": "produccion/index.md",
+      "unidades": 7,
+      "maxTokens": 207
+    },
+    {
+      "relPath": "produccion/listas-de-materiales.md",
+      "unidades": 11,
+      "maxTokens": 747
+    },
+    {
+      "relPath": "produccion/lotes-de-produccion.md",
+      "unidades": 8,
+      "maxTokens": 237
+    },
+    {
+      "relPath": "produccion/ordenes-de-produccion-cerradas.md",
+      "unidades": 8,
+      "maxTokens": 297
+    },
+    {
+      "relPath": "produccion/ordenes-de-produccion-en-ejecucion.md",
+      "unidades": 11,
+      "maxTokens": 851
+    },
+    {
+      "relPath": "produccion/ordenes-de-produccion.md",
+      "unidades": 12,
+      "maxTokens": 937
+    },
+    {
+      "relPath": "produccion/ordenes-de-trabajo-cerradas.md",
+      "unidades": 8,
+      "maxTokens": 275
+    },
+    {
+      "relPath": "produccion/ordenes-de-trabajo.md",
+      "unidades": 16,
+      "maxTokens": 947
+    },
+    {
+      "relPath": "punto-de-venta/cobrar-caso.md",
+      "unidades": 8,
+      "maxTokens": 778
+    },
+    {
+      "relPath": "punto-de-venta/cobrar-una-factura-o-una-orden-de-venta.md",
+      "unidades": 15,
+      "maxTokens": 658
+    },
+    {
+      "relPath": "punto-de-venta/configuraciones.md",
+      "unidades": 7,
+      "maxTokens": 489
+    },
+    {
+      "relPath": "punto-de-venta/crear-caso.md",
+      "unidades": 10,
+      "maxTokens": 1277
+    },
+    {
+      "relPath": "punto-de-venta/crear-factura.md",
+      "unidades": 19,
+      "maxTokens": 525
+    },
+    {
+      "relPath": "punto-de-venta/crear-reserva.md",
+      "unidades": 15,
+      "maxTokens": 766
+    },
+    {
+      "relPath": "punto-de-venta/gestionar-envios.md",
+      "unidades": 8,
+      "maxTokens": 830
+    },
+    {
+      "relPath": "punto-de-venta/index.md",
+      "unidades": 7,
+      "maxTokens": 165
+    },
+    {
+      "relPath": "punto-de-venta/recibir-compra.md",
+      "unidades": 4,
+      "maxTokens": 471
+    },
+    {
+      "relPath": "punto-de-venta/solicitar-traslado.md",
+      "unidades": 11,
+      "maxTokens": 485
+    },
+    {
+      "relPath": "ventas/anular-una-factura-o-recibo.md",
+      "unidades": 8,
+      "maxTokens": 482
+    },
+    {
+      "relPath": "ventas/clientes.md",
+      "unidades": 15,
+      "maxTokens": 1253
+    },
+    {
+      "relPath": "ventas/cobrar-facturas.md",
+      "unidades": 16,
+      "maxTokens": 1550
+    },
+    {
+      "relPath": "ventas/cobrar-mas-de-lo-que-dice-la-factura.md",
+      "unidades": 5,
+      "maxTokens": 821
+    },
+    {
+      "relPath": "ventas/cobros-sin-confirmar.md",
+      "unidades": 8,
+      "maxTokens": 1552
+    },
+    {
+      "relPath": "ventas/configuraciones/configuraciones-de-gateway.md",
+      "unidades": 12,
+      "maxTokens": 527
+    },
+    {
+      "relPath": "ventas/configuraciones/descuentos.md",
+      "unidades": 13,
+      "maxTokens": 615
+    },
+    {
+      "relPath": "ventas/configuraciones/listados-de-precios.md",
+      "unidades": 11,
+      "maxTokens": 553
+    },
+    {
+      "relPath": "ventas/configuraciones/metodos-de-pago.md",
+      "unidades": 11,
+      "maxTokens": 553
+    },
+    {
+      "relPath": "ventas/configuraciones/operaciones-de-gateway.md",
+      "unidades": 5,
+      "maxTokens": 267
+    },
+    {
+      "relPath": "ventas/configuraciones/otras-configuraciones.md",
+      "unidades": 12,
+      "maxTokens": 519
+    },
+    {
+      "relPath": "ventas/configuraciones/tarjetas-de-regalo.md",
+      "unidades": 19,
+      "maxTokens": 501
+    },
+    {
+      "relPath": "ventas/configuraciones/terminos-de-pago.md",
+      "unidades": 14,
+      "maxTokens": 505
+    },
+    {
+      "relPath": "ventas/consolidad-ordenes.md",
+      "unidades": 12,
+      "maxTokens": 613
+    },
+    {
+      "relPath": "ventas/emitir-notas-de-credito.md",
+      "unidades": 17,
+      "maxTokens": 1542
+    },
+    {
+      "relPath": "ventas/facturas-no-fiscales-recibos.md",
+      "unidades": 4,
+      "maxTokens": 1120
+    },
+    {
+      "relPath": "ventas/facturas-provisionales.md",
+      "unidades": 8,
+      "maxTokens": 439
+    },
+    {
+      "relPath": "ventas/importar-facturas-no-pagadas.md",
+      "unidades": 5,
+      "maxTokens": 313
+    },
+    {
+      "relPath": "ventas/index.md",
+      "unidades": 8,
+      "maxTokens": 523
+    },
+    {
+      "relPath": "ventas/precios-sugeridos.md",
+      "unidades": 34,
+      "maxTokens": 1168
+    },
+    {
+      "relPath": "ventas/tarjetas-de-credito.md",
+      "unidades": 10,
+      "maxTokens": 858
+    },
+    {
+      "relPath": "webapps/estructura-de-documentos.md",
+      "unidades": 7,
+      "maxTokens": 260
+    },
+    {
+      "relPath": "webapps/index.md",
+      "unidades": 5,
+      "maxTokens": 449
+    },
+    {
+      "relPath": "webapps/sincronizacion-de-aplicaciones.md",
+      "unidades": 14,
+      "maxTokens": 611
+    },
+    {
+      "relPath": "webapps/tablas-dinamicas-webapp-tables.md",
+      "unidades": 30,
+      "maxTokens": 623
+    },
+    {
+      "relPath": "webapps/variables-webapp.md",
+      "unidades": 11,
+      "maxTokens": 397
+    }
+  ],
+  "over": 9,
+  "unidades": 2569
+}

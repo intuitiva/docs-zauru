@@ -1,88 +1,108 @@
 #!/usr/bin/env node
 /**
- * import_tutorials.mjs — Crea la base rag (si no existe), la tabla data,
- * carga los Markdown de docs/ en las columnas content y metadata (path,
- * title, sidebar_label, sidebar_position, embedding_hash y embedding_model)
- * y pide los embeddings que faltan a EMBEDDING_URL. EMBEDDING_SERVER elige
- * el formato: llamafile ({"content"}) o lmstudio ({"input"}).
+ * import_tutorials.mjs — Orquestador del importador RAG del manual de Zauru
+ * (alternativa B, PLAN.md). Node extrae el texto, Qwen (Splash) decide las
+ * agrupaciones y redacta resúmenes, Node valida y publica en la única tabla
+ * `data` de Postgres+pgvector (id, content, metadata, embedding + columnas
+ * del contrato §3 del plan).
+ *
+ * Flujo por documento: front matter → inventario (cobertura validada por
+ * intervalos) → plan semántico (caché por plan_hash) → records →
+ * subdivisión técnica solo si una unidad no cabe → resúmenes abajo→arriba
+ * (caché por summary_hash/source_hash) → vectores (caché por
+ * embedding_hash, capacidad verificada antes del envío) → publicación
+ * atómica en una transacción por documento.
+ *
+ * Segunda ejecución sin cambios: cero llamadas de inferencia y cero
+ * actualizaciones de filas.
  *
  * Uso:
- *   node import_tutorials.mjs
- *   bun import_tutorials.mjs
- *   DOCS_PATH=/ruta/a/docs node import_tutorials.mjs
- *
- * Opciones:
- *   --help                Muestra esta ayuda y sale
- *   --path a.md,b.md       Procesa solo las rutas relativas a docs/ (separadas
- *                         por comas); omite el DELETE de limpieza
- *   --force-embeddings     Regenera los embeddings de las filas seleccionadas
- *                         en esta misma corrida
- *   --audit               Solo comprueba consistencia (no escribe nada)
+ *   npm run import                          Migrar si corresponde e importar incrementalmente
+ *   npm run import -- --path a.md,b.md      Limitarse a esas rutas
+ *   npm run import -- --dry-run             Sin escribir, migrar ni llamar modelos
+ *   npm run import -- --force-summaries     Regenerar resúmenes con el plan vigente
+ *   npm run import -- --force-embeddings    Recalcular los vectores seleccionados
+ *   npm run import -- --audit               Solo lectura: coseno >= 0.98 por fragmento
  */
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { createHash } from 'node:crypto';
 import pg from 'pg';
+
+import { loadEnvFile, resolveConfig, clientConfig, parseFrontMatter } from './lib/config.mjs';
+import { sha256Stable, stableStringify } from './lib/stable.mjs';
+import { resolveAnchors, pageUrl, anchorUrl } from './lib/anchors.mjs';
+import { buildInventory, validateCoverage, groupKeyOf, allowedCutLines } from './lib/inventory.mjs';
+import { chat as splashChat } from './lib/splash.mjs';
+import { planPayload, planHash as planHashOf, requestPlan, proposeSubdivision } from './lib/planner.mjs';
+import { summaryHashOf, sectionSummary, documentSummary } from './lib/summarizer.mjs';
+import { embeddingInputText, embeddingHashOf, fetchEmbeddingVector, createCapacityGuard } from './lib/embed_client.mjs';
+import { ensureSchema, assertSchemaReady } from './lib/schema.mjs';
+import { fetchDocumentState, publishDocument, deleteMissingDocuments } from './lib/store.mjs';
 
 const { Client } = pg;
 
 const toolDir = path.dirname(fileURLToPath(import.meta.url));
-const repoRoot = path.resolve(toolDir, '../..');
 
-loadEnv(path.join(toolDir, '.env'));
-
-function loadEnv(envPath) {
-  if (!fs.existsSync(envPath)) return;
-  if (typeof process.loadEnvFile === 'function') {
-    process.loadEnvFile(envPath);
-    return;
-  }
-  for (const rawLine of fs.readFileSync(envPath, 'utf8').split('\n')) {
-    const line = rawLine.trim();
-    if (!line || line.startsWith('#')) continue;
-    const eq = line.indexOf('=');
-    if (eq === -1) continue;
-    const key = line.slice(0, eq).trim();
-    let value = line.slice(eq + 1).trim();
-    if (
-      value.length >= 2 &&
-      ((value.startsWith('"') && value.endsWith('"')) ||
-        (value.startsWith("'") && value.endsWith("'")))
-    ) {
-      value = value.slice(1, -1);
-    }
-    if (/^[A-Z0-9_]+$/.test(key) && process.env[key] === undefined) {
-      process.env[key] = value;
-    }
-  }
-}
-
-function env(name, fallback) {
-  const value = process.env[name];
-  if (value === undefined || value.length === 0) return fallback;
-  return value;
-}
+// Margen de tokens reservado frente al contexto cargado del modelo de
+// embeddings (espacio para tokens de plantilla/EOS).
+const CAPACITY_MARGIN = 8;
+const CAPACITY_VALIDATION_VERSION = 1;
 
 const USAGE = `Uso: node import_tutorials.mjs [opciones]
 
 Opciones:
   --help                Muestra esta ayuda y sale
-  --path a.md,b.md       Procesa solo las rutas relativas a docs/ (separadas
-                        por comas); omite el DELETE de limpieza
-  --force-embeddings     Regenera los embeddings de las filas seleccionadas
-                        en esta misma corrida
-  --audit               Solo comprueba consistencia (no escribe nada)
+  --path a.md,b.md      Procesa solo las rutas indicadas (relativas a docs/,
+                        separadas por comas); retira fragmentos obsoletos solo
+                        de esas rutas, nunca de otros archivos
+  --dry-run             No escribe, no migra ni llama modelos. Muestra
+                        inventario, caché y trabajo pendiente. Funciona antes
+                        de migrar.
+  --force-summaries     Regenera los resúmenes usando el plan vigente. Solo
+                        recalcula los vectores cuyo texto cambie.
+  --force-embeddings    Recalcula los vectores seleccionados sin borrar los
+                        vigentes durante el proceso.
+  --audit               Solo lectura de la base: recalcula el vector de cada
+                        fragmento y compara coseno >= 0.98. Informa ruta y clave.
 
 Sin opciones se procesan todos los archivos .md de docs/.
 `;
+
+// ---------------------------------------------------------------------------
+// Utilidades
+// ---------------------------------------------------------------------------
+
+function errorMessage(error) {
+  if (!(error instanceof Error)) return String(error);
+  const cause = error.cause;
+  if (cause instanceof Error && cause.message.length > 0) {
+    return `${error.message}: ${cause.message}`;
+  }
+  return error.message;
+}
+
+class StageError extends Error {
+  constructor(stage, message) {
+    super(message);
+    this.name = 'StageError';
+    this.stage = stage;
+  }
+}
 
 function normalizeRelPath(value) {
   return value.trim().replace(/\\/g, '/').replace(/^\.\//, '');
 }
 
 function parseArgs(argv) {
-  const options = { paths: null, forceEmbeddings: false, audit: false, help: false };
+  const options = {
+    paths: null,
+    dryRun: false,
+    forceSummaries: false,
+    forceEmbeddings: false,
+    audit: false,
+    help: false,
+  };
   const rawPaths = [];
   const args = argv.slice(2);
   for (let i = 0; i < args.length; i += 1) {
@@ -96,6 +116,10 @@ function parseArgs(argv) {
       }
       rawPaths.push(...value.split(','));
       i += 1;
+    } else if (arg === '--dry-run') {
+      options.dryRun = true;
+    } else if (arg === '--force-summaries') {
+      options.forceSummaries = true;
     } else if (arg === '--force-embeddings') {
       options.forceEmbeddings = true;
     } else if (arg === '--audit') {
@@ -105,8 +129,12 @@ function parseArgs(argv) {
     }
   }
   if (rawPaths.length > 0) {
-    options.paths = Array.from(new Set(rawPaths.map(normalizeRelPath).filter((item) => item.length > 0)));
+    options.paths = Array.from(
+      new Set(rawPaths.map(normalizeRelPath).filter((item) => item.length > 0)),
+    );
+    if (options.paths.length === 0) throw new Error('--path requiere al menos una ruta');
   }
+  if (options.dryRun && options.audit) throw new Error('--dry-run y --audit son incompatibles');
   return options;
 }
 
@@ -115,73 +143,6 @@ function quoteIdent(identifier) {
     throw new Error(`Identificador SQL inválido: ${identifier}`);
   }
   return `"${identifier}"`;
-}
-
-function unquoteYamlString(value) {
-  if (value.length >= 2 && value.startsWith('"') && value.endsWith('"')) {
-    return value.slice(1, -1).replace(/\\"/g, '"').replace(/\\\\/g, '\\');
-  }
-  if (value.length >= 2 && value.startsWith("'") && value.endsWith("'")) {
-    return value.slice(1, -1).replace(/''/g, "'");
-  }
-  return value;
-}
-
-function parseDocument(raw, relPath) {
-  const lines = raw.split('\n');
-  if (lines[0]?.trim() !== '---') {
-    throw new Error(`${relPath}: falta el front matter`);
-  }
-
-  let end = -1;
-  for (let i = 1; i < lines.length; i++) {
-    if (lines[i]?.trim() === '---') {
-      end = i;
-      break;
-    }
-  }
-  if (end === -1) {
-    throw new Error(`${relPath}: el front matter no cierra`);
-  }
-
-  const fields = {};
-  for (const line of lines.slice(1, end)) {
-    const trimmed = line.trim();
-    if (trimmed.length === 0 || trimmed.startsWith('#')) continue;
-    const colon = line.indexOf(':');
-    if (colon === -1) {
-      throw new Error(`${relPath}: línea de front matter inválida: ${line}`);
-    }
-    const key = line.slice(0, colon).trim();
-    fields[key] = line.slice(colon + 1).trim();
-  }
-
-  const title = fields.title === undefined ? '' : unquoteYamlString(fields.title);
-  const sidebarLabel =
-    fields.sidebar_label === undefined ? '' : unquoteYamlString(fields.sidebar_label);
-  const positionRaw = fields.sidebar_position;
-  if (title.length === 0) throw new Error(`${relPath}: falta title`);
-  if (sidebarLabel.length === 0) throw new Error(`${relPath}: falta sidebar_label`);
-  if (positionRaw !== undefined && !/^-?\d+(\.\d+)?$/.test(positionRaw)) {
-    throw new Error(`${relPath}: sidebar_position inválido (${positionRaw})`);
-  }
-
-  const content = lines
-    .slice(end + 1)
-    .join('\n')
-    .replace(/^\n+/, '');
-
-  return {
-    content,
-    metadata: {
-      path: relPath,
-      title,
-      sidebar_label: sidebarLabel,
-      // JSONB no distingue enteros de decimales; se conserva el número tal
-      // cual porque hay tutoriales con posiciones 0.5, 0.75, 2.5, etc.
-      sidebar_position: positionRaw === undefined ? 0 : Number(positionRaw),
-    },
-  };
 }
 
 async function collectMarkdown(docsPath) {
@@ -207,377 +168,994 @@ async function collectMarkdown(docsPath) {
   return results;
 }
 
-function clientConfig(database) {
-  const password = process.env.PGPASSWORD;
-  return {
-    host: process.env.PGHOST || undefined,
-    port: Number(env('PGPORT', '5432')),
-    user: env('PGUSER', 'finanzas'),
-    password: password === undefined || password.length === 0 ? undefined : password,
-    database,
-  };
+async function selectFiles(options, config) {
+  const files = await collectMarkdown(config.docsPath);
+  if (files.length === 0) throw new Error(`No se encontraron archivos .md en ${config.docsPath}`);
+  if (!options.paths) return files;
+  const byPath = new Map(files.map((file) => [file.relPath, file]));
+  const missing = options.paths.filter((relPath) => !byPath.has(relPath));
+  if (missing.length > 0) throw new Error(`Rutas no encontradas en --path: ${missing.join(', ')}`);
+  return options.paths.map((relPath) => byPath.get(relPath));
 }
 
-async function ensureDatabase(database) {
-  const admin = new Client(clientConfig(env('PGADMIN_DATABASE', 'postgres')));
+async function ensureDatabase(config) {
+  const admin = new Client(clientConfig(config.pg.adminDatabase));
   await admin.connect();
   try {
-    const existing = await admin.query('SELECT 1 FROM pg_database WHERE datname = $1', [database]);
-    if ((existing.rowCount ?? 0) > 0) {
-      console.log(`Base de datos existente: ${database}`);
-      return;
+    const existing = await admin.query('SELECT 1 FROM pg_database WHERE datname = $1', [
+      config.pg.database,
+    ]);
+    if ((existing.rowCount ?? 0) > 0) return;
+    try {
+      await admin.query(`CREATE DATABASE ${quoteIdent(config.pg.database)}`);
+      console.log(`Base de datos creada: ${config.pg.database}`);
+    } catch (error) {
+      if (!['42P04', '23505'].includes(error.code)) throw error;
+      const concurrent = await admin.query('SELECT 1 FROM pg_database WHERE datname = $1', [config.pg.database]);
+      if (!concurrent.rowCount) throw error;
     }
-    await admin.query(`CREATE DATABASE ${quoteIdent(database)}`);
-    console.log(`Base de datos creada: ${database}`);
   } finally {
     await admin.end();
   }
 }
 
-const SCHEMA_SQL = `
-CREATE EXTENSION IF NOT EXISTS pg_trgm;
-CREATE EXTENSION IF NOT EXISTS vector;
-
-CREATE TABLE IF NOT EXISTS data (
-  id integer GENERATED BY DEFAULT AS IDENTITY PRIMARY KEY,
-  content text NOT NULL,
-  metadata jsonb NOT NULL,
-  embedding vector(1024)
-);
-
-CREATE UNIQUE INDEX IF NOT EXISTS data_path_uidx ON data ((metadata->>'path'));
-CREATE INDEX IF NOT EXISTS data_content_trgm_idx ON data USING gin (content gin_trgm_ops);
-`;
-
-const EXPECTED_COLUMNS = ['id', 'content', 'metadata', 'embedding'];
-
-async function assertCompatibleSchema(client) {
-  const existing = await client.query(
-    `SELECT column_name
-       FROM information_schema.columns
-      WHERE table_schema = current_schema() AND table_name = 'data'`,
-  );
-  if (existing.rows.length === 0) return;
-
-  const columns = new Set(existing.rows.map((row) => row.column_name));
-  const missing = EXPECTED_COLUMNS.filter((column) => !columns.has(column));
-  if (missing.length === 0) return;
-
-  throw new Error(
-    `La tabla data existe con un esquema anterior (faltan: ${missing.join(', ')}). ` +
-      'Bórrala con DROP TABLE data; y vuelve a ejecutar el script.',
-  );
-}
-
-const EMBEDDING_DIM = 1024;
-const EMBEDDING_CONCURRENCY = 4;
-
-// El texto para el embedding es exactamente title + "\n\n" + content.
-function embeddingText(title, content) {
-  return `${title}\n\n${content}`;
-}
-
-function embeddingHash(text) {
-  return createHash('sha256').update(text, 'utf8').digest('hex');
-}
-
-function errorMessage(error) {
-  if (!(error instanceof Error)) return String(error);
-  const cause = error.cause;
-  if (cause instanceof Error && cause.message.length > 0) {
-    return `${error.message}: ${cause.message}`;
-  }
-  return error.message;
-}
-
-function isNumberVector(value) {
-  return (
-    Array.isArray(value) &&
-    value.length > 0 &&
-    value.every((item) => typeof item === 'number')
-  );
-}
-
-function embeddingVector(value, server) {
-  let vector = value;
-  if (
-    Array.isArray(value) &&
-    value.length > 0 &&
-    value.every((row) => isNumberVector(row))
-  ) {
-    vector = value[value.length - 1];
-  }
-  if (!isNumberVector(vector)) {
-    throw new Error(`${server} no devolvió un vector de números`);
-  }
-  return vector;
-}
-
-function embeddingFromLlamafile(payload) {
-  if (isNumberVector(payload) || (Array.isArray(payload) && payload.every((row) => isNumberVector(row)))) {
-    return embeddingVector(payload, 'llamafile');
-  }
-
-  const row = Array.isArray(payload) ? payload[0] : payload;
-  if (!row || typeof row !== 'object' || Array.isArray(row) || !('embedding' in row)) {
-    throw new Error('llamafile no devolvió un campo embedding');
-  }
-  return embeddingVector(row.embedding, 'llamafile');
-}
-
-function embeddingFromLmstudio(payload) {
-  const data =
-    payload && typeof payload === 'object' && !Array.isArray(payload) ? payload.data : undefined;
-  const embedding = Array.isArray(data) ? data[0]?.embedding : undefined;
-  if (!isNumberVector(embedding)) {
-    throw new Error('LM Studio no devolvió data[0].embedding');
-  }
-  return embedding;
-}
-
-async function postEmbedding(url, body) {
-  let response;
-  try {
-    response = await fetch(url, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(body),
-      signal: AbortSignal.timeout(120_000),
-    });
-  } catch (error) {
-    throw new Error(`no se pudo conectar con ${url} (${errorMessage(error)})`);
-  }
-
-  if (!response.ok) {
-    const text = await response.text();
-    const detail = text.trim().slice(0, 300);
-    throw new Error(`HTTP ${response.status}${detail.length > 0 ? `: ${detail}` : ''}`);
-  }
-
-  try {
-    return await response.json();
-  } catch (error) {
-    throw new Error(`la respuesta no es JSON (${errorMessage(error)})`);
-  }
-}
-
-async function fetchLlamafileEmbedding(url, content) {
-  const payload = await postEmbedding(url, { content });
-  return checkedEmbedding(embeddingFromLlamafile(payload));
-}
-
-async function fetchLmstudioEmbedding(url, content) {
-  const body = { input: content };
-  const model = env('EMBEDDING_MODEL', '');
-  if (model.length > 0) body.model = model;
-  const payload = await postEmbedding(url, body);
-  return checkedEmbedding(embeddingFromLmstudio(payload));
-}
-
-function checkedEmbedding(vector) {
-  if (vector.length !== EMBEDDING_DIM) {
-    throw new Error(`dimensión ${vector.length}, se esperaba ${EMBEDDING_DIM}`);
-  }
-  if (!vector.every((value) => Number.isFinite(value))) {
-    throw new Error('el vector contiene valores no numéricos');
-  }
-  return vector;
-}
-
-function embeddingClient() {
-  const server = env('EMBEDDING_SERVER', '').trim().toLowerCase();
-  switch (server) {
-    case 'llamafile':
-      return { name: 'llamafile', fetchEmbedding: fetchLlamafileEmbedding };
-    case 'lmstudio':
-      return { name: 'lmstudio', fetchEmbedding: fetchLmstudioEmbedding };
-    default:
-      throw new Error(
-        `EMBEDDING_SERVER inválido (${server.length === 0 ? 'ausente' : server}). Usa llamafile o lmstudio`,
-      );
-  }
-}
-
-// Procesa filas con un pool de concurrencia fijo, manteniendo el orden de
-// salida determinista por finalización (cada worker toma el siguiente índice).
+// Pool de concurrencia fijo: cada worker toma el siguiente índice libre,
+// manteniendo el orden de inicio determinista.
 async function runWithConcurrency(items, limit, worker) {
   let next = 0;
+  let failure;
   async function run() {
-    while (next < items.length) {
+    while (!failure && next < items.length) {
       const index = next;
       next += 1;
-      await worker(items[index], index);
+      try {
+        await worker(items[index], index);
+      } catch (error) {
+        failure ??= error;
+      }
     }
   }
   const workers = [];
-  for (let i = 0; i < Math.min(limit, items.length); i += 1) {
+  for (let i = 0; i < Math.min(Math.max(1, limit), items.length); i += 1) {
     workers.push(run());
   }
   await Promise.all(workers);
+  if (failure) throw failure;
 }
 
-async function fillEmbeddings(client, url, fetchEmbedding, paths) {
-  const where = paths
-    ? "WHERE embedding IS NULL AND metadata->>'path' = ANY($1::text[])"
-    : 'WHERE embedding IS NULL';
-  const params = paths ? [paths] : [];
-  const pending = await client.query(
-    `SELECT id, metadata->>'path' AS path, metadata->>'title' AS title, content
-       FROM data
-       ${where}
-       ORDER BY metadata->>'path'`,
-    params,
-  );
-  const rows = pending.rows;
-  if (rows.length === 0) {
-    console.log('Embeddings al día: no hay filas con embedding NULL');
-    return;
-  }
+// Contadores de llamadas por servicio: la auditoría y el informe final los
+// usan para demostrar «cero llamadas» en corridas sin cambios.
+function createServices(stats) {
+  const splash = {
+    chat: async (args) => {
+      stats.chat += 1;
+      return splashChat(args);
+    },
+  };
+  const embedding = async (args) => {
+    stats.embeddings += 1;
+    return fetchEmbeddingVector(args);
+  };
+  return { splash, embedding };
+}
 
-  console.log(`Calculando embeddings: ${rows.length} filas en ${url}`);
-  let filled = 0;
-  const failed = [];
-  await runWithConcurrency(rows, EMBEDDING_CONCURRENCY, async (row) => {
-    if (row.content.trim().length === 0) {
-      console.log(`Sin texto, se omite: ${row.path}`);
-      return;
-    }
+// ---------------------------------------------------------------------------
+// Construcción de records (INTERFACES.md §2)
+// ---------------------------------------------------------------------------
 
-    let vector;
-    try {
-      vector = await fetchEmbedding(url, embeddingText(row.title, row.content));
-    } catch (error) {
-      const reason = errorMessage(error);
-      failed.push({ path: row.path, reason });
-      console.error(`Embedding vacío (error), se continúa: ${row.path} — ${reason}`);
-      return;
-    }
+function contextOf(unit) {
+  const section = unit.headingPath.length > 0 ? unit.headingPath[0] : null;
+  const subsection =
+    unit.headingPath.length > 1 ? unit.headingPath.slice(1).join(' > ') : null;
+  return { section, subsection };
+}
 
-    await client.query('UPDATE data SET embedding = $1::vector WHERE id = $2', [
-      `[${vector.join(',')}]`,
-      row.id,
-    ]);
-    filled += 1;
-    console.log(`Embedding ${filled}/${rows.length}: ${row.path}`);
+function buildMetadata({ docTitle, module: mod, section, subsection, type, relPath, url }) {
+  const metadata = { title: docTitle, type, path: relPath, url };
+  if (mod) metadata.module = mod;
+  if (section) metadata.section = section;
+  if (subsection) metadata.subsection = subsection;
+  return metadata;
+}
+
+function sourceHashOf({ docTitle, section, subsection, covered }) {
+  return sha256Stable({
+    title: docTitle,
+    section: section ?? null,
+    subsection: subsection ?? null,
+    covered,
   });
-  console.log(`Embeddings listos: ${filled}`);
-  if (failed.length === 0) return;
-
-  console.error(`Embeddings vacíos por error (${failed.length}). Quedaron en NULL:`);
-  for (const item of failed) {
-    console.error(`- ${item.path}: ${item.reason}`);
-  }
-  process.exitCode = 1;
 }
 
-const UPSERT_SQL = `
-INSERT INTO data (content, metadata)
-VALUES ($1, $2::jsonb)
-ON CONFLICT ((metadata->>'path')) DO UPDATE
-SET content = EXCLUDED.content,
-    metadata = EXCLUDED.metadata,
-    embedding = CASE
-      WHEN data.metadata->>'embedding_hash' IS DISTINCT FROM EXCLUDED.metadata->>'embedding_hash'
-        OR data.metadata->>'embedding_model' IS DISTINCT FROM EXCLUDED.metadata->>'embedding_model'
-      THEN NULL
-      ELSE data.embedding
-    END
-`;
+function membersOf(group, unitById) {
+  return group.sectionIds.map((id) => unitById.get(id));
+}
+
+// El plan guardado en BD debe resolver exactamente el inventario actual,
+// en orden y sin duplicados; si no, se replanifica.
+function planShapeOk(plan, inventory, unitById) {
+  if (!plan || typeof plan !== 'object') return false;
+  if (typeof plan.documentSummary !== 'boolean') return false;
+  if (!Array.isArray(plan.groups) || plan.groups.length === 0) return false;
+  const expected = inventory.units.map((unit) => unit.tempId);
+  const seen = [];
+  for (const group of plan.groups) {
+    if (!group || typeof group !== 'object') return false;
+    if (typeof group.title !== 'string' || group.title.trim().length === 0) return false;
+    if (typeof group.merge !== 'boolean' || typeof group.summary !== 'boolean') return false;
+    if (!Array.isArray(group.sectionIds) ||
+        (group.sectionIds.length === 0 && !(plan.trivial && expected.length === 0))) return false;
+    const members = group.sectionIds.map((id) => unitById.get(id));
+    if (members.some((member) => !member)) return false;
+    if (!Array.isArray(group.unitKeys) ||
+        group.unitKeys.length !== members.length ||
+        members.some((member, i) => member.unitKey !== group.unitKeys[i])) return false;
+    seen.push(...group.sectionIds);
+  }
+  if (seen.length !== expected.length) return false;
+  return seen.every((id, i) => id === expected[i]);
+}
+
+// Un plan es «documento único» si es trivial, si el planificador lo
+// normalizó así, o si defensivamente un solo grupo fusionado cubre todo.
+function isDocumentPlan(plan, inventory) {
+  if (plan.trivial === true) return true;
+  if (plan.normalizedToDocument === true) return true;
+  if (plan.groups.length !== 1 || plan.groups[0].merge !== true) return false;
+  if (plan.documentSummary === true) return false;
+  const ids = plan.groups[0].sectionIds;
+  return Array.isArray(ids) && ids.length === inventory.units.length;
+}
+
+function makeRecord({ chunkType, chunkKey, content, metadata, sourceHash, relPath, embeddingModel }) {
+  return {
+    sourcePath: relPath,
+    chunkKey,
+    chunkType,
+    chunkIndex: -1,
+    content,
+    metadata,
+    sourceHash,
+    plan: null,
+    planHash: null,
+    summaryHash: null,
+    summaryModel: null,
+    embeddingHash: null,
+    embeddingModel,
+    embedding: null,
+  };
+}
+
+// Reconstruye las partes a partir de los cortes cacheados en el plan
+// (cortes DESPUÉS de la línea relativa n, 1-based).
+function rebuildParts(markdown, cutPoints) {
+  const lines = markdown.split('\n');
+  const bounds = [...cutPoints, lines.length].map((n) => n).sort((a, b) => a - b);
+  const parts = [];
+  let from = 0;
+  for (const bound of bounds) {
+    if (bound <= from || bound > lines.length) return null;
+    parts.push(lines.slice(from, bound).join('\n'));
+    from = bound;
+  }
+  if (from !== lines.length) return null;
+  return parts;
+}
+
+function partsCoverExactly(parts, markdown) {
+  return Array.isArray(parts) && parts.length >= 2 && parts.join('\n') === markdown;
+}
+
+function vectorInput(record) {
+  return embeddingInputText({ ...record.metadata, content: record.content });
+}
+
+function reusableVector(stored, hash, model) {
+  return stored?.embeddingHash === hash && stored.embeddingModel === model &&
+    stored.embedding?.length === 1024 && stored.embedding.every(Number.isFinite);
+}
+
+async function countTokens(guard, text) {
+  const count = await guard.count(text);
+  if (!Number.isSafeInteger(count) || count < 0) throw new Error('el tokenizador no devolvió un conteo verificable');
+  return count;
+}
+
+async function checkedCapacityGuard(embedding) {
+  const guard = await createCapacityGuard(embedding);
+  if (!Number.isSafeInteger(guard.maxTokens) || guard.maxTokens <= CAPACITY_MARGIN) {
+    throw new Error(`El servidor ${embedding.server} no declara una capacidad de embeddings verificable`);
+  }
+  return guard;
+}
+
+function sameValue(left, right) {
+  return stableStringify(left) === stableStringify(right);
+}
+
+// ---------------------------------------------------------------------------
+// Pipeline por documento
+// ---------------------------------------------------------------------------
+
+async function processDocument({ client, file, config, guard, options, services }) {
+  const relPath = file.relPath;
+  let doc;
+  let inventory;
+  try {
+    const raw = await fs.promises.readFile(file.fullPath, 'utf8');
+    doc = parseFrontMatter(raw, relPath);
+    inventory = buildInventory({ title: doc.title, content: doc.content, relPath });
+    const coverage = validateCoverage(inventory, doc.content);
+    if (!coverage.ok) throw new Error(`cobertura inválida: ${coverage.error}`);
+  } catch (error) {
+    throw new StageError('extracción', errorMessage(error));
+  }
+  if (options.dryRun) {
+    console.log(`\n${relPath}: ${inventory.units.length} unidades (${inventory.bodyLineCount} líneas, encabezados: ${inventory.allHeadingTexts.length})`);
+    if (!client) return { planReused: false };
+  }
+
+  const page = pageUrl(relPath, doc);
+  const anchorSlugs = resolveAnchors(inventory.allHeadingAnchorTexts, { rendered: true });
+  const unitById = new Map(inventory.units.map((u) => [u.tempId, u]));
+  const mod = relPath.includes('/') ? relPath.slice(0, relPath.indexOf('/')) : null;
+  const planParams = {
+    model: config.summary.model,
+    temperature: config.summary.temperature,
+    effort: config.summary.effort,
+  };
+
+  let state;
+  try {
+    state = await fetchDocumentState(client, relPath);
+  } catch (error) {
+    throw new StageError('lectura de caché', errorMessage(error));
+  }
+  const stateRows = state.rows;
+  const firstRow = [...stateRows.values()].find((row) => Number(row.chunkIndex) === 0) ?? null;
+  const storedPlan = firstRow?.plan ?? null;
+  const storedPlanHash = firstRow?.planHash ?? null;
+  if (options.dryRun && !config.embedding.model && storedPlan?.technical?.embeddingModel) {
+    config = { ...config, embedding: { ...config.embedding, model: storedPlan.technical.embeddingModel } };
+  }
+  const capacity = options.dryRun ? storedPlan?.technical?.embeddingMaxTokens ?? null : guard?.maxTokens ?? null;
+  const technical = {
+    embeddingMaxTokens: capacity,
+    validationVersion: CAPACITY_VALIDATION_VERSION,
+    embeddingModel: config.embedding.model,
+    embeddingServer: config.embedding.server,
+  };
+  const capacityPreviouslyVerified = sameValue(storedPlan?.technical, technical);
+
+  // --- Plan: reutilizar por huella de entradas (PLAN.md §5) ---
+  const payload = planPayload(inventory);
+  const planHash = planHashOf({ ...planParams, payload, embeddingMaxTokens: capacity });
+  // Un cambio de capacidad invalida la subdivisión técnica sin pedirle al
+  // planificador que decida de nuevo qué temas deben ir juntos.
+  const previousCapacityHash = planHashOf({
+    ...planParams, payload, embeddingMaxTokens: storedPlan?.technical?.embeddingMaxTokens ?? null,
+  });
+  let plan;
+  let planReused = false;
+  if ((storedPlanHash === planHash || storedPlanHash === previousCapacityHash) &&
+      planShapeOk(storedPlan, inventory, unitById)) {
+    plan = structuredClone(storedPlan);
+    planReused = true;
+  } else if (options.dryRun) {
+    return { planReused: false };
+  } else {
+    try {
+      ({ plan } = await requestPlan({ splash: services.splash, config, inventory, capacity }));
+    } catch (error) {
+      throw new StageError('planificación', errorMessage(error));
+    }
+  }
+  plan.technical = technical;
+
+  // --- Records base (orden del documento, resumen antes que originales) ---
+  const ordered = [];
+  let documentSummaryRequested = false;
+  const asDocument = isDocumentPlan(plan, inventory);
+
+  if (asDocument) {
+    const content = doc.content;
+    ordered.push(
+      makeRecord({
+        chunkType: 'document',
+        chunkKey: 'document',
+        content,
+        metadata: buildMetadata({ docTitle: doc.title, module: mod, type: 'document', relPath, url: page }),
+        sourceHash: sourceHashOf({ docTitle: doc.title, covered: content }),
+        relPath,
+        embeddingModel: config.embedding.model,
+      }),
+    );
+  } else {
+    if (plan.documentSummary) {
+      documentSummaryRequested = true;
+      ordered.push({
+        placeholder: true,
+        chunkType: 'document_summary',
+        chunkKey: 'document_summary',
+        metadata: buildMetadata({ docTitle: doc.title, module: mod, type: 'document_summary', relPath, url: page }),
+        sourceHash: null, // se calcula cuando se arman las entradas reales
+      });
+    }
+    for (const group of plan.groups) {
+      const members = membersOf(group, unitById);
+      if (members.length === 0 || members.some((member) => !member)) {
+        throw new StageError('planificación', `el grupo «${group.title}» no resolvió ninguna unidad`);
+      }
+      const first = members[0];
+      const ctx = contextOf(first);
+      const firstHeading = members.find((unit) => unit.ownHeadingIndex != null);
+      const groupUrl = firstHeading ? anchorUrl(page, anchorSlugs[firstHeading.ownHeadingIndex]) : page;
+      const suffix = groupKeyOf(members.map((u) => u.unitKey));
+      const covered = members.map((u) => u.markdown).join('\n');
+      const groupSourceHash = sourceHashOf({
+        docTitle: doc.title,
+        section: ctx.section,
+        subsection: ctx.subsection,
+        covered: members.map((unit) => ({ context: unit.headingPath, content: unit.markdown })),
+      });
+
+      if (group.summary) {
+        ordered.push({
+          placeholder: true,
+          chunkType: 'section_summary',
+          chunkKey: `section_summary/${suffix}`,
+          metadata: buildMetadata({
+            docTitle: doc.title,
+            module: mod,
+            section: ctx.section,
+            subsection: ctx.subsection,
+            type: 'section_summary',
+            relPath,
+            url: groupUrl,
+          }),
+          groupTitle: group.title,
+          members,
+          sourceHash: groupSourceHash,
+          summaryHash: null,
+          text: null,
+        });
+      }
+
+      if (group.merge) {
+        ordered.push(
+          makeRecord({
+            chunkType: 'section',
+            chunkKey: `section/${suffix}`,
+            content: covered,
+            metadata: buildMetadata({
+              docTitle: doc.title,
+              module: mod,
+              section: ctx.section,
+              subsection: ctx.subsection,
+              type: 'section',
+              relPath,
+              url: groupUrl,
+            }),
+            sourceHash: groupSourceHash,
+            relPath,
+            embeddingModel: config.embedding.model,
+          }),
+        );
+      } else {
+        for (const unit of members) {
+          const unitCtx = contextOf(unit);
+          ordered.push(
+            makeRecord({
+              chunkType: 'section',
+              chunkKey: `section/${unit.unitKey}`,
+              content: unit.markdown,
+              metadata: buildMetadata({
+                docTitle: doc.title,
+                module: mod,
+                section: unitCtx.section,
+                subsection: unitCtx.subsection,
+                type: 'section',
+                relPath,
+                url: unit.ownHeadingIndex != null ? anchorUrl(page, anchorSlugs[unit.ownHeadingIndex]) : page,
+              }),
+              sourceHash: sourceHashOf({
+                docTitle: doc.title,
+                section: unitCtx.section,
+                subsection: unitCtx.subsection,
+                covered: unit.markdown,
+              }),
+              relPath,
+              embeddingModel: config.embedding.model,
+            }),
+          );
+        }
+      }
+    }
+  }
+
+  // --- Subdivisión técnica: solo si una unidad no cabe (PLAN.md §4D) ---
+  if (capacity != null) {
+    const expanded = [];
+    for (const entry of ordered) {
+      if (entry.placeholder) {
+        expanded.push(entry);
+        continue;
+      }
+      const cached = plan.subdivisions?.[entry.chunkKey];
+      let parts = null;
+      if (Array.isArray(cached?.cutPoints) &&
+          (cached.sourceHash === entry.sourceHash || (options.dryRun && !cached.sourceHash))) {
+        const allowed = allowedCutLines(entry.content);
+        if (cached.cutPoints.every((cut) => allowed.has(cut))) parts = rebuildParts(entry.content, cached.cutPoints);
+      }
+      if (!partsCoverExactly(parts, entry.content)) parts = null;
+      const text = vectorInput(entry);
+      const hash = embeddingHashOf({ text, model: config.embedding.model, server: config.embedding.server });
+      const reusable = !options.forceEmbeddings && capacityPreviouslyVerified &&
+        reusableVector(stateRows.get(entry.chunkKey), hash, config.embedding.model);
+      if (!parts && options.dryRun) {
+        expanded.push(entry);
+        continue;
+      }
+      if (!parts || (!capacityPreviouslyVerified && !options.dryRun)) {
+        try {
+          if (reusable || await guard.count(text) <= capacity - CAPACITY_MARGIN) {
+            entry.capacityVerified = true;
+            if (plan.subdivisions) delete plan.subdivisions[entry.chunkKey];
+            expanded.push(entry);
+            continue;
+          }
+          if (parts) {
+            for (const content of parts) {
+              if (await guard.count(vectorInput({ ...entry, content })) > capacity - CAPACITY_MARGIN) {
+                parts = null;
+                break;
+              }
+            }
+          }
+        } catch (error) {
+          throw new StageError('subdivisión', `${entry.chunkKey}: ${errorMessage(error)}`);
+        }
+      }
+      if (!parts) {
+        let proposal;
+        try {
+          proposal = await proposeSubdivision({
+            splash: {
+              ...services.splash,
+              tokenize: ({ content }) => guard.count(vectorInput({ ...entry, content })),
+            },
+            config,
+            unitMarkdown: entry.content,
+            unitKey: entry.chunkKey,
+            capacity,
+          });
+        } catch (error) {
+          throw new StageError('subdivisión', errorMessage(error));
+        }
+        parts = proposal.parts.map((part) => part.markdown);
+        plan.subdivisions = plan.subdivisions ?? {};
+        plan.subdivisions[entry.chunkKey] = { cutPoints: proposal.cutPoints, sourceHash: entry.sourceHash };
+      }
+      const partOccurrences = new Map();
+      for (let i = 0; i < parts.length; i += 1) {
+        const fingerprint = sha256Stable(parts[i]).slice(0, 16);
+        const occurrence = (partOccurrences.get(fingerprint) ?? 0) + 1;
+        partOccurrences.set(fingerprint, occurrence);
+        expanded.push(
+          makeRecord({
+            chunkType: 'section',
+            chunkKey: `section/${entry.chunkKey.replace(/^section\//, '')}#${fingerprint}-${occurrence}`,
+            content: parts[i],
+            metadata: { ...entry.metadata, type: 'section' },
+            sourceHash: sourceHashOf({
+              docTitle: doc.title,
+              section: entry.metadata.section,
+              subsection: entry.metadata.subsection,
+              covered: parts[i],
+            }),
+            relPath,
+            embeddingModel: config.embedding.model,
+          }),
+        );
+      }
+    }
+    ordered.length = 0;
+    ordered.push(...expanded);
+  }
+  if (ordered.filter((entry) => !entry.placeholder).map((entry) => entry.content).join('\n') !== doc.content) {
+    throw new StageError('extracción', 'los fragmentos finales no reconstruyen el cuerpo Markdown');
+  }
+
+  // --- Resúmenes de abajo hacia arriba (PLAN.md §4C) ---
+  const summaryPlaceholders = ordered.filter(
+    (entry) => entry.placeholder && entry.chunkType === 'section_summary',
+  );
+  let summariesReused = 0;
+  let summariesNew = 0;
+  if (summaryPlaceholders.length > 0) {
+    await runWithConcurrency(summaryPlaceholders, config.summary.concurrency, async (entry) => {
+      const inputs = entry.members.map((unit) => {
+        const context = unit.headingPath.join(' > ');
+        return context ? `${context}\n\n${unit.markdown}` : unit.markdown;
+      });
+      entry.summaryHash = summaryHashOf({
+        docTitle: doc.title,
+        groupTitle: entry.groupTitle,
+        inputs,
+        ...planParams,
+      });
+      const stored = stateRows.get(entry.chunkKey);
+      if (
+        !options.forceSummaries &&
+        stored &&
+        stored.summaryHash === entry.summaryHash && stored.content.trim().length > 0
+      ) {
+        entry.text = stored.content;
+        summariesReused += 1;
+        return;
+      }
+      if (options.dryRun) {
+        summariesNew += 1;
+        return;
+      }
+      try {
+        const { text } = await sectionSummary({
+          splash: services.splash,
+          config,
+          docTitle: doc.title,
+          groupTitle: entry.groupTitle,
+          inputs,
+        });
+        entry.text = text;
+        summariesNew += 1;
+      } catch (error) {
+        throw new StageError('resúmenes', errorMessage(error));
+      }
+    });
+  }
+
+  if (documentSummaryRequested) {
+    const entries = [];
+    for (const group of plan.groups) {
+      const members = membersOf(group, unitById);
+      const suffix = groupKeyOf(members.map((u) => u.unitKey));
+      const labelOf = (unit) => {
+        const ctx = contextOf(unit);
+        return [ctx.section, ctx.subsection].filter(Boolean).join(' > ') || doc.title;
+      };
+      if (group.summary) {
+        const placeholder = ordered.find(
+          (entry) => entry.placeholder && entry.chunkKey === `section_summary/${suffix}`,
+        );
+        entries.push({ context: labelOf(members[0]), text: placeholder.text });
+      } else if (group.merge) {
+        entries.push({
+          context: labelOf(members[0]),
+          text: members.map((u) => u.markdown).join('\n'),
+        });
+      } else {
+        for (const unit of members) {
+          entries.push({ context: labelOf(unit), text: unit.markdown });
+        }
+      }
+    }
+    const docEntry = ordered.find((entry) => entry.placeholder && entry.chunkType === 'document_summary');
+    const entriesKnown = entries.every((entry) => typeof entry.text === 'string');
+    docEntry.summaryHash = entriesKnown ? summaryHashOf({
+      docTitle: doc.title,
+      groupTitle: null,
+      inputs: entries,
+      ...planParams,
+    }) : null;
+    docEntry.sourceHash = sha256Stable({
+      title: doc.title,
+      covered: inventory.units.map((unit) => ({
+        key: unit.unitKey, context: unit.headingPath, content: unit.markdown,
+      })),
+    });
+    const stored = stateRows.get('document_summary');
+    if (
+      !options.forceSummaries &&
+      stored &&
+      entriesKnown &&
+      stored.summaryHash === docEntry.summaryHash && stored.content.trim().length > 0
+    ) {
+      docEntry.text = stored.content;
+      summariesReused += 1;
+    } else if (options.dryRun) {
+      summariesNew += 1;
+    } else {
+      try {
+        const { text } = await documentSummary({
+          splash: services.splash,
+          config,
+          docTitle: doc.title,
+          entries,
+        });
+        docEntry.text = text;
+        summariesNew += 1;
+      } catch (error) {
+        throw new StageError('resúmenes', errorMessage(error));
+      }
+    }
+  }
+
+  // --- Records finales: placeholders → filas; índice desde cero ---
+  const records = [];
+  for (const entry of ordered) {
+    if (entry.placeholder) {
+      const record = makeRecord({
+        chunkType: entry.chunkType,
+        chunkKey: entry.chunkKey,
+        content: entry.text,
+        metadata: entry.metadata,
+        sourceHash: entry.sourceHash,
+        relPath,
+        embeddingModel: config.embedding.model,
+      });
+      record.summaryHash = entry.summaryHash;
+      record.summaryModel = config.summary.model;
+      records.push(record);
+    } else {
+      records.push(entry);
+    }
+  }
+  if (!options.dryRun && records.some((record) => typeof record.content !== 'string')) {
+    throw new StageError('resúmenes', 'hay resúmenes sin texto');
+  }
+  records.forEach((record, index) => {
+    record.chunkIndex = index;
+  });
+  const keys = new Set(records.map((record) => record.chunkKey));
+  if (keys.size !== records.length) {
+    throw new StageError('publicación', 'claves de fragmento duplicadas dentro del documento');
+  }
+  // El plan vive en la primera fila real (chunk_index = 0).
+  records[0].plan = plan;
+  records[0].planHash = planHash;
+
+  // --- Vectores: capacidad verificada antes del envío (PLAN.md §4D) ---
+  let embeddingsReused = 0;
+  let embeddingsNew = 0;
+  let embeddingsUnknown = 0;
+  await runWithConcurrency(records, config.embedding.concurrency, async (record) => {
+    if (typeof record.content !== 'string') {
+      embeddingsUnknown += 1;
+      return;
+    }
+    const text = vectorInput(record);
+    record.embeddingHash = embeddingHashOf({
+      text,
+      model: config.embedding.model,
+      server: config.embedding.server,
+    });
+    const stored = stateRows.get(record.chunkKey);
+    const reuse = !options.forceEmbeddings && reusableVector(stored, record.embeddingHash, config.embedding.model);
+    if (reuse && (options.dryRun || capacityPreviouslyVerified || record.capacityVerified)) {
+      record.embedding = stored.embedding;
+      embeddingsReused += 1;
+      return;
+    }
+    if (options.dryRun) {
+      embeddingsNew += 1;
+      return;
+    }
+    try {
+      if (!record.capacityVerified) {
+        const tokens = await guard.count(text);
+        if (tokens > capacity - CAPACITY_MARGIN) {
+          throw new Error(`la unidad no cabe (hasta ${tokens} tokens; límite ${capacity - CAPACITY_MARGIN})`);
+        }
+      }
+      if (reuse) {
+        record.embedding = stored.embedding;
+        embeddingsReused += 1;
+        return;
+      }
+      record.embedding = await services.embedding({
+        url: config.embedding.url,
+        server: config.embedding.server,
+        model: config.embedding.model,
+        text,
+      });
+      embeddingsNew += 1;
+    } catch (error) {
+      throw new StageError('embeddings', `${record.chunkKey}: ${errorMessage(error)}`);
+    }
+  });
+
+  for (const record of records) {
+    delete record.capacityVerified;
+  }
+
+  if (options.dryRun) {
+    let inserted = 0;
+    let updated = 0;
+    let unchanged = 0;
+    const fields = ['chunkType', 'chunkIndex', 'content', 'metadata', 'sourceHash', 'plan', 'planHash',
+      'summaryHash', 'summaryModel', 'embeddingHash', 'embeddingModel'];
+    for (const record of records) {
+      const stored = stateRows.get(record.chunkKey);
+      if (!stored) inserted += 1;
+      else if (record.embedding && fields.every((field) => sameValue(stored[field], record[field]))) unchanged += 1;
+      else updated += 1;
+    }
+    const deleted = [...stateRows.keys()].filter((key) => !keys.has(key)).length;
+    return { planReused, summariesReused, summariesNew, embeddingsReused, embeddingsNew, embeddingsUnknown,
+      inserted, updated, unchanged, deleted };
+  }
+
+  // --- Publicación atómica ---
+  let published;
+  try {
+    published = await publishDocument(client, records);
+  } catch (error) {
+    throw new StageError('publicación', errorMessage(error));
+  }
+
+  return {
+    planReused,
+    summariesReused,
+    summariesNew,
+    embeddingsReused,
+    embeddingsNew,
+    rows: records.length,
+    inserted: published.inserted,
+    updated: published.updated,
+    deleted: published.deleted,
+  };
+}
+
+// ---------------------------------------------------------------------------
+// Modo --audit (solo lectura; PLAN.md §6)
+// ---------------------------------------------------------------------------
 
 const AUDIT_THRESHOLD = 0.98;
 
-async function runAudit(options) {
-  const database = env('PGDATABASE', 'rag');
-  const embeddingUrl = env('EMBEDDING_URL', '');
-  if (embeddingUrl.length === 0) {
-    console.log('EMBEDDING_URL vacío: no se puede auditar');
+async function runAudit(options, config) {
+  if (!config.embedding.url) {
+    console.error('EMBEDDING_URL vacío: no se puede auditar');
     process.exitCode = 1;
     return;
   }
+  console.log(`Auditando consistencia de embeddings en ${config.embedding.url}`);
+  console.log(`Modelo: ${config.embedding.model}`);
 
-  const embeddings = embeddingClient();
-  console.log(`Auditando consistencia de embeddings en ${embeddingUrl}`);
-  console.log(`Modelo: ${env('EMBEDDING_MODEL', '')}`);
-
-  const client = new Client(clientConfig(database));
+  const client = new Client(clientConfig(config.pg.database));
   await client.connect();
   try {
-    const where = options.paths ? "WHERE metadata->>'path' = ANY($1::text[])" : '';
+    const ready = await assertSchemaReady(client);
+    if (!ready.ok) {
+      console.error('Esquema anterior: ejecuta npm run import para migrar antes de auditar.');
+      process.exitCode = 1;
+      return;
+    }
+    const guard = await checkedCapacityGuard(config.embedding);
+    const where = options.paths ? 'WHERE source_path = ANY($1::text[])' : '';
     const params = options.paths ? [options.paths] : [];
-    const result = await client.query(
-      `SELECT id, metadata->>'path' AS path, metadata->>'title' AS title, content,
-              embedding IS NULL AS sin_embedding
-         FROM data
-         ${where}
-         ORDER BY metadata->>'path'`,
+    const { rows } = await client.query(
+      `SELECT source_path, chunk_key, metadata, content, embedding::text AS vector
+         FROM data ${where}
+        ORDER BY source_path, chunk_index`,
       params,
     );
-    const rows = result.rows;
-    const nullRows = rows.filter((row) => row.sin_embedding);
-    const withEmbedding = rows.filter((row) => !row.sin_embedding);
 
-    const similarities = new Map();
-    await runWithConcurrency(withEmbedding, EMBEDDING_CONCURRENCY, async (row) => {
-      let vector;
+    if (rows.length === 0) throw new Error('No hay fragmentos para auditar');
+    if (options.paths) {
+      const found = new Set(rows.map((row) => row.source_path));
+      const missing = options.paths.filter((relPath) => !found.has(relPath));
+      if (missing.length > 0) throw new Error(`Rutas sin fragmentos para auditar: ${missing.join(', ')}`);
+    }
+    const nulos = rows.filter((row) => row.vector == null);
+    const conVector = rows.filter((row) => row.vector != null);
+    const inconsistentes = [];
+    let correctos = 0;
+    let fallidos = 0;
+
+    await runWithConcurrency(conVector, config.embedding.concurrency, async (row) => {
+      const text = vectorInput(row);
       try {
-        vector = await embeddings.fetchEmbedding(embeddingUrl, embeddingText(row.title, row.content));
+        const tokens = await countTokens(guard, text);
+        if (tokens > guard.maxTokens - CAPACITY_MARGIN) throw new Error('la entrada excede la capacidad verificada');
+        const vector = await fetchEmbeddingVector({
+          ...config.embedding, model: guard.model || config.embedding.model, text,
+        });
+        const { rows: [comparison] } = await client.query(
+          'SELECT 1 - ($1::vector <=> $2::vector) AS similitud',
+          [JSON.stringify(vector), row.vector],
+        );
+        const similitud = Number(comparison.similitud);
+        if (!Number.isFinite(similitud) || similitud < AUDIT_THRESHOLD) {
+          inconsistentes.push({ path: row.source_path, key: row.chunk_key, similitud });
+        } else {
+          correctos += 1;
+        }
       } catch (error) {
-        console.error(`Error al recalcular el embedding de ${row.path}: ${errorMessage(error)}`);
-        similarities.set(row.id, null);
-        return;
+        fallidos += 1;
+        console.error(`Error recalculando ${row.source_path} ${row.chunk_key}: ${errorMessage(error)}`);
       }
-      const comparison = await client.query(
-        'SELECT 1 - (embedding <=> $1::vector) AS similitud FROM data WHERE id = $2',
-        [`[${vector.join(',')}]`, row.id],
-      );
-      similarities.set(row.id, comparison.rows[0].similitud);
     });
 
-    const inconsistent = [];
-    let confirmed = 0;
-    let failed = 0;
-    for (const row of withEmbedding) {
-      const similarity = similarities.get(row.id);
-      if (similarity === undefined || similarity === null) {
-        failed += 1;
-      } else if (similarity < AUDIT_THRESHOLD) {
-        inconsistent.push({ path: row.path, id: row.id, similarity });
-      } else {
-        confirmed += 1;
-      }
-    }
-
     console.log('\nResumen de la auditoría');
-    console.log(`Filas con embedding NULL: ${nullRows.length}`);
-    console.log(`Filas con embedding: ${withEmbedding.length}`);
-    console.log(`Discrepancias (coseno < ${AUDIT_THRESHOLD}): ${inconsistent.length}`);
-    console.log(`Correspondencias correctas: ${confirmed}`);
-    console.log(`Errores de recálculo: ${failed}`);
+    console.log(`Filas con embedding NULL: ${nulos.length}`);
+    console.log(`Filas con embedding: ${conVector.length}`);
+    console.log(`Discrepancias (coseno < ${AUDIT_THRESHOLD}): ${inconsistentes.length}`);
+    console.log(`Correspondencias correctas: ${correctos}`);
+    console.log(`Errores de recálculo: ${fallidos}`);
 
-    if (nullRows.length > 0) {
-      console.log('\nFilas con embedding NULL:');
-      for (const row of nullRows) {
-        console.log(`- ${row.path} (id: ${row.id})`);
-      }
+    for (const row of nulos) {
+      console.log(`- NULL: ${row.source_path} ${row.chunk_key}`);
     }
-
-    if (inconsistent.length > 0) {
-      console.log('\nInconsistentes (coseno < 0.98):');
-      for (const item of inconsistent) {
-        console.log(`- ${item.path} (id: ${item.id}, similitud: ${item.similarity.toFixed(6)})`);
-      }
+    for (const item of inconsistentes) {
+      console.log(`- inconsistente: ${item.path} ${item.key} (coseno ${item.similitud.toFixed(6)})`);
     }
-
-    if (nullRows.length > 0 || inconsistent.length > 0 || failed > 0) {
+    if (nulos.length === 0 && inconsistentes.length === 0 && fallidos === 0) {
+      console.log(`\nauditoría OK: ${correctos} embeddings consistentes`);
+    } else {
       process.exitCode = 1;
-    }
-    if (nullRows.length === 0 && inconsistent.length === 0 && failed === 0) {
-      console.log(`\nauditoría OK: ${confirmed} embeddings consistentes`);
     }
   } finally {
     await client.end();
   }
 }
+
+// ---------------------------------------------------------------------------
+// Modo --dry-run (sin escribir, migrar ni llamar modelos)
+// ---------------------------------------------------------------------------
+
+async function runDryRun(options, config) {
+  console.log('Modo --dry-run: no se escribe, no se migra y no se llama a ningún modelo.');
+
+  const selected = await selectFiles(options, config);
+  const client = new Client(clientConfig(config.pg.database));
+  let schemaReady = false;
+  try {
+    await client.connect();
+    const ready = await assertSchemaReady(client);
+    schemaReady = ready.ok;
+    if (!schemaReady) console.log(`Esquema anterior; faltan: ${ready.missing.join(', ')}`);
+  } catch {
+    console.log(`No se pudo conectar a la base ${config.pg.database}: se muestra solo el inventario.`);
+  }
+  if (schemaReady) console.log('Esquema actual (migrado).');
+
+  let reusablePlans = 0;
+  let pendingPlans = 0;
+  const totals = { summariesReused: 0, summariesNew: 0, embeddingsReused: 0, embeddingsNew: 0,
+    embeddingsUnknown: 0, inserted: 0, updated: 0, unchanged: 0, deleted: 0 };
+  try {
+    for (const file of selected) {
+      try {
+        const result = await processDocument({ client: schemaReady ? client : null, file, config, options });
+        if (!result.planReused) {
+          console.log('  plan pendiente');
+          pendingPlans += 1;
+          continue;
+        }
+        reusablePlans += 1;
+        for (const key of Object.keys(totals)) totals[key] += result[key];
+        console.log(`  plan reutilizable; resúmenes ${result.summariesReused} reutilizables / ${result.summariesNew} pendientes`);
+        console.log(`  embeddings ${result.embeddingsReused} reutilizables / ${result.embeddingsNew} pendientes / ${result.embeddingsUnknown} por determinar`);
+      } catch (error) {
+        console.error(`FALLO ${file.relPath}: ${errorMessage(error)}`);
+        process.exitCode = 1;
+      }
+    }
+  } finally {
+    await client.end();
+  }
+  console.log(`\nArchivos: ${selected.length}. Planes: reutilizables ${reusablePlans} / pendientes ${pendingPlans}`);
+  if (reusablePlans > 0) {
+    console.log('Estimación para planes conocidos, usando la capacidad registrada:');
+    console.log(`Resúmenes: reutilizables ${totals.summariesReused} / pendientes ${totals.summariesNew}`);
+    console.log(`Embeddings: reutilizables ${totals.embeddingsReused} / pendientes ${totals.embeddingsNew} / por determinar ${totals.embeddingsUnknown}`);
+    console.log(`Filas: nuevas ${totals.inserted} / cambios previstos ${totals.updated} / sin cambio ${totals.unchanged} / obsoletas ${totals.deleted}`);
+  }
+}
+
+// ---------------------------------------------------------------------------
+// Modo import (default)
+// ---------------------------------------------------------------------------
+
+async function runImport(options, config) {
+  const database = config.pg.database;
+  const files = await selectFiles(options, config);
+  if (!config.embedding.url) throw new Error('EMBEDDING_URL es obligatorio para importar');
+  const capacityGuard = await checkedCapacityGuard(config.embedding);
+  if (capacityGuard.model && capacityGuard.model !== config.embedding.model) {
+    config = { ...config, embedding: { ...config.embedding, model: capacityGuard.model } };
+  }
+  console.log(`Capacidad verificada del modelo de embeddings: ${capacityGuard.maxTokens} tokens`);
+  await ensureDatabase(config);
+
+  const stats = { chat: 0, tokenize: 0, embeddings: 0 };
+  const services = createServices(stats);
+  const guard = {
+    maxTokens: capacityGuard.maxTokens,
+    count: (text) => {
+      stats.tokenize += 1;
+      return countTokens(capacityGuard, text);
+    },
+  };
+
+  const client = new Client(clientConfig(database));
+  await client.connect();
+  try {
+    // Bloqueo de sesión: serializa importaciones y limpieza sin mantener una
+    // transacción de escritura abierta durante la inferencia.
+    const { rows: [lock] } = await client.query(
+      "SELECT pg_try_advisory_lock(hashtext('zauru_docs_embeddings_import')) AS acquired",
+    );
+    if (!lock.acquired) throw new Error('Ya hay una importación en curso para esta base');
+    const schemaResult = await ensureSchema(client);
+    if (schemaResult.created) console.log('Esquema creado');
+    if (schemaResult.migrated) {
+      console.log('Migración aplicada: filas anteriores convertidas a document/0');
+    }
+
+    console.log(`Encontrados ${files.length} archivos .md`);
+
+    const fallos = [];
+    const procesados = [];
+    for (const file of files) {
+      try {
+        const resultado = await processDocument({
+          client,
+          file,
+          config,
+          guard,
+          options,
+          services,
+        });
+        procesados.push(file.relPath);
+        const planTxt = resultado.planReused ? 'plan reutilizado' : 'plan nuevo';
+        const resumenes =
+          resultado.summariesNew + resultado.summariesReused > 0
+            ? `resúmenes ${resultado.summariesNew} nuevos / ${resultado.summariesReused} reutilizados`
+            : 'sin resúmenes';
+        console.log(
+          `Importado: ${file.relPath} — ${planTxt}, ${resumenes}, embeddings ${resultado.embeddingsNew} nuevos / ${resultado.embeddingsReused} reutilizados, filas +${resultado.inserted} ~${resultado.updated} -${resultado.deleted} (${resultado.rows})`,
+        );
+      } catch (error) {
+        const stage = error instanceof StageError ? error.stage : 'desconocida';
+        fallos.push({ file: file.relPath, stage, cause: errorMessage(error) });
+        console.error(`FALLO ${file.relPath} (etapa ${stage}): ${errorMessage(error)}`);
+      }
+    }
+
+    // Limpieza de archivos desaparecidos: solo al final de una corrida
+    // completa exitosa con inventario válido y no vacío.
+    if (!options.paths && fallos.length === 0 && procesados.length > 0) {
+      const deleted = await deleteMissingDocuments(client, procesados);
+      if (deleted > 0) {
+        console.log(`Limpieza: ${deleted} filas de archivos desaparecidos`);
+      }
+    }
+
+    console.log('\nResumen de la corrida');
+    console.log(`Documentos procesados: ${procesados.length} (fallidos: ${fallos.length})`);
+    console.log(`Llamadas Splash chat: ${stats.chat}`);
+    console.log(`Comprobaciones de capacidad: ${stats.tokenize}`);
+    console.log(`Llamadas de embeddings: ${stats.embeddings}`);
+    const rssPerMiB = process.platform === 'darwin' ? 1024 ** 2 : 1024;
+    console.log(`Pico de memoria RSS de Node: ${(process.resourceUsage().maxRSS / rssPerMiB).toFixed(1)} MiB`);
+
+    if (fallos.length > 0) {
+      console.error(`\nFallos por archivo (etapa y causa):`);
+      for (const fallo of fallos) {
+        console.error(`- ${fallo.file} [${fallo.stage}]: ${fallo.cause}`);
+      }
+      process.exitCode = 1;
+    }
+  } finally {
+    await client.end();
+  }
+}
+
+// ---------------------------------------------------------------------------
+// Programa principal
+// ---------------------------------------------------------------------------
 
 async function main() {
   const options = parseArgs(process.argv);
@@ -585,93 +1163,18 @@ async function main() {
     console.log(USAGE);
     return;
   }
+  loadEnvFile(path.join(toolDir, '.env'));
+  const config = resolveConfig();
 
   if (options.audit) {
-    await runAudit(options);
+    await runAudit(options, config);
     return;
   }
-
-  const database = env('PGDATABASE', 'rag');
-  const docsPath =
-    process.env.DOCS_PATH !== undefined && process.env.DOCS_PATH.length > 0
-      ? path.resolve(process.env.DOCS_PATH)
-      : path.join(repoRoot, 'docs');
-
-  if (!fs.existsSync(docsPath)) {
-    throw new Error(`No existe la carpeta de documentación: ${docsPath}`);
+  if (options.dryRun) {
+    await runDryRun(options, config);
+    return;
   }
-
-  await ensureDatabase(database);
-
-  const client = new Client(clientConfig(database));
-  await client.connect();
-  try {
-    await assertCompatibleSchema(client);
-    await client.query(SCHEMA_SQL);
-
-    let files = await collectMarkdown(docsPath);
-    if (options.paths) {
-      const wanted = new Set(options.paths);
-      files = files.filter((file) => wanted.has(file.relPath));
-      if (files.length === 0) {
-        throw new Error(`Ningún archivo coincide con --path: ${options.paths.join(', ')}`);
-      }
-    }
-    if (files.length === 0) {
-      throw new Error(`No se encontraron archivos .md en ${docsPath}`);
-    }
-    console.log(`Encontrados ${files.length} archivos .md`);
-
-    await client.query('BEGIN');
-    try {
-      const paths = [];
-      for (const file of files) {
-        const raw = await fs.promises.readFile(file.fullPath, 'utf8');
-        const doc = parseDocument(raw, file.relPath);
-        doc.metadata.embedding_model = env('EMBEDDING_MODEL', '');
-        doc.metadata.embedding_hash = embeddingHash(
-          embeddingText(doc.metadata.title, doc.content),
-        );
-        await client.query(UPSERT_SQL, [doc.content, JSON.stringify(doc.metadata)]);
-        paths.push(doc.metadata.path);
-        console.log(`Insertado: ${file.relPath}`);
-      }
-
-      // El DELETE de limpieza solo tiene sentido en corridas completas: con
-      // --path se borrarían las filas que no están en la lista de esta corrida.
-      if (!options.paths) {
-        await client.query(
-          "DELETE FROM data WHERE NOT (metadata->>'path' = ANY($1::text[]))",
-          [paths],
-        );
-      }
-      await client.query('COMMIT');
-      console.log(`Listo: ${paths.length} tutoriales en ${database}.data`);
-    } catch (error) {
-      await client.query('ROLLBACK');
-      throw error;
-    }
-
-    if (options.forceEmbeddings) {
-      const where = options.paths
-        ? "WHERE metadata->>'path' = ANY($1::text[])"
-        : '';
-      const params = options.paths ? [options.paths] : [];
-      const forced = await client.query(`UPDATE data SET embedding = NULL ${where}`, params);
-      console.log(`Forzado: ${forced.rowCount} filas con embedding NULL`);
-    }
-
-    const embeddingUrl = env('EMBEDDING_URL', '');
-    if (embeddingUrl.length === 0) {
-      console.log('EMBEDDING_URL vacío: los embeddings quedan en NULL');
-    } else {
-      const embeddings = embeddingClient();
-      console.log(`Servidor de embeddings: ${embeddings.name}`);
-      await fillEmbeddings(client, embeddingUrl, embeddings.fetchEmbedding, options.paths);
-    }
-  } finally {
-    await client.end();
-  }
+  await runImport(options, config);
 }
 
 main().catch((error) => {
