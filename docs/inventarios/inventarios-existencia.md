@@ -6,6 +6,8 @@ sidebar_position: 5
 
 Cuando empieza a trabajar con Zauru, o cuando abre una bodega nueva, el primer reto es registrar todo lo que ya tiene sin contar producto por producto a mano. Para eso existe la importación de existencias iniciales: con una plantilla predefinida se cargan las cantidades de todos los productos en un solo paso. Antes de importar existencias debe haber creado los ítems de sus productos.
 
+Si también está cargando el catálogo y sus precios, importe primero los [ítems con precios](../primeros-pasos/items.md#importar-ítems-con-precios-de-venta) en **Importaciones de Datos**. Después cargue aquí las cantidades de cada bodega, con la plantilla de existencias.
+
 Los pasos para importar existencias son los siguientes:
 
 1. Ir a "Inventarios".
@@ -66,20 +68,11 @@ Importa existencias de productos a una bodega desde un archivo predefinido.
 ```bash
 curl -v \
   -H "Accept: application/json" \
-  -H "Content-type: application/json" \
   -H "X-User-Email: prueba@zauru.com" \
   -H "X-User-Token: XSDFKK09238487DLFS" \
-  -X POST \
-  -d '{
-    "stock_import": {
-      "file": "existencias.xlsx",
-      "agency_id": "1"
-    }
-  }' \
+  -F "stock_import[file]=@existencias.csv" \
+  -F "stock_import[agency_id]=1" \
   https://app.zauru.com/inventories/stocks/stock_imports.json
 ```
 
-Esto devolverá un JSON similar a este:
-```json
-{}
-```
+El API responde `201 Created` si acepta la carga, o `422 Unprocessable Entity` si encuentra errores.

@@ -65,24 +65,11 @@ En el listado puede seleccionar una agencia en **Filtrar Agencia** y presionar "
 
 ## Importar Empleados
 
-Si ya tiene un listado de empleados, puede importarlo en lugar de ingresarlos uno por uno, con plantillas predefinidas de Excel.
+1. En **Configuraciones → Empleados**, haga clic en **Importar**. Se abrirá **Importaciones de Datos** con **Crear Empleados** preseleccionado.
+2. Descargue la plantilla del tipo elegido o prepare un archivo XLSX o CSV con una fila por empleado. Adjunte el archivo y haga clic en **Crear importación de datos**.
+3. Cuando el archivo esté listo, asigne las columnas, valide las filas, corrija los errores e importe las filas validadas.
 
-Los pasos para importar empleados son:
-
-1. Ir a "Configuraciones".
-2. Seleccionar "Empleados".
-3. Click en "Importar".
-
-<figure>
-
-![imagen12](/img/primeros-pasos/empleados-7.png)
-
-<figcaption><a href="https://app.zauru.com/settings/employees">{"https://app.zauru.com/settings/employees"}</a></figcaption>
-</figure>
-
-Seleccione el archivo de Excel con los datos de sus empleados y presione el botón de importación; el sistema creará los registros.
-
-También puede importar de forma masiva con [Importaciones de Datos](importaciones-de-datos.md), seleccionando el tipo de documento "Crear Empleados" o "Crear Empleados y Contratos de Trabajo".
+Si necesita crear los empleados y sus contratos en una sola carga, abra **Configuraciones → Importaciones de Datos → Nueva Importación de Datos**, seleccione **Crear Empleados y Contratos de Trabajo** y use la plantilla de ese tipo. Consulte [Importaciones de Datos](importaciones-de-datos.md) para el procedimiento general y [Contratos de trabajo](../nominas/contratos-de-trabajo.md#importar-contratos-de-trabajo) para distinguir las dos modalidades de carga de contratos.
 
 ## Exportar Empleados
 
@@ -721,22 +708,5 @@ curl -v \
 ```
 
 ### Crear importación de empleados
-```bash
-curl -v \
-  -H "Accept: application/json" \
-  -H "Content-type: application/json" \
-  -H "X-User-Email: prueba@zauru.com" \
-  -H "X-User-Token: XSDFKK09238487DLFS" \
-  -X POST \
-  -d '{
-    "employee_import": {
-      "file": "archivo_excel.xlsx"
-    }
-  }' \
-  https://app.zauru.com/settings/employees/employee_imports.json
-```
 
-Esto devolverá un JSON similar a este:
-```json
-{}
-```
+Use el [API de Importaciones de Datos](importaciones-de-datos.md#crear-importación-de-datos) con `file_type: employees` para cargar empleados o `file_type: employee_work_contracs` para cargar empleados y contratos en el mismo archivo.

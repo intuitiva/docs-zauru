@@ -10,20 +10,30 @@ Cuando comienza a usar Zauru, es normal llegar con cientos de productos, cliente
 
 Zauru soporta la importación de los siguientes tipos de documentos:
 
-- **Crear Ítems con Precios:** Importa productos nuevos con sus precios de venta.
-- **Actualizar Ítems:** Actualiza campos de productos existentes.
-- **Crear Beneficiarios:** Importa nuevos clientes y/o proveedores.
-- **Actualizar Beneficiarios:** Actualiza campos de clientes y/o proveedores existentes.
-- **Reemplazar Movimientos:** Reemplaza los movimientos de inventario de un envío existente.
-- **Reemplazar Detalles de Órdenes de Compra:** Reemplaza los detalles de una orden de compra existente.
-- **Crear Empleados:** Importa nuevos empleados.
-- **Crear Agencias:** Importa nuevas agencias.
-- **Crear Contratos de Trabajo:** Importa contratos de trabajo para empleados existentes.
-- **Crear Empleados y Contratos de Trabajo:** Importa empleados nuevos junto con sus contratos de trabajo.
-- **Crear Gastos:** Importa gastos (detalles de órdenes de compra con cuentas contables).
-- **Crear Incidentes:** Importa incidentes de nómina (llegadas tarde, ausencias, adelantos) para empleados existentes.
-- **Crear Paquetes con Precios:** Importa paquetes (conjuntos de productos) con sus precios de venta.
-- **Actualizar Paquetes:** Actualiza campos de paquetes existentes.
+| Tipo de documento | `file_type` en el API | Qué permite cargar |
+| --- | --- | --- |
+| Crear Ítems con Precios | `items_with_prices` | [Ítems nuevos](items.md) y, opcionalmente, su precio sugerido. |
+| Actualizar Ítems | `items_update` | Ítems existentes y, opcionalmente, un nuevo precio sugerido. |
+| Crear Beneficiarios | `payees_create` | [Clientes y proveedores](beneficiarios.md#importar-beneficiarios) nuevos. |
+| Actualizar Beneficiarios | `payees_update` | Clientes y proveedores existentes. |
+| Reemplazar Movimientos | `replace_movements` | Movimientos de un [envío existente](../inventarios/envios/reemplazar-items-de-un-envio.md). |
+| Reemplazar Detalles de Órdenes de Compra | `replace_purchase_order_details` | [Detalles de una orden de compra existente](../compras/ordenes-de-compra/crear-ordenes-de-compra.md#reemplazar-detalles-de-una-orden-desde-un-archivo). |
+| Crear Empleados | `employees` | [Empleados](empleados.md#importar-empleados) nuevos. |
+| Crear Agencias | `agencies` | La plantilla no incluye la dirección que exige una agencia física. Para crearla, use el [formulario de Agencias](agencias.md). |
+| Crear Contratos de Trabajo | `work_contracts` | [Contratos](../nominas/contratos-de-trabajo.md#importar-contratos-de-trabajo) para empleados existentes. |
+| Crear Empleados y Contratos de Trabajo | `employee_work_contracs` | Empleados nuevos junto con sus contratos. |
+| Crear Gastos | `expenses` | [Gastos](../compras/ordenes-de-compra/crear-ordenes-de-compra.md#importar-gastos) con sus detalles de órdenes de compra y cuentas contables. |
+| Crear Incidentes | `incidents` | [Incidentes de nómina](../nominas/incidentes.md#importación-masiva-de-incidentes) para empleados existentes. |
+| Crear Paquetes con Precios | `bundles_with_prices` | [Paquetes nuevos](../inventarios/inventarios-paquetes.md), su composición y, opcionalmente, su precio sugerido. |
+| Actualizar Paquetes | `bundles_update` | Datos de paquetes existentes, con opción de reemplazar la composición o agregar un precio sugerido. |
+
+### Ítems, precios sugeridos y existencias
+
+Para cargar un catálogo nuevo, elija **Crear Ítems con Precios**. Cada fila puede incluir los datos del ítem y de su precio. Por ejemplo, mapee «Código», «Nombre», «Precio» y «Moneda del precio» a `code`, `name`, `price_amount` y `price_currency_code`, respectivamente. Si los ítems ya existen y solo quiere cargar precios, elija **Actualizar Ítems** y use su código, ZID o código de barras para identificarlos. Consulte [Precios sugeridos](../ventas/precios-sugeridos.md#importar-precios-desde-excel) para los campos de precios de ítems y paquetes.
+
+Para cargar también las cantidades de inventario, importe primero los ítems y sus precios. Luego use [Subir existencias iniciales](../inventarios/inventarios-existencia.md) para cargar las cantidades por agencia. Los tipos de ítems de **Importaciones de Datos** no incluyen columnas de existencias.
+
+Las [cuentas y partidas contables](../contabilidad/importaciones.md), las [facturas no pagadas](../ventas/importar-facturas-no-pagadas.md) y los [costos iniciales](../compras/preparacion-subir-costos-iniciales.md) también tienen formularios de importación propios.
 
 ## Nueva Importación de Datos
 
@@ -31,14 +41,7 @@ Los pasos para crear una nueva importación de datos son:
 
 1. Ir a "Configuraciones".
 2. Seleccionar "Importaciones de Datos".
-3. Seleccionar "Nueva Importación de Datos".
-
-<figure>
-
-![imagen1](/img/primeros-pasos/importaciones-de-datos-1.png)
-
-<figcaption><a href="https://app.zauru.com/settings/data_imports/new">{"https://app.zauru.com/settings/data_imports/new"}</a></figcaption>
-</figure>
+3. Seleccionar [Nueva Importación de Datos](https://app.zauru.com/settings/data_imports/new).
 
 Le deberán aparecer las opciones para crear una nueva importación:
 
@@ -46,24 +49,17 @@ a. Seleccione el tipo de documento que desea importar de la lista desplegable.
 
 b. Si el tipo de documento lo requiere (por ejemplo, "Reemplazar Movimientos" o "Reemplazar Detalles de Órdenes de Compra"), inicie la importación desde el documento correspondiente (el envío o la orden de compra) usando su enlace de importación; el objeto padre al que se asociarán los datos aparecerá indicado en esta pantalla.
 
-c. Adjunte el archivo Excel (XLSX) o CSV que contiene los datos a importar.
+c. Descargue la plantilla XLSX del tipo seleccionado o prepare su propio archivo XLSX o CSV. Adjunte el archivo con los datos a importar.
 
 d. Puede agregar una nota o memo para identificar esta importación.
 
 e. Presione "Crear importación de datos" para iniciar el proceso.
 
-<figure>
-
-{/* screenshot: {"focusSelector":"input[type=\"submit\"]","captureMode":"preview"} */}
-
-![imagen2](/img/primeros-pasos/importaciones-de-datos-2.png)
-
-<figcaption><a href="https://app.zauru.com/settings/data_imports/new">{"https://app.zauru.com/settings/data_imports/new"}</a></figcaption>
-</figure>
-
 ## Mapeo de Columnas
 
 Después de crear la importación, Zauru preparará el archivo en segundo plano: mientras tanto verá un aviso de que la importación se está preparando y, cuando termine, la pantalla mostrará una tabla con las filas de datos y una lista desplegable de mapeo en el encabezado de cada columna.
+
+Si Zauru indica que el archivo está vacío o que no pudo prepararlo, use la opción para reemplazar el archivo y adjunte uno corregido.
 
 Los pasos para mapear las columnas son:
 
@@ -71,18 +67,9 @@ Los pasos para mapear las columnas son:
 
 2. Todos los campos disponibles para el tipo de documento seleccionado aparecerán en la lista desplegable.
 
-3. Si tiene campos que son referencias a otros objetos (como `brand_id`, `item_category_id`, `payee_id`), identifíquelos con el sufijo `_id` en las opciones.
+3. Si una columna contiene una referencia a otro registro, seleccione el campo que corresponda al dato del archivo. Por ejemplo, use `brand_id` para el ID de la marca o `brand_name` para su nombre en una importación de ítems.
 
-<figure>
-
-{/* screenshot: {"focusSelector":"select.column-mapping"} */}
-
-![imagen3](/img/primeros-pasos/importaciones-de-datos-3.png)
-
-<figcaption><a href="https://app.zauru.com/settings/data_imports/:id/edit_data">{"https://app.zauru.com/settings/data_imports/:id/edit_data"}</a></figcaption>
-</figure>
-
-El mapeo de cada columna se guarda automáticamente al seleccionarlo; no hay que presionar ningún botón para guardarlo.
+El mapeo de cada columna se guarda automáticamente al seleccionarlo; no hay que presionar ningún botón para guardarlo. Si el archivo incluye una fila de encabezados o de ejemplo y aparece en la tabla, elimínela antes de validar: Zauru lee las filas de la primera hoja como datos.
 
 ## Gestión de Datos
 
@@ -97,15 +84,6 @@ En la vista de edición de datos usted podrá:
 4. **Eliminar filas:** Puede eliminar filas que no desee importar.
 
 5. **Eliminar columnas:** Puede eliminar columnas completas que no necesite mapear.
-
-<figure>
-
-{/* screenshot: {"focusSelector":"#import tbody"} */}
-
-![imagen4](/img/primeros-pasos/importaciones-de-datos-4.png)
-
-<figcaption><a href="https://app.zauru.com/settings/data_imports/:id/edit_data">{"https://app.zauru.com/settings/data_imports/:id/edit_data"}</a></figcaption>
-</figure>
 
 ## Proceso de Validación e Importación
 
@@ -206,23 +184,20 @@ Esto devolverá un JSON similar a este:
 
 ### Crear importación de datos
 
+Envíe el archivo como `multipart/form-data`. Use el código `file_type` de la tabla de tipos de documentos. Para reemplazar movimientos o detalles de una orden, también debe enviar `data_import[parent_object_id]` con el ID interno del envío o de la orden.
+
 ```bash
 curl -v \
   -H "Accept: application/json" \
-  -H "Content-type: application/json" \
   -H "X-User-Email: prueba@zauru.com" \
   -H "X-User-Token: XSDFKK09238487DLFS" \
-  -X POST \
-  -d '{
-    "data_import": {
-      "file_type": "payees_create",
-      "memo": "Importación de clientes mayo 2024"
-    }
-  }' \
+  -F "data_import[file_type]=payees_create" \
+  -F "data_import[memo]=Importación de clientes mayo 2024" \
+  -F "data_import[file]=@beneficiarios.xlsx" \
   https://app.zauru.com/settings/data_imports.json
 ```
 
-Esto devolverá un JSON similar a este:
+Una respuesta `201 Created` indica que se creó la importación; el archivo se prepara en segundo plano antes del mapeo y la validación. La respuesta incluirá un JSON similar a este:
 ```json
 {
   "id": 1,
@@ -323,6 +298,8 @@ Esto devolverá un JSON similar a este:
 
 ### Actualizar mapeo de columnas y datos
 
+En este ejemplo, el archivo de beneficiarios tiene tres columnas en este orden: nombre, NIT e ID de moneda. Los índices de `column_mappings_json` comienzan en cero.
+
 ```bash
 curl -v \
   -H "Accept: application/json" \
@@ -332,7 +309,7 @@ curl -v \
   -X PATCH \
   -d '{
     "data_import": {
-      "column_mappings_json": "{\"0\":\"name\",\"1\":\"tin\"}",
+      "column_mappings_json": "{\"0\":\"name\",\"1\":\"tin\",\"2\":\"currency_id\"}",
       "data_changes": {}
     }
   }' \

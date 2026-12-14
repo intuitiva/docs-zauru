@@ -195,23 +195,20 @@ El flujo completo (mapeo de columnas, validación fila por fila e importación) 
 1. Ir a **"Ventas"**.
 2. Seleccionar **"Precios Sugeridos"**.
 3. En la pestaña de **"Items"**, seleccionar **"Importar"**.
-4. Adjuntar el archivo Excel (CSV o XLS) y presionar **"Crear Data import"**.
+4. Preparar el archivo con la plantilla o con columnas propias, adjuntarlo en formato XLSX o CSV y hacer clic en **"Crear importación de datos"**.
 5. Mapear las columnas, validar las filas e importarlas.
 
-El tipo de documento queda fijo en **"Actualizar Ítems"**: cada fila busca el item por `zid`, `code` o `ean13` y actualiza sus campos. Para crear items nuevos con su precio, usar el tipo **"Crear Ítems con Precios"** desde Importaciones de Datos.
+El tipo de documento queda fijo en **"Actualizar Ítems"** (`items_update`). Para cargar solo precios, mapee un identificador (`zid`, `code` o `ean13`) y el monto (`price_amount`), más los campos de precio que apliquen. Si mapea otros campos del ítem, también pueden actualizarse. Para crear ítems nuevos con su precio, use **"Crear Ítems con Precios"** desde **Configuraciones → Importaciones de Datos**.
 
 ### Importar precios de paquetes
 
 1. Ir a **"Ventas"**.
 2. Seleccionar **"Precios Sugeridos"**.
 3. En la pestaña de **"Paquetes"**, seleccionar **"Importar"**.
-4. Seleccionar el tipo de documento, adjuntar el archivo Excel (CSV o XLS) y presionar **"Crear Data import"**.
+4. Preparar el archivo con la plantilla o con columnas propias, adjuntarlo en formato XLSX o CSV y hacer clic en **"Crear importación de datos"**.
 5. Mapear las columnas, validar las filas e importarlas.
 
-Hay dos tipos de documento:
-
-- **Crear Paquetes con Precios** (`bundles_with_prices`): crea paquetes nuevos con su composición y precio.
-- **Actualizar Paquetes** (`bundles_update`): actualiza paquetes existentes buscándolos por `zid`, `code` o `ean13`. La composición incluida en el archivo reemplaza la composición completa del paquete.
+El tipo de documento queda fijo en **"Actualizar Paquetes"** (`bundles_update`). Para cargar solo precios, mapee un identificador (`zid`, `code` o `ean13`) y el monto (`amount`), y deje sin mapear las columnas de composición. Si incluye componentes, la composición del archivo reemplaza la del paquete. Para crear paquetes nuevos, use **"Crear Paquetes con Precios"** (`bundles_with_prices`) desde **Configuraciones → Importaciones de Datos**.
 
 #### Composición del paquete
 
@@ -236,16 +233,15 @@ Si la fila incluye la columna `amount`, al importarla se crea el precio sugerido
 - `price_list_id` o `price_list_name`: listado de precios al que pertenece. Si no se indica, el precio pertenece al listado general.
 - `flexible_price`: si el precio puede modificarse al facturar (valores `TRUE` o `FALSE`).
 - `flexible_price_expiration`: fecha de expiración del precio flexible (ver [Precios flexibles con fecha de expiración](#precios-flexibles-con-fecha-de-expiración)).
-- `estimated_margin`: margen esperado del precio en puntos porcentuales (ej. `25` para 25 %). Es opcional: si se deja vacío, el precio se crea sin margen esperado. Los valores deben estar entre 0 y 99.9999; si la fila trae un valor negativo, de 100 o más, o un texto que no es un número, la fila reporta el error al validarla y no se importa.
-- `tag_ids`: IDs de etiquetas separados por coma.
+- `estimated_margin` y `minimum_margin`: márgenes esperado y mínimo en puntos porcentuales (ej. `25` para 25 %). Son opcionales y deben ser mayores o iguales a 0 y menores que 100.
 
 Si la moneda o la lista de precios indicadas no existen, la fila no se importa y reporta "La moneda no existe" o "La lista de precios no existe".
 
-Las mismas columnas de precio aplican a la importación de items con "Actualizar Ítems", con el prefijo `price_`: `price_amount`, `price_currency_code`, `price_price_list_name`, `price_flexible_price`, `price_flexible_price_expiration`, `price_estimated_margin`, `price_minimum_margin`, etc.
+Los campos equivalentes para ítems llevan el prefijo `price_`: `price_amount`, `price_currency_id`, `price_currency_code`, `price_price_list_id`, `price_price_list_name`, `price_flexible_price`, `price_flexible_price_expiration`, `price_estimated_margin` y `price_minimum_margin`. Los precios de ítems admiten además `price_notes`.
 
 #### Plantilla
 
-Desde la pantalla de nueva importación se puede descargar la plantilla del tipo de documento seleccionado. La plantilla incluye una fila de ejemplo con el formato esperado.
+Desde la pantalla de nueva importación puede descargar la plantilla del tipo de documento seleccionado. Las plantillas de paquetes incluyen una fila de ejemplo; retírela antes de validar sus datos.
 
 ## API (llamadas desde sistemas externos)
 
@@ -826,4 +822,3 @@ Esto devolverá un JSON similar a este:
   }
 }
 ```
-

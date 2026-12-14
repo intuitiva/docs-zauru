@@ -22,7 +22,7 @@ Los pasos para importar los movimientos de un envío son:
 3. Abrir la reservación cuyos movimientos desea reemplazar.
 4. Seleccionar "Reemplazar items de un envío".
 
-Se abre el formulario de importación de datos, con el tipo de documento "Reemplazar items de un envío" y el envío origen ya seleccionados. El formulario muestra la bodega origen y la bodega destino del envío.
+Se abre el formulario de [Importaciones de Datos](../../primeros-pasos/importaciones-de-datos.md) con el tipo **Reemplazar Movimientos** (`replace_movements`) y el envío ya seleccionados. El formulario muestra la bodega de origen y la de destino.
 
 5. Descargar la plantilla de Excel desde el enlace de descarga.
 6. Completar la plantilla con los items y cantidades del envío.
@@ -37,10 +37,10 @@ Después de subir el archivo, se abre la vista de edición de datos, donde se ma
 
 1. Asignar cada columna del archivo al campo correspondiente. Los campos disponibles incluyen los campos del movimiento más `zid`, `serial_name`, `lot_name`, `ean13` y `code`.
 2. Revisar y corregir los valores de las filas que lo requieran.
-3. Validar cada fila. La validación confirma que el item existe, que hay stock suficiente y que los datos son correctos.
-4. Importar las filas validadas.
+3. Validar las filas y corregir los errores. Compruebe que el archivo contiene el conjunto completo de movimientos que desea conservar.
+4. Importar las filas validadas y revisar las cantidades en el envío.
 
-Al importar, Zauru elimina todos los movimientos existentes del envío y los reemplaza por los del archivo. Si una fila no pasa la validación, no se importa y se muestra el error para corregirlo.
+Al importar la primera fila, Zauru reemplaza los movimientos existentes del envío. Las demás filas se agregan conforme se importan. Por eso conviene corregir todos los errores antes de iniciar la importación.
 
 ## Campos de la plantilla
 

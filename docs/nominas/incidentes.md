@@ -83,13 +83,11 @@ En el detalle del incidente, hacer clic en **"Borrar"**. Solo se pueden borrar (
 
 Si al cierre del día tiene una pila de llegadas tarde de toda la cuadrilla, anotarlas una por una no es el mejor uso de su tiempo. Para registrar muchos incidentes a la vez, se puede usar la importación masiva desde un archivo.
 
-1. Ir a **"Nominas"**.
-2. Seleccionar **"Incidentes"**.
-3. En el listado, hacer clic en **"Importar"**.
-4. En la pantalla de importación, elegir el tipo de documento de incidentes, adjuntar el archivo y completar la nota.
-5. Enviar el formulario y revisar los datos del archivo en la pantalla de edición de la importación antes de confirmarla.
+1. En **Nóminas → Incidentes**, haga clic en **Importar**. Se abrirá **Importaciones de Datos** con **Crear Incidentes** preseleccionado.
+2. Descargue la plantilla o prepare un XLSX o CSV con una fila por incidente. Incluya la fecha, el empleado y el tipo de incidente. Puede identificar al empleado por su ID, ZID o número de identificación, y al tipo de incidente por su ID, código o nombre.
+3. Adjunte el archivo, cree la importación y asigne las columnas. Haga clic en **Validar**, corrija los errores e importe las filas validadas.
 
-El sistema procesa el archivo y crea los incidentes correspondientes. Los incidentes importados aparecerán en el listado de incidentes y se aplicarán en la siguiente nómina que incluya al empleado.
+Verifique los registros en el listado de incidentes. Para el procedimiento completo, consulte [Importaciones de Datos](../primeros-pasos/importaciones-de-datos.md).
 
 ## Relación con las nóminas
 

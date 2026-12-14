@@ -75,40 +75,13 @@ El único campo obligatorio del ítem es el nombre; todos los demás son opciona
 </figure>
 
 ## Importar Ítems
-Cuando su empresa tiene cientos de productos o servicios puede ser tedioso crear items. Zauru le permite importar cantidades grandes de Ítems con una plantilla de Excel (.xlsx) o CSV. Los pasos para importar ítems son los siguientes:
 
-1. Ir a “Configuraciones”.
-2. Seleccionar “Ítems”.
-3. Click en el botón de “Importar”.
+1. En **Configuraciones → Ítems**, seleccione **Importar** para abrir **Importaciones de Datos** con **Crear Ítems con Precios** preseleccionado. Para modificar ítems existentes, use la opción de actualización por lotes del listado, que abre **Actualizar Ítems**. También puede elegir el tipo desde **Configuraciones → Importaciones de Datos**.
+2. Descargue la plantilla del tipo seleccionado o prepare su archivo XLSX o CSV. Para crear un ítem, incluya su **Nombre**. Para actualizarlo, mapee uno de estos identificadores: ZID (`zid`), código (`code`) o código de barras (`ean13`).
+3. Adjunte el archivo y haga clic en **Crear importación de datos**. Cuando Zauru termine de preparar el archivo, asigne las columnas a los campos correspondientes.
+4. Haga clic en **Validar**, corrija los errores e importe las filas validadas. Consulte [Importaciones de Datos](importaciones-de-datos.md) para ver el procedimiento completo.
 
-<figure>
-
-![5](/img/primeros-pasos/items-4.png)
-
-<figcaption><a href="https://app.zauru.com/settings/items">{"https://app.zauru.com/settings/items"}</a></figcaption>
-</figure>
-
-A continuación encontrara una guía para la importación de sus Ítems.
-
-4.  Deberá descargar la plantilla de importación de Ítems señalada. El único campo obligatorio para importar ítems es el nombre, todos los demás campos son opcionales.
-
-Las entradas de texto permitidas para cada campo están especificadas en la imagen de abajo y son las siguientes:
-
-- Booleano: TRUE or FALSE, si no se especifica una de las dos variables en la importación el sistema asumirá que es FALSE.
-- Numero Entero: Solo se permiten números sin punto decimal o separador de miles (comas).
-- Numero con Decimales: Solo numero sin separador de miles (comas).
-- Texto: Cualquier carácter es permitido.
-- Cadena de texto: Cualquier carácter dentro de la cadena es permitido, pero que no sea mayor a 256 caracteres.
-
-5. Al terminar de colocar los campos que desee importar en la plantilla de Excel deberá seleccionar el archivo a importar.
-
-6. Seleccione el botón de “Importar” y espere a que Zauru suba sus ítems, si aparece algún error en la importación, revise si su plantilla cumple las normas de importación.
-<figure>
-
-![6](/img/primeros-pasos/items-5.jpg)
-
-<figcaption><a href="https://app.zauru.com/settings/items/item_imports/new">{"https://app.zauru.com/settings/items/item_imports/new"}</a></figcaption>
-</figure>
+Si también necesita cargar cantidades por bodega, complete primero la importación de los ítems y luego siga [Subir existencias iniciales](../inventarios/inventarios-existencia.md).
 
 ## Variaciones de Ítems
 
@@ -116,13 +89,7 @@ Las entradas de texto permitidas para cada campo están especificadas en la imag
 
 ## Importar Ítems con Precios de Venta
 
-La importación de ítems también permite incluir sus precios de venta sugeridos. Para ello:
-
-1. Ir a "Configuraciones".
-2. Seleccionar "Ítems".
-3. Seleccionar "Importar".
-
-Esta funcionalidad le permite especificar, además de los datos del ítem, el precio de venta, la moneda del precio y si es un precio flexible, creando automáticamente el precio sugerido al importar.
+Tanto **Crear Ítems con Precios** como **Actualizar Ítems** pueden registrar un precio sugerido a partir de la misma fila. Para crearlo, mapee el monto a `price_amount`. Si corresponde, incluya la moneda (`price_currency_code` o `price_currency_id`), la lista de precios (`price_price_list_name` o `price_price_list_id`) y los demás [campos de precios sugeridos](../ventas/precios-sugeridos.md#importar-precios-desde-excel).
 
 ## Filtrar Ítems por Etiquetas
 
@@ -570,64 +537,16 @@ Esto devolverá un JSON similar a este:
 
 ### API de Importación de Ítems
 
-#### Crear importación de ítems
-```bash
-curl -v \
-  -H "Accept: application/json" \
-  -H "Content-type: application/json" \
-  -H "X-User-Email: prueba@zauru.com" \
-  -H "X-User-Token: XSDFKK09238487DLFS" \
-  -X POST \
-  -d '{
-    "item_import": {
-      "file": "archivo_excel.xlsx"
-    }
-  }' \
-  https://app.zauru.com/settings/items/item_imports.json
-```
-
-En caso de éxito, retorna un código HTTP `201 Created`; si la importación falla, retorna `422 Unprocessable Entity` con los errores.
-
-#### Crear importación de ítems con precios y existencias
-```bash
-curl -v \
-  -H "Accept: application/json" \
-  -H "Content-type: application/json" \
-  -H "X-User-Email: prueba@zauru.com" \
-  -H "X-User-Token: XSDFKK09238487DLFS" \
-  -X POST \
-  -d '{
-    "item_stock_price_import": {
-      "file": "archivo_excel.xlsx",
-      "agency_id": "1"
-    }
-  }' \
-  https://app.zauru.com/settings/items/item_stock_price_imports.json
-```
-
-En caso de éxito, retorna un código HTTP `201 Created`; si la importación falla, retorna `422 Unprocessable Entity` con los errores.
+Use el [API de Importaciones de Datos](importaciones-de-datos.md#crear-importación-de-datos) con `file_type: items_with_prices` para crear ítems o `file_type: items_update` para actualizarlos. Ambos tipos admiten precios sugeridos. Para cargar cantidades por agencia, use el [API de existencias iniciales](../inventarios/inventarios-existencia.md#importar-existencias-iniciales).
 
 ### API de Verificación de Ítems Faltantes
 
 #### Crear verificación de ítems faltantes
-```bash
-curl -v \
-  -H "Accept: application/json" \
-  -H "Content-type: application/json" \
-  -H "X-User-Email: prueba@zauru.com" \
-  -H "X-User-Token: XSDFKK09238487DLFS" \
-  -X POST \
-  -d '{
-    "item_import_check": {
-      "file": "archivo_excel.xlsx"
-    }
-  }' \
-  https://app.zauru.com/settings/items/item_import_checks.json
-```
 
-Esta acción responde únicamente en formato HTML, por lo que la llamada en JSON no se procesa.
+La verificación de un archivo de ítems faltantes usa el [formulario de verificación](https://app.zauru.com/settings/items/item_import_checks/new). El envío del archivo y la revisión de los resultados se hacen en HTML.
 
 #### Crear ítems faltantes detectados
+
 ```bash
 curl -v \
   -H "Accept: application/json" \
@@ -644,4 +563,4 @@ curl -v \
   https://app.zauru.com/settings/items/item_import_checks/create_missing_items.json
 ```
 
-En caso de éxito, retorna un código HTTP `201 Created` con los ítems creados. Si algún ítem no se puede guardar, retorna `422 Unprocessable Entity` con la lista de errores.
+En caso de éxito, retorna `201 Created` con los ítems creados. Si algún ítem no se puede guardar, retorna `422 Unprocessable Entity`.

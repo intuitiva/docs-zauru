@@ -73,6 +73,15 @@ Al guardar el contrato, el sistema automaticamente:
 - Toma los beneficios y deducciones configurados en el puesto de trabajo para aplicarlos en las nóminas del empleado.
 - Crea el saldo de tiempo fuera personal del empleado.
 
+## Importar contratos de trabajo
+
+Desde **Nóminas → Contratos de Trabajo**, abra la opción de importación que corresponda:
+
+- **Crear Contratos de Trabajo** (`work_contracts`): para empleados que ya existen en Zauru. Identifique al empleado en cada fila por su número de identificación (`employee_id_number`), ZID (`employee_zid`) o ID interno (`employee_id`).
+- **Crear Empleados y Contratos de Trabajo** (`employee_work_contracs`): para cargar un empleado nuevo con los datos de su contrato en una sola fila. Use la plantilla de este tipo, que incluye campos como puesto, fecha de inicio, tarifas por hora, método de pago, término del contrato y configuración de tiempo fuera personal.
+
+Adjunte el archivo XLSX o CSV, asigne las columnas y siga los pasos de validación e importación de [Importaciones de Datos](../primeros-pasos/importaciones-de-datos.md). Al terminar, verifique en el listado de contratos que se hayan creado los registros correspondientes.
+
 ## Ver detalle de un contrato
 
 En el listado de contratos, hacer clic en el ID del contrato (o en el icono del ojo) para ver el detalle completo:

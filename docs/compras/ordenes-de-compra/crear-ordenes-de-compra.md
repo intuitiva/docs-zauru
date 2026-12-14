@@ -163,6 +163,24 @@ Aparecerá un mensaje de confirmación. Para más detalles, consulte [Cargos adi
 <figcaption><a href="https://app.zauru.com/purchases/purchase_orders">{"https://app.zauru.com/purchases/purchase_orders"}</a></figcaption>
 </figure>
 
+## Reemplazar detalles de una orden desde un archivo
+
+Si la orden aún no se ha recibido ni pagado, abra su detalle y seleccione la opción para reemplazar los detalles de la orden. Esta acción abre [Importaciones de Datos](../../primeros-pasos/importaciones-de-datos.md) con **Reemplazar Detalles de Órdenes de Compra** (`replace_purchase_order_details`) y la orden ya seleccionadas.
+
+1. Descargue la plantilla o prepare un archivo XLSX o CSV con todos los renglones que deben quedar en la orden. Identifique cada ítem o paquete comprable por ZID (`zid`), código (`code`) o código de barras (`ean13`). Incluya la cantidad (`booked_quantity`) y el costo unitario (`unit_cost`).
+2. Adjunte el archivo, cree la importación y asigne las columnas. Valide y corrija las filas antes de importarlas.
+3. Revise en el detalle de la orden que todos los renglones, cantidades y costos coincidan con el archivo antes de recibirla o pagarla.
+
+La operación sustituye los renglones existentes; el archivo debe incluir también los que quiera conservar.
+
+## Importar gastos
+
+En **Compras → Órdenes de Compra**, seleccione **Importar gastos** para abrir **Importaciones de Datos** con el tipo **Crear Gastos** (`expenses`). Cada fila crea una orden de compra de gastos con su detalle contable.
+
+Prepare un XLSX o CSV con la fecha de emisión (`issue_date`), el NIT y el nombre del proveedor (`payee_tin`, `payee_name`), la serie y el número de factura (`invoice_serial`, `invoice_number`), el monto (`cost`), la cuenta contable y el término de pago. Puede identificar la cuenta por ID, ZID, código o nombre, y el término de pago por ID o nombre. Si mapea impuestos por separado, Zauru resta esos importes del monto para calcular el costo del detalle.
+
+Adjunte el archivo, mapee las columnas, valide e importe las filas según la [guía de Importaciones de Datos](../../primeros-pasos/importaciones-de-datos.md).
+
 ## API (llamadas desde sistemas externos)
 
 ### Obtener datos para una orden de compra nueva

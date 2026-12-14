@@ -112,13 +112,11 @@ Esto descargará un archivo XLS con todos los paquetes, sus componentes y cantid
 
 ## Importar paquetes
 
-Puede importar paquetes desde un archivo:
+1. En **Inventarios → Paquetes**, seleccione **Importar** para abrir **Importaciones de Datos** con **Crear Paquetes con Precios** preseleccionado. Para modificar paquetes existentes, use la opción de actualización por lotes, que abre **Actualizar Paquetes**.
+2. Descargue la plantilla del tipo elegido o prepare un XLSX o CSV. Para crear un paquete, incluya su composición; puede añadir su precio sugerido en la misma fila. Para actualizarlo, identifíquelo por ZID (`zid`), código (`code`) o código de barras (`ean13`). Si incluye una composición al actualizar, esta reemplaza la composición anterior.
+3. Adjunte el archivo y cree la importación. Cuando el archivo esté listo, mapee las columnas, valide las filas, corrija los errores e importe las filas validadas.
 
-1. Ir a "Inventarios".
-2. Seleccionar "Paquetes".
-3. Seleccionar "Importar".
-4. Revise que el tipo de documento sea el de paquetes con precios, seleccione el archivo y escriba un memo.
-5. Presione "Crear importación de datos".
+Consulte [Importaciones de Datos](../primeros-pasos/importaciones-de-datos.md) para el procedimiento completo y [Precios sugeridos](../ventas/precios-sugeridos.md#importar-precios-de-paquetes) para el formato de las columnas de composición y precio.
 
 ## Nube de etiquetas (Tag Cloud)
 
@@ -449,23 +447,5 @@ Esto devolverá un JSON similar a este:
 Los endpoints de existencias de paquetes (`bundle_stocks`) se documentan en [Existencias de paquetes](/inventarios/existencias/existencias-de-paquetes).
 
 ### Importar paquetes
-Importa paquetes desde un archivo. El cuerpo de la petición debe incluir el archivo a importar.
-```bash
-curl -v \
-  -H "Accept: application/json" \
-  -H "Content-type: application/json" \
-  -H "X-User-Email: prueba@zauru.com" \
-  -H "X-User-Token: XSDFKK09238487DLFS" \
-  -X POST \
-  -d '{
-    "bundle_import": {
-      "file": "archivo_de_importacion.xlsx"
-    }
-  }' \
-  https://app.zauru.com/inventories/bundles/bundle_imports.json
-```
 
-Esto devolverá un JSON similar a este:
-```json
-{}
-```
+Use el [API de Importaciones de Datos](../primeros-pasos/importaciones-de-datos.md#crear-importación-de-datos) con `file_type: bundles_with_prices` para crear paquetes o `file_type: bundles_update` para actualizarlos.

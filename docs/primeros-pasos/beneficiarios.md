@@ -91,36 +91,14 @@ Además de los campos del formulario, un beneficiario puede tener:
 
 ## Importar beneficiarios
 
-Si tiene demasiados clientes o proveedores para ingresarlos uno por uno, use las plantillas predefinidas de Excel:
+Para cargar varios clientes o proveedores a la vez, use el módulo **Importaciones de Datos**.
 
-1. Ir a "Configuraciones".
-2. Seleccionar "Beneficiarios".
-3. Click en "Importar".
-4. Descargar la plantilla y llenar los campos; los obligatorios son "Nombre", "Moneda" y "Límite de crédito".
-5. Seleccionar el archivo de Excel.
-6. Click en "Importar beneficiarios". Si aparece algún error, revise que la plantilla cumpla las reglas de abajo.
+1. En **Configuraciones → Beneficiarios**, haga clic en **Importar** para abrir el formulario con **Crear Beneficiarios** preseleccionado. Para modificar registros existentes, use la opción de actualización por lotes del listado, que abre el formulario con **Actualizar Beneficiarios** preseleccionado.
+2. Descargue la plantilla del tipo elegido o prepare su propio archivo XLSX o CSV. Para crear beneficiarios, incluya **Nombre** y **Moneda**; el **Límite de crédito** es opcional. Para actualizar beneficiarios, mapee el ZID (`zid`) o el número de identificación (`id_number`). Si mapea ambos, Zauru busca por ZID.
+3. Adjunte el archivo y haga clic en **Crear importación de datos**. Cuando Zauru termine de preparar el archivo, asigne cada columna al campo correspondiente.
+4. Haga clic en **Validar** y corrija los errores que se indiquen. Luego haga clic en **Importar** para procesar las filas validadas y revise el resultado en el listado de beneficiarios.
 
-<figure>
-
-![Botón Importar en el listado de beneficiarios](/img/primeros-pasos/beneficiarios-4.png)
-
-<figcaption><a href="https://app.zauru.com/settings/payees">{"https://app.zauru.com/settings/payees"}</a></figcaption>
-</figure>
-
-Cada campo de la plantilla acepta:
-
-- **Booleano**: TRUE o FALSE; si no se especifica, Zauru asume FALSE.
-- **Número entero**: sin punto decimal ni separador de miles.
-- **Número con decimales**: sin separador de miles.
-- **Texto**: cualquier carácter.
-- **Cadena de texto**: cualquier carácter, máximo 256.
-
-<figure>
-
-![Página de importación con las reglas y el botón Importar beneficiarios](/img/primeros-pasos/beneficiarios-5.png)
-
-<figcaption><a href="https://app.zauru.com/settings/payees/payee_imports/new">{"https://app.zauru.com/settings/payees/payee_imports/new"}</a></figcaption>
-</figure>
+También puede iniciar el proceso en **Configuraciones → Importaciones de Datos → Nueva Importación de Datos**. Consulte [Importaciones de Datos](importaciones-de-datos.md) para ver el proceso de mapeo, validación e importación en detalle.
 
 ## Filtrar beneficiarios
 
@@ -816,22 +794,5 @@ curl -v \
 ```
 
 ### Crear importación de beneficiarios
-```bash
-curl -v \
-  -H "Accept: application/json" \
-  -H "Content-type: application/json" \
-  -H "X-User-Email: prueba@zauru.com" \
-  -H "X-User-Token: XSDFKK09238487DLFS" \
-  -X POST \
-  -d '{
-    "payee_import": {
-      "file": "archivo_excel.xlsx"
-    }
-  }' \
-  https://app.zauru.com/settings/payees/payee_imports.json
-```
 
-Esto devolverá un JSON similar a este:
-```json
-{}
-```
+Use el [API de Importaciones de Datos](importaciones-de-datos.md#crear-importación-de-datos) con `file_type: payees_create` para crear beneficiarios o `file_type: payees_update` para actualizar registros existentes.
