@@ -1,6 +1,6 @@
 ---
-title: "Ítems Activos Vendidos con Clientes"
-sidebar_label: "Ítems Activos Vendidos con Clientes"
+title: "Items Activos Vendidos con Clientes"
+sidebar_label: "Items Activos Vendidos con Clientes"
 sidebar_position: 30
 ---
 
@@ -10,7 +10,7 @@ Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
-3. Seleccionar "Ítems Activos Vendidos con Clientes".
+3. Seleccionar "Items Activos Vendidos con Clientes".
 4. Elegir el rango de fechas y el punto de venta.
 
 <figure>

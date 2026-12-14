@@ -8,8 +8,8 @@ Si está montando su punto de venta por primera vez, o quiere que cada factura s
 
 Los pasos para configurar el punto de venta son los siguientes:
 
-1. Ir a "P.D.V".
-2. Seleccionar el icono de "Configuraciones".
+1. Ir a "P.D.V.".
+2. Hacer clic en el icono de controles deslizantes para abrir "Configuraciones".
 
 <figure>
 

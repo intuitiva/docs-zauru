@@ -1,6 +1,6 @@
 ---
-title: "Detalle de Envios Desde Produccion"
-sidebar_label: "Detalle de Envios Desde Produccion"
+title: "Detalles de los envíos desde producción en el mes"
+sidebar_label: "Detalles de los envíos desde producción en el mes"
 sidebar_position: 9
 ---
 
@@ -19,15 +19,15 @@ Para generar el reporte:
 <figcaption><a href="https://app.zauru.com/inventories/reports">{"https://app.zauru.com/inventories/reports"}</a></figcaption>
 </figure>
 
-2. Seleccionar "Detalle de envios desde produccion".
-3. Seleccionar el mes y año.
+2. Seleccionar "Detalles de los envíos desde producción en el mes".
+3. Seleccionar "Mes" y "Año".
 4. Presionar "Cambiar".
 
 **Filtros**:
 
-- **Mes y año**: periodo a consultar.
+- **Mes** y **Año**: periodo a consultar.
 
-**Columnas**: ID, número de reserva, proveedor, referencia del envio, requiere transporte, fecha de entrega, bodega destino, empleado que reservo, codigo del producto, producto, cantidad, referencia del movimiento.
+**Columnas**: ID, "Reservación #", "Beneficiario", "Referencia", "Necesita Transporte", "Entregado el", "Destino", "Solicitante", "Código", "Item", "Cantidad", "Referencia".
 
 **Exportacion**: disponible en formato XLS.
 

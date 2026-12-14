@@ -1,6 +1,6 @@
 ---
-title: "Ingresos Etiquetados de Cliente"
-sidebar_label: "Ingresos Etiquetados de Cliente"
+title: "Ingresos del cliente agrupado por proyecto"
+sidebar_label: "Ingresos del cliente agrupado por proyecto"
 sidebar_position: 35
 ---
 
@@ -17,9 +17,9 @@ Para ingresar a este reporte:
 
 1. Ir a "Contabilidad".
 2. Seleccionar "Reportes".
-3. Seleccionar "Ingresos Etiquetados de Cliente".
+3. Seleccionar "Ingresos del cliente agrupado por proyecto".
 
-**Parametros**:
+**Parámetros**:
 
 - **Beneficiario** (cliente).
 

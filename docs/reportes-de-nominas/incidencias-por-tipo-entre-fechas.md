@@ -1,6 +1,6 @@
 ---
-title: "Incidencias por Tipo entre Fechas"
-sidebar_label: "Incidencias por Tipo entre Fechas"
+title: "Incidentes por tipo entre fechas"
+sidebar_label: "Incidentes por tipo entre fechas"
 sidebar_position: 19
 ---
 
@@ -8,9 +8,9 @@ Si necesita revisar de un vistazo todas las incidencias de un tipo en un periodo
 
 Para ingresar al reporte:
 
-1. Ir a **"Nominas"**.
+1. Ir a "Planillas".
 2. Seleccionar **"Reportes"**.
-3. Seleccionar **"Incidencias por Tipo entre Fechas"**.
+3. Seleccionar **"Incidentes por tipo entre fechas"**.
 
 <figure>
 
@@ -19,11 +19,11 @@ Para ingresar al reporte:
 <figcaption><a href="https://app.zauru.com/payroll/reports/incidents_by_type_between_dates">{"https://app.zauru.com/payroll/reports/incidents_by_type_between_dates"}</a></figcaption>
 </figure>
 
-**Parametros**:
+**Parámetros**:
 
-- Tipo de incidencia.
-- Rango de fechas.
+- "Tipo de Incidente".
+- "Fecha de inicio" y "Fecha de Fin": período del reporte.
 
-**Opcion de exportacion**: descarga en Excel (XLS).
+**Opción de exportación**: descarga en Excel (XLS).
 
 Descárguelo en Excel y tendrá el detalle listo para revisarlo o compartirlo.

@@ -6,11 +6,11 @@ sidebar_position: 3
 
 Si alguien intentó entrar con su usuario varias veces sin éxito —o si usted mismo tecleó mal la contraseña una y otra vez—, Zauru bloquea la cuenta después de 10 intentos fallidos como medida de seguridad. No es grave: puede desbloquearla usted mismo en pocos pasos, sin que intervenga un administrador:
 
-1. En la pantalla de ingreso, seleccione la opción para reenviar las instrucciones de desbloqueo.
-2. Ingrese el correo electrónico con el que se registró.
-3. Presione el botón para reenviar las instrucciones.
+1. Hacer clic en "¿Cuenta Bloqueada?" en la pantalla de ingreso.
+2. Ingresar el correo electrónico con el que se registró en el campo "Correo Electrónico".
+3. Presionar el botón "Reenviar Instrucciones para Desbloquear".
 
-Llegará un correo con un enlace para desbloquear la cuenta.
+Llegará un correo con el enlace "Desbloquear mi Cuenta".
 
 ![desbloquear usuario id zauru com](/img/configuraciones-de-mi-usuario/se-bloqueo-mi-cuenta-1.png)
 

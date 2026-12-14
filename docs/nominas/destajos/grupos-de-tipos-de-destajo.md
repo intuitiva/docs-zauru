@@ -1,6 +1,6 @@
 ---
-title: "Grupos de tipos de destajo"
-sidebar_label: "Grupos de tipos de destajo"
+title: "Categorías de Tipos de Destajo"
+sidebar_label: "Categorías de Tipos de Destajo"
 sidebar_position: 2
 ---
 
@@ -8,12 +8,12 @@ Cuando su lista de tipos de destajo crece —corte, siembra, limpieza, empaque�
 
 Para gestionar grupos:
 
-1. Ir a **"Nominas"**.
-2. En **"Settings"**, seleccionar **"Grupos de tipos de destajo"**.
+1. Ir a "Planillas".
+2. En **"Configuraciones"**, seleccionar **"Categorías de Tipos de Destajo"**.
 
 ## Crear un grupo
 
-1. Hacer clic en **"Nuevo"**.
+1. Hacer clic en **"Nueva Categoría de Tipo de Destajo"**.
 2. Completar los campos:
 
 <figure>
@@ -24,10 +24,10 @@ Para gestionar grupos:
 </figure>
 
 - **Nombre**: nombre del grupo (ej. "Cosecha", "Siembra", "Mantenimiento").
-- **Numero de identificacion**: codigo opcional para el grupo.
-- **Descripcion**: descripcion opcional.
+- **Código**: código opcional para el grupo.
+- **Descripción**: descripción opcional.
 
-3. Hacer clic en **"Crear grupo de tipo de destajo"**.
+3. Hacer clic en **"Crear Categoría de Tipo de Destajo"**.
 
 Con los grupos creados, puede asignar cada tipo de destajo al grupo que le corresponde y mantener su listado ordenado. Esa organización se reflejará también en los reportes y le facilitará el día a día cuando registre destajos.
 

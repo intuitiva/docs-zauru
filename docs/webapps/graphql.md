@@ -1,6 +1,6 @@
 ---
-title: "GraphQL API"
-sidebar_label: "GraphQL API"
+title: "GraphQL"
+sidebar_label: "GraphQL"
 sidebar_position: 6
 ---
 

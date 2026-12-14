@@ -205,7 +205,7 @@ const config = {
             title: "Recursos",
             items: [
               { label: "Primeros Pasos", to: "/primeros-pasos" },
-              { label: "Permisos de Acceso", to: "/permisos-de-acceso" },
+              { label: "Control de Accesos", to: "/permisos-de-acceso" },
               {
                 label: "Conoce más de Zauru",
                 href: "https://www.zauru.com/home",

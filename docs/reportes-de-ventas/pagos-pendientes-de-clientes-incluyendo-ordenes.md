@@ -1,6 +1,6 @@
 ---
-title: "Pagos Pendientes de Clientes Incluyendo Órdenes"
-sidebar_label: "Pagos Pendientes de Clientes Incluyendo Órdenes"
+title: "Clientes con pagos pendientes (con Ordenes)"
+sidebar_label: "Clientes con pagos pendientes (con Ordenes)"
 sidebar_position: 55
 ---
 
@@ -10,7 +10,7 @@ Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
-3. Seleccionar "Pagos Pendientes de Clientes Incluyendo Órdenes".
+3. Seleccionar "Clientes con pagos pendientes (con Ordenes)".
 
 Con esa vista completa sabrá cuánto le debe realmente cada cliente, facturado o no, antes de decidir nuevas ventas al crédito.
 

@@ -1,18 +1,16 @@
 ---
-title: "Reportes de Etiquetas"
-sidebar_label: "Etiquetas"
+title: "Gastos e ingresos por proyecto"
+sidebar_label: "Gastos e ingresos por proyecto"
 unlisted: true
 ---
 
-Gastos e ingresos agrupados por etiqueta, proveedor y categoría de beneficiario.
-
-- **[Gastos Mensuales por Etiqueta](/reportes-de-contabilidad/gastos-mensuales-por-etiqueta)**: Muestra los gastos de un mes filtrados por etiqueta.
-- **[Gastos Acumulados por Etiqueta](/reportes-de-contabilidad/gastos-acumulados-por-etiqueta)**: Muestra todos los gastos históricos asociados a una etiqueta, sin límite de fecha.
-- **[Gasto por Cuenta y Etiqueta](/reportes-de-contabilidad/gasto-por-cuenta-y-etiqueta)**: Muestra las transacciones de una cuenta de gasto filtradas por etiqueta.
-- **[Gastos por Proveedor y Etiqueta](/reportes-de-contabilidad/gastos-por-proveedor-y-etiqueta)**: Agrupa por proveedor los gastos asociados a una etiqueta.
-- **[Gastos Agrupados por Documento Fuente](/reportes-de-contabilidad/gastos-agrupados-por-documento-fuente)**: Lista los gastos de una etiqueta con su número de factura o documento fuente.
-- **[Gastos por Categoría de Beneficiario](/reportes-de-contabilidad/gastos-por-categoria-de-beneficiario)**: Agrupa por etiqueta los gastos de una categoría de beneficiario.
-- **[Ingresos Etiquetados de Cliente](/reportes-de-contabilidad/ingresos-etiquetados-de-cliente)**: Agrupa por etiqueta los ingresos asociados a un cliente.
-- **[Gastos Etiquetados a Proveedor](/reportes-de-contabilidad/gastos-etiquetados-a-proveedor)**: Agrupa por etiqueta los gastos asociados a un proveedor.
+- **[Gastos Mensuales por Proyecto](/reportes-de-contabilidad/gastos-mensuales-por-etiqueta)**: gastos del proyecto en un mes.
+- **[Gastos por Proyecto](/reportes-de-contabilidad/gastos-acumulados-por-etiqueta)**: gastos históricos del proyecto, sin límite de fecha.
+- **[Gasto por Proyecto](/reportes-de-contabilidad/gasto-por-cuenta-y-etiqueta)**: transacciones de una cuenta de gasto filtradas por proyecto.
+- **[Gastos por Proyecto por Proveedor](/reportes-de-contabilidad/gastos-por-proveedor-y-etiqueta)**: gastos de un proyecto agrupados por proveedor.
+- **[Gastos Agrupados por Documento por Proyecto](/reportes-de-contabilidad/gastos-agrupados-por-documento-fuente)**: gastos de un proyecto con su número de factura o documento fuente.
+- **[Gastos de Grupo de Proveedor](/reportes-de-contabilidad/gastos-por-categoria-de-beneficiario)**: gastos de una categoría de beneficiario agrupados por proyecto.
+- **[Ingresos del cliente agrupado por proyecto](/reportes-de-contabilidad/ingresos-etiquetados-de-cliente)**: ingresos de un cliente agrupados por proyecto.
+- **[Gastos del proveedor agrupado por proyecto](/reportes-de-contabilidad/gastos-etiquetados-a-proveedor)**: gastos de un proveedor agrupados por proyecto.
 
 Volver a [Reportes de Contabilidad](/reportes-de-contabilidad).

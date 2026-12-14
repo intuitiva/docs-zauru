@@ -1,6 +1,6 @@
 ---
-title: "Ordenes de Compra Recibidas por Mes"
-sidebar_label: "Ordenes de Compra Recibidas por Mes"
+title: "Ordenes de Compra Recibidas en el Mes"
+sidebar_label: "Ordenes de Compra Recibidas en el Mes"
 sidebar_position: 21
 ---
 
@@ -10,7 +10,7 @@ Para ingresar al reporte:
 
 1. Ir a "Compras".
 2. Seleccionar "Reportes".
-3. Seleccionar "Ordenes de Compra Recibidas por Mes".
+3. Seleccionar "Ordenes de Compra Recibidas en el Mes".
 4. Seleccionar el mes y año.
 
 Con esta vista mensual podrá confirmar qué se recibió en el mes y conciliar más rápido las recepciones con las facturas de sus proveedores.

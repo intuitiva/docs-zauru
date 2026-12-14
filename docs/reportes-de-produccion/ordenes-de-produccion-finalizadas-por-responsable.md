@@ -1,6 +1,6 @@
 ---
-title: "Ordenes de Produccion Finalizadas por Responsable"
-sidebar_label: "Ordenes de Produccion Finalizadas por Responsable"
+title: "Ordenes de producción terminadas por responsable"
+sidebar_label: "Ordenes de producción terminadas por responsable"
 sidebar_position: 3
 ---
 
@@ -8,10 +8,10 @@ sidebar_position: 3
 
 Para generar este reporte:
 
-1. Ir a **"Produccion"** > **"Reportes"**.
-2. Seleccionar **"Ordenes Finalizadas por Responsable"**.
-3. Seleccione el rango de fechas (fecha inicial y fecha final) y, si lo desea, el responsable.
-4. Presione **"Cambiar"**.
+1. Ir a "Producción" y seleccionar "Reportes".
+2. Seleccionar "Ordenes de producción terminadas por responsable".
+3. Completar "Fecha de inicio" y "Fecha de Fin". Usar "Responsable" para limitar la consulta a una persona.
+4. Presionar "Cambiar".
 
 <figure>
 
@@ -27,8 +27,8 @@ Para cada orden se muestra:
 - Item fabricado.
 - Cantidad completada.
 - Fecha de cierre.
-- Si esta habilitado el campo extra en las configuraciones, se mostrara el valor de dicho campo.
+- Si está habilitado el campo extra en las configuraciones, se mostrará el valor de dicho campo.
 
-Puede exportar el reporte a Excel presionando el boton **"Exportar a XLS"**.
+Presionar "Exportar a Excel" para descargar el reporte.
 
 Con esta lista puede comparar el desempeño de cada responsable y decidir, con datos en la mano, dónde conviene dar apoyo.

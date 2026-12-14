@@ -1,6 +1,6 @@
 ---
-title: "Pagos Pendientes de un Beneficiario"
-sidebar_label: "Pagos Pendientes de un Beneficiario"
+title: "Pagos pendientes del Beneficiario"
+sidebar_label: "Pagos pendientes del Beneficiario"
 sidebar_position: 23
 ---
 
@@ -14,12 +14,12 @@ Para ingresar a este reporte:
 
 <figure>
 
-![Reporte de Pagos Pendientes de un Beneficiario con filtros de cuenta y beneficiario](/img/reportes-de-contabilidad/pagos-pendientes-de-un-beneficiario-1.png)
+![Reporte Pagos pendientes del Beneficiario con filtros de cuenta y beneficiario](/img/reportes-de-contabilidad/pagos-pendientes-de-un-beneficiario-1.png)
 
 <figcaption><a href="https://app.zauru.com/accounting/reports/unpaid_payments_of_payee">{"https://app.zauru.com/accounting/reports/unpaid_payments_of_payee"}</a></figcaption>
 </figure>
 
-**Parametros**:
+**Parámetros**:
 
 - **Cuenta**: cuenta reconciliable.
 - **Beneficiario**: cliente o proveedor.

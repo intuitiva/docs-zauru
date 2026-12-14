@@ -15,15 +15,15 @@ Renovar los contratos a tiempo evita sorpresas legales y empleados trabajando si
 
 Para ingresar al reporte:
 
-1. Ir a **"Nominas"**.
+1. Ir a "Planillas".
 2. Seleccionar **"Reportes"**.
 3. Seleccionar **"Contratos por Vencer"**.
 
-**Parametros**:
+**Parámetros**:
 
-- Días (de 1 a 30).
+- "Días": cantidad de días a revisar, de 1 a 30.
 
-**Opcion de exportacion**: descarga en Excel (XLS).
+**Opción de exportación**: descarga en Excel (XLS).
 
 Solo se incluyen los contratos activos que tienen fecha de terminación definida.
 

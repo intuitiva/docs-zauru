@@ -8,16 +8,16 @@ Las incidencias afectan la planilla, por eso conviene saber en qué estado qued�
 
 Para ingresar al reporte:
 
-1. Ir a **"Nominas"**.
+1. Ir a "Planillas".
 2. Seleccionar **"Reportes"**.
 3. Seleccionar **"Incidencias con Estado por Empleado entre Fechas"**.
 
-**Parametros**:
+**Parámetros**:
 
 - Empleado.
 - Rango de fechas.
 
-**Opcion de exportacion**: descarga en Excel (XLS).
+**Opción de exportación**: descarga en Excel (XLS).
 
 Con los estados a la vista sabrá cuáles incidencias están listas para incluirse y cuáles conviene revisar antes de pagar.
 

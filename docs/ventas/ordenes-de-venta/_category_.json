@@ -1,6 +1,6 @@
 {
   "position": 4,
-  "label": "Órdenes de Venta",
+  "label": "Ordenes",
   "link": {
     "type": "doc",
     "id": "ventas/ordenes-de-venta/index"

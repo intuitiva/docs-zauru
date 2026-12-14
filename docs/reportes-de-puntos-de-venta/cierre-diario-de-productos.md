@@ -1,6 +1,6 @@
 ---
-title: "Cierre Diario de Productos"
-sidebar_label: "Cierre Diario de Productos"
+title: "Cierre por Producto Diario"
+sidebar_label: "Cierre por Producto Diario"
 sidebar_position: 3
 ---
 
@@ -17,7 +17,7 @@ Para ingresar al reporte:
 
 1. Ir a "P.D.V.".
 2. Seleccionar "Reportes".
-3. Seleccionar "Cierre Diario de Productos".
+3. Seleccionar "Cierre por Producto Diario".
 
 **Parametros**:
 

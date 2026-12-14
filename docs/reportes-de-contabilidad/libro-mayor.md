@@ -8,10 +8,10 @@ Si su contador le pregunta por qué el saldo de una cuenta llegó a donde está,
 
 Los pasos para ver el libro mayor son:
 
-1. Ir a “Contabilidad”.
-2. Seleccionar “Cuentas”.
-3. Seleccione la cuenta que desea ver.
-4. Click sobre la pestaña “Balance”.
+1. Ir a "Contabilidad".
+2. Seleccionar "Cuentas".
+3. Seleccionar la cuenta que desea ver.
+4. Hacer clic sobre la pestaña "Balance".
 
 <figure>
 
@@ -26,11 +26,11 @@ Los pasos para ver el libro mayor son:
 <figcaption><a href="https://app.zauru.com/accounting/accounts/:id/balance">{"https://app.zauru.com/accounting/accounts/:id/balance"}</a></figcaption>
 </figure>
 
-La pestaña **Balance** muestra todos los movimientos de la cuenta, del más reciente al más antiguo, con la fecha, el beneficiario, el débito, el crédito y el saldo corrido; no tiene filtro por mes. Para un corte mensual use **Contabilidad > Reportes > Libro Mayor**.
+La pestaña "Balance" muestra todos los movimientos de la cuenta, del más reciente al más antiguo, con la fecha, el beneficiario, el débito, el crédito y el saldo corrido; no tiene filtro por mes. Para un corte mensual use **Contabilidad > Reportes > Libro Mayor**.
 
-**Parametros** (reporte Libro Mayor):
+**Parámetros** (reporte Libro Mayor):
 
-- **Mes y año**: mes a reportar.
+- **Fecha**: mes y año a reportar.
 
 **Versiones**:
 

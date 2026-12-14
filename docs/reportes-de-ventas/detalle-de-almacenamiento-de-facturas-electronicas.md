@@ -1,6 +1,6 @@
 ---
-title: "Detalle de Almacenamiento de Facturas Electrónicas"
-sidebar_label: "Detalle de Almacenamiento de Facturas Electrónicas"
+title: "Formato de Resguardo de Facturas 2/2"
+sidebar_label: "Formato de Resguardo de Facturas 2/2"
 sidebar_position: 47
 ---
 
@@ -10,7 +10,7 @@ Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
-3. Seleccionar "Detalle de Almacenamiento de Facturas Electrónicas".
+3. Seleccionar "Formato de Resguardo de Facturas 2/2".
 4. Seleccionar el mes y el año.
 
 Así su documentación fiscal queda completa y con el nivel de detalle que las revisiones suelen pedir.

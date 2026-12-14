@@ -26,7 +26,7 @@ a. Coloque el nombre de su proyecto.
 
 b. Coloque una breve descripción sobre el proyecto.
 
-c. Presione “Crear Proyecto”.
+c. Presione “Crear proyecto”.
 
 <figure>
 

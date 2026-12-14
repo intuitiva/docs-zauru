@@ -6,7 +6,7 @@ sidebar_position: 4
 
 Un cliente que compró al crédito en su tienda le deja una factura pendiente, y este tutorial le muestra cómo cobrársela cuando regresa a pagar, ya sea en efectivo, con tarjeta o con una mezcla de ambos métodos. Lo mismo aplica cuando una orden de venta ya se convirtió en factura y es hora de registrar el pago. Los pasos para cobrar una factura son los siguientes:
 
-1. Ir a “P.D.V”.
+1. Ir a "P.D.V.".
 2. Seleccionar “Facturas” u "Ordenes".
 3. Seleccionar el icono de “Cobrar”.
 
@@ -20,11 +20,11 @@ Un cliente que compró al crédito en su tienda le deja una factura pendiente, y
 
 Le aparecerán las opciones para crear un nuevo pago, junto con los detalles de la factura no pagada. Los campos que debe colocar son:
 
-a. Coloque el método de pago en que se esta pagando la factura.
+a. Coloque el **Método de Pago** en el que se está pagando la factura.
 
-b. Coloque una breve referencia sobre el pago que esta creando. (Opcional)
+b. Coloque una breve **Referencia** sobre el pago que está creando. (opcional)
 
-c. Coloque la cantidad que se esta cobrando en el método de pago que especificó.
+c. Coloque la cantidad que se está cobrando en el **Método de Pago** que especificó.
 
 * Si el cliente pago en dos métodos de pago, digamos efectivo y tarjeta de crédito, presione el mas para especificar el otro método de pago y la cantidad que pago en ese método de pago.
 
@@ -50,7 +50,7 @@ Le aparecerá un mensaje de éxito notificándole que se creo el cobro, ahora el
 
 Para ver todos los cobros que estan pendientes de confirmacion:
 
-1. Ir a "P.D.V."
+1. Ir a "P.D.V.".
 2. Seleccionar "Cobros".
 
 Le aparecera un listado con todos los cobros sin confirmar (en borrador) realizados desde el punto de venta. Puede filtrar por:
@@ -101,7 +101,7 @@ Para modificar la referencia, fecha o memo de un cobro existente:
 1. En el listado de cobros, localice el cobro a editar.
 2. Seleccione el icono de "Editar".
 3. Modifique los campos necesarios (referencia, fecha, memo, imagen).
-4. Presione "Actualizar pago".
+4. Presione "Actualizar".
 
 ## Anular un cobro
 

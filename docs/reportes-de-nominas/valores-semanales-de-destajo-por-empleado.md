@@ -1,6 +1,6 @@
 ---
-title: "Valores Semanales de Destajo por Empleado"
-sidebar_label: "Valores Semanales de Destajo por Empleado"
+title: "Salarios de los empleados en sus destajos semanales"
+sidebar_label: "Salarios de los empleados en sus destajos semanales"
 sidebar_position: 1
 ---
 
@@ -10,21 +10,21 @@ Para ingresar al reporte:
 
 <figure>
 
-![Reporte de Valores Semanales de Destajo por Empleado mostrando matriz de empleados vs días de la semana](/img/reportes-de-nominas/valores-semanales-de-destajo-por-empleado-1.png)
+![Reporte de salarios de los empleados en sus destajos semanales mostrando la matriz de empleados por días de la semana](/img/reportes-de-nominas/valores-semanales-de-destajo-por-empleado-1.png)
 
 <figcaption><a href="https://app.zauru.com/payroll/reports/weekly_piecework_values_by_employees">{"https://app.zauru.com/payroll/reports/weekly_piecework_values_by_employees"}</a></figcaption>
 </figure>
 
-1. Ir a **"Nominas"**.
+1. Ir a **"Planillas"**.
 2. Seleccionar **"Reportes"**.
-3. Seleccionar **"Valores Semanales de Destajo por Empleado"**.
+3. Seleccionar **"Salarios de los empleados en sus destajos semanales"**.
 
-**Parametros**:
+**Parámetros**:
 
-- Semana.
-- Ubicación.
-- Incluir beneficios y deducciones.
+- "Semana".
+- "Locación".
+- "Incluir Beneficios y Deducciones".
 
-**Opcion de exportacion**: descarga en Excel (XLS).
+**Opción de exportación**: "Exportar a Excel" descarga el reporte en formato XLS.
 
 Es la forma más rápida de ver cómo se distribuyó el trabajo por destajo durante la semana.

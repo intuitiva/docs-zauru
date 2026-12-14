@@ -25,12 +25,12 @@ Hay varias configuraciones que el contrato toma para generar las recurrencias (c
 4. __Cantidad de cuotas__: Si la fecha final NO es indefinida, se coloca la cantidad de cuotas (recurrencias) a generar, luego de generar la última recurrencia (cuota), el sistema cerrará automáticamente el contrato activo.
 5. __Cuotas iniciales extrañas__: Son cuotas que no se toman en cuenta en la generación y sirven exclusivamente de referencia y para calcular algunas fórmulas en el detalle de los contratos o las transacciones asociadas. El cambiar este número no va a cambiar nada en la forma como se calcula que número de cuota que toca. Es ideal para registrar contratos ya empezados donde no queremos sincronizarlos con la realidad sino que quede claro que ANTES se registraron cuotas pero no están en el sistema.
 6. __Cuotas adelantadas__: Son cuotas que sucedieron antes de la fecha de inicio del contrato, usualmente para pagar anticipos o similar. Las cuotas (recurrencias) que se generen manualmente o automáticamente van a empezar a partir de este número; eso significa que si cambia el número de cuota que se toca.
-7. __Cuota Inicial (Start Fee)__: Número de cuota desde la cual se empieza a generar. Por defecto es 1. Permite iniciar la generación desde una cuota específica si se registra un contrato que ya tiene cuotas previas generadas fuera del sistema.
-8. __Cuotas Históricas (Historical Fees)__: Cantidad de cuotas que ya fueron generadas históricamente (fuera del sistema). Es informativo y no afecta la generación.
-9. __Anticipo__: Es una referencia que no cambia la forma de calcular las cuotas, solo sirve para el cálculo de algunas fórmulas.
-10. __Monto Total__: Es una referencia del monto del contrato completo. Se utiliza como referencia para algunas fórmulas. Se puede tener un segundo monto total (`total_amount_2`) y una segunda tasa de interés (`interest_rate_2`) para cálculos más complejos.
+7. __Cuota inicial (Start Fee)__: Número de cuota desde la cual se empieza a generar. Por defecto es 1. Permite iniciar la generación desde una cuota específica si se registra un contrato que ya tiene cuotas previas generadas fuera del sistema.
+8. __Cantidad de cuotas históricas (QuantityOfHistoricalFees)__: Cantidad de cuotas que ya fueron generadas históricamente (fuera del sistema). Es informativo y no afecta la generación.
+9. __Anticipo (UpfrontAmount)__: Es una referencia que no cambia la forma de calcular las cuotas, solo sirve para el cálculo de algunas fórmulas.
+10. __Monto total (TotalAmount)__: Es una referencia del monto del contrato completo. Se utiliza como referencia para algunas fórmulas. Se puede tener un segundo monto total (`total_amount_2`) y una segunda tasa de interés (`interest_rate_2`) para cálculos más complejos.
 11. __Tasa de Interés__: Es una referencia de la tasa de interés en la que incurren algunos contratos. Se utiliza como referencia para algunas fórmulas. La tasa de interés se puede expresar en diferentes medidas de periodicidad (diaria, semanal, mensual, anual) y el sistema la convierte a la medida de periodicidad del contrato automáticamente.
-12. __Número de Contrato (Contract Number)__: Número correlativo automático por entidad para identificar el contrato. También se puede establecer manualmente.
+12. __Número de contrato (ContractNumber)__: Número correlativo automático por entidad para identificar el contrato. También se puede establecer manualmente.
 
 ## Configuración de Referencia Extra en Documentos Generados
 
@@ -43,10 +43,10 @@ Las moras son un proceso complejo. Lo más complejo es describir la mora correct
 1. __Activa__: Las moras empiezan desactivadas, hay que seleccionar esta casilla para que se habiliten.
 2. __Moras detalladas__: Al generar un reporte de moras actuales del contrato, este muestra las moras por cada cuota vencida. Al generar la orden de venta (pre-factura) de la mora, cada cuota vencida se factura con una cantidad igual al número de períodos de mora si las moras detalladas están habilitadas, o con cantidad 1 y el total de la mora como precio unitario si están deshabilitadas.
 3. __Mora se genera a partir de cuantos días de deuda__: Cantidad de días a partir de la fecha esperada de pago de cada factura emitida para empezar a calcular moras.
-4. __Re calcular moras cada__: Periodicidad con que se recalculan las moras. Primer ejemplo: hay moras de 5% de lo vencido mensual el 5 de cada mes, lo que significa que el 6 del mes si no ha pagado 2 meses, se calcula el 5% de ambas cuotas + el 5% de la mora del mes anterior. Segundo ejemplo: hay moras de Q10.00 por día a partir del 5 de mes, lo que significa que el 10 del mes, van a aparecer Q50.00 de mora por cada día de mora.
+4. __Re calcular la mora cada (ArrearsPeriodicity)__: Periodicidad con que se recalculan las moras. Primer ejemplo: hay moras de 5% de lo vencido mensual el 5 de cada mes, lo que significa que el 6 del mes si no ha pagado 2 meses, se calcula el 5% de ambas cuotas + el 5% de la mora del mes anterior. Segundo ejemplo: hay moras de Q10.00 por día a partir del 5 de mes, lo que significa que el 10 del mes, van a aparecer Q50.00 de mora por cada día de mora.
 5. __Mora con monto fijo__: Es el monto que se va a aplicar cada periodicidad (re calcular moras cada).
 6. __Mora basada en fórmula__: Es la fórmula que se utilizará para calcular la mora, la mora más común es la _"moras lineales por pagos pendientes del contrato (no de saldo)"_ que agarra la tasa de interés descrita más adelante para colocar un porcentaje de la deuda de los pagos vencidos.
-7. __Tasa de interés__: Es la referencia de la tasa de interés para las fórmulas de moras. También se puede expresar en diferentes medidas de periodicidad.
+7. __Tasa de Interés (InterestRate)__: Es la referencia de la tasa de interés para las fórmulas de moras. También se puede expresar en diferentes medidas de periodicidad.
 
 ## Fórmulas en el detalle de los contratos y las transacciones asociadas
 
@@ -81,10 +81,10 @@ Los documentos que se pueden asociar:
 5. Nuevo Caso
 
 En el detalle del contrato se muestran todos los documentos previamente asociados, organizados por tipo:
-- **Entradas Asociadas**: Con número de entrada, fecha, referencia, beneficiario, cuentas y montos.
+- **Transacciones Asociadas**: Con número de entrada, fecha, referencia, beneficiario, cuentas y montos.
 - **Envíos Asociados**: Con número de booking, referencia, estado, agencias, items.
 - **Facturas Asociadas**: Con estado, número de factura, referencia, fecha, items, monto.
-- **Órdenes de Compra Asociadas**: Con estado, número, referencia, fecha, items, monto.
+- **Ordenes de Compra Asociadas**: Con estado, número, referencia, fecha, items, monto.
 - **Casos Asociados**: Con estado, número de caso, referencia, síntoma, fecha, monto.
 
 Con el contrato preliminar revisado y sus documentos de respaldo asociados, solo queda dar el paso que pone todo en movimiento: activarlo. Al activarlo, el contrato pasará a la sección de Contratos Activos y Zauru empezará a generar cada cuota en la fecha que usted configuró.

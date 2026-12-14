@@ -1,18 +1,18 @@
 ---
-title: "Sincronización de Aplicaciones (App Syncs)"
-sidebar_label: "Sincronización de Aplicaciones"
+title: "Sincronizador de aplicaciones"
+sidebar_label: "Sincronizador de aplicaciones"
 sidebar_position: 5
 ---
 
-Si su webapp personalizada consulta a cada rato las tablas dinámicas de Zauru, llega un momento en que conviene que esa información viva también en su propia base de datos. La sincronización de aplicaciones (App Syncs) le permite replicar la información de sus WebApp Tables hacia una base de datos externa PostgreSQL, para que sus webapps puedan consultar los datos de forma directa y eficiente por medio de GraphQL o consultas SQL.
+Si su webapp personalizada consulta a cada rato las tablas dinámicas de Zauru, llega un momento en que conviene que esa información viva también en su propia base de datos. El Sincronizador de aplicaciones (App Syncs) le permite replicar la información de sus WebApp Tables hacia una base de datos externa PostgreSQL, para que sus webapps puedan consultar los datos de forma directa y eficiente por medio de GraphQL o consultas SQL.
 
-## Crear una Sincronización
+## Crear una sincronización
 
-Para crear una nueva sincronización de aplicación:
+Para crear un sincronizador:
 
 1. Ir a "WebApps".
-2. Seleccionar "Sincronización de Aplicaciones".
-3. Seleccionar "Nueva Sincronización".
+2. Seleccionar "Sincronizador de aplicaciones".
+3. Seleccionar "Nuevo sincronizador de aplicaciones".
 
 Al crear una sincronización deberá especificar:
 

@@ -1,6 +1,6 @@
 ---
-title: "Productos Comprados entre Fechas"
-sidebar_label: "Productos Comprados entre Fechas"
+title: "Items Comprados Entre Fechas"
+sidebar_label: "Items Comprados Entre Fechas"
 sidebar_position: 11
 ---
 
@@ -10,7 +10,7 @@ Para ingresar al reporte:
 
 1. Ir a "Compras".
 2. Seleccionar "Reportes".
-3. Seleccionar "Productos Comprados entre Fechas".
+3. Seleccionar "Items Comprados Entre Fechas".
 4. Seleccionar la fecha inicial y la cantidad de días.
 
 Permite filtrar por agencia.

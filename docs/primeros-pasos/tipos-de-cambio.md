@@ -1,14 +1,14 @@
 ---
-title: "Tipos de Cambio de Referencia"
-sidebar_label: "Tipos de Cambio de Referencia"
+title: "Tipos de Cambio"
+sidebar_label: "Tipos de Cambio"
 sidebar_position: 1
 ---
 
 Cuando compra mercadería en dólares, factura a un cliente del extranjero o cobra en otra moneda, Zauru necesita el tipo de cambio correcto para convertir cada cifra. En esta pantalla puede establecer todos los tipos de cambio que su operación requiera y registrar de qué fuente obtuvo cada uno. La forma de hacerlo es la siguiente:
 
-1. Ir a “Configuraciones”.
-2. Seleccionar “Tipos de Cambio”.
-3. Seleccionar “Nuevo Tipo de Cambio”.
+1. Ir a "Configuraciones".
+2. Seleccionar "Tipos de Cambio".
+3. Seleccionar "Nuevo Tipo de Cambio".
 
 <figure>
 
@@ -18,12 +18,12 @@ Cuando compra mercadería en dólares, factura a un cliente del extranjero o cob
 </figure>
 
 
-Le aparecerán las opciones para crear el tipo de cambio, las opciones son las siguientes:
+Aparecerán las opciones para crear el tipo de cambio:
 
-1. Fecha del tipo de cambio.
-2. En esta opción deberá colocar del lado izquierdo la moneda local = Tipo de cambio de la moneda extranjera.
-3. Aquí podrá colocar de que fuente se obtuvo el tipo de cambio.
-4. Para guardar los cambios presione “Crear tipo de cambio”.
+1. "Fecha": seleccione la fecha del tipo de cambio.
+2. "Tipo de Cambio": configure la tasa de conversión entre las monedas.
+3. "Fuente": registre la fuente de donde obtuvo el tipo de cambio.
+4. Para guardar los cambios, presione "Crear tipo de cambio".
 
 <figure>
 
@@ -33,7 +33,7 @@ Le aparecerán las opciones para crear el tipo de cambio, las opciones son las s
 </figure>
 
 
-Le deberá aparecer un mensaje de éxito en la pantalla notificándole que el tipo de cambio fue creado exitosamente. Cada vez que se factura o se cobre en esta moneda, se utilizara el tipo de cambio más reciente para calcular la conversión de la moneda.
+Le deberá aparecer un mensaje de éxito en la pantalla notificándole que el tipo de cambio fue creado exitosamente. Cada vez que se factura o se cobre en esta moneda, se utilizará el tipo de cambio más reciente para calcular la conversión de la moneda.
 
 <figure>
 
@@ -169,12 +169,12 @@ Esto devolverá un JSON similar a este:
 
 ## Exportar Tipos de Cambio
 
-Zauru le permite exportar su historial de tipos de cambio en formato CSV o XLS. Para exportar:
+Zauru le permite exportar su historial de tipos de cambio en formato CSV o Excel. Para exportar:
 
 1. Ir a "Configuraciones".
 2. Seleccionar "Tipos de Cambio".
-3. Seleccionar el formato de exportación deseado (CSV o XLS).
+3. Seleccionar "Exportar a CSV" o "Exportar a Excel".
 
 Los datos exportados incluyen: fecha, moneda de origen, tipo de cambio, moneda de destino, fuente, usuario que creó y fecha de creación.
 
-Con su historial de tipos de cambio al día, las conversiones en facturas y cobros se harán siempre con la referencia correcta. Recuerde actualizar el tipo de cambio cada vez que la moneda se mueva; también puede exportar el historial en CSV o XLS cuando necesite revisarlo fuera de Zauru.
+Con su historial de tipos de cambio al día, las conversiones en facturas y cobros se harán siempre con la referencia correcta. Recuerde actualizar el tipo de cambio cada vez que la moneda se mueva; también puede exportar el historial en CSV o Excel cuando necesite revisarlo fuera de Zauru.

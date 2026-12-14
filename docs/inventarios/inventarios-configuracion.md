@@ -1,6 +1,6 @@
 ---
 title: "Configuración de Inventarios"
-sidebar_label: "Configuración"
+sidebar_label: "Configuraciones"
 sidebar_position: 1
 ---
 
@@ -9,7 +9,7 @@ Cuando su empresa crece, las reglas de inventario dejan de ser obvias: ¿quién 
 ## Acceder a la configuración
 
 1. Ir a "Inventarios".
-2. Seleccionar "Configuración".
+2. Hacer clic en el icono de controles deslizantes para abrir "Configuraciones".
 
 Si es la primera vez que accede, verá el formulario para crear la configuración inicial. Si ya existe una configuración, podrá editarla.
 
@@ -24,7 +24,7 @@ Si es la primera vez que accede, verá el formulario para crear la configuració
 
 Cada opción se explica a continuación con su recomendación, para que decida con confianza cuál le conviene a su operación.
 
-### Permitir modificar tipo de producto (allow_item_type_modification)
+### Permitir modificación de tipo de Item (allow_item_type_modification)
 
 **Descripción**: Controla si los usuarios pueden cambiar el tipo de producto de un ítem después de haber sido creado. Los tipos de producto son:
 - Normal (product_type = 1)
@@ -37,7 +37,7 @@ Cada opción se explica a continuación con su recomendación, para que decida c
 
 **Recomendación**: Se recomienda mantener esta opción desactivada para evitar cambios accidentales que puedan causar inconsistencias en el inventario, especialmente si el ítem ya tiene movimientos, números de serie o lotes asociados.
 
-### Ocultar ítems inactivos (hide_inactive_items)
+### No mostrar items inactivos (hide_inactive_items)
 
 **Descripción**: Controla si los productos marcados como inactivos se muestran o se ocultan en las vistas de existencias del módulo de Inventarios.
 
@@ -47,7 +47,7 @@ Cada opción se explica a continuación con su recomendación, para que decida c
 
 **Recomendación**: Active esta opción si tiene muchos productos descontinuados y desea mantener limpias las vistas de inventario.
 
-### Recomendar transporte para solicitudes de traslado aprobadas (recommend_needs_transport_for_approved_transfer_requests)
+### Recomendar "Necesita Transporte" a todas las Reservaciones creadas a partir de una Solicitud de Traslado (recommend_needs_transport_for_approved_transfer_requests)
 
 **Descripción**: Cuando se crea un envío desde una solicitud de traslado, esta opción controla si el campo "Necesita Transporte" se marca automáticamente.
 
@@ -57,7 +57,7 @@ Cada opción se explica a continuación con su recomendación, para que decida c
 
 **Recomendación**: Active esta opción si en su operación la mayoría de traslados entre bodegas requieren transporte.
 
-### Asientos contables de auditoría de inventario (inventory_audit_entries_enabled)
+### Generar partida contable al crear envíos de auditoría de inventario (inventory_audit_entries_enabled)
 
 **Descripción**: Controla si al generar envíos de ajuste desde una auditoría de inventario se crean automáticamente los asientos contables correspondientes.
 
@@ -73,15 +73,15 @@ Si la opción de asientos contables está activada, debe configurar las cuentas 
 
 #### Para envíos de entrada (ingreso de productos encontrados en auditoría)
 
-- **Cuenta contable origen (from)**: Cuenta que se acredita con el monto del ajuste de entrada. Típicamente una cuenta de ajuste de inventario o cuenta puente. Si el producto tiene configurada una cuenta de gasto, se utilizará esa cuenta en lugar de la configurada aquí.
+- **Desde**: Cuenta que se acredita con el monto del ajuste de entrada (`inventory_audit_incoming_shipment_entry_account_from_id`). Típicamente una cuenta de ajuste de inventario o cuenta puente. Si el producto tiene configurada una cuenta de gasto, se utilizará esa cuenta en lugar de la configurada aquí.
 
-- **Cuenta contable destino (to)**: Cuenta que se debita con el monto del ajuste de entrada. Típicamente la cuenta de inventario del producto. Si el producto tiene configurada una cuenta de inventario específica (`inventory_account_id`), se utilizará esa cuenta en lugar de la configurada aquí.
+- **Hasta**: Cuenta que se debita con el monto del ajuste de entrada (`inventory_audit_incoming_shipment_entry_account_to_id`). Típicamente la cuenta de inventario del producto. Si el producto tiene configurada una cuenta de inventario específica (`inventory_account_id`), se utilizará esa cuenta en lugar de la configurada aquí.
 
 #### Para envíos de salida (egreso de productos faltantes en auditoría)
 
-- **Cuenta contable origen (from)**: Cuenta que se acredita con el monto del ajuste de salida. Típicamente la cuenta de inventario del producto. Si el producto tiene configurada una cuenta de inventario específica, se utilizará esa cuenta.
+- **Desde**: Cuenta que se acredita con el monto del ajuste de salida (`inventory_audit_outgoing_shipment_entry_account_from_id`). Típicamente la cuenta de inventario del producto. Si el producto tiene configurada una cuenta de inventario específica, se utilizará esa cuenta.
 
-- **Cuenta contable destino (to)**: Cuenta que se debita con el monto del ajuste de salida. Típicamente una cuenta de costo de ventas, merma o ajuste de inventario. Si el producto tiene configurada una cuenta de gasto, se utilizará esa cuenta en lugar de la configurada aquí.
+- **Hasta**: Cuenta que se debita con el monto del ajuste de salida (`inventory_audit_outgoing_shipment_entry_account_to_id`). Típicamente una cuenta de costo de ventas, merma o ajuste de inventario. Si el producto tiene configurada una cuenta de gasto, se utilizará esa cuenta en lugar de la configurada aquí.
 
 #### ¿Cómo funciona el asiento contable?
 

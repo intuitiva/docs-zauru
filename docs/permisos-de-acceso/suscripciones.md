@@ -4,7 +4,7 @@ sidebar_label: "Suscripciones"
 sidebar_position: 8
 ---
 
-Cuando su equipo crece y necesita dar acceso a varios vendedores, cajeros o bodegueros, las suscripciones son el paso final del proceso. Las suscripciones son lo que une el [Rol](https://docs.zauru.com/permisos-de-acceso/roles) con la [Invitación aceptada](https://docs.zauru.com/permisos-de-acceso/invitaciones); de esta manera puede asignarles los mismos permisos (mismo rol) a varias personas para agilizar la administración de [Permisos Personalizados](https://docs.zauru.com/permisos-de-acceso/permisos).
+Cuando su equipo crece y necesita dar acceso a varios vendedores, cajeros o bodegueros, las suscripciones son el paso final del proceso. Las suscripciones son lo que une el [Rol](https://docs.zauru.com/permisos-de-acceso/roles) con la [Invitación aceptada](https://docs.zauru.com/permisos-de-acceso/invitaciones); de esta manera puede asignarles los mismos permisos (mismo rol) a varias personas para agilizar la administración de [Permisos](https://docs.zauru.com/permisos-de-acceso/permisos).
 
 Los roles se asignan solo a usuarios que ya aceptaron la invitación; mientras la invitación no se haya aceptado, el usuario no aparece en la lista.
 
@@ -15,7 +15,7 @@ Los roles se asignan solo a usuarios que ya aceptaron la invitación; mientras l
 <figcaption><a href="https://app.zauru.com/access_control/subscriptions">{"https://app.zauru.com/access_control/subscriptions"}</a></figcaption>
 </figure>
 
-## Nueva suscripción
+## Nueva Suscripción
 
 Si un empleado nuevo ya aceptó su invitación, este es el momento de darle su rol. La nueva suscripción le asigna un rol (y sus permisos) a un usuario en esa empresa y, además, crea un [empleado](https://docs.zauru.com/primeros-pasos/empleados#empleados) con la información del usuario y asociado a ese usuario.
 

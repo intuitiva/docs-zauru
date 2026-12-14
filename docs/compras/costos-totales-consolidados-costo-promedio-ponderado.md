@@ -10,7 +10,7 @@ Los pasos para ver el costo promedio ponderado de sus productos son los siguient
 
 1. Ir a “Compras”.
 2. Seleccionar “Costos Totales”.
-3. Seleccionar “Verificar” (El Ojo) en el producto que desea ver.
+3. Seleccionar “Detalles” (El Ojo) en el producto que desea ver.
 
 <figure>
 
@@ -20,7 +20,7 @@ Los pasos para ver el costo promedio ponderado de sus productos son los siguient
 </figure>
 
 
-Le aparecerán los detalles del costo total, en donde podrá encontrar el registro de todas las compras que se han hecho de este producto, la cantidad, el costo unitario y el costo por cantidad al que se compro.
+Le aparecerán los detalles del costo total, en donde podrá encontrar el registro de todas las compras que se han hecho de este producto, la cantidad, el costo unitario y el costo por cantidad al que se compró.
 
 En la parte inferior del reporte podrá encontrar el Promedio que es el costo promedio ponderado según las compras que ha hecho de este producto.
 
@@ -112,7 +112,7 @@ Esto devolverá un JSON similar a este:
 ```
 
 ### Registrar un costo inicial de un producto
-Util para registrar el costo inicial de un producto que aun no tiene compras.
+Útil para registrar el costo inicial de un producto que aún no tiene compras.
 ```bash
 curl -v \
   -H "Accept: application/json" \
@@ -166,7 +166,7 @@ curl -v \
   https://app.zauru.com/purchases/computed_costs/1.json
 ```
 
-En caso de exito, retorna un codigo HTTP `204 No Content` (sin cuerpo).
+En caso de éxito, retorna un código HTTP `204 No Content` (sin cuerpo).
 
 ### Eliminar un costo registrado
 El 1 al final de la URL es el ID del costo registrado.
@@ -180,4 +180,4 @@ curl -v \
   https://app.zauru.com/purchases/computed_costs/1.json
 ```
 
-En caso de exito, retorna un codigo HTTP `204 No Content` (sin cuerpo).
+En caso de éxito, retorna un código HTTP `204 No Content` (sin cuerpo).

@@ -1,6 +1,6 @@
 ---
-title: "Incidencias No Descontadas Correctamente"
-sidebar_label: "Incidencias No Descontadas Correctamente"
+title: "Corregir incidentes deducidos"
+sidebar_label: "Corregir incidentes deducidos"
 sidebar_position: 18
 ---
 
@@ -8,10 +8,10 @@ Si quiere tener la seguridad de que todo descuento registrado como incidencia qu
 
 Para ingresar al reporte:
 
-1. Ir a **"Nominas"**.
+1. Ir a "Planillas".
 2. Seleccionar **"Reportes"**.
-3. Seleccionar **"Incidencias No Descontadas Correctamente"**.
+3. Seleccionar **"Corregir incidentes deducidos"**.
 
-**Opcion de correccion**: al abrir el reporte se sincroniza el estado de descuento de las incidencias con las nominas; no hay un botón adicional y, si todo coincide, se muestra un mensaje de conformidad.
+**Opción de corrección**: al abrir el reporte se sincroniza el estado de descuento de las incidencias con las nóminas; no hay un botón adicional y, si todo coincide, se muestra un mensaje de conformidad.
 
 Al final, usted queda con la certeza de que lo que se descuenta en nómina corresponde exactamente a las incidencias registradas.

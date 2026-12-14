@@ -1,6 +1,6 @@
 ---
-title: "Proveedores - Saldos Pendientes a una Fecha"
-sidebar_label: "Proveedores - Saldos Pendientes a una Fecha"
+title: "Pagos pendientes a proveedores en fecha"
+sidebar_label: "Pagos pendientes a proveedores en fecha"
 sidebar_position: 8
 ---
 
@@ -17,7 +17,7 @@ Para ingresar al reporte:
 
 1. Ir a "Compras".
 2. Seleccionar "Reportes".
-3. Seleccionar "Proveedores - Saldos Pendientes a una Fecha".
+3. Seleccionar "Pagos pendientes a proveedores en fecha".
 4. Seleccionar la fecha de referencia.
 
 Permite filtrar por agencia y por comprador (el selector lista los proveedores con saldos pendientes), además de la cantidad de periodos y los días que abarca cada uno.

@@ -1,18 +1,18 @@
 ---
-title: "Ordenes de Produccion"
-sidebar_label: "Ordenes de Produccion"
+title: "Ordenes de Producción Planificadas"
+sidebar_label: "OP Planificada"
 sidebar_position: 3
 ---
 
-Cuando le piden fabricar cierta cantidad de un producto — digamos 50 unidades para reponer inventario o para cumplir un pedido — usted crea aqui la orden de produccion que formaliza esa corrida: quien la ejecuta, cuanto se producira y con que materias primas. Es la puerta de entrada de toda manufactura en Zauru. Las ordenes de produccion representan una corrida de manufactura planificada: se crean a partir de una lista de materiales y pasan por los estados planificada, en ejecucion y cerrada.
+Cuando le piden fabricar cierta cantidad de un producto — digamos 50 unidades para reponer inventario o para cumplir un pedido — usted crea aquí la orden de producción que formaliza esa corrida: quien la ejecuta, cuánto se producirá y con que materias primas. Es la puerta de entrada de toda manufactura en Zauru. Las órdenes de producción representan una corrida de manufactura planificada: se crean a partir de una lista de materiales y pasan por los estados planificada, en ejecución y cerrada.
 
-## Crear una orden de produccion
+## Crear una orden de producción
 
-Los pasos para crear una orden de produccion son los siguientes:
+Los pasos para crear una orden de producción son los siguientes:
 
-1. Ir a **"Produccion"**.
-2. Seleccionar **"Ordenes de Produccion"**.
-3. Seleccionar **"Nueva Orden de Produccion"**.
+1. Ir a **"Producción"**.
+2. Seleccionar "OP Planificada".
+3. Seleccionar **"Nueva Orden de Producción"**.
 
 <figure>
 
@@ -21,38 +21,38 @@ Los pasos para crear una orden de produccion son los siguientes:
 <figcaption><a href="https://app.zauru.com/production/production_orders">{"https://app.zauru.com/production/production_orders"}</a></figcaption>
 </figure>
 
-Le aparecera el formulario para crear una nueva orden de produccion. Los campos que debe llenar son los siguientes:
+Le aparecerá el formulario para crear una nueva orden de producción. Los campos que debe llenar son los siguientes:
 
-a. **Referencia**: Coloque una breve referencia para identificar la orden de produccion en los listados.
+a. **Referencia**: Coloque una breve referencia para identificar la orden de producción en los listados.
 
-b. **Fecha de Orden**: Coloque la fecha en que se crea la orden de produccion.
+b. **Fecha de Orden**: Coloque la fecha en que se crea la orden de producción.
 
-c. **Lista de Materiales**: Seleccione la lista de materiales (BOM) que define el producto a fabricar y las materias primas necesarias. Al seleccionar una lista de materiales, el item manufacturable y los detalles se cargaran automaticamente.
+c. **Lista de Materiales**: Seleccione la lista de materiales (BOM) que define el producto a fabricar y las materias primas necesarias. Al seleccionar una lista de materiales, el item manufacturable y los detalles se cargarán automáticamente.
 
 d. **Item Manufacturable**: No es un campo editable: lo define la lista de materiales seleccionada y corresponde al producto que se va a fabricar.
 
-e. **Bodega de Producto Terminado**: Seleccione la bodega donde se recibira el producto terminado al cerrar la orden. Si la lista de materiales tiene una bodega por defecto, se asignara automaticamente.
+e. **Bodega de Producto Terminado**: Seleccione la bodega donde se recibirá el producto terminado al cerrar la orden. Si la lista de materiales tiene una bodega por defecto, se asignará automáticamente.
 
-f. **Responsable**: Seleccione el empleado responsable de ejecutar esta orden de produccion.
+f. **Responsable**: Seleccione el empleado responsable de ejecutar esta orden de producción.
 
 g. **Cantidad Objetivo**: Coloque la cantidad de producto terminado que desea producir en esta orden.
 
-h. **Fecha y Hora de Inicio Planificada**: Coloque la fecha y hora en que se planea iniciar la produccion.
+h. **Fecha y Hora de Inicio Planificada**: Coloque la fecha y hora en que se planea iniciar la producción.
 
-i. **Fecha y Hora de Fin Esperada**: Coloque la fecha y hora en que se espera terminar la produccion. Si la lista de materiales tiene una duracion esperada definida, el campo se muestra calculado y no editable.
+i. **Fecha y Hora de Fin Esperada**: Coloque la fecha y hora en que se espera terminar la producción. Si la lista de materiales tiene una duración esperada definida, el campo se muestra calculado y no editable.
 
-j. **Lote de Produccion**: El formulario no pide un lote; la orden se crea sin lote y puede agruparla despues con la opcion **"Mover a Lote"**.
+j. **Lote de Producción**: El formulario no pide un lote; la orden se crea sin lote y puede agruparla después con la opción **"Mover al Lote"**.
 
-k. **Crear como Lote**: Si activa esta opcion, al guardar la orden se creara automaticamente un nuevo lote de produccion con esta orden como orden raiz. Si la lista de materiales tiene sub-ensamblajes, se generaran ordenes hijas segun la politica de generacion de sub-ensamblajes configurada. Esta opcion solo aparece cuando la lista de materiales tiene sub-ensamblajes y la politica de generacion no es **"Nunca"**.
+k. **Crear como Lote**: Si activa esta opción, al guardar la orden se creará automáticamente un nuevo lote de producción con esta orden como orden raíz. Si la lista de materiales tiene sub-ensamblajes, se generarán órdenes hijas según la política de generación de sub-ensamblajes configurada. Esta opción solo aparece cuando la lista de materiales tiene sub-ensamblajes y la política de generación no es **"Nunca"**.
 
-l. **Detalles (Materias Primas)**: Los detalles se cargan automaticamente desde la lista de materiales. Por cada linea de detalle puede modificar:
+l. **Detalles (Materias Primas)**: Los detalles se cargan automáticamente desde la lista de materiales. Por cada línea de detalle puede modificar:
    - **Cantidad Requerida**: La cantidad de materia prima necesaria (calculada como cantidad de la receta x cantidad objetivo).
-   - **Bodega**: La bodega fisica desde donde se tomara la materia prima. El sistema propone una bodega con existencia del item y usted puede cambiarla.
-   - **Lote**: Si el item es perecedero, debera seleccionar el lote especifico del cual se consumira la materia prima.
+   - **Bodega**: La bodega física desde donde se tomará la materia prima. El sistema propone una bodega con existencia del item y usted puede cambiarla.
+   - **Lote**: Si el item es perecedero, deberá seleccionar el lote específico del cual se consumirá la materia prima.
 
-   Para cambiar la lista de materiales, presione **"Cambiar Lista de Materiales"**. Esto limpiara los detalles actuales y cargara los de la nueva lista.
+   Para cambiar la lista de materiales, presione **"Cambiar el Listado de Materiales de la Orden"**. Esto limpiará los detalles actuales y cargará los de la nueva lista.
 
-   Para agregar lineas de detalle adicionales, use los botones **"+"**, **"+2"** o **"+5"**.
+   Para agregar líneas de detalle adicionales, use los botones **"+"**, **"+2"** o **"+5"**.
 
 <figure>
 
@@ -61,9 +61,9 @@ l. **Detalles (Materias Primas)**: Los detalles se cargan automaticamente desde 
 <figcaption><a href="https://app.zauru.com/production/production_orders/new">{"https://app.zauru.com/production/production_orders/new"}</a></figcaption>
 </figure>
 
-Cuando haya completado todos los campos, presione **"Crear Orden de Produccion"**.
+Cuando haya completado todos los campos, presione **"Crear Orden de Producción"**.
 
-Le aparecera un mensaje de exito notificandole que la orden de produccion fue creada exitosamente. La orden quedara en estado planificada hasta que la inicie.
+Le aparecerá un mensaje de éxito notificándole que la orden de producción fue creada exitosamente. La orden quedará en estado planificada hasta que la inicie.
 
 <figure>
 
@@ -74,14 +74,14 @@ Le aparecera un mensaje de exito notificandole que la orden de produccion fue cr
 <figcaption><a href="https://app.zauru.com/production/production_orders">{"https://app.zauru.com/production/production_orders"}</a></figcaption>
 </figure>
 
-## Editar una orden de produccion
+## Editar una orden de producción
 
-Para editar una orden de produccion planificada:
+Para editar una orden de producción planificada:
 
-1. Ir a **"Produccion"**.
-2. Seleccionar **"Ordenes de Produccion"**.
+1. Ir a **"Producción"**.
+2. Seleccionar "OP Planificada".
 3. Seleccione la orden que desea editar.
-4. Presione el boton **"Editar"**.
+4. Presione el botón **"Editar"**.
 
 <figure>
 
@@ -90,18 +90,18 @@ Para editar una orden de produccion planificada:
 <figcaption><a href="https://app.zauru.com/production/production_orders/:id/edit">{"https://app.zauru.com/production/production_orders/:id/edit"}</a></figcaption>
 </figure>
 
-Puede modificar la referencia, cantidad objetivo, responsable, fecha de inicio planificada, bodega de producto terminado y los detalles de materias primas. Si cambia la lista de materiales, los detalles se actualizaran automaticamente.
+Puede modificar la referencia, cantidad objetivo, responsable, fecha de inicio planificada, bodega de producto terminado y los detalles de materias primas. Si cambia la lista de materiales, los detalles se actualizarán automáticamente.
 
-Cuando termine, presione **"Actualizar Orden de Produccion"**.
+Cuando termine, presione **"Actualizar Orden de Producción"**.
 
-## Iniciar una orden de produccion
+## Iniciar una orden de producción
 
-Para mover una orden de planificada a en ejecucion:
+Para mover una orden de planificada a en ejecución:
 
-1. Ir a **"Produccion"**.
-2. Seleccionar **"Ordenes de Produccion"**.
+1. Ir a **"Producción"**.
+2. Seleccionar "OP Planificada".
 3. Seleccione la orden que desea iniciar.
-4. Presione el boton **"Iniciar Produccion"**.
+4. Presione el botón **"Empezar la Producción"**.
 
 <figure>
 
@@ -110,18 +110,18 @@ Para mover una orden de planificada a en ejecucion:
 <figcaption><a href="https://app.zauru.com/production/production_orders/:id">{"https://app.zauru.com/production/production_orders/:id"}</a></figcaption>
 </figure>
 
-El sistema validara que todos los items perecederos tengan un lote asignado y que haya suficiente stock de materias primas. Luego creara los movimientos de inventario para el consumo de materias primas y cambiara el estado de la orden a en ejecucion.
+El sistema validará que todos los items perecederos tengan un lote asignado y que haya suficiente stock de materias primas. Luego creará los movimientos de inventario para el consumo de materias primas y cambiará el estado de la orden a en ejecución.
 
-Le aparecera un mensaje de exito notificandole que la produccion ha iniciado y la orden aparecera en la seccion de ordenes en ejecucion.
+Le aparecerá un mensaje de éxito notificándole que la producción ha iniciado y la orden aparecerá en la sección de órdenes en ejecución.
 
-## Mover una orden a otro lote de produccion
+## Mover una orden a otro lote de producción
 
-Para reagrupar una orden de produccion en un lote diferente:
+Para reagrupar una orden de producción en un lote diferente:
 
-1. Ir a **"Produccion"**.
-2. Seleccionar **"Ordenes de Produccion"**.
+1. Ir a **"Producción"**.
+2. Seleccionar "OP Planificada".
 3. Seleccione la orden que desea mover.
-4. Presione el boton **"Mover a Lote"** y elija el lote de destino.
+4. Presione el botón **"Mover al Lote"** y elija el lote de destino.
 
 <figure>
 
@@ -132,24 +132,24 @@ Para reagrupar una orden de produccion en un lote diferente:
 <figcaption><a href="https://app.zauru.com/production/production_orders/:id">{"https://app.zauru.com/production/production_orders/:id"}</a></figcaption>
 </figure>
 
-Tambien puede remover la orden de su lote actual, desde el detalle del lote, con la opcion **"Remover del Lote"**.
+También puede remover la orden de su lote actual, desde el detalle del lote, con la opción **"Remover del Lote"**.
 
-## Eliminar (Anular) una orden de produccion
+## Eliminar (Anular) una orden de producción
 
-Para anular una orden de produccion:
+Para anular una orden de producción:
 
-1. Ir a **"Produccion"**.
-2. Seleccionar **"Ordenes de Produccion"**.
+1. Ir a **"Producción"**.
+2. Seleccionar "OP Planificada".
 3. Seleccione la orden que desea anular.
-4. Presione el boton **"Anular"**.
+4. Presione el botón **"Anular"**.
 
-Esto anulara la orden (la marcara como anulada sin eliminarla fisicamente de la base de datos). Si la orden tiene movimientos de inventario asociados, estos seran revertidos.
+Esto anulará la orden (la marcará como anulada sin eliminarla físicamente de la base de datos). Si la orden tiene movimientos de inventario asociados, estos serán revertidos.
 
-Una vez creada, la orden queda en estado planificada esperando a que usted la inicie. Al arrancar la produccion pasara a la seccion de ordenes en ejecucion, donde podra seguir su avance, pausarla y cerrarla cuando el producto este listo.
+Una vez creada, la orden queda en estado planificada esperando a que usted la inicie. Al arrancar la producción pasará a la sección de órdenes en ejecución, donde podrá seguir su avance, pausarla y cerrarla cuando el producto este listo.
 
 ## API (llamadas desde sistemas externos)
 
-### Obtener listado de ordenes de produccion
+### Obtener listado de órdenes de producción
 ```bash
 curl -v \
   -H "Accept: application/json" \
@@ -167,7 +167,7 @@ Esto devolverá un JSON similar a este:
 ]
 ```
 
-### Obtener datos para una nueva orden de produccion
+### Obtener datos para una nueva orden de producción
 ```bash
 curl -v \
   -H "Accept: application/json" \
@@ -183,7 +183,7 @@ Esto devolverá un JSON similar a este:
 {}
 ```
 
-### Crear una orden de produccion
+### Crear una orden de producción
 ```bash
 curl -v \
   -H "Accept: application/json" \
@@ -196,7 +196,7 @@ curl -v \
       "id_number": "OP-001",
       "bill_of_material_id": 1,
       "target_quantity": 100,
-      "reference": "Produccion de lote A",
+      "reference": "Producción de lote A",
       "finished_goods_agency_id": 1,
       "order_date": "2024-07-01",
       "planned_start_time": "2024-07-02T08:00:00",
@@ -220,7 +220,7 @@ Esto devolverá un JSON similar a este:
 {}
 ```
 
-### Actualizar una orden de produccion planificada
+### Actualizar una orden de producción planificada
 ```bash
 curl -v \
   -H "Accept: application/json" \
@@ -231,7 +231,7 @@ curl -v \
   -d '{
     "production_production_order": {
       "target_quantity": 120,
-      "reference": "Produccion de lote A actualizada",
+      "reference": "Producción de lote A actualizada",
       "production_order_details_attributes": {
         "0": {
           "id": "10",
@@ -248,9 +248,9 @@ Esto devolverá un JSON similar a este:
 {}
 ```
 
-### Iniciar la produccion de una orden planificada
+### Iniciar la producción de una orden planificada
 
-Mueve la orden de estado planificada a en ejecucion, valida el stock de materias primas y genera los movimientos de inventario correspondientes.
+Mueve la orden de estado planificada a en ejecución, valida el stock de materias primas y genera los movimientos de inventario correspondientes.
 
 ```bash
 curl -v \
@@ -262,7 +262,7 @@ curl -v \
   https://app.zauru.com/production/production_orders/1/start_production.json
 ```
 
-### Anular una orden de produccion
+### Anular una orden de producción
 
 ```bash
 curl -v \
@@ -274,4 +274,4 @@ curl -v \
   https://app.zauru.com/production/production_orders/1.json
 ```
 
-En caso de exito, retorna un codigo HTTP `204 No Content` (sin cuerpo).
+En caso de éxito, retorna un código HTTP `204 No Content` (sin cuerpo).

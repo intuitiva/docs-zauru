@@ -20,8 +20,8 @@ Antes de consolidar ordenes, debe asegurarse de que se cumplan las siguientes co
 
 Los pasos para consolidar ordenes de venta son los siguientes:
 
-1. Ir a **"Ventas"** > **"Órdenes"**.
-2. Presionar **"Consolidar Órdenes"** en la barra de acciones de la lista de órdenes.
+1. Ir a **"Ventas"** > **"Ordenes"**.
+2. Presionar **"Consolidar Ordenes"** en la barra de acciones de la lista de órdenes.
 
 <figure>
 
@@ -36,8 +36,8 @@ a. **Agencia**: Seleccione el punto de venta desde donde se emitira la factura c
 
 b. **Alcance (Scope)**: Filtre las ordenes disponibles:
    - **Contado**: Muestra solo ordenes de contado.
-   - **Credito**: Muestra solo ordenes a credito.
-   - **Todas**: Muestra todas las ordenes.
+   - **Crédito**: Muestra solo ordenes a credito.
+   - **Todos**: Muestra todas las ordenes.
 
 c. **Etiquetas (Tags)**: Filtre las ordenes por etiquetas si es necesario.
 
@@ -73,7 +73,7 @@ Le aparecera un mensaje de exito en pantalla y se generara la factura consolidad
 
 Para ver los detalles de una consolidacion ya realizada:
 
-1. Ir a **"Ventas"** > **"Órdenes"**.
+1. Ir a **"Ventas"** > **"Ordenes"**.
 2. Hacer click sobre el número de la orden consolidada (la orden que generó la consolidación).
 
 <figure>
@@ -94,7 +94,7 @@ En la pagina de detalles de la consolidacion podra ver:
 
 Si necesita deshacer una consolidacion:
 
-1. Ir a **"Ventas"** > **"Órdenes"**.
+1. Ir a **"Ventas"** > **"Ordenes"**.
 2. Abrir la orden consolidada que desea deshacer.
 3. Presionar **"Desconsolidar"** y confirmar la acción.
 

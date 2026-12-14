@@ -20,7 +20,7 @@ Para ingresar es necesario realizar lo siguiente:
 </figure>
 
 
-Luego de seleccionar al Proveedor y el período en meses, se enlistará los productos que se le compra a ese proveedor. También hará la relación entre las entradas y las salidas de ese producto. Con esto Zauru calculara el Consumo Promedio Mensual y los Meses de Disponibilidad del producto con la existencia actual.
+Luego de seleccionar al Proveedor y el período en meses, se enlistará los productos que se le compra a ese proveedor. También hará la relación entre las entradas y las salidas de ese producto. Con esto Zauru calculara el Consumo Promedio Mensual y los Meses de disponibilidad del producto con la existencia actual.
 
 <figure>
 

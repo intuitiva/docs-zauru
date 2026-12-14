@@ -1,6 +1,6 @@
 ---
-title: "Puestos de trabajo"
-sidebar_label: "Puestos de trabajo"
+title: "Puestos de Trabajo"
+sidebar_label: "Puestos de Trabajo"
 sidebar_position: 2
 ---
 
@@ -32,23 +32,23 @@ El listado muestra todos los puestos de trabajo con su estado (activo/inactivo),
 <figcaption><a href="https://app.zauru.com/payroll/settings/job_positions/new">{"https://app.zauru.com/payroll/settings/job_positions/new"}</a></figcaption>
 </figure>
 
-- **Activo**: marcar para que el puesto este disponible.
-- **Nombre**: nombre del puesto (ej. "Administrador", "Operario de produccion").
-- **Descripcion**: descripcion opcional del puesto.
+- **¿Activa?**: marcar para que el puesto esté disponible.
+- **Nombre**: nombre del puesto (ej. "Administrador", "Operario de producción").
+- **Descripción**: descripción opcional del puesto.
 - **Cuenta de Salario**: cuenta contable donde se registra el gasto de salario.
 - **Cuenta para Salario Extraordinario**: cuenta contable para el gasto de horas extra.
 - **Habilitar Comisiones de Ventas**: marcar si el puesto puede recibir comisiones por ventas.
 - **Cuenta para las Comisiones de Ventas**: cuenta contable para el gasto de comisiones.
-- **Habilitar la bonificación e incentivo**: marcar si el puesto incluye bonificacion mensual obligatoria (ej. Decreto 78-89 en Guatemala). El monto se configura en el contrato de trabajo.
-- **Cuenta contable para la bonificación e incentivo**: cuenta contable para el gasto de bonificacion.
-- **Puesto de Trabajo Superior**: puesto jerarquicamente superior (opcional, para organigrama).
+- **Habilitar la bonificación e incentivo**: marcar si el puesto incluye bonificación mensual obligatoria (ej. Decreto 78-89 en Guatemala). El monto se configura en el contrato de trabajo.
+- **Cuenta contable para la bonificación e incentivo**: cuenta contable para el gasto de bonificación.
+- **Puesto de Trabajo Superior**: puesto jerárquicamente superior (opcional, para organigrama).
 - **Frecuencia del pago de salario**: seleccionar entre quincenal, catorcenal, semanal, mensual o alguna de las dos variantes de quincenal (100% del pago en la primera o en la segunda quincena).
-- **Tipo de contrato**: seleccionar entre asalariado (jornal) o destajo.
-- **Horas de trabajo**: horas laborales del puesto.
+- **Tipo de Contrato**: seleccionar entre asalariado (jornal) o destajo.
+- **Horario de Trabajo**: horas laborales del puesto.
 
 ### Beneficios y deducciones del puesto
 
-Al crear o editar un puesto, se pueden asignar beneficios y deducciones por defecto que se aplicaran automaticamente a los contratos que usen este puesto:
+Al crear o editar un puesto, se pueden asignar beneficios y deducciones por defecto que se aplicarán automáticamente a los contratos que usen este puesto:
 
 1. En la tabla **"Beneficios y Deducciones de Planilla"**, seleccionar los beneficios/deducciones deseados.
 2. Usar los botones **"+"**, **"+2"** o **"+5"** para agregar filas adicionales.
@@ -63,7 +63,7 @@ Al crear o editar un puesto, se pueden asignar beneficios y deducciones por defe
 
 ## Borrar un puesto de trabajo
 
-En el detalle del puesto, hacer clic en **"Borrar"**. Solo se pueden borrar puestos que no tengan contratos asociados ni otros puestos que dependan de él como Puesto de Trabajo Superior.
+En el detalle del puesto, hacer clic en **"Destruirlo"**. Solo se pueden borrar puestos que no tengan contratos asociados ni otros puestos que dependan de él como Puesto de Trabajo Superior.
 
 Con los puestos definidos y sus beneficios asignados, cada contrato que cree heredará la configuración completa sin trabajo extra. Ese es el siguiente paso natural: crear el contrato de trabajo de su primer empleado.
 
@@ -356,4 +356,4 @@ curl -v \
   https://app.zauru.com/payroll/settings/job_positions/1.json
 ```
 
-En caso de exito, retorna un codigo HTTP `204 No Content` (sin cuerpo).
+En caso de éxito, retorna un código HTTP `204 No Content` (sin cuerpo).

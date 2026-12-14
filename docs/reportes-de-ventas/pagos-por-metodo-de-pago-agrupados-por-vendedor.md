@@ -21,10 +21,10 @@ Para ingresar al reporte:
 
 En la parte superior podrá aplicar los siguientes filtros:
 
-- **Fecha inicial** y **Fecha final**: delimitan el período de los cobros a consultar.
+- **Fecha de inicio** y **Fecha de Fin**: delimitan el período de los cobros a consultar.
 - **Pagos confirmados**: casilla para incluir únicamente los pagos confirmados (por defecto activa).
 - **Vendedor**: permite filtrar el reporte a un solo vendedor o dejarlo en "Todos".
-- **Método de pago**: permite filtrar a un solo método de pago o dejarlo en "Todos".
+- **Método de Pago**: permite filtrar a un solo método de pago o dejarlo en "Todos".
 
 <figure>
 
@@ -37,8 +37,8 @@ En la parte superior podrá aplicar los siguientes filtros:
 
 El reporte muestra una tabla por cada vendedor, con las siguientes columnas:
 
-- **Método de pago**: forma de pago utilizada (efectivo, tarjeta, transferencia, etc.).
+- **Método de Pago**: forma de pago utilizada (efectivo, tarjeta, transferencia, etc.).
 - **Pagos**: cantidad de pagos recibidos con ese método.
 - **Monto**: total cobrado con ese método.
 
-Al final de cada vendedor aparece un **Subtotal** con la cantidad y el monto total de sus cobros, y en el resumen del reporte se muestra el **Total general** de todos los pagos. También puede exportar el resultado a Excel.
+Al final de cada vendedor aparece un **Subtotal** con la cantidad y el monto total de sus cobros, y en el resumen del reporte se muestra el **Total** de todos los pagos. También puede exportar el resultado a Excel.

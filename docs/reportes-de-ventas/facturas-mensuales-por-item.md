@@ -1,6 +1,6 @@
 ---
-title: "Facturas Mensuales por Ítem"
-sidebar_label: "Facturas Mensuales por Ítem"
+title: "Facturas mensuales por Item"
+sidebar_label: "Facturas mensuales por Item"
 sidebar_position: 79
 ---
 
@@ -10,12 +10,12 @@ Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
-3. Seleccionar "Facturas Mensuales por Ítem".
+3. Seleccionar "Facturas mensuales por Item".
 4. Seleccionar el mes y año, el ítem y el tipo de fecha (creación o emisión).
 
 <figure>
 
-![Vista del reporte Facturas Mensuales por Ítem con filtros de mes y año aplicados](/img/reportes-de-ventas/facturas-mensuales-por-item-1.png)
+![Vista del reporte Facturas mensuales por Item con filtros de mes y año aplicados](/img/reportes-de-ventas/facturas-mensuales-por-item-1.png)
 
 <figcaption><a href="https://app.zauru.com/sales/reports/monthly_invoices_by_item">{"https://app.zauru.com/sales/reports/monthly_invoices_by_item"}</a></figcaption>
 </figure>

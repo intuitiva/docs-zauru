@@ -1,6 +1,6 @@
 ---
-title: "Pagos Pendientes de un Cliente"
-sidebar_label: "Pagos Pendientes de un Cliente"
+title: "Pagos pendientes del cliente"
+sidebar_label: "Pagos pendientes del cliente"
 sidebar_position: 59
 ---
 
@@ -10,7 +10,7 @@ Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
-3. Seleccionar "Pagos Pendientes de un Cliente".
+3. Seleccionar "Pagos pendientes del cliente".
 4. Seleccionar el cliente.
 
 Con ese detalle llegará a la llamada o a la visita sabiendo exactamente cuánto le deben y qué anticipos ya se recibieron.

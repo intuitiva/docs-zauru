@@ -1,6 +1,6 @@
 ---
-title: "Cuentas de Compras entre Fechas"
-sidebar_label: "Cuentas de Compras entre Fechas"
+title: "Compras de Gastos entre Fechas"
+sidebar_label: "Compras de Gastos entre Fechas"
 sidebar_position: 17
 ---
 
@@ -17,7 +17,7 @@ Para ingresar al reporte:
 
 1. Ir a "Compras".
 2. Seleccionar "Reportes".
-3. Seleccionar "Cuentas de Compras entre Fechas".
+3. Seleccionar "Compras de Gastos entre Fechas".
 4. Seleccionar la fecha de inicio y la cantidad de días.
 
 Con este listado podrá ver rápidamente cuánto ha gastado en cada servicio o cuenta, sin abrir una a una las órdenes de compra.

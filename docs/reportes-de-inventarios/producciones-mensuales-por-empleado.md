@@ -1,23 +1,22 @@
 ---
-title: "Producciones Mensuales por Empleado"
-sidebar_label: "Producciones Mensuales por Empleado"
+title: "Envíos de Producción por Solicitante"
+sidebar_label: "Envíos de Producción por Solicitante"
 sidebar_position: 6
 ---
 
-Si quiere reconocer el trabajo de un colaborador en particular, este reporte le muestra los envíos de producción realizados por ese empleado en un mes determinado. Es ideal para medir el avance de cada persona sin mezclarlo con el del resto del equipo.
+Este reporte muestra los envíos de producción del solicitante en el mes seleccionado.
 
 Para generar el reporte:
 
 1. Ir a "Inventarios" > "Reportes".
-2. Seleccionar "Producciones mensuales por empleado".
-3. Seleccionar el mes, año y empleado.
-4. Presionar "Generar reporte".
+2. Seleccionar "Envíos de Producción por Solicitante".
+3. Seleccionar el mes, el año y el solicitante.
+4. Presionar "Cambiar".
 
 **Filtros**:
 
-- **Mes y año**: seleccione el periodo a consultar.
-- **Empleado**: seleccione el empleado (booker) que realizo las producciones. Solo aparecen los empleados activos con control de inventario.
+- **Mes**: mes de la consulta.
+- **Año**: año de la consulta.
+- **Solicitante**: persona que solicitó los envíos. Solo aparecen los solicitantes activos con control de inventario.
 
-**Columnas**: numero de envio, beneficiario, referencia, fecha de entrega, bodega de origen, cantidad de items y nota.
-
-Con esta información podrá reconocer el aporte de cada empleado a la producción del mes y conversar con datos concretos sobre el desempeño.
+**Columnas**: ID, "Reservación #", "Beneficiario", "Referencia", "Necesita Transporte", "Entregado el", "Origen", "Items" y "Memo".

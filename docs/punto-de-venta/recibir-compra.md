@@ -8,31 +8,31 @@ Llega el camión del proveedor y con él la mercadería que ordenó: este es el 
 
 ## Listado de compras pendientes de recibir
 
-Para ver las ordenes de compra que estan pendientes de recepcion:
+Para ver las órdenes de compra que están pendientes de recepción:
 
-1. Ir a "P.D.V."
+1. Ir a "P.D.V.".
 2. Seleccionar "Recepciones".
 
-Le aparecera un listado con todas las ordenes de compra que cumplen las siguientes condiciones:
-- Estan autorizadas
-- No han sido recibidas completamente
-- No estan anuladas
-- No estan pagadas
-- Pertenecen a la agencia del usuario actual
+Le aparecerá un listado con todas las órdenes de compra que cumplen las siguientes condiciones:
+- Están autorizadas.
+- No han sido recibidas completamente.
+- No están anuladas.
+- No están pagadas.
+- Pertenecen a la agencia del usuario actual.
 
-Desde el listado usted podra:
+Desde el listado usted podrá:
 
-a. **Ver detalle**: Haga click sobre una orden de compra para ver sus productos y cantidades.
+a. **Detalles**: hacer clic sobre una orden de compra para ver sus productos y cantidades.
 
-b. **Recibir**: Inicie el proceso de recepcion de productos.
+b. **Recibir**: iniciar el proceso de recepción de productos.
 
 ## Recibir productos de una orden de compra
 
 Los pasos para recibir productos son:
 
-1. En el listado de recepciones, haga click sobre la orden de compra que desea recibir.
-2. Se mostraran los productos de la orden de compra con las cantidades compradas.
-3. Presione "Recibir" para abrir el formulario de recepcion.
+1. Ir al listado de recepciones y hacer clic sobre la orden de compra que desea recibir.
+2. Revisar los productos de la orden de compra y las cantidades compradas.
+3. Presionar "Recibir" para abrir el formulario de recepción.
 
 <figure>
 
@@ -41,25 +41,25 @@ Los pasos para recibir productos son:
 <figcaption><a href="https://app.zauru.com/pos/receptions">{"https://app.zauru.com/pos/receptions"}</a></figcaption>
 </figure>
 
-Para cada producto, usted podra:
+Para cada producto, usted podrá:
 
-a. **Cantidad a recibir**: Especifique la cantidad que esta recibiendo. Al agregar el producto se coloca 1 por defecto y el maximo permitido es la cantidad comprada. Puede recibir parcialmente si el proveedor entrega en multiples envios.
+a. **Cantidad a recibir**: especificar la cantidad que está recibiendo. Al agregar el producto se coloca 1 por defecto y el máximo permitido es la cantidad comprada. Puede recibir parcialmente si el proveedor entrega en múltiples envíos.
 
-b. **Lotes** (productos perecederos): Si el producto es perecedero, debera especificar el nombre del lote y la fecha de vencimiento para cada cantidad recibida.
+b. **Lotes** (productos perecederos): si el producto es perecedero, deberá especificar el nombre del lote, la fecha de elaboración y la fecha de vencimiento para cada cantidad recibida.
 
-c. **Series** (productos identificables): Si el producto es identificable (con numero de serie), debera seleccionar el numero de serie de cada unidad recibida.
+c. **Series** (productos identificables): si el producto es identificable (con número de serie), deberá seleccionar el número de serie de cada unidad recibida.
 
-d. **Paquetes (Bundles)**: Si la compra incluye paquetes, estos se reciben como paquetes completos.
+d. **Paquetes (Bundles)**: si la compra incluye paquetes, estos se reciben como paquetes completos.
 
-Asegurese de recibir al menos un producto con cantidad mayor a cero. Presione "Recibir" para completar el proceso.
+Asegúrese de recibir al menos un producto con cantidad mayor a cero. Presione "Recibir" para completar el proceso.
 
-Al guardar la recepcion:
+Al guardar la recepción:
 
-- Los productos recibidos ingresaran al inventario de la agencia.
-- Si la orden de compra incluia productos perecederos, se crearan los lotes correspondientes.
-- La orden de compra se marcara como recibida solo cuando se complete la cantidad total; si la recepcion es parcial, permanece pendiente de recibir.
+- Los productos recibidos ingresarán al inventario de la agencia.
+- Si la orden de compra incluía productos perecederos, se crearán los lotes correspondientes.
+- La orden de compra se marcará como recibida solo cuando se complete la cantidad total; si la recepción es parcial, permanece pendiente de recibir.
 
-Si no se recibe la cantidad total comprada, la orden de compra permanecera como "no recibida" para que pueda completar la recepcion en el futuro.
+Si no se recibe la cantidad total comprada, la orden de compra permanecerá como no recibida para que pueda completar la recepción en el futuro.
 
 Con la recepción guardada, su bodega ya tiene la mercadería lista para facturar y el historial de compras queda completo: qué pidió, qué llegó y qué sigue pendiente del proveedor. Si la entrega llegó incompleta, el sistema dejó todo anotado para que la próxima recepción termine el trabajo.
 

@@ -13,12 +13,12 @@ Los pasos para ver los casos abiertos son los siguientes:
 
 Le aparecera el listado de todos los casos que aun no han sido cerrados. En este listado podra ver:
 
-- **ID** del caso (numero consecutivo)
-- **Numero de Caso**
+- **ID** del caso (número consecutivo)
+- **Caso #**
 - **Referencia** del caso
-- **Fecha** de recepcion
-- **Numero de Serie** asociado (si aplica)
-- **Sintoma** reportado
+- **Fecha de recepción**
+- **# de Serie** asociado (si aplica)
+- **Síntoma** reportado
 - **Responsable** asignado
 - **Cliente**
 
@@ -55,9 +55,9 @@ Puede buscar un caso especifico por su numero de ID en el campo de busqueda gene
 
 Para cada caso en el listado, tiene disponibles las siguientes acciones:
 
-- **Verificar** (icono de ojo): Abre la pagina de detalles del caso.
-- **Editar** (icono de lapiz): Permite modificar los datos del caso.
-- **Eliminar** (icono de basurero): Borra el caso y anula las facturas que aun no se han emitido.
+- **Detalles** (icono de ojo): Abre la página de detalles del caso.
+- **Editar** (icono de lápiz): Permite modificar los datos del caso.
+- **Destruirlo** (icono de basurero): Borra el caso y anula las facturas que aún no se han emitido.
 - **Cerrar Caso** (icono de check): Cierra el caso y lo mueve a Casos Cerrados.
 
 Con esto ya domina el listado de casos abiertos: encontrar, editar, cerrar y eliminar desde un solo lugar. Cuando localice el caso que le interesa, el siguiente paso natural es abrir sus detalles para registrar el diagnóstico y la solución, y luego cerrarlo cuando el cliente ya haya recibido su equipo.

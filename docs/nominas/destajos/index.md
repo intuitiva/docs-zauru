@@ -12,7 +12,7 @@ Si sus empleados ganan por destajo —por quintal cortado, por caja armada, por 
 2. **[Grupos de tipos de destajo](/nominas/destajos/grupos-de-tipos-de-destajo)**: agrupación de tipos de destajo para organización y reportes.
 3. **[Destajos no pagados](/nominas/destajos/destajos-no-pagados)**: registro, edición y borrado del trabajo pendiente de pago.
 4. **[Destajos pagados](/nominas/destajos/destajos-pagados)**: consulta del historial de destajos ya incluidos en una nómina pagada.
-5. **[Destajos de feriado](/nominas/destajos/destajos-de-feriado)**: generación automática de los destajos de un día de asueto.
+5. **[Destajos de asueto](/nominas/destajos/destajos-de-feriado)**: generación automática de destajos para un día de asueto.
 
 ## Relación con las nóminas
 

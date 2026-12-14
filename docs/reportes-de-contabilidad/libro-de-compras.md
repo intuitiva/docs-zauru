@@ -10,7 +10,7 @@ Para localizar el libro de compras nos vamos a:
 
   - Contabilidad
   - Reportes
-  - Libro de compras
+  - "Libro de Compras"
 
 <figure>
 
@@ -21,26 +21,26 @@ Para localizar el libro de compras nos vamos a:
 
 Es un reporte fiscal que lista las compras y gastos del mes que tienen proveedor y número de documento.
 
-**Parametros**:
+**Parámetros**:
 
-- **Mes y año**: mes a reportar.
+- **Mes**: mes a reportar.
 
-**Informacion mostrada**:
+**Información mostrada**:
 
-- Fecha de emision, tipo de documento y referencia.
-- Numero de documento.
-- NIT del proveedor.
-- Nombre del proveedor.
-- Monto de la compra (compras de servicios y de productos).
-- Importaciones y compras exentas.
-- Compras de pequeno contribuyente.
-- Combustible e impuesto al combustible.
-- IVA credito fiscal.
+- Fecha de Emisión, Tipo de Documento y Referencia.
+- Número de Documento.
+- NIT del Contribuyente.
+- Nombre del Contribuyente.
+- Compra de Servicios y Compra de Productos.
+- Importar y Exento.
+- Pequeño Contribuyente.
+- Derivados del Petróleo e IDP.
+- IVA.
 - Impuestos extra configurados (hasta tres).
 - Total.
 
 El libro de compras utiliza las cuentas configuradas en [Configuraciones](../contabilidad/configuraciones) para identificar gastos de combustible, impuestos al combustible y otros impuestos extra.
 
-**Generacion asincrona**: el reporte se genera en segundo plano. El sistema mostrara el progreso y, al finalizar, permitira consultarlo en pantalla y descargar el Excel.
+**Generación asíncrona**: el reporte se genera en segundo plano. El sistema mostrará el progreso y, al finalizar, permitirá consultarlo en pantalla y descargar el Excel.
 
 Una vez descargado el Excel, podrá revisarlo con calma y entregárselo a su contador para la declaración del IVA.

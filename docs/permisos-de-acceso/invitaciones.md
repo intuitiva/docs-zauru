@@ -8,9 +8,9 @@ Cuando contrata a un nuevo vendedor, cajero o bodeguero, el primer paso para dar
 
 Para crear un nuevo usuario deberá enviar una invitación al correo electrónico del nuevo usuario, luego tendrá que suscribirlo para asignarle un rol (con permisos existentes) o crear un nuevo rol (con nuevos permisos). Los pasos para enviar una nueva invitación al sistema son los siguientes:
 
-1. Ir a “Control de Acceso”.
-2. Seleccionar “Invitaciones”.
-3. Seleccionar el botón de “Nueva invitación”.
+1. Ir a "Control de Accesos".
+2. Seleccionar "Invitaciones".
+3. Seleccionar el botón "Nueva Invitación".
 
 <figure>
 
@@ -19,7 +19,7 @@ Para crear un nuevo usuario deberá enviar una invitación al correo electrónic
 <figcaption><a href="https://app.zauru.com/access_control/invitations">{"https://app.zauru.com/access_control/invitations"}</a></figcaption>
 </figure>
 
-A continuación deberá colocar el correo del nuevo usuario y dar click en el botón de “Crear invitación”.
+A continuación deberá colocar el correo del nuevo usuario y dar clic en el botón "Crear Invitación".
 
 <figure>
 
@@ -37,7 +37,7 @@ Le deberá aparecer un mensaje notificándole que la invitación fue creada exit
 <figcaption><a href="https://app.zauru.com/access_control/invitations">{"https://app.zauru.com/access_control/invitations"}</a></figcaption>
 </figure>
 
-El nuevo usuario recibirá un correo de Zauru donde deberá dar click a Suscribirse y llenar sus datos. Luego de que el nuevo usuario acepte la invitación, un correo de notificación le llegará al remitente de la invitación, diciendo de que la invitación de tal correo fue aceptada.
+El nuevo usuario recibirá un correo de Zauru donde deberá dar clic en "Suscribirse" y llenar sus datos. Luego de que el nuevo usuario acepte la invitación, un correo de notificación le llegará al remitente de la invitación, diciendo que la invitación de tal correo fue aceptada.
 
 Cuando la invitación sea aceptada, el siguiente paso natural es suscribir al usuario y asignarle un rol, para que entre a Zauru con los permisos que le corresponden. Desde esta misma sección puede invitar a todas las personas de su equipo, una invitación por cada correo.
 
@@ -139,4 +139,4 @@ curl -v \
   https://app.zauru.com/access_control/invitations/1.json
 ```
 
-En caso de exito, retorna un codigo HTTP `204 No Content` (sin cuerpo).
+En caso de éxito, retorna un código HTTP `204 No Content` (sin cuerpo).

@@ -11,9 +11,9 @@ Es probable que sus productos estén categorizados por tamaño, color, peso, tip
 Los pasos para crear una categoría de ítems son los siguientes:
 
 1. Ir a "Configuraciones".
-2. Seleccionar "Ítems".
-3. Seleccionar "Categoría de Ítems" en las pestañas.
-4. Click en el botón "+ Nueva Categoría de Ítems".
+2. Seleccionar "Items".
+3. Seleccionar "Categorías de Items" en las pestañas.
+4. Click en el botón "+ Nueva Categoría de Items".
 
 <figure>
 
@@ -24,7 +24,7 @@ Los pasos para crear una categoría de ítems son los siguientes:
 
 5. Colocar el nombre de la categoría de ítems.
 6. Colocar una nota sobre la categoría de ítems. (opcional)
-7. Presionar "Crear Categoría de Ítems".
+7. Presionar "Crear categoría de item".
 
 <figure>
 
@@ -36,7 +36,7 @@ Los pasos para crear una categoría de ítems son los siguientes:
 Luego de crear la categoría de ítems deberá asignarla al ítem o ítems que desea categorizar. La forma de hacerlo es la siguiente:
 
 1. Ir a "Configuraciones".
-2. Seleccionar "Ítems".
+2. Seleccionar "Items".
 3. Seleccionar "Editar" en el ítem que se desea categorizar.
 
 <figure>
@@ -51,9 +51,9 @@ Luego de crear la categoría de ítems deberá asignarla al ítem o ítems que d
 Las súper categorías agrupan categorías de ítems para ubicar los productos más fácilmente. Los pasos para crear una súper categoría de ítems son los siguientes:
 
 1. Ir a "Configuraciones".
-2. Seleccionar "Ítems".
-3. Seleccionar "Súper Categoría de Ítems" en las pestañas.
-4. Click en el botón "+ Nueva Súper Categoría de Ítems".
+2. Seleccionar "Items".
+3. Seleccionar "Súper categoría de items" en las pestañas.
+4. Click en el botón "+ Nueva súper categoría de items".
 
 <figure>
 
@@ -65,7 +65,7 @@ Las súper categorías agrupan categorías de ítems para ubicar los productos m
 5. Colocar el nombre de la súper categoría de ítems.
 6. Colocar una descripción sobre la súper categoría de ítems. (opcional)
 7. Puede elegir un color (funcional en el módulo de P.D.V).
-8. Presionar "Crear Súper Categoría de Ítems".
+8. Presionar "Crear súper categoría de item".
 
 <figure>
 
@@ -79,9 +79,9 @@ Las súper categorías agrupan categorías de ítems para ubicar los productos m
 También puede agrupar sus ítems por marcas, además de categorías y súper categorías, para ubicarlos más fácilmente. Los pasos para crear una marca de ítems son los siguientes:
 
 1. Ir a "Configuraciones".
-2. Seleccionar "Ítems".
+2. Seleccionar "Items".
 3. Seleccionar "Marcas" en las pestañas.
-4. Click en el botón "+ Nueva Marca".
+4. Click en el botón "+ Nueva marca".
 
 <figure>
 
@@ -93,7 +93,7 @@ También puede agrupar sus ítems por marcas, además de categorías y súper ca
 5. Colocar el nombre de la marca de ítems.
 6. Colocar una descripción sobre la marca de ítems. (opcional)
 7. Puede elegir un color (funcional en el módulo de P.D.V).
-8. Presionar "Crear Marca".
+8. Presionar "Crear marca".
 
 <figure>
 

@@ -1,6 +1,6 @@
 ---
-title: "Permisos personalizados"
-sidebar_label: "Permisos personalizados"
+title: "Permisos"
+sidebar_label: "Permisos"
 sidebar_position: 2
 ---
 
@@ -8,7 +8,7 @@ Si quiere que su contador cree facturas y cobros pero no que anule pagos, o que 
 
 A continuación se mostrara un ejemplo de como dar permisos a un rol creado previamente llamado “Contabilidad”. Después de darle permisos a este rol, se puede asignar a uno o varios usuarios. Los pasos para asignar permisos son los siguientes:
 
-1. Ir a “Control de Accesos”.
+1. Ir a "Control de Accesos".
 2. Seleccionar “Permisos”.
 3. Seleccionar la pestaña de la aplicación cuyos permisos se van a configurar; en este ejemplo, “Ventas”.
 
@@ -47,7 +47,7 @@ En este ejemplo le asignaremos permisos de facturación y cobro de facturas al r
 - __Show__: Asignar este permiso permitirá al usuario ver el detalle de la factura pagada.
 - __Destroy__: Asignar este permiso le permitirá al usuario anular facturas pagadas.
 
-*Metodos de Pago*
+*Métodos de Pago*
 
 - __Index__: Asignar este permiso permitirá al usuario ver el listado de Métodos de Pago.
 - __Show__: Asignar este permiso permitirá al usuario ver el detalle de Métodos de Pago.
@@ -73,7 +73,7 @@ En este ejemplo le asignaremos permisos de facturación y cobro de facturas al r
 - __New_unconfirmed__: Asignar este permiso permitirá al usuario crear un nuevo pago sin confirmar.
 - __New_advance__: Asignar este permiso permitirá al usuario crear un nuevo pago provisional o anticipo.
 
-Términos de Pago
+*Términos de Pago*
 
 - __Index__: Asignar este permiso permitirá al usuario ver el listado de Término de Pago.
 - __Show__: Asignar este permiso permitirá al usuario ver el detalle de Término de Pago.

@@ -1,6 +1,6 @@
 ---
-title: "Gastos del Proveedor Agrupado por Proyecto"
-sidebar_label: "Gastos del Proveedor Agrupado por Proyecto"
+title: "Gastos del proveedor agrupado por proyecto"
+sidebar_label: "Gastos del proveedor agrupado por proyecto"
 sidebar_position: 2
 ---
 
@@ -8,9 +8,9 @@ sidebar_position: 2
 
 Para ingresar a este reporte es necesario seguir las siguientes instrucciones:
 
-1. Hacer click al Módulo de Contabilidad
-2. Ingresar a Reportes
-3. Seleccionar Gastos del Proveedor Agrupado por Proyecto
+1. Ir a "Contabilidad".
+2. Seleccionar "Reportes".
+3. Seleccionar "Gastos del proveedor agrupado por proyecto".
 
 <figure>
 
@@ -20,7 +20,7 @@ Para ingresar a este reporte es necesario seguir las siguientes instrucciones:
 </figure>
 
 
-Es necesario seleccionar el proveedor para ver enlistada la informacion. Una vez se haya seleccionado, aparecerá lo siguiente la información de las transacciones al proveedor.
+Seleccionar el proveedor en "Beneficiario" para ver sus transacciones.
 
 <figure>
 

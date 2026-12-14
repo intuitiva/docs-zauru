@@ -6,13 +6,13 @@ sidebar_position: 7
 
 ¿Quiere seguirle el rastro a una cuenta contable específica, como si revisara su estado de cuenta bancario? El balance de cuenta mensual le muestra los movimientos de la cuenta que está consultando, y puede consultarlo hasta un máximo de seis meses.
 
-Los pasos para ver el balance de cuenta mensual son:
+Los pasos para ver el balance de cuenta mensual son los siguientes:
 
-  - Contabilidad
-  - Reportes
-  - Balance de cuenta mensual
+1. Ir a "Contabilidad".
+2. Seleccionar "Reportes".
+3. Seleccionar "Balance de Cuenta Mensual".
 
-Acá puede ver ver su balance de cuenta mensual global o puede seleccionar los detalles por mes.
+Acá puede ver su balance de cuenta mensual global o puede seleccionar los detalles por mes.
 
 <figure>
 
@@ -21,25 +21,16 @@ Acá puede ver ver su balance de cuenta mensual global o puede seleccionar los d
 <figcaption><a href="https://app.zauru.com/accounting/reports/monthly_account_balance">{"https://app.zauru.com/accounting/reports/monthly_account_balance"}</a></figcaption>
 </figure>
 
-El reporte muestra el estado de cuenta mensual de una cuenta contable especifica, similar a un estado de cuenta bancario.
+El reporte muestra el estado de cuenta mensual de una cuenta contable específica, similar a un estado de cuenta bancario.
 
-**Parametros**:
+**Parámetros**:
 
 - **Cuenta**: cuenta contable a consultar.
-- **Mes y año**: periodo inicial.
-- **Cantidad de meses**: cuantos meses mostrar.
-- **Mostrar dolares**: muestra el tipo de cambio y el equivalente en dolares. Solo aparece si la empresa tiene configurado el tipo de cambio diario del Banco de Guatemala.
+- **Mes**: periodo inicial.
+- **Meses**: cuántos meses mostrar.
+- **Mostrar Dólares**: muestra el tipo de cambio y el equivalente en dólares. Solo aparece si la empresa tiene configurado el tipo de cambio diario del Banco de Guatemala.
 
-**Informacion por transaccion**:
-
-- Fecha.
-- Documento.
-- Descripcion / beneficiario.
-- Debitos (cargos).
-- Creditos (abonos).
-- Saldo (balance corrido).
-
-Con este desglose puede revisar transacción por transacción, conciliar saldos y detectar cualquier movimiento que no cuadre antes de cerrar el mes.
+Cada fila muestra "ID", "Transacción #", "Referencia", "Factura", "Pago", "Memo", "Proyecto", "Fecha", "Beneficiario" y "Cuenta". Las columnas "Debitar", "Acreditar" y "Saldo" muestran los montos en la moneda de la cuenta.
 
 ## API (llamadas desde sistemas externos)
 

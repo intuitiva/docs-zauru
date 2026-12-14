@@ -52,7 +52,7 @@ n. Coloque el **punto de soporte** (agencia/taller) en donde sera atendido el ca
 
 o. Si el caso se abre desde un **contrato**, quedara asociado automaticamente a ese contrato.
 
-p. **Etiquetas (Tags)**: Puede asignar una o varias etiquetas al caso para categorizarlo y facilitar su busqueda posterior.
+p. **Proyectos**: Puede asignar uno o varios proyectos al caso para categorizarlo y facilitar su busqueda posterior.
 
 q. **Contrato**: la asociacion se toma del contrato desde el que se crea el caso; el formulario del caso no incluye un selector de contrato.
 

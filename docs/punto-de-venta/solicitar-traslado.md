@@ -10,10 +10,10 @@ Cuando las estanterías de su sucursal se quedan vacías y la mercadería está 
 
 Para ver las solicitudes de traslado existentes:
 
-1. Ir a "P.D.V."
-2. Seleccionar "Traslados".
+1. Ir a "P.D.V.".
+2. Seleccionar "Solicitudes de traslado".
 
-Le aparecera un listado con todas las solicitudes de traslado que no estan anuladas, filtradas por la agencia del usuario actual (como origen o destino).
+Le aparecerá un listado con todas las solicitudes de traslado que no están anuladas, filtradas por la agencia del usuario actual (como origen o destino).
 
 <figure>
 
@@ -22,24 +22,25 @@ Le aparecera un listado con todas las solicitudes de traslado que no estan anula
 <figcaption><a href="https://app.zauru.com/pos/transfer_requests">{"https://app.zauru.com/pos/transfer_requests"}</a></figcaption>
 </figure>
 
-Desde el listado usted podra:
+Desde el listado usted podrá:
 
-a. **Ver detalle**: Haga click sobre una solicitud para ver sus detalles, productos solicitados y cantidades disponibles en la agencia de origen.
+a. **Detalles**: hacer clic sobre una solicitud para ver sus detalles, productos solicitados y cantidades disponibles en la agencia de origen.
 
-b. **Editar**: Modifique una solicitud de traslado existente.
+b. **Editar**: modificar una solicitud de traslado existente.
 
-c. **Eliminar**: Elimine una solicitud que ya no sea necesaria.
+Para eliminar una solicitud, abrir su detalle y hacer clic en "Destruirlo".
 
 ## Crear una nueva solicitud de traslado
 
 Los pasos para crear una solicitud de traslado son:
 
-1. Ir a "P.D.V."
-2. Seleccionar "Nuevo Traslado".
+1. Ir a "P.D.V.".
+2. Seleccionar "Solicitudes de traslado".
+3. Abrir el formulario de nueva solicitud.
 
-**Importante**: Si el usuario no tiene una agencia asignada, no podra crear solicitudes de traslado. Debe tener una agencia configurada en su perfil de empleado.
+**Importante**: si el usuario no tiene una agencia asignada, no podrá crear solicitudes de traslado. Debe tener una agencia configurada en su perfil de empleado.
 
-Le apareceran las opciones para crear una nueva solicitud. Los campos que debe llenar son:
+Le aparecerán las opciones para crear una nueva solicitud. La agencia destino se asigna automáticamente según la agencia del usuario y no se modifica en el formulario. Los campos que debe llenar son:
 
 <figure>
 
@@ -48,38 +49,36 @@ Le apareceran las opciones para crear una nueva solicitud. Los campos que debe l
 <figcaption><a href="https://app.zauru.com/pos/transfer_requests/new">{"https://app.zauru.com/pos/transfer_requests/new"}</a></figcaption>
 </figure>
 
-a. **Agencia destino**: La agencia que recibira los productos (su punto de venta). Se asigna automaticamente segun la agencia del usuario.
+a. **Referencia**: coloque una breve referencia para identificar la solicitud (opcional).
 
-b. **Agencia origen**: Seleccione la bodega o sucursal desde donde se enviaran los productos. Si en las configuraciones del punto de venta se definio un origen de reabastecimiento predeterminado, aparecera seleccionado automaticamente. Si la configuracion de "ocultar otras agencias" esta activa, solo vera la agencia predeterminada.
+b. **Entrega Estimada**: fecha en que espera recibir los productos.
 
-c. **Referencia**: Coloque una breve referencia para identificar la solicitud (opcional).
+c. **Solicitante**: empleado que realiza la solicitud. Se asigna automáticamente al abrir el formulario; puede cambiarlo en la lista.
 
-d. **Fecha de entrega planificada**: Fecha en que espera recibir los productos.
+d. **Transportista**: seleccione el transportista encargado del traslado (opcional).
 
-e. **Solicitante**: Empleado que realiza la solicitud. Se asigna automaticamente al abrir el formulario; puede cambiarlo en la lista.
+e. **Origen**: seleccione la bodega o sucursal desde donde se enviarán los productos. Si en las configuraciones del punto de venta se definió un origen de reabastecimiento predeterminado, aparecerá seleccionado automáticamente. Si la configuración "Esconder las otras agencias, solo mostrar la predeterminada" está activa, solo verá la agencia predeterminada.
 
-f. **Transportista**: Seleccione el transportista encargado del traslado (opcional).
+f. **Productos**: navegue por las categorías y seleccione los productos que desea solicitar. Se muestran únicamente productos stockeables.
 
-g. **Productos**: Navegue por las categorias y seleccione los productos que desea solicitar. Se muestran unicamente productos stockeables.
+g. **Paquetes (Bundles)**: si tiene paquetes de productos stockeables, puede seleccionarlos y el sistema desglosará automáticamente sus componentes.
 
-h. **Paquetes (Bundles)**: Si tiene paquetes de productos stockeables, puede seleccionarlos y el sistema desglosara automaticamente sus componentes.
-
-i. **Cantidad solicitada**: Especifique la cantidad que necesita de cada producto.
+h. **Cantidad**: especifique la cantidad que necesita de cada producto.
 
 Presione "Guardar" para crear la solicitud de traslado.
 
 ## Usar una solicitud de traslado para crear una reserva
 
-Una vez que la solicitud de traslado ha sido creada, el personal de la bodega de origen puede convertirla en una reserva (booking) para preparar el envio de los productos. Vea el tutorial "Crear reserva" para mas detalles sobre como crear una reserva a partir de una solicitud de traslado.
+Una vez que la solicitud de traslado ha sido creada, el personal de la bodega de origen puede convertirla en una reserva (booking) para preparar el envío de los productos. Vea el tutorial "Crear reserva" para más detalles sobre cómo crear una reserva a partir de una solicitud de traslado.
 
 ## Editar una solicitud de traslado
 
 Para modificar una solicitud existente:
 
-1. En el listado de traslados, localice la solicitud que desea modificar.
-2. Haga click en el boton de editar.
-3. Realice los cambios necesarios en productos, cantidades o datos generales.
-4. Presione "Guardar" para actualizar la solicitud.
+1. En el listado de solicitudes de traslado, localizar la solicitud que desea modificar.
+2. Hacer clic en "Editar".
+3. Realizar los cambios necesarios en productos, cantidades o datos generales.
+4. Presionar "Guardar" para actualizar la solicitud.
 
 Con la solicitud creada, la bodega de origen ya sabe exactamente qué prepararle. El siguiente paso del viaje de esa mercadería es convertir la solicitud en una reserva para despacharla, y desde ahí quedará en camino hacia su punto de venta.
 

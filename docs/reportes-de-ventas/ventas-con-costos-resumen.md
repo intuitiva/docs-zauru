@@ -1,6 +1,6 @@
 ---
-title: "Ventas con Costos (Resumen)"
-sidebar_label: "Ventas con Costos (Resumen)"
+title: "Ventas con Costos"
+sidebar_label: "Ventas con Costos"
 sidebar_position: 69
 ---
 
@@ -10,7 +10,7 @@ Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
-3. Seleccionar "Ventas con Costos (Resumen)".
+3. Seleccionar "Ventas con Costos".
 
 Con estas cifras consolidadas puede responder en segundos cuánto se vendió y cuánto se ganó.
 

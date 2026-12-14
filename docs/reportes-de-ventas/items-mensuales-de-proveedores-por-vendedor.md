@@ -1,6 +1,6 @@
 ---
-title: "Ítems Mensuales de Proveedores por Vendedor"
-sidebar_label: "Ítems Mensuales de Proveedores por Vendedor"
+title: "Items del Proveedor por Vendedor"
+sidebar_label: "Items del Proveedor por Vendedor"
 sidebar_position: 66
 ---
 
@@ -10,7 +10,7 @@ Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
-3. Seleccionar "Ítems Mensuales de Proveedores por Vendedor".
+3. Seleccionar "Items del Proveedor por Vendedor".
 4. Indicar el rango de fechas y, si lo desea, el vendedor, el proveedor y el punto de venta.
 
 <figure>

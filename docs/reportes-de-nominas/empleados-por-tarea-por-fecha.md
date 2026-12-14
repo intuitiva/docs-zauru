@@ -1,6 +1,6 @@
 ---
-title: "Empleados por Tarea por Fecha"
-sidebar_label: "Empleados por Tarea por Fecha"
+title: "Empleados por tarea en fecha"
+sidebar_label: "Empleados por tarea en fecha"
 sidebar_position: 5
 ---
 
@@ -10,21 +10,21 @@ Para ingresar al reporte:
 
 <figure>
 
-![Página del reporte Empleados por Tarea por Fecha mostrando los filtros de tipo de destajo y rango de fechas.](/img/reportes-de-nominas/empleados-por-tarea-por-fecha-1.png)
+![Reporte Empleados por tarea en fecha con filtros de tipo de destajo y fechas](/img/reportes-de-nominas/empleados-por-tarea-por-fecha-1.png)
 
 <figcaption><a href="https://app.zauru.com/payroll/reports/employees_per_task_per_date">{"https://app.zauru.com/payroll/reports/employees_per_task_per_date"}</a></figcaption>
 </figure>
 
-1. Ir a **"Nominas"**.
-2. Seleccionar **"Reportes"**.
-3. Seleccionar **"Empleados por Tarea por Fecha"**.
+1. Ir a "Planillas".
+2. Seleccionar "Reportes".
+3. Seleccionar "Empleados por tarea en fecha".
 
-**Parametros**:
+**Parámetros**:
 
-- Tipo de destajo.
-- Ubicación.
-- Rango de fechas.
+- "Tipo de Destajo": tipo de destajo del reporte.
+- "Locación": locación del destajo, con la opción "Todos".
+- "Fecha de inicio" y "Fecha de Fin": rango de fechas del reporte.
 
-**Opcion de exportacion**: descarga en Excel (XLS).
+**Opción de exportación**: descarga en Excel (XLS).
 
 Le queda así el detalle completo de una tarea, de la fecha a la persona, para seguimiento o comprobación.

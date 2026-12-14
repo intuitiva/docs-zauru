@@ -6,6 +6,6 @@ unlisted: true
 
 Productos comprados entre fechas, con cantidades y costos.
 
-- **[Productos Comprados entre Fechas](/reportes-de-puntos-de-venta/productos-comprados-entre-fechas)**: Lista los ítems y cuentas comprados entre dos fechas, con cantidades y costos.
+- **[Items Comprados Entre Fechas](/reportes-de-puntos-de-venta/productos-comprados-entre-fechas)**: Lista los ítems y cuentas comprados entre dos fechas, con cantidades y costos.
 
-Volver a [Reportes de Puntos de Venta](/reportes-de-puntos-de-venta).
+Volver a [Reportes del P.D.V.](/reportes-de-puntos-de-venta).

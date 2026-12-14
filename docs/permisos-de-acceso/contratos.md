@@ -1,29 +1,29 @@
 ---
-title: "Contratos (Membresías)"
-sidebar_label: "Contratos (Membresías)"
+title: "Mis Aplicaciones"
+sidebar_label: "Mis Aplicaciones"
 sidebar_position: 5
 ---
 
-Cuando su membresía está por vencer, cuando su negocio crece y necesita sumar el módulo de Compras, o cuando quiere dejar un respaldo de su historial para su contador, los contratos son su lugar en Zauru. Los contratos representan las membresías de su entidad con los diferentes planes y aplicaciones contratados: cada contrato define qué aplicaciones (módulos) tiene disponibles su entidad y por cuánto tiempo.
+Cuando su membresía está por vencer, cuando su negocio crece y necesita sumar el módulo de "Compras", o cuando quiere dejar un respaldo de su historial para su contador, los contratos son su lugar en Zauru. Los contratos representan las membresías de su entidad con los diferentes planes y aplicaciones contratados: cada contrato define qué aplicaciones (módulos) tiene disponibles su entidad y por cuánto tiempo.
 
 ## Planes Disponibles
 
-Conocer los planes le ayuda a decidir si lo que su negocio necesita hoy es Servicios o si ya es momento de sumar Compras. Zauru ofrece diferentes planes que agrupan conjuntos de aplicaciones:
+Conocer los planes le ayuda a decidir si lo que su negocio necesita hoy es "Plan Servicio" o si ya es momento de sumar "Plan Distribución". Zauru ofrece diferentes planes que agrupan conjuntos de aplicaciones:
 
-- **Servicios:** Incluye Control de Acceso, Configuraciones, Contabilidad, Inventarios y Ventas.
-- **Distribución:** Incluye además de lo anterior, Compras.
+- "Plan Servicio": incluye "Control de Accesos", "Configuraciones", "Contabilidad", "Inventarios" y "Ventas".
+- "Plan Distribución": incluye además de lo anterior, "Compras".
 
 ## Crear o Renovar un Contrato
 
 Dependiendo de su membresía actual, Zauru le mostrará las opciones de:
 
-- **Renovar:** Si su membresía está por expirar.
-- **Mejorar (Upgrade):** Si desea agregar más aplicaciones.
-- **Rebajar (Downgrade):** Si desea reducir las aplicaciones.
+- "Renovar Plan de Servicios" o "Renovar Plan Distribución": si su membresía está por expirar.
+- "Ascender a Plan Servicios" o "Ascender a Plan Distribución": si desea agregar más aplicaciones.
+- "Descender a Plan Servicios" o "Descender a Plan Distribución": si desea reducir las aplicaciones.
 
 Los pasos para crear o renovar un contrato son:
 
-1. Ir a "Control de Acceso".
+1. Ir a "Control de Accesos".
 2. Seleccionar "Contratos".
 
 <figure>
@@ -40,9 +40,9 @@ Los pasos para crear o renovar un contrato son:
 
 Si su contador le pide el historial de membresías para sus registros, puede exportarlo y guardarlo donde prefiera. Zauru le permite exportar su historial de contratos en formato CSV o XLS. Para exportar:
 
-1. Ir a "Control de Acceso".
+1. Ir a "Control de Accesos".
 2. Seleccionar "Contratos".
-3. Seleccionar el formato de exportación deseado (CSV o XLS).
+3. Seleccionar "Exportar a CSV" u "Exportar a Excel".
 
 <figure>
 
@@ -57,7 +57,7 @@ Con esto ya tiene a la mano el historial de contratos de su entidad. Cuando su m
 
 ## API (llamadas desde sistemas externos)
 
-Las rutas bajo `/access_control/contracts` trabajan con las membresías de Zauru (modelo `Membership`). En la interfaz, estas membresías aparecen como **Contratos**.
+Las rutas bajo `/access_control/contracts` trabajan con las membresías de Zauru (modelo `Membership`). En la interfaz, estas membresías se administran en "Mis Aplicaciones".
 
 Reemplace el correo y el token de los ejemplos por sus credenciales de Zauru.
 

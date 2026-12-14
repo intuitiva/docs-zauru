@@ -1,6 +1,6 @@
 {
   "position": 2,
-  "label": "Permisos de Acceso",
+  "label": "Control de Accesos",
   "link": {
     "type": "doc",
     "id": "permisos-de-acceso/index"

@@ -1,6 +1,6 @@
 ---
-title: "Ventas Mensuales por Vendedor (Resumen)"
-sidebar_label: "Ventas Mensuales por Vendedor (Resumen)"
+title: "Ventas Mensuales por Vendedor"
+sidebar_label: "Ventas Mensuales por Vendedor"
 sidebar_position: 11
 ---
 
@@ -10,7 +10,7 @@ Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
-3. Seleccionar "Ventas Mensuales por Vendedor (Resumen)".
+3. Seleccionar "Ventas Mensuales por Vendedor".
 
 Con estos totales puede cerrar el mes, calcular comisiones y tomar decisiones sobre su equipo de ventas.
 

@@ -1,6 +1,6 @@
 ---
-title: "Documentos Emitidos por Cliente"
-sidebar_label: "Documentos Emitidos por Cliente"
+title: "Documentos emitidos por cliente"
+sidebar_label: "Documentos emitidos por cliente"
 sidebar_position: 36
 ---
 
@@ -10,7 +10,7 @@ Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
-3. Seleccionar "Documentos Emitidos por Cliente".
+3. Seleccionar "Documentos emitidos por cliente".
 4. Seleccionar el rango de fechas.
 5. Seleccionar el cliente.
 

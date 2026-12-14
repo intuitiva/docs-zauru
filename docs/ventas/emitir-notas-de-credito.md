@@ -10,21 +10,21 @@ sidebar_position: 13
 
 Una nota de crédito es un documento comercial emitido por el vendedor que le brinda un saldo a favor al cliente, emitido por cualquiera de los siguientes motivos:
 
-1. Anulación (Devolución total de la mercadería).
-2. Descuento
-3. Devolución parcial de mercadería.
+1. "Anulación (devolución total)".
+2. "Descuento".
+3. "Devolución parcial".
 
-Se ejemplificaran las 3 formas en el siguiente tutorial.
+Se ejemplificarán las 3 formas en el siguiente tutorial.
 
 ## Nota de crédito para anulación de factura
 
-Cuando se emite una nota de crédito por el total de la factura, fiscalmente, se anula la factura. El cliente puede después canjear esa nota de crédito por otro producto La forma de hacer una devolución total de la mercadería por medio de una nota de crédito es la siguiente:
+Cuando se emite una nota de crédito por el total de la factura, fiscalmente, se anula la factura. El cliente puede después canjear esa nota de crédito por otro producto. La forma de hacer una devolución total de la mercadería por medio de una nota de crédito es la siguiente:
 
-a. Ir a “Ventas”.
+a. Ir a "Ventas".
 
-b. Seleccionar “Facturas no Pagadas”.
+b. Seleccionar "Facturas no Pagadas".
 
-c. Seleccionar “NC” sobre la factura a la que desea emitir la nota de crédito.
+c. Seleccionar "NC" sobre la factura a la que desea emitir la nota de crédito.
 
 <figure>
 
@@ -35,17 +35,17 @@ c. Seleccionar “NC” sobre la factura a la que desea emitir la nota de crédi
 
 Le aparecerán las opciones para emitir una nueva nota de crédito. Los campos que debe llenar son los siguientes:
 
-a. Coloque una breve referencia sobre la nota de crédito que se esta emitiendo.
+a. Colocar una breve referencia sobre la nota de crédito que se está emitiendo.
 
-b. Coloque la fecha en que se emite la nota de crédito.
+b. Colocar la fecha en que se emite la nota de crédito.
 
-c. Coloque el empleado responsable o el empleado que emite la nota de crédito.
+c. Seleccionar el "Responsable" de la nota de crédito.
 
-d. Seleccione la agencia desde donde se emite la nota de crédito.
+d. Seleccionar la "Agencia" desde donde se emite la nota de crédito.
 
-e. En concepto coloque (Anulación).
+e. Seleccionar el "Concepto" de la nota de crédito. En este ejemplo se selecciona "Anulación (devolución total)".
 
-Presione crear notas de crédito.
+Presionar "Crear notas de crédito".
 
 <figure>
 
@@ -54,15 +54,15 @@ Presione crear notas de crédito.
 <figcaption><a href="https://app.zauru.com/sales/sales_notes/credit_notes/new">{"https://app.zauru.com/sales/sales_notes/credit_notes/new"}</a></figcaption>
 </figure>
 
-Le aparecerá un mensaje de éxito en la pantalla notificándole que se creo la nota de crédito exitosamente.
+Le aparecerá un mensaje de éxito en la pantalla notificándole que se creó la nota de crédito exitosamente.
 
 ### Transacciones Asociadas a la NC
 
-En la parte inferior de la página encontrara las transacciones asociadas a la nota de crédito que parten desde la cuenta “Notas de Crédito” hacia la cuenta “Devoluciones y Rebajas” e “IVA por Pagar” para registrar el saldo a favor que se le generó al cliente.
+En la parte inferior de la página encontrará las transacciones asociadas a la nota de crédito que parten desde la cuenta "Notas de Crédito" hacia la cuenta "Devoluciones y Rebajas" e "IVA por Pagar" para registrar el saldo a favor que se le generó al cliente.
 
-Si en la factura hubiera algún producto asociado también se generaría automáticamente una reservación de “Cliente” a “Bodega” para regresar la mercadería.
+Si en la factura hubiera algún producto asociado también se generaría automáticamente una reservación de "Cliente" a "Bodega" para regresar la mercadería.
 
-En el tutorial de “Aplicar una nota de crédito” se mostrara como canjear una nota de crédito.
+El tutorial "[Redimir una nota de crédito emitida a una factura](/ventas/redimir-nota-de-credito-en-una-factura)" describe cómo aplicar el saldo a una factura.
 
 <figure>
 
@@ -73,13 +73,13 @@ En el tutorial de “Aplicar una nota de crédito” se mostrara como canjear un
 
 ## Nota de crédito por descuento
 
-En este ejemplo se mostrara como crear una nota de crédito para dar un descuento al cliente, que puede ser canjeado en la misma factura o en otra factura.
+En este ejemplo se mostrará cómo crear una nota de crédito para dar un descuento al cliente, que puede ser canjeado en la misma factura o en otra factura.
 
 Los pasos para crear un descuento por medio de una nota de crédito son los siguientes:
 
-1. Ir a “Ventas”.
-2. Seleccionar “Facturas no Pagadas”.
-3. Click sobre “NC” sobre la factura a la que desea emitir la nota de crédito.
+1. Ir a "Ventas".
+2. Seleccionar "Facturas no Pagadas".
+3. Hacer click en "NC" sobre la factura a la que desea emitir la nota de crédito.
 
 <figure>
 
@@ -88,21 +88,21 @@ Los pasos para crear un descuento por medio de una nota de crédito son los sigu
 <figcaption><a href="https://app.zauru.com/sales/unpaid_invoices">{"https://app.zauru.com/sales/unpaid_invoices"}</a></figcaption>
 </figure>
 
-Le aparecerán los detalles de la factura y las opciones para  para emitir una nueva nota de crédito, los campos que deberá llenar son los siguientes:
+Le aparecerán los detalles de la factura y las opciones para emitir una nueva nota de crédito, los campos que deberá llenar son los siguientes:
 
-a. Coloque la razón por la que se emite la nota de crédito, en este caso es por un descuento de 10% al cliente.
+a. Colocar la razón por la que se emite la nota de crédito. En este caso es un descuento de 10% al cliente.
 
-b. Coloque la fecha en la que se emite la nota de crédito.
+b. Colocar la fecha en la que se emite la nota de crédito.
 
-c. Coloque el empleado responsable por la emisión de la nota de crédito.
+c. Seleccionar el "Responsable" de la nota de crédito.
 
-d. Seleccione la agencia en donde se esta emitiendo la nota de crédito.
+d. Seleccionar la "Agencia" desde donde se emite la nota de crédito.
 
-e. Seleccione el concepto por el que se emite la nota de crédito. En este ejemplo seleccionamos Descuento.
+e. Seleccionar el "Concepto" de la nota de crédito. En este ejemplo se selecciona "Descuento".
 
-f.  Coloque la cantidad del descuento por la que se emite la nota de crédito.
+f. Colocar la cantidad del descuento por la que se emite la nota de crédito.
 
-Seleccione “Crear notas de crédito”.
+Presionar "Crear notas de crédito".
 
 <figure>
 
@@ -111,7 +111,7 @@ Seleccione “Crear notas de crédito”.
 <figcaption><a href="https://app.zauru.com/sales/sales_notes/credit_notes/new">{"https://app.zauru.com/sales/sales_notes/credit_notes/new"}</a></figcaption>
 </figure>
 
-Le aparecerá un mensaje notificándole que la nota de crédito fue creada exitosamente. En la parte inferior de la página encontrara las transacciones contables asociadas.
+Le aparecerá un mensaje notificándole que la nota de crédito fue creada exitosamente. En la parte inferior de la página encontrará las transacciones contables asociadas.
 
 <figure>
 
@@ -121,11 +121,11 @@ Le aparecerá un mensaje notificándole que la nota de crédito fue creada exito
 </figure>
 
 ## Nota de Crédito por devolución parcial
-Los pasos para emitir una nota crédito por una devolución parcial del producto facturado son los siguientes:
+Los pasos para emitir una nota de crédito por una devolución parcial del producto facturado son los siguientes:
 
-1. Ir a “Ventas”.
-2. Seleccionar “Facturas no Pagadas”.
-3. Seleccionar “NC” Sobre la factura que desea emitir la nota de crédito.
+1. Ir a "Ventas".
+2. Seleccionar "Facturas no Pagadas".
+3. Seleccionar "NC" sobre la factura que desea emitir la nota de crédito.
 
 <figure>
 
@@ -136,17 +136,17 @@ Los pasos para emitir una nota crédito por una devolución parcial del producto
 
 Le aparecerán las opciones para emitir una nota de crédito, los campos que debe llenar son los siguientes:
 
-a. Coloque la razón por la que se emite la nota de crédito, en este ejemplo colocamos que fue una devolución parcial de producto.
+a. Colocar la razón por la que se emite la nota de crédito. En este ejemplo se trata de una devolución parcial de producto.
 
-b. Coloque la fecha en que se emite la nota de crédito.
+b. Colocar la fecha en que se emite la nota de crédito.
 
-c. Seleccione el empleado responsable por la emisión de la nota de crédito.
+c. Seleccionar el "Responsable" de la nota de crédito.
 
-d.  Seleccione desde que agencia se emite la nota de crédito.
+d. Seleccionar la "Agencia" desde donde se emite la nota de crédito.
 
-e. Seleccione el concepto por el cual se esta emitiendo la nota de crédito. En este ejemplo seleccionamos “Devolución parcial”.
+e. Seleccionar el "Concepto" de la nota de crédito. En este ejemplo se selecciona "Devolución parcial".
 
-f. Seleccione el producto que esta devolviendo el cliente, luego presione “+” y coloque la cantidad que el cliente esta devolviendo de ese producto.
+f. Seleccionar el producto que está devolviendo el cliente, luego presionar "+" y colocar la cantidad que el cliente está devolviendo de ese producto.
 
 <figure>
 
@@ -155,9 +155,9 @@ f. Seleccione el producto que esta devolviendo el cliente, luego presione “+�
 <figcaption><a href="https://app.zauru.com/sales/sales_notes/credit_notes/new">{"https://app.zauru.com/sales/sales_notes/credit_notes/new"}</a></figcaption>
 </figure>
 
-Para agregar mas productos seleccione el producto y luego presione “+”, el botón de refrescar y el botón de vista previa le sirven para refrescar la página antes de emitir la nota de crédito, esto le permitirá ver si hay algún error en las cantidades.
+Para agregar más productos, seleccionar el producto y luego presionar "+". El botón "Refrescar" y el botón "Vista Previa" permiten actualizar la página antes de emitir la nota de crédito, para ver si hay algún error en las cantidades.
 
-Cuando termine de colocar los productos y sus cantidades presione “Crear notas de crédito”.
+Cuando termine de colocar los productos y sus cantidades, presionar "Crear notas de crédito".
 
 <figure>
 
@@ -166,7 +166,7 @@ Cuando termine de colocar los productos y sus cantidades presione “Crear notas
 <figcaption><a href="https://app.zauru.com/sales/sales_notes/credit_notes/new">{"https://app.zauru.com/sales/sales_notes/credit_notes/new"}</a></figcaption>
 </figure>
 
-Le aparecerá un mensaje de éxito en la pantalla. En la parte inferior podrá ver las transacciones contables asociadas y los movimientos de inventario asociados. Automáticamente se creara una reservación de “Cliente” hacia “Bodega” para retornar los productos especificados en la nota de crédito.
+Le aparecerá un mensaje de éxito en la pantalla. En la parte inferior podrá ver las transacciones contables asociadas y los movimientos de inventario asociados. Automáticamente se creará una reservación de "Cliente" hacia "Bodega" para retornar los productos especificados en la nota de crédito.
 
 <figure>
 
@@ -427,7 +427,7 @@ Esto devolverá un JSON similar a este:
 ]
 ```
 
-esto retornará algo similar a esto:
+La respuesta es similar a esta:
 
 ```json
 [
@@ -773,7 +773,7 @@ curl -v \
   https://app.zauru.com/sales/sales_notes/credit_notes/1.json
 ```
 
-En caso de exito, retorna un codigo HTTP `204 No Content` (sin cuerpo).
+En caso de éxito, retorna un código HTTP `204 No Content` (sin cuerpo).
 
 ### Reenviar nota de crédito por correo electrónico
 ```bash

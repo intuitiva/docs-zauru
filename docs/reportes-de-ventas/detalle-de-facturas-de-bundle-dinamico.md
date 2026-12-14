@@ -1,6 +1,6 @@
 ---
-title: "Detalle de Facturas de Bundle Dinámico"
-sidebar_label: "Detalle de Facturas de Bundle Dinámico"
+title: "Detalles de items seleccionados en los paquetes de categoría vendidos"
+sidebar_label: "Detalles de items seleccionados en los paquetes de categoría vendidos"
 sidebar_position: 83
 ---
 
@@ -10,7 +10,7 @@ Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
-3. Seleccionar "Detalle de Facturas de Bundle Dinámico".
+3. Seleccionar "Detalles de items seleccionados en los paquetes de categoría vendidos".
 
 <figure>
 
@@ -33,8 +33,8 @@ Solo necesita indicar el **rango de fechas** (fecha inicial y fecha final) del p
 El reporte presenta una tabla de detalle con las siguientes columnas:
 
 - **Fecha**: fecha de la factura.
-- **Número de documento**: número de la factura.
-- **Bundle**: nombre del bundle dinámico facturado.
+- **Número de Documento**: número de la factura.
+- **Paquete**: nombre del paquete dinámico facturado.
 - **Item**: nombre del ítem contenido en el bundle.
 - **Cantidad**: cantidad correspondiente al bundle padre.
 - **Precio**: precio prorrateado del bundle padre.

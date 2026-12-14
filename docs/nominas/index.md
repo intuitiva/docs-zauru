@@ -1,19 +1,19 @@
 ---
-title: "Nóminas"
-sidebar_label: "Nóminas"
+title: "Planillas"
+sidebar_label: "Planillas"
 sidebar_position: 0
 ---
 
 Cuando llega la quincena o fin de mes, este módulo resuelve todo lo relacionado con pagar a su equipo: contratos de trabajo, destajos, nóminas, incidentes, tiempo fuera personal y reportes. Da igual si sus empleados ganan por jornal o por tarea (destajo): aquí conviven ambos esquemas y cada pieza puede configurarse según cómo trabaja su empresa. Incluye las siguientes funcionalidades:
 
-## Configuraciones de nóminas
+## Configuraciones de Planillas
 
 1. **[Configuraciones generales](/nominas/configuraciones/configuraciones-generales-de-nomina)**: establecimiento del ciclo de pago, calendarios de nómina (mensual, quincenal, catorcenal, semanal), umbrales de alerta, parámetros de cálculo de tiempo fuera personal, parámetros de liquidación por despido y renuncia, y control de generación de partidas contables.
-2. **[Puestos de trabajo](/nominas/configuraciones/puestos-de-trabajo)**: creación y gestión de puestos con tipo de pago (asalariado o destajo), frecuencia de pago, horas de trabajo, cuentas contables para salario, horas extra, comisiones y bonificación, y asignación de beneficios y deducciones por defecto.
+2. **[Puestos de Trabajo](/nominas/configuraciones/puestos-de-trabajo)**: creación y gestión de puestos con tipo de pago (asalariado o destajo), frecuencia de pago, horas de trabajo, cuentas contables para salario, horas extra, comisiones y bonificación, y asignación de beneficios y deducciones por defecto.
 3. **[Beneficios y deducciones](/nominas/configuraciones/beneficios-y-deducciones)**: configuración de percepciones y deducciones con porcentajes, montos fijos, fórmulas, cuentas contables, umbrales de salario, ciclos fuera de nómina (anual, semestral, trimestral, bimestral) y montos flexibles editables por el usuario.
 4. **[Métodos de pago](/nominas/configuraciones/metodos-de-pago)**: configuración de cuentas contables para pago individual de empleados y pago consolidado de nóminas.
 5. **[Tipos de incidentes](/nominas/configuraciones/tipos-de-incidentes)**: definición de categorías de incidentes con descuentos por monto, porcentaje o fórmula, incluyendo descuento como días de tiempo fuera personal.
-6. **[Tipos de tiempo fuera personal](/nominas/configuraciones/tipos-de-tiempo-fuera-personal)**: definición de categorías de tiempo fuera personal (vacaciones, enfermedad, etc.).
+6. **[Tipos de tiempo fuera](/nominas/configuraciones/tipos-de-tiempo-fuera-personal)**: definición de categorías como vacaciones y enfermedad.
 
 ## Contratos de trabajo
 
@@ -26,7 +26,7 @@ Cuando llega la quincena o fin de mes, este módulo resuelve todo lo relacionado
 10. **[Grupos de tipos de destajo](/nominas/destajos/grupos-de-tipos-de-destajo)**: agrupación de tipos de destajo para organización y reportes.
 11. **[Destajos no pagados](/nominas/destajos/destajos-no-pagados)**: creación y gestión de tareas por destajo con asignación de empleados, tipos de destajo, cantidades y supervisor. Las filas se agregan con el botón "+".
 12. **[Destajos pagados](/nominas/destajos/destajos-pagados)**: consulta de destajos que ya han sido incluidos en nóminas pagadas.
-13. **[Destajos de feriado](/nominas/destajos/destajos-de-feriado)**: generación de destajos para un día de asueto a partir de los destajos de la semana anterior.
+13. **[Destajos de asueto](/nominas/destajos/destajos-de-feriado)**: generación de destajos para un día de asueto a partir de los destajos de la semana anterior.
 
 ## Nóminas
 
@@ -42,8 +42,8 @@ Cuando llega la quincena o fin de mes, este módulo resuelve todo lo relacionado
 
 ## Tiempo fuera personal
 
-20. **[Solicitudes de tiempo fuera personal](/nominas/tiempo-fuera-personal)**: creación, edición, aprobación, rechazo y consulta de solicitudes de tiempo fuera personal con flujo de trabajo completo (en proceso, aprobado, rechazado, gozado).
-21. **[Saldos de tiempo fuera personal](/nominas/tiempo-fuera-personal#saldos-de-tiempo-fuera-personal)**: consulta de saldos de tiempo fuera personal por empleado, con historial de movimientos que incluye solicitudes, incidentes y nóminas.
+20. **[Solicitudes de tiempo fuera](/nominas/tiempo-fuera-personal)**: permite crear, editar, aprobar, rechazar y consultar solicitudes.
+21. **[Balance de tiempo fuera](/nominas/tiempo-fuera-personal#saldos-de-tiempo-fuera-personal)**: saldo por empleado e historial de solicitudes, incidentes y nóminas.
 
 ## Reportes
 

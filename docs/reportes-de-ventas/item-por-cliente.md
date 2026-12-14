@@ -1,6 +1,6 @@
 ---
-title: "Ítem por Cliente"
-sidebar_label: "Ítem por Cliente"
+title: "Item por Cliente"
+sidebar_label: "Item por Cliente"
 sidebar_position: 32
 ---
 
@@ -10,7 +10,7 @@ Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
-3. Seleccionar "Ítem por Cliente".
-4. Seleccionar el ítem o paquete y, si lo necesita, acotar por rango de meses, vendedor, punto de venta o cliente.
+3. Seleccionar "Item por Cliente".
+4. Seleccionar el "Item o Paquete" y, si lo necesita, acotar por "Desde el Mes", "Hasta el Mes", "Vendedor", "Punto de Venta" o "Cliente".
 
 Con esta vista podrá saber quiénes compran cada producto y en qué cantidades, y responder con precisión cuando un cliente le pida su historial.

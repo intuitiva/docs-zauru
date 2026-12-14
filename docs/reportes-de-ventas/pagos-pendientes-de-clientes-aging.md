@@ -1,6 +1,6 @@
 ---
-title: "Pagos Pendientes de Clientes (Aging)"
-sidebar_label: "Pagos Pendientes de Clientes (Aging)"
+title: "Clientes con pagos pendientes"
+sidebar_label: "Clientes con pagos pendientes"
 sidebar_position: 52
 ---
 
@@ -17,6 +17,6 @@ Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
-3. Seleccionar "Pagos Pendientes de Clientes (Aging)".
+3. Seleccionar "Clientes con pagos pendientes".
 
 Con el aging a la vista podrá decidir por dónde empezar a cobrar hoy y evitar que las deudas se sigan envejeciendo.

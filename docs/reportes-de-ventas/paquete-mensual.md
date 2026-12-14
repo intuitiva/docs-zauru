@@ -1,6 +1,6 @@
 ---
-title: "Paquete Mensual"
-sidebar_label: "Paquete Mensual"
+title: "Paquete mensual"
+sidebar_label: "Paquete mensual"
 sidebar_position: 22
 ---
 
@@ -10,7 +10,7 @@ Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
-3. Seleccionar "Paquete Mensual".
+3. Seleccionar "Paquete mensual".
 4. Seleccionar el paquete y el rango de meses a consultar.
 
 <figure>

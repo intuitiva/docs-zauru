@@ -1,6 +1,6 @@
 ---
-title: "Almacenamiento de Facturas Electrónicas"
-sidebar_label: "Almacenamiento de Facturas Electrónicas"
+title: "Formato de Resguardo de Facturas 1/2"
+sidebar_label: "Formato de Resguardo de Facturas 1/2"
 sidebar_position: 46
 ---
 
@@ -10,7 +10,7 @@ Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
-3. Seleccionar "Almacenamiento de Facturas Electrónicas".
+3. Seleccionar "Formato de Resguardo de Facturas 1/2".
 
 Así, cuando necesite sustentar el IVA ante el fisco o compartir la documentación con su contador, la tiene ordenada y al alcance de un clic.
 

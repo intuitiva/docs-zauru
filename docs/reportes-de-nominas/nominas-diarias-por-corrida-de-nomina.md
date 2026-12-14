@@ -1,6 +1,6 @@
 ---
-title: "Nominas Diarias por Corrida de Nomina"
-sidebar_label: "Nominas Diarias por Corrida de Nomina"
+title: "Detalle de Pago Diario de Empleados en Nómina"
+sidebar_label: "Detalle de Pago Diario de Empleados en Nómina"
 sidebar_position: 11
 ---
 
@@ -8,11 +8,11 @@ Si un empleado de destajo le pregunta cómo se armó su pago de la semana, este 
 
 Para ingresar al reporte:
 
-1. Ir a **"Nominas"**.
+1. Ir a "Planillas".
 2. Seleccionar **"Reportes"**.
-3. Seleccionar **"Nominas Diarias por Corrida de Nomina"**.
+3. Seleccionar **"Detalle de Pago Diario de Empleados en Nómina"**.
 
-**Parametros**:
+**Parámetros**:
 
 <figure>
 
@@ -21,9 +21,9 @@ Para ingresar al reporte:
 <figcaption><a href="https://app.zauru.com/payroll/reports/daily_payroll_run_payrolls">{"https://app.zauru.com/payroll/reports/daily_payroll_run_payrolls"}</a></figcaption>
 </figure>
 
-- Corrida de nomina.
-- Ubicación.
+- "Nómina".
+- "Locación".
 
-**Opcion de exportacion**: descarga en Excel (XLS).
+**Opción de exportación**: descarga en Excel (XLS).
 
 Así la conversación con el empleado se resuelve con el detalle diario en la mano, sin tener que calcular nada de memoria.

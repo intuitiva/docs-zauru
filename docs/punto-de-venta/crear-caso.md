@@ -8,7 +8,7 @@ Registre aquí la entrada de un equipo a servicio técnico. El caso guarda el s�
 
 Para crear un caso:
 
-1. Ir a "P.D.V."
+1. Ir a "P.D.V.".
 2. Seleccionar "Nuevo Caso".
 
 Complete los campos:
@@ -47,7 +47,7 @@ Aparecerá un mensaje de éxito. Use los iconos de la derecha para ver el detall
 
 Para modificar un caso sin cerrar:
 
-1. Ir a "P.D.V."
+1. Ir a "P.D.V.".
 2. Seleccionar "Casos".
 3. Seleccionar el icono de "Editar" en el caso que desea modificar.
 
@@ -68,7 +68,7 @@ Presione "Guardar" (el botón aparece como "Imprimir" si el punto de venta tiene
 
 Una vez completado el servicio técnico:
 
-1. Ir a "P.D.V."
+1. Ir a "P.D.V.".
 2. Seleccionar "Casos".
 3. Seleccionar el icono de "Cerrar" en el caso que desea cerrar.
 

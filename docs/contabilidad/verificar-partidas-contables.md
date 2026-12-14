@@ -6,11 +6,11 @@ sidebar_position: 10
 
 Cuando el banco le entrega su estado de cuenta, el mejor hábito es compararlo contra sus partidas y marcar cada una como verificada para que nadie la mueva después. Aquí verá cómo verificar sus partidas contra el estado de cuenta del banco, y cómo auditarlas cuando necesita un nivel adicional de seguridad.
 
-## Verificacion de partidas
+## Verificación de partidas
 
-La verificación es el primer nivel de control: piense en ella como el sello que confirma que una partida ya cuadró contra el banco y no debe tocarse. Una vez verificada, una transaccion ya no puede ser borrada.
+La verificación es el primer nivel de control: piense en ella como el sello que confirma que una partida ya cuadró contra el banco y no debe tocarse. Una vez verificada, una transacción ya no puede ser borrada.
 
-### Como verificar
+### Cómo verificar
 
 Como primer paso recomendamos que tenga su estado de cuenta a la mano. En la siguiente imagen se muestra un estado de cuenta con el detalle de transacciones enviado por el banco.
 
@@ -30,7 +30,7 @@ Los pasos para ir a las cuentas contables son los siguientes:
 <figcaption><a href="https://app.zauru.com/accounting/accounts">{"https://app.zauru.com/accounting/accounts"}</a></figcaption>
 </figure>
 
-Le apareceran sus cuentas contables. Vamos a seleccionar la cuenta de banco que queremos verificar con nuestro estado de cuenta. En este ejemplo seleccionamos "Cuenta BAC" para ver los detalles de las transacciones contables.
+Le aparecerán sus cuentas contables. Vamos a seleccionar la cuenta de banco que queremos verificar con nuestro estado de cuenta. En este ejemplo seleccionamos "Cuenta BAC" para ver los detalles de las transacciones contables.
 
 <figure>
 
@@ -39,7 +39,7 @@ Le apareceran sus cuentas contables. Vamos a seleccionar la cuenta de banco que 
 <figcaption><a href="https://app.zauru.com/accounting/accounts">{"https://app.zauru.com/accounting/accounts"}</a></figcaption>
 </figure>
 
-Le aparecera el listado de transacciones. Seleccione "Balance" para ver las transacciones realizadas con el balance de la cuenta.
+Le aparecerá el listado de transacciones. Seleccione "Balance" para ver las transacciones realizadas con el balance de la cuenta.
 
 El balance se lee de abajo hacia arriba, como se muestran las flechas en el ejemplo.
 
@@ -50,9 +50,9 @@ El balance se lee de abajo hacia arriba, como se muestran las flechas en el ejem
 <figcaption><a href="https://app.zauru.com/accounting/accounts/:id">{"https://app.zauru.com/accounting/accounts/:id"}</a></figcaption>
 </figure>
 
-Ahora vamos a comparar las transacciones que dicen en el estado de cuenta con las transacciones que se detallan en Zauru para verificar que los numeros cuadren.
+Ahora vamos a comparar las transacciones que dicen en el estado de cuenta con las transacciones que se detallan en Zauru para verificar que los números cuadren.
 
-Vamos a verificar la primer transaccion que aparece en el estado de cuenta con las transacciones que aparecen en los detalles de la cuenta en Zauru.
+Vamos a verificar la primer transacción que aparece en el estado de cuenta con las transacciones que aparecen en los detalles de la cuenta en Zauru.
 
 <figure>
 
@@ -61,7 +61,7 @@ Vamos a verificar la primer transaccion que aparece en el estado de cuenta con l
 <figcaption><a href="https://app.zauru.com/accounting/accounts/:id/balance">{"https://app.zauru.com/accounting/accounts/:id/balance"}</a></figcaption>
 </figure>
 
-Para confirmar que la transaccion que aparece en el estado de cuenta esta igual en los detalles de Zauru, le daremos click a "Verificar".
+Para confirmar que la transacción que aparece en el estado de cuenta está igual en los detalles de Zauru, le daremos click a "Verificar".
 
 <figure>
 
@@ -70,7 +70,7 @@ Para confirmar que la transaccion que aparece en el estado de cuenta esta igual 
 <figcaption><a href="https://app.zauru.com/accounting/accounts/:id/balance">{"https://app.zauru.com/accounting/accounts/:id/balance"}</a></figcaption>
 </figure>
 
-Le aparecera un mensaje de exito en la pantalla y ahora la transaccion aparecera con un cheque indicando que esta verificada.
+Le aparecerá un mensaje de éxito en la pantalla y ahora la transacción aparecerá con un cheque indicando que está verificada.
 
 <figure>
 
@@ -85,7 +85,7 @@ Le aparecera un mensaje de exito en la pantalla y ahora la transaccion aparecera
 <figcaption><a href="https://app.zauru.com/accounting/accounts/:id/balance">{"https://app.zauru.com/accounting/accounts/:id/balance"}</a></figcaption>
 </figure>
 
-Asi deberiamos de ir verificando todas las transacciones que hay para poder encontrar si hay alguna transaccion que este mal, o que no este registrada.
+Así deberíamos de ir verificando todas las transacciones que hay para poder encontrar si hay alguna transacción que esté mal, o que no esté registrada.
 
 <figure>
 
@@ -94,7 +94,7 @@ Asi deberiamos de ir verificando todas las transacciones que hay para poder enco
 <figcaption><a href="https://app.zauru.com/accounting/accounts/:id/balance">{"https://app.zauru.com/accounting/accounts/:id/balance"}</a></figcaption>
 </figure>
 
-Al hacer la verificacion de todas las transacciones encontramos que el saldo de la cuenta en Zauru no cuadraba con el saldo de la cuenta en el estado de cuenta por Q1,000. Encontramos que habia un deposito de Q1,000 que no fue registrado en Zauru y por eso no cuadraba.
+Al hacer la verificación de todas las transacciones encontramos que el saldo de la cuenta en Zauru no cuadraba con el saldo de la cuenta en el estado de cuenta por Q1,000. Encontramos que había un depósito de Q1,000 que no fue registrado en Zauru y por eso no cuadraba.
 
 <figure>
 
@@ -103,36 +103,36 @@ Al hacer la verificacion de todas las transacciones encontramos que el saldo de 
 <figcaption><a href="https://app.zauru.com/accounting/accounts/:id/balance">{"https://app.zauru.com/accounting/accounts/:id/balance"}</a></figcaption>
 </figure>
 
-## Auditoria de partidas
+## Auditoría de partidas
 
-La auditoria es un segundo nivel de bloqueo, mas fuerte que la verificacion. Una transaccion auditada:
+La auditoría es un segundo nivel de bloqueo, más fuerte que la verificación. Una transacción auditada:
 
 - No puede ser editada.
 - No puede ser borrada.
 - No puede ser des-verificada.
 - Solo puede ser consultada (lectura).
 
-### Como auditar
+### Cómo auditar
 
 1. Ir a "Contabilidad" y abrir la cuenta contable donde está la transacción.
 2. En el listado de transacciones, ubicar la partida y hacer clic en "Auditar" en la columna "A?".
 
-La transaccion mostrara un icono de auditoria. Una vez auditada, solo es posible ver su contenido. Si intenta auditarla de nuevo, el sistema indicara que ya esta auditada.
+La transacción mostrará un icono de auditoría. Una vez auditada, solo es posible ver su contenido. Si intenta auditarla de nuevo, el sistema indicará que ya está auditada.
 
-## Diferencia entre verificacion y auditoria
+## Diferencia entre verificación y auditoría
 
-| Caracteristica | Verificacion | Auditoria |
+| Característica | Verificación | Auditoría |
 |---|---|---|
-| Bloquea edicion | No | Si |
-| Bloquea borrado | Si | Si |
+| Bloquea edición | No | Sí |
+| Bloquea borrado | Sí | Sí |
 | Se puede deshacer | No directamente* | No |
 | Nivel de seguridad | Medio | Alto |
 
-*Una transaccion verificada no puede des-verificarse, pero aun conserva el registro de verificacion.
+*Una transacción verificada no puede des-verificarse, pero aún conserva el registro de verificación.
 
 ## Fecha de cierre contable
 
-Ademas de la verificacion individual, puede configurar una fecha de cierre global en [Configuraciones](configuraciones). Todas las transacciones con fecha anterior a la fecha de cierre configurada seran protegidas automaticamente contra edicion y borrado.
+Además de la verificación individual, puede configurar una fecha de cierre global en [Configuraciones](configuraciones). Todas las transacciones con fecha anterior a la fecha de cierre configurada serán protegidas automáticamente contra edición y borrado.
 
 Con sus partidas verificadas, usted puede confiar en que cada número cuadra contra el estado de cuenta y en que nada importante se moverá sin control. Si además fija una fecha de cierre contable, el periodo completo queda protegido para su contador o para la SAT.
 
@@ -140,7 +140,7 @@ Con sus partidas verificadas, usted puede confiar en que cada número cuadra con
 
 ### Consultar el balance de una cuenta
 
-Obtiene los datos de la cuenta contable que se esta verificando contra el estado de cuenta. Las acciones de verificacion (`verify`) y auditoria (`audit`) de las transacciones solo responden HTML/XML, por lo que la verificacion se realiza desde la interfaz web.
+Obtiene los datos de la cuenta contable que se está verificando contra el estado de cuenta. Las acciones de verificación (`verify`) y auditoría (`audit`) de las transacciones solo responden HTML/XML, por lo que la verificación se realiza desde la interfaz web.
 
 ```bash
 curl -v \
@@ -179,7 +179,7 @@ Esto devolverá un JSON similar a este:
 
 ### Consultar las transacciones de una cuenta (datatables)
 
-Devuelve el listado de transacciones de la cuenta en formato datatables, con el estado de verificacion (`v`) y auditoria (`a`) de cada partida, para compararlas contra el estado de cuenta del banco.
+Devuelve el listado de transacciones de la cuenta en formato datatables, con el estado de verificación (`v`) y auditoría (`a`) de cada partida, para compararlas contra el estado de cuenta del banco.
 
 ```bash
 curl -v \

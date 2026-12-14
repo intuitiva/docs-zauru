@@ -1,6 +1,6 @@
 ---
-title: "Cierre Diario de Ítems"
-sidebar_label: "Cierre Diario de Ítems"
+title: "Cierre por Producto Diario"
+sidebar_label: "Cierre por Producto Diario"
 sidebar_position: 42
 ---
 
@@ -10,7 +10,7 @@ Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
-3. Seleccionar "Cierre Diario de Ítems".
+3. Seleccionar "Cierre por Producto Diario".
 4. Seleccionar el día a consultar y, si lo desea, el punto de venta.
 
 <figure>

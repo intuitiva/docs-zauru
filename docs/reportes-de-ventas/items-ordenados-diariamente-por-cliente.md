@@ -1,6 +1,6 @@
 ---
-title: "Ítems Ordenados Diariamente por Cliente"
-sidebar_label: "Ítems Ordenados Diariamente por Cliente"
+title: "Items Diarios Solicitados por Cliente"
+sidebar_label: "Solicitados por Cliente Diarios"
 sidebar_position: 34
 ---
 
@@ -10,7 +10,7 @@ Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
-3. Seleccionar "Ítems Ordenados Diariamente por Cliente".
+3. Seleccionar "Solicitados por Cliente Diarios".
 4. Seleccionar la fecha y el ítem o paquete.
 5. Opcionalmente, seleccionar el cliente.
 

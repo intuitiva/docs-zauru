@@ -1,6 +1,6 @@
 ---
-title: "Categoria de Item de Compra entre Fechas"
-sidebar_label: "Categoria de Item de Compra entre Fechas"
+title: "Compra de categoría de items entre fechas"
+sidebar_label: "Compra de categoría de items entre fechas"
 sidebar_position: 15
 ---
 
@@ -17,7 +17,7 @@ Para ingresar al reporte:
 
 1. Ir a "Compras".
 2. Seleccionar "Reportes".
-3. Seleccionar "Categoria de Item de Compra entre Fechas".
+3. Seleccionar "Compra de categoría de items entre fechas".
 4. Seleccionar la categoría, la fecha de inicio y la cantidad de días.
 
 Con este listado podrá revisar la actividad de compra de una categoría completa sin tener que abrir orden por orden.

@@ -19,11 +19,11 @@ Para ingresar al reporte:
 2. Seleccionar "Reportes".
 3. Seleccionar "Mis Facturas".
 
-**Parametros**:
+**Parámetros**:
 
-- **Mes y ano**: seleccione el mes y ano a consultar. Por defecto muestra el mes actual.
+- **Mes**: mes y año de la consulta. Por defecto muestra el mes actual.
 
-**Informacion mostrada**:
+**Información mostrada**:
 
 - Listado de facturas emitidas por el vendedor en el mes seleccionado, con el total de cada factura.
 - Total facturado en el mes.

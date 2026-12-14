@@ -10,7 +10,7 @@ Cuando un empleado llega tarde, falta un día o pide un adelanto de salario, alg
 
 Para acceder al listado de incidentes:
 
-1. Ir a **"Nominas"**.
+1. Ir a "Planillas".
 2. Seleccionar **"Incidentes"**.
 
 ### Búsqueda
@@ -27,25 +27,25 @@ Cada incidente tiene la opción de **"Duplicar"**, que permite copiar el inciden
 
 ## Crear un incidente
 
-1. En el listado de incidentes, hacer clic en **"Nuevo"**.
+1. En el listado de incidentes, hacer clic en **"Nuevo Incidente"**.
 2. Completar los campos:
 
 - **Empleado**: seleccionar el empleado al que se le registra el incidente.
-- **Tipo de incidente**: seleccionar el tipo (llegada tarde, ausencia, etc.). El tipo de incidente determina el monto o porcentaje de descuento.
+- **Tipo de Incidente**: seleccionar el tipo (llegada tarde, ausencia, etc.). El tipo de incidente determina el monto o porcentaje de descuento.
 - **Fecha**: fecha en que ocurrió el incidente.
 - **Hora**: hora del incidente (opcional).
 - **Monto total**: aparece cuando el tipo de incidente tiene un monto fijo o un descuento flexible. Con monto fijo se muestra calculado y de solo lectura; con descuento flexible se puede escribir.
-- **Cuotas**: cantidad de pagos en que se reparte el descuento (solo al crear). Con más de una cuota se habilita la **"Frecuencia de cuotas"** y una vista previa de las fechas y montos.
+- **Cuotas**: cantidad de pagos en que se reparte el descuento (solo al crear). Con más de una cuota se habilita la **"Frecuencia de las Cuotas"** y una vista previa de las fechas y montos.
 - **Notas**: observaciones adicionales.
-- **PDF**: archivo adjunto opcional, dentro de **"Información adicional"**.
+- **PDF**: archivo adjunto opcional, dentro de **"Información Adicional"**.
 
-3. Hacer clic en **"Crear incidente"**.
+3. Hacer clic en **"Crear Incidente"**.
 
 El sistema automaticamente:
 
 - Calcula el descuento basado en el tipo de incidente (monto fijo, porcentaje o formula).
-- Si el tipo de incidente tiene marcado **"Descuento flexible por incidente"**, el monto del descuento es editable manualmente.
-- Si el tipo de incidente tiene marcado **"Descuento como días de tiempo fuera personal"**, se descuentan los días correspondientes del saldo de tiempo fuera personal del empleado.
+- Si el tipo de incidente tiene marcado **"Deducción flexible por incidente"**, el monto del descuento es editable manualmente.
+- Si el tipo de incidente tiene marcado **"Deducción como Días de Tiempo Fuera Personal"**, se descuentan los días correspondientes del saldo de tiempo fuera personal del empleado.
 
 ## Ver detalle de un incidente
 
@@ -73,21 +73,21 @@ En el listado, hacer clic en el incidente. El detalle muestra:
 
 1. En el detalle del incidente, hacer clic en **"Editar"**.
 2. Modificar los campos necesarios.
-3. Hacer clic en **"Actualizar incidente"**.
+3. Hacer clic en **"Actualizar Incidente"**.
 
 ## Borrar un incidente
 
-En el detalle del incidente, hacer clic en **"Borrar"**. Solo se pueden borrar (y editar) incidentes que todavía no se han descontado: los botones desaparecen cuando la nómina que incluye el incidente ya se generó o se pagó.
+En el detalle del incidente, hacer clic en **"Destruirlo"**. Solo se pueden borrar (y editar) incidentes que todavía no se han descontado: los botones desaparecen cuando la nómina que incluye el incidente ya se generó o se pagó.
 
 ## Importación masiva de incidentes
 
 Si al cierre del día tiene una pila de llegadas tarde de toda la cuadrilla, anotarlas una por una no es el mejor uso de su tiempo. Para registrar muchos incidentes a la vez, se puede usar la importación masiva desde un archivo.
 
-1. En **Nóminas → Incidentes**, haga clic en **Importar**. Se abrirá **Importaciones de Datos** con **Crear Incidentes** preseleccionado.
-2. Descargue la plantilla o prepare un XLSX o CSV con una fila por incidente. Incluya la fecha, el empleado y el tipo de incidente. Puede identificar al empleado por su ID, ZID o número de identificación, y al tipo de incidente por su ID, código o nombre.
-3. Adjunte el archivo, cree la importación y asigne las columnas. Haga clic en **Validar**, corrija los errores e importe las filas validadas.
+1. En el listado de incidentes, hacer clic en **"Importar"**. Se abrirá **"Nueva Importación de Datos"** con **"Crear Incidentes"** preseleccionado.
+2. Descargar la plantilla o preparar un XLSX o CSV con una fila por incidente. Incluir la fecha, el empleado y el tipo de incidente. Puede identificar al empleado por su ID, ZID o número de identificación, y al tipo de incidente por su ID, código o nombre.
+3. Adjuntar el archivo y hacer clic en **"Crear importación de datos"**. Después, asignar las columnas, hacer clic en **"Validar"**, corregir los errores e importar las filas validadas.
 
-Verifique los registros en el listado de incidentes. Para el procedimiento completo, consulte [Importaciones de Datos](../primeros-pasos/importaciones-de-datos.md).
+Verificar los registros en el listado de incidentes. Para el procedimiento completo, consulte [Importaciones de Datos](../primeros-pasos/importaciones-de-datos.md).
 
 ## Relación con las nóminas
 

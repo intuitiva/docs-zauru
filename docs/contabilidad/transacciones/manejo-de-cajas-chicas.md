@@ -19,7 +19,7 @@ Primero vamos a registrar el traslado de fondos del banco hacia la caja chica de
 
 1. Ir a "Contabilidad".
 2. Seleccionar "Transacciones".
-3. Seleccionar "Nueva Transaccion".
+3. Seleccionar "Nueva Transacción".
 
 <figure>
 
@@ -32,7 +32,7 @@ Le apareceran las opciones para crear una nueva transaccion. En este ejemplo vam
 
 a. Coloque el nombre del empleado
 
-b. Si quiere imprimir el cheque desde el sistema, coloque "Generar Impresion".
+b. Si quiere imprimir el cheque desde el sistema, coloque "Generar Impresión".
 
 c. Coloque una referencia para que le sea mas facil encontrar este cheque en el listado de las transacciones.
 
@@ -57,7 +57,7 @@ Para registrar los gastos que realice el empleado con el dinero de la empresa ha
 
 1. Ir a "Contabilidad".
 2. Seleccionar "Transacciones".
-3. Seleccionar "Nueva Transaccion".
+3. Seleccionar "Nueva Transacción".
 
 <figure>
 
@@ -101,7 +101,7 @@ Primero vamos a registrar el gasto de la empresa que hizo el empleado.
 
 1. Ir a "Contabilidad".
 2. Seleccionar "Transacciones".
-3. Seleccionar "Nueva Transaccion".
+3. Seleccionar "Nueva Transacción".
 
 <figure>
 
@@ -141,7 +141,7 @@ El siguiente paso es crear la transaccion del pago al empleado por estos gastos.
 
 1. Ir a "Contabilidad".
 2. Seleccionar "Transacciones".
-3. Seleccionar "Nueva Transaccion".
+3. Seleccionar "Nueva Transacción".
 
 <figure>
 

@@ -8,8 +8,8 @@ Cuando llega la quincena y hay que calcular las comisiones de los vendedores, lo
 
 Para ingresar al reporte es necesario realizar lo siguiente:
 
-1. Hacer click en Ventas
-2. Seleccionar Reportes
+1. Hacer click en "Ventas".
+2. Seleccionar "Reportes".
 
 <figure>
 
@@ -20,7 +20,7 @@ Para ingresar al reporte es necesario realizar lo siguiente:
 <figcaption><a href="https://app.zauru.com/sales/reports">{"https://app.zauru.com/sales/reports"}</a></figcaption>
 </figure>
 
-3. A la izquierda seleccione Clientes Mensuales del Vendedor
+3. Seleccionar "Clientes Mensuales del Vendedor".
 
 <figure>
 

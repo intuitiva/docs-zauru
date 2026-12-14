@@ -1,6 +1,6 @@
 ---
-title: "Pagos Mensuales por Vendedor"
-sidebar_label: "Pagos Mensuales por Vendedor"
+title: "Cobros Mensuales por Vendedor"
+sidebar_label: "Cobros Mensuales por Vendedor"
 sidebar_position: 15
 ---
 
@@ -10,7 +10,7 @@ Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
-3. Seleccionar "Pagos Mensuales por Vendedor".
+3. Seleccionar "Cobros Mensuales por Vendedor".
 
 Con ese detalle podrá reconocer a los vendedores que mejor cobran y conversar con datos sobre las metas del siguiente mes.
 

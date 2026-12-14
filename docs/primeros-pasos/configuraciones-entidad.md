@@ -28,8 +28,8 @@ No es necesario modificarlas todas: ajuste únicamente las que apliquen a su ope
 
 Si su catálogo también vive en otro sistema o desea enterarse al instante cuando alguien crea un producto nuevo, esta variable es para usted. Zauru puede enviar una notificación a una URL externa (webhook) cada vez que se crea un nuevo ítem en el sistema.
 
-- **Activar envío de webhook:** Marque esta casilla para activar el envío de notificaciones cuando se crea un ítem.
-- **URL del webhook:** Especifique la URL a la que Zauru enviará la notificación. La notificación incluirá los datos del ítem creado.
+- **¿Enviar webhook al crear item?:** Marque esta casilla para activar el envío de notificaciones cuando se crea un ítem.
+- **URL donde postear la información del item recién creado:** Especifique la URL a la que Zauru enviará la notificación. La notificación incluirá los datos del ítem creado.
 
 ### Expandir Claves con Guiones Bajos
 
@@ -70,7 +70,7 @@ Cuando se activa esta opción, al editar las variaciones de un ítem se mostrar�
 
 ## Guardar Configuraciones
 
-Después de realizar los cambios deseados, presione "Actualizar Variable" para guardar la configuración. Le aparecerá un mensaje de éxito confirmando que las variables se actualizaron correctamente.
+Después de realizar los cambios deseados, presione "Actualizar Configuraciones" para guardar la configuración. Le aparecerá un mensaje de éxito confirmando que las variables se actualizaron correctamente.
 
 <figure>
 

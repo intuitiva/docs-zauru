@@ -1,6 +1,6 @@
 ---
-title: "Ventas Mensuales por Vendedor y Categoría de Ítem"
-sidebar_label: "Ventas Mensuales por Vendedor y Categoría de Ítem"
+title: "Mensual por Vendedores y Categorías de Items"
+sidebar_label: "Mensual por Vendedores y Categorías de Items"
 sidebar_position: 14
 ---
 
@@ -10,7 +10,7 @@ Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
-3. Seleccionar "Ventas Mensuales por Vendedor y Categoría de Ítem".
+3. Seleccionar "Mensual por Vendedores y Categorías de Items".
 
 Con este cruce puede orientar a cada vendedor hacia las categorías donde mejor se desempeña.
 

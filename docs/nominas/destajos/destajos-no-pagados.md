@@ -1,6 +1,6 @@
 ---
-title: "Destajos no pagados"
-sidebar_label: "Destajos no pagados"
+title: "Destajos no Pagados"
+sidebar_label: "Destajos no Pagados"
 sidebar_position: 3
 ---
 
@@ -8,12 +8,12 @@ Los destajos no pagados son el trabajo registrado que todavía espera su pago: s
 
 Para acceder a los destajos no pagados:
 
-1. Ir a **"Nominas"**.
-2. Seleccionar **"Destajos no pagados"**.
+1. Ir a **"Planillas"**.
+2. Seleccionar **"Destajos no Pagados"**.
 
 <figure>
 
-![2. Seleccionar **"Destajos no pagados"**.](/img/nominas/destajos-1.png)
+![2. Seleccionar **"Destajos no Pagados"**.](/img/nominas/destajos-1.png)
 
 <figcaption><a href="https://app.zauru.com/payroll/unpaid_pieceworks">{"https://app.zauru.com/payroll/unpaid_pieceworks"}</a></figcaption>
 </figure>
@@ -37,7 +37,7 @@ Si su usuario tiene habilitado el filtro por agencia, en la parte superior del l
 
 ### Búsqueda
 
-El campo **"Filtrar"** del listado busca por ID, notas, agencia o empleado.
+El campo **"Filtrar:"** del listado busca por ID, notas, agencia o empleado.
 
 ### Crear un destajo
 
@@ -54,7 +54,7 @@ El campo **"Filtrar"** del listado busca por ID, notas, agencia o empleado.
 - **Destajo**: tipo de destajo realizado.
 - **Cantidad**: cantidad de unidades realizadas.
 - **Valor**: total calculado por el sistema (cantidad por valor unitario del tipo de destajo). Es de solo lectura.
-- **Incluye bono**: indica si el valor del tipo de destajo incluye la bonificación mensual. Se muestra como icono de verificación (verde) o equis (rojo).
+- **Incluye Bono**: indica si el valor del tipo de destajo incluye la bonificación mensual. Se muestra como icono de verificación (verde) o equis (rojo).
 - **Referencia**: texto opcional para identificar el detalle (por ejemplo, número de parcela, ubicación o lote).
 
 4. Agregar y eliminar filas de detalle. El formulario procesa todo en el navegador, sin esperar al servidor:
@@ -67,13 +67,13 @@ El campo **"Filtrar"** del listado busca por ID, notas, agencia o empleado.
 
 5. Completar el campo **"Notas"** con observaciones adicionales (opcional).
 
-6. Hacer clic en **"Crear destajo"**.
+6. Hacer clic en **"Crear Destajo"**.
 
 Al guardar un destajo, el sistema:
 
 - Calcula el valor total de cada detalle (cantidad por valor unitario).
 - Muestra el valor total del destajo.
-- Genera las partidas contables correspondientes, a menos que la configuración **"Evitar generación de partidas en destajos"** esté marcada; también requiere que la cuenta por pagar de destajos esté configurada en los ajustes de nómina.
+- Genera las partidas contables correspondientes, a menos que la configuración **"NO crear partidas contables en destajos"** esté marcada; también requiere que la cuenta por pagar de destajos esté configurada en los ajustes de nómina.
 - Mientras se completa el formulario, resalta al empleado cuyo valor acumulado supera el **"Monto máximo por empleado en destajos"** configurado.
 
 ### Ver detalle de un destajo
@@ -91,7 +91,7 @@ En el listado, hacer clic en el ID del destajo o en el icono de ojo. El detalle 
 1. En el listado, hacer clic en el icono de lápiz de la fila.
 2. El formulario es idéntico al de creación, con los valores actuales precargados.
 3. Se pueden agregar, modificar o eliminar filas de detalle. Los valores y el total se actualizan de inmediato al agregar o borrar filas.
-4. Hacer clic en **"Actualizar destajo"**.
+4. Hacer clic en **"Actualizar Destajo"**.
 
 ### Borrar un destajo
 

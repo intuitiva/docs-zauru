@@ -14,7 +14,7 @@ Para consultar la lista de descuentos configurados:
 2. Seleccionar la pestaña de **"Descuentos"**.
 
 Los descuentos pueden filtrarse por estado:
-- **Activos**: Muestra solo los descuentos activos.
+- **Activa**: Muestra solo los descuentos activos.
 - **Inactivos**: Muestra solo los inactivos.
 - **Todos**: Muestra todos sin filtrar.
 
@@ -36,19 +36,19 @@ Los pasos para crear un nuevo descuento son los siguientes:
 
 Ahora le aparecerán las opciones para crear un nuevo Descuento:
 
-1. Si coloca el cheque de **Activo** quiere decir que el descuento se podrá usar en el sistema.
-2. Coloque el **nombre** del descuento.
-3. Seleccione a qué aplica el descuento: **ítems** (productos), **paquetes**, **categorías de ítems** o **términos de pago**. Solo se puede elegir una opción.
-4. Seleccione las **agencias** en las que estará disponible el descuento (puede seleccionar varias; es obligatorio).
-5. Seleccione la **moneda** del descuento.
-6. Si el descuento es de una **cantidad fija**, especifique la cantidad.
-7. Si el descuento es de un **porcentaje** de la cantidad total, coloque el porcentaje de descuento. Para colocar 10% de descuento coloque 0.10.
-8. Si selecciona el cheque de **descartar decimales**, se removerán los decimales en la cantidad del descuento.
-9. Especifique un **umbral mínimo de cantidad** (`min_quantity_threshold`) para que el descuento aplique solo cuando se alcanza una cantidad mínima de ítems.
-10. Especifique un **umbral máximo de cantidad** (`max_quantity_threshold`) para limitar el descuento hasta cierta cantidad de ítems.
+1. Si coloca el cheque de **¿Activa?** quiere decir que el descuento se podrá usar en el sistema.
+2. Coloque el **Nombre** del descuento.
+3. Seleccione a qué aplica el descuento: **Items** (productos), **Paquetes**, **Categorías de Items** o **Términos de Pago**. Solo se puede elegir una opción.
+4. Seleccione las **Agencias** en las que estará disponible el descuento (puede seleccionar varias; es obligatorio).
+5. Seleccione la **Moneda** del descuento.
+6. Si el descuento es de un **Monto**, especifique la cantidad.
+7. Si el descuento es de un **Porciento** de la cantidad total, coloque el porcentaje de descuento. Para colocar 10% de descuento coloque 0.10.
+8. Si selecciona el cheque de **Descartar Decimales**, se removerán los decimales en la cantidad del descuento.
+9. Especifique la **Cantidad mínima para que aplique** (`min_quantity_threshold`) para que el descuento aplique solo cuando se alcanza una cantidad mínima de ítems.
+10. Especifique la **Cantidad máxima para que aplique** (`max_quantity_threshold`) para limitar el descuento hasta cierta cantidad de ítems.
 11. Marque **Forzar asignación** (`force_assignation`) si desea que el descuento se aplique automáticamente sin intervención del usuario.
 12. La opción elegida en **Aplicable a** determina también si el descuento se aplica a los detalles de la factura (ítems, paquetes o categorías de ítems) o a la factura (términos de pago).
-13. Coloque una **nota** para describir el descuento.
+13. Coloque una **Nota** para describir el descuento.
 14. Para guardar los cambios presione **"Crear descuento"**.
 
 <figure>

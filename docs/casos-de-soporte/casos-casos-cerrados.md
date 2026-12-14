@@ -16,12 +16,12 @@ Los pasos para ver los casos cerrados son:
 Le aparecera el listado de todos los casos que ya fueron cerrados. El listado muestra las siguientes columnas:
 
 - **ID** del caso
-- **Numero de Caso**
+- **Caso #**
 - **Referencia** del caso
-- **Fecha** de recepcion
-- **Fecha de cierre**
-- **Numero de Serie** asociado (si aplica)
-- **Sintoma** reportado
+- **Fecha de recepción**
+- **Fecha de Cierre**
+- **# de Serie** asociado (si aplica)
+- **Síntoma** reportado
 - **Responsable** asignado
 - **Cliente**
 
@@ -56,11 +56,11 @@ Busque un caso especifico por su numero de ID.
 
 Para cada caso cerrado, tiene disponibles las siguientes acciones:
 
-- **Verificar** (icono de ojo): Abre la pagina de detalles del caso.
+- **Detalles** (icono de ojo): Abre la página de detalles del caso.
 
 ## Ver Detalles de un Caso Cerrado
 
-Al hacer click en **"Verificar"**, vera la misma pagina de detalles que en un caso abierto, con toda la informacion del caso: suministros, horas de agentes, facturas, ordenes de compra y formularios.
+Al hacer click en **"Detalles"**, vera la misma pagina de detalles que en un caso abierto, con toda la informacion del caso: suministros, horas de agentes, facturas, ordenes de compra y formularios.
 
 Con el historial a la mano, podrá responder en minutos cuando un cliente pregunte cuándo fue la última vez que se atendió su equipo o qué se le cobró. Para atender los pendientes del día, el siguiente paso natural es volver al listado de casos abiertos.
 

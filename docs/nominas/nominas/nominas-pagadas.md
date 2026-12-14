@@ -1,6 +1,6 @@
 ---
-title: "Nóminas pagadas"
-sidebar_label: "Nóminas pagadas"
+title: "Nóminas Pagadas"
+sidebar_label: "Nóminas Pagadas"
 sidebar_position: 2
 ---
 
@@ -8,7 +8,7 @@ Una vez pagada, la nómina pasa al historial. Las nóminas pagadas son de solo l
 
 Para acceder:
 
-1. Ir a **"Nóminas"**.
+1. Ir a **"Planillas"**.
 2. Seleccionar **"Nóminas Pagadas"**.
 
 ## Listado de nóminas pagadas

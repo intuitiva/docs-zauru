@@ -1,6 +1,6 @@
 ---
-title: "Órdenes de venta"
-sidebar_label: "Órdenes de venta"
+title: "Ordenes"
+sidebar_label: "Ordenes"
 sidebar_position: 0
 ---
 
@@ -101,8 +101,8 @@ g. Emitir factura rápida: aparece en los detalles de la orden (no en el listado
 
 Zauru permite modificar el número de orden y la fecha de creación de una orden de venta existente sin afectar otros datos:
 
-1. Ir a **"Ventas"** > **"Órdenes"**.
-2. Hacer click sobre **"Editar Creación"** en la orden.
+1. Ir a **"Ventas"** > **"Ordenes"**.
+2. Hacer click sobre **"Editar Fecha de Creación"** en la orden.
 3. Modificar el número de orden y/o la fecha de creación.
 4. Presionar **"Actualizar Orden"**.
 
@@ -110,7 +110,7 @@ Zauru permite modificar el número de orden y la fecha de creación de una orden
 
 Para marcar una orden de venta como regalo:
 
-1. Ir a **"Ventas"** > **"Órdenes"**.
+1. Ir a **"Ventas"** > **"Ordenes"**.
 2. Hacer click sobre **"Regalar"** en la orden.
 
 Esto emite la orden como factura con un descuento del 100 %, es decir, con total cero.
@@ -127,8 +127,8 @@ Además de la exportación estándar, Zauru permite generar una exportación con
 
 Para consultar el historial de órdenes anuladas:
 
-1. Ir a **"Ventas"** > **"Órdenes"**.
-2. Seleccionar **"Órdenes Anuladas"**.
+1. Ir a **"Ventas"** > **"Ordenes"**.
+2. Seleccionar **"Ordenes anuladas"**.
 
 ## API (llamadas desde sistemas externos)
 
@@ -860,4 +860,3 @@ curl -v \
   -H "X-User-Token: XSDFKK09238487DLFS" \
   https://app.zauru.com/sales/orders/1/gift.json
 ```
-

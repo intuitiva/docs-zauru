@@ -1,6 +1,6 @@
 ---
-title: "Historial de Nominas de Empleado entre Fechas (Detallado)"
-sidebar_label: "Historial de Nominas de Empleado entre Fechas (Detallado)"
+title: "Pagos Detallados de Nóminas a Empleado entre Fechas"
+sidebar_label: "Pagos Detallados de Nóminas a Empleado entre Fechas"
 sidebar_position: 13
 ---
 
@@ -8,15 +8,15 @@ Cuando la duda no es el total sino un concepto en particular —por ejemplo, cu�
 
 Para ingresar al reporte:
 
-1. Ir a **"Nominas"**.
+1. Ir a "Planillas".
 2. Seleccionar **"Reportes"**.
-3. Seleccionar **"Historial de Nominas de Empleado entre Fechas (Detallado)"**.
+3. Seleccionar **"Pagos Detallados de Nóminas a Empleado entre Fechas"**.
 
-**Parametros**:
+**Parámetros**:
 
 <figure>
 
-![Pantalla del reporte Historial de Nominas de Empleado entre Fechas (Detallado) con filtros de empleado y rango de fechas](/img/reportes-de-nominas/historial-de-nominas-de-empleado-entre-fechas-detallado-1.png)
+![Reporte Pagos Detallados de Nóminas a Empleado entre Fechas con filtros de empleado y fechas](/img/reportes-de-nominas/historial-de-nominas-de-empleado-entre-fechas-detallado-1.png)
 
 <figcaption><a href="https://app.zauru.com/payroll/reports/employee_payroll_runs_detailed_payrolls_between_dates">{"https://app.zauru.com/payroll/reports/employee_payroll_runs_detailed_payrolls_between_dates"}</a></figcaption>
 </figure>
@@ -24,6 +24,6 @@ Para ingresar al reporte:
 - Empleado.
 - Rango de fechas.
 
-**Opcion de exportacion**: descarga en Excel (XLS).
+**Opción de exportación**: descarga en Excel (XLS).
 
 Así puede explicar con precisión, concepto por concepto, cómo se formó cada pago.

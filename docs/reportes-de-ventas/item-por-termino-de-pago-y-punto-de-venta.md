@@ -1,6 +1,6 @@
 ---
-title: "Ítem por Término de Pago y Punto de Venta"
-sidebar_label: "Ítem por Término de Pago y Punto de Venta"
+title: "Item por término de pago y agencia"
+sidebar_label: "Item por término de pago y agencia"
 sidebar_position: 23
 ---
 
@@ -10,7 +10,7 @@ Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
-3. Seleccionar "Ítem por Término de Pago y Punto de Venta".
+3. Seleccionar "Item por término de pago y agencia".
 4. Elegir el rango de fechas y el ítem a consultar.
 
 Incluye la opción de incluir/excluir IVA y notas de crédito.

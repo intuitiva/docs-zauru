@@ -1,15 +1,15 @@
 ---
-title: "Clientes con Números de Serie"
-sidebar_label: "Clientes con Series"
+title: "Clientes con números de serie"
+sidebar_label: "Clientes con números de serie"
 sidebar_position: 13
 ---
 
 Cuando un cliente llama y dice que el producto que le compró está fallando, lo primero es saber exactamente cuál equipo le vendió. Este tutorial le muestra cómo consultar los clientes que poseen números de serie y los números de serie que cada cliente tiene, para que identifique el producto en cuestión y le abra un caso de soporte en segundos.
 
-## Ver Clientes con Numeros de Serie
+## Consultar "Clientes con números de serie"
 
-1. Ir a **"Soporte"**.
-2. Seleccionar **"Clientes con #s de Serie"** (o acceder a `/support/clients_with_serials`).
+1. Ir a "Soporte".
+2. Seleccionar "Clientes con números de serie" (o acceder a `/support/clients_with_serials`).
 
 <figure>
 
@@ -21,14 +21,14 @@ Cuando un cliente llama y dice que el producto que le compró está fallando, lo
 Le aparecera un listado de clientes que tienen numeros de serie en su poder (es decir, productos con numero de serie que les fueron entregados). Para cada cliente se muestra:
 
 - **Nombre** del cliente
-- **Categoria** del cliente (Mayorista, Minorista, etc.)
+- **Categoría** del cliente (Mayorista, Minorista, etc.)
 - **Cantidad de series** que posee
 
 El listado tambien muestra el ID, el codigo, la referencia, el estado, el NIT, la direccion, el telefono y el correo del cliente.
 
 ## Ver Detalle de un Cliente y sus Numeros de Serie
 
-1. Haga click sobre **"Verificar"** (ojo) en el cliente deseado.
+1. Hacer clic en "Detalles" (icono de ojo) en la fila del cliente.
 
 <figure>
 
@@ -41,7 +41,7 @@ En la pagina de detalle encontrara:
 
 ### Datos del Cliente
 
-Informacion general del cliente: nombre, categoria, NIT, direccion, telefono, correo, etiquetas.
+Información general del cliente: nombre, categoría, NIT, dirección, teléfono, correo y "Proyectos".
 
 ### Numeros de Serie del Cliente
 
@@ -60,7 +60,7 @@ Desde el detalle del cliente, puede:
 ## Flujo de Trabajo Recomendado
 
 1. Un cliente llama reportando un problema con un producto.
-2. Busca al cliente en **"Clientes con #s de Serie"**.
+2. Busca al cliente en **"Clientes con números de serie"**.
 3. Identifica el numero de serie del producto que presenta el problema.
 4. Con el numero de serie identificado, abre **"Casos Abiertos"** y crea un caso nuevo; selecciona el cliente y escribe el numero de serie.
 5. Procede a llenar los datos del caso como se describe en **"Crear un Caso"**.

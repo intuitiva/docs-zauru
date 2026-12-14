@@ -1,6 +1,6 @@
 ---
-title: "Ordenes de Compra con Documentos Electronicos por Mes"
-sidebar_label: "Ordenes de Compra con Documentos Electronicos por Mes"
+title: "Transacciones de Ordenes de Compra con Almacenamiento Externo"
+sidebar_label: "Transacciones de Ordenes de Compra con Almacenamiento Externo"
 sidebar_position: 23
 ---
 
@@ -10,7 +10,7 @@ Para ingresar al reporte:
 
 1. Ir a "Compras".
 2. Seleccionar "Reportes".
-3. Seleccionar "Ordenes de Compra con Documentos Electronicos por Mes".
+3. Seleccionar "Transacciones de Ordenes de Compra con Almacenamiento Externo".
 4. Seleccionar el mes y año.
 
 Con esta lista podrá confirmar, mes a mes, qué órdenes ya cuentan con su documento electrónico.

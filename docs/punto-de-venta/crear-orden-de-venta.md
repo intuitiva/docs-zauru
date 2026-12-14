@@ -6,7 +6,7 @@ sidebar_position: 2
 
 Cuando un cliente reserva productos para recogerlos o pagarlos más tarde, la orden de venta aparta la mercadería sin facturar. También sirve cuando el cliente aún decide cantidades y usted quiere dejar el pedido anotado para cerrarlo después. Al guardar la orden, los productos almacenables quedan reservados para ese cliente. Los pasos para crear una nueva orden de venta desde el punto de venta son los siguientes:
 
-1. Ir a "Punto de Venta" (P.D.V.).
+1. Ir a "P.D.V.".
 2. Seleccionar "Nueva Orden".
 3. Seleccionar los productos que solicitó el cliente.
 
@@ -18,13 +18,13 @@ b. **Cliente**: seleccione un cliente existente o agregue uno nuevo.
 
 c. **Vendedor**: empleado que realiza la venta.
 
-d. **Código de barras**: escanee los códigos o escríbalos manualmente para agregar los productos a la orden.
+d. **Código**: escanee los códigos o escríbalos manualmente para agregar los productos a la orden.
 
 e. **Cantidad**: use "+" y "-" para agregar o quitar unidades del mismo producto.
 
-f. **Sujeto a impuestos**: seleccione si la orden se emitirá como factura o solo como recibo comprobante.
+f. **Sujeto a Impuestos**: seleccione si la orden se emitirá como factura o solo como recibo comprobante.
 
-El formulario también permite elegir el término de pago y las etiquetas de la orden.
+El formulario también permite elegir el "Término de Pago" y los "Proyectos" de la orden.
 
 <figure>
 
@@ -33,7 +33,7 @@ El formulario también permite elegir el término de pago y las etiquetas de la 
 <figcaption><a href="https://app.zauru.com/pos/sale_orders/new">{"https://app.zauru.com/pos/sale_orders/new"}</a></figcaption>
 </figure>
 
-Agregue los productos o servicios y la cantidad; defina si la orden registra impuestos o es solo recibo, y presione "Guardar" para emitirla.
+Agregue los productos o servicios y la cantidad; defina si la orden registra impuestos o es solo recibo, y seleccione "Guardar" para emitirla.
 
 <figure>
 
@@ -42,7 +42,7 @@ Agregue los productos o servicios y la cantidad; defina si la orden registra imp
 <figcaption><a href="https://app.zauru.com/pos/sale_orders/new">{"https://app.zauru.com/pos/sale_orders/new"}</a></figcaption>
 </figure>
 
-Al presionar "Guardar", la orden se genera automáticamente y los productos almacenables quedan reservados.
+Al seleccionar "Guardar", la orden se genera automáticamente y los productos almacenables quedan reservados.
 
 Después de crearla, todavía puede editarla para agregar o quitar productos, eliminarla o emitir la factura.
 
@@ -57,8 +57,8 @@ Después de crearla, todavía puede editarla para agregar o quitar productos, el
 
 Para ver las órdenes de venta pendientes:
 
-1. Ir a "P.D.V."
-2. Seleccionar "Órdenes".
+1. Ir a "P.D.V.".
+2. Seleccionar "Ordenes".
 
 Aparecerá un listado con las órdenes que cumplen estas condiciones:
 
@@ -69,15 +69,15 @@ Aparecerá un listado con las órdenes que cumplen estas condiciones:
 
 Puede filtrar por:
 
-a. **Etiquetas**: filtre por etiquetas asignadas.
+a. **Proyectos**: filtre por proyectos asignados.
 
 Desde el listado puede:
 
-a. **Ver detalle**: haga click sobre una orden para ver sus productos, precios y otros datos.
+a. **Detalles**: haga click sobre una orden para ver sus productos, precios y otros datos.
 
 b. **Editar**: modifique la orden para agregar o quitar productos. Vea "Editar una orden de venta".
 
-c. **Emitir factura**: convierta la orden en factura. Vea "Crear factura".
+c. **Emitir Factura**: convierta la orden en factura. Vea "Crear factura".
 
 d. **Imprimir**: use las plantillas de impresión configuradas.
 
@@ -89,9 +89,9 @@ f. **Cobrar**: registre el cobro si la orden ya fue emitida como factura.
 
 Para modificar una orden que aún no ha sido emitida como factura:
 
-1. En el listado de órdenes, localice la orden.
-2. Seleccione el icono "Editar".
-3. Puede modificar los siguientes campos:
+1. Localizar la orden en el listado de órdenes.
+2. Seleccionar el icono "Editar".
+3. Modificar los campos siguientes:
 
 a. **Referencia**: actualice la referencia.
 
@@ -101,13 +101,13 @@ c. **Vendedor**: cambie el vendedor.
 
 d. **Productos**: agregue o quite productos; modifique cantidades y precios.
 
-e. **Sujeto a impuestos**: cambie si genera factura o recibo.
+e. **Sujeto a Impuestos**: cambie si genera factura o recibo.
 
 f. **Descuento**: aplique un descuento global.
 
-g. **Etiquetas**: asigne o modifique etiquetas.
+g. **Proyectos**: asigne o modifique proyectos.
 
-4. Presione "Guardar" para actualizar la orden.
+4. Seleccionar "Guardar" para actualizar la orden.
 
 **Nota**: Si la orden ya fue emitida como factura, no se puede editar.
 
@@ -115,8 +115,8 @@ g. **Etiquetas**: asigne o modifique etiquetas.
 
 Para anular una orden:
 
-1. En el listado de órdenes, localice la orden.
-2. Presione "Anular".
+1. Localizar la orden en el listado de órdenes.
+2. Seleccionar "Anular".
 3. Confirme la anulación.
 
 **Importante**: No se puede anular una orden con envíos en tránsito asociados. Al anularla, los productos reservados se devuelven al inventario.

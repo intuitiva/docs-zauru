@@ -1,6 +1,6 @@
 ---
-title: "Variación entre Facturas y Envíos"
-sidebar_label: "Variación entre Facturas y Envíos"
+title: "Variaciones entre facturas y envíos"
+sidebar_label: "Variaciones entre facturas y envíos"
 sidebar_position: 74
 ---
 
@@ -10,6 +10,6 @@ Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
-3. Seleccionar "Variación entre Facturas y Envíos".
+3. Seleccionar "Variaciones entre facturas y envíos".
 
 Con esta comparativa puede detectar despachos pendientes o errores de facturación antes de que un cliente le reclame.

@@ -1,6 +1,6 @@
 ---
-title: "Grupos de Cuentas y Cuentas por Corrida de Nomina"
-sidebar_label: "Grupos de Cuentas y Cuentas por Corrida de Nomina"
+title: "Nómina por Cuentas y Grupos de Cuentas"
+sidebar_label: "Nómina por Cuentas y Grupos de Cuentas"
 sidebar_position: 9
 ---
 
@@ -8,16 +8,16 @@ Cuando llega el momento de cuadrar la contabilidad de una corrida, conviene ver 
 
 Para ingresar al reporte:
 
-1. Ir a **"Nominas"**.
+1. Ir a "Planillas".
 2. Seleccionar **"Reportes"**.
-3. Seleccionar **"Grupos de Cuentas y Cuentas por Corrida de Nomina"**.
+3. Seleccionar **"Nómina por Cuentas y Grupos de Cuentas"**.
 
-**Parametros**:
+**Parámetros**:
 
 - Corrida de nomina.
 - Ubicación.
 
-**Opcion de exportacion**: descarga en Excel (XLS).
+**Opción de exportación**: descarga en Excel (XLS).
 
 En el selector solo aparecen las corridas aprobadas.
 

@@ -1,6 +1,6 @@
 ---
-title: "Pagos Pendientes por Vendedor"
-sidebar_label: "Pagos Pendientes por Vendedor"
+title: "Pagos pendientes del vendedor"
+sidebar_label: "Pagos pendientes del vendedor"
 sidebar_position: 61
 ---
 
@@ -10,8 +10,8 @@ Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
-3. Seleccionar "Pagos Pendientes por Vendedor".
-4. Seleccionar el vendedor, el tipo de documento y, si lo desea, las etiquetas de cliente.
+3. Seleccionar "Pagos pendientes del vendedor".
+4. Seleccionar "Vendedor", "Tipo de Documento" y, si corresponde, "Etiquetas del Cliente".
 
 <figure>
 

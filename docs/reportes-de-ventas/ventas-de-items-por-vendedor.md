@@ -1,6 +1,6 @@
 ---
-title: "Ventas de Ítems por Vendedor"
-sidebar_label: "Ventas de Ítems por Vendedor"
+title: "Items vendidos por vendedor"
+sidebar_label: "Items vendidos por vendedor"
 sidebar_position: 27
 ---
 
@@ -10,7 +10,7 @@ Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
-3. Seleccionar "Ventas de Ítems por Vendedor".
+3. Seleccionar "Items vendidos por vendedor".
 
 Con este detalle puede ajustar metas y reconocer a los vendedores que destacan en cada producto.
 

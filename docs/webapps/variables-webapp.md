@@ -16,7 +16,7 @@ El listado de variables es el siguiente:
 
 ## Nueva variable para webapp
 
-Hay campos adicionales que pueden servir para tipificar el valor de la variable; los únicos campos obligatorios son nombre y clase.
+Hay campos adicionales que pueden servir para tipificar el valor de la variable; los únicos campos obligatorios son "Nombre" y "Clase".
 <figure>
 
 ![webapp vars new](/img/webapps/variables-webapp-2.png)

@@ -15,9 +15,9 @@ sidebar_position: 7
 
 En el siguiente ejemplo se muestra como anular el pago de una factura pagada, para después poder anular la factura. Los pasos son los siguientes:
 
-1. Ir a “ventas”.
+1. Ir a “Ventas”.
 2. Seleccionar “Facturas Pagadas”.
-3. Seleccionar “Verificar” (El ojo) para ver los detalles de la factura.
+3. Seleccionar “Detalles” (El ojo) para ver los detalles de la factura.
 
 <figure>
 
@@ -61,7 +61,7 @@ Ahora la factura ya no aparecerá como factura pagada, si no como factura no pag
 
 1. Ir a “Ventas”.
 2. Seleccionar “Facturas no Pagadas”.
-3. Click sobre “Eliminar” (Basurero)
+3. Click sobre “Destruirlo” (Basurero)
 
 <figure>
 
@@ -81,18 +81,18 @@ Le aparecerá un mensaje notificándole que la factura fue eliminada exitosament
 
 
 ## Facturas Anuladas
-Aca puede consultar el historial de las facturas anuladas, siempre y cuando no sean facturas electrónicas.
+Acá puede consultar el historial de las facturas anuladas, siempre y cuando no sean facturas electrónicas.
 
-1. Seleccionar "ventas"
-2. Seleccionar "Facturas no pagadas"
-3. Seleccionar "Facturas anuladas"
+1. Seleccionar “Ventas”
+2. Seleccionar “Facturas no Pagadas”
+3. Seleccionar “Facturas Anuladas”
 
 ## Pagos Anulados
-Aca puede consultar el historial de los pagos anulados, pueden sucitar por colocar mal el método de pago, cantidad que están pagando, etc.
+Acá puede consultar el historial de los pagos anulados, pueden sucitar por colocar mal el método de pago, cantidad que están pagando, etc.
 
-1. Seleccionar "ventas"
-2. Seleccionar "pagos"
-3. Seleccionar "pagos anulados"
+1. Seleccionar “Ventas”
+2. Seleccionar “Pagos”
+3. Seleccionar “Pagos Anulados”
 
 Listo. Con esto ya sabe cómo deshacer una factura junto con su pago, y dónde consultar el historial de facturas y pagos anulados. Si vuelve a equivocarse, bastará con repetir estos pasos para revertir la venta, la salida de mercadería de la bodega y las transacciones contables en cuestión de minutos.
 

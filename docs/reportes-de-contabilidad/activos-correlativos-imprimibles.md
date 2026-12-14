@@ -1,6 +1,6 @@
 ---
-title: "Activos Correlativos Imprimibles"
-sidebar_label: "Activos Correlativos Imprimibles"
+title: "Transacciones correlativas"
+sidebar_label: "Transacciones correlativas"
 sidebar_position: 24
 ---
 
@@ -17,13 +17,14 @@ Para ingresar a este reporte:
 
 1. Ir a "Contabilidad".
 2. Seleccionar "Reportes".
-3. Seleccionar "Activos Correlativos Imprimibles".
+3. Seleccionar "Transacciones correlativas".
 
-**Parametros**:
+**Parámetros**:
 
-- **Cuenta**: cuenta de activo.
-- **Prefijo**: serie o prefijo del numero de documento.
-- **Rango de numeros**: desde y hasta.
+- **Activos**: cuenta de activo.
+- **Prefijo**: serie o prefijo del número de documento.
+- **Desde**: inicio del rango de numeración.
+- **Hasta**: fin del rango de numeración.
 - **Nombre**: filtro por nombre de beneficiario.
 
 Con el reporte en pantalla puede revisar que su numeración esté completa y mandar a imprimir únicamente los documentos que necesita.

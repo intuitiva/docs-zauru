@@ -7,7 +7,7 @@ sidebar_position: 4
 Cuando sospecha que alguien más conoce su clave, recibe un aviso de seguridad o simplemente llegó el momento de renovarla por buenas prácticas, puede cambiarla usted mismo en menos de un minuto. Todo se hace desde su propio perfil, con los siguientes pasos:
 
 
-- Presionar el botón de "Editar perfil"
+- Presionar el botón de "Editar Perfil"
 
 <figure>
 
@@ -16,7 +16,7 @@ Cuando sospecha que alguien más conoce su clave, recibe un aviso de seguridad o
 <figcaption><a href="https://app.zauru.com/profile">{"https://app.zauru.com/profile"}</a></figcaption>
 </figure>
 
-- Presionar el botón de "Cambiar contraseña"
+- Presionar el botón de "Cambiar Contraseña"
 
 <figure>
 
@@ -25,9 +25,9 @@ Cuando sospecha que alguien más conoce su clave, recibe un aviso de seguridad o
 <figcaption><a href="https://app.zauru.com/profile/edit">{"https://app.zauru.com/profile/edit"}</a></figcaption>
 </figure>
 
--	Colocar antigua contraseña
--	Nueva contraseña
--	Confirmar nueva contraseña
+- Colocar "Antigua Contraseña"
+- Colocar "Nueva Contraseña"
+- Colocar "Confirmar Nueva Contraseña"
 
 <figure>
 

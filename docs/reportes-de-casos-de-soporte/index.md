@@ -1,6 +1,6 @@
 ---
-title: "Reportes de Casos de Soporte"
-sidebar_label: "Reportes de Casos de Soporte"
+title: "Reportes de Soporte"
+sidebar_label: "Reportes de Soporte"
 sidebar_position: 0
 ---
 
@@ -9,4 +9,4 @@ sidebar_position: 0
 ## Reportes
 
 - **[Cierre Diario](/reportes-de-casos-de-soporte/cierre-diario)**: Resume los casos cerrados en un día, agrupados por serie de numeración.
-- **[Cierre por Hora](/reportes-de-casos-de-soporte/cierre-por-hora)**: Muestra los casos cerrados dentro de una ventana de horas, para revisar las horas pico.
+- **[Cierre por horas](/reportes-de-casos-de-soporte/cierre-por-hora)**: muestra los casos cerrados dentro de un intervalo de horas.

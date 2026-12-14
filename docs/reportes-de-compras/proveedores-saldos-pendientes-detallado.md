@@ -1,6 +1,6 @@
 ---
-title: "Proveedores - Saldos Pendientes Detallado"
-sidebar_label: "Proveedores - Saldos Pendientes Detallado"
+title: "Detalle de pagos pendientes a proveedores"
+sidebar_label: "Detalle de pagos pendientes a proveedores"
 sidebar_position: 7
 ---
 
@@ -10,7 +10,7 @@ Para ingresar al reporte:
 
 1. Ir a "Compras".
 2. Seleccionar "Reportes".
-3. Seleccionar "Proveedores - Saldos Pendientes Detallado".
+3. Seleccionar "Detalle de pagos pendientes a proveedores".
 
 <figure>
 

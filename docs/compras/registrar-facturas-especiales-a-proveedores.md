@@ -20,7 +20,7 @@ A continuación, se detallan los pasos a seguir para configurar el término de p
 
 2.       Seleccionar Configuración.
 
-3.       Seleccionar Nuevo término de pago.
+3.       Seleccionar "Nuevo Término de Pago".
 
 <figure>
 
@@ -46,7 +46,7 @@ A continuación, se detallan los pasos a seguir para configurar la numeración a
 
 2.       Seleccionar Plantillas.
 
-3.       Seleccionar Nuevo número automático de documentos.
+3.       Seleccionar "Nuevo Número Automático de Documento".
 
 <figure>
 
@@ -75,8 +75,8 @@ A continuación llenar las casillas señaladas, con las cuentas que corresponden
 ## Creación de Facturas Especiales
 
 1.       Seleccionar Compras.
-2.       Seleccionar Ordenes de compra.
-3.       Seleccionar Nueva orden de compra.
+2.       Seleccionar "Ordenes de Compra".
+3.       Seleccionar "Nueva Orden de Compra".
 
 <figure>
 
@@ -98,7 +98,7 @@ A continuación llenar las casillas señaladas, con los datos que corresponde.
 <figcaption><a href="https://app.zauru.com/purchases/purchase_orders/new">{"https://app.zauru.com/purchases/purchase_orders/new"}</a></figcaption>
 </figure>
 
-4.       Si es compra de productos seleccionar la opción de __Detalle de ïtem__ y seleccionar el/los ítem(s) comprado(s), si es algún servicio, seleccionar la opción de __Detalle de cuentas__ y seleccionar la cuenta contable que implique el gasto realizado.
+4.       Si es compra de productos seleccionar la opción de __Detalle de Items__ y seleccionar el/los ítem(s) comprado(s), si es algún servicio, seleccionar la opción de __Detalle de Cuentas__ y seleccionar la cuenta contable que implique el gasto realizado.
 
 <figure>
 
@@ -107,7 +107,7 @@ A continuación llenar las casillas señaladas, con los datos que corresponde.
 <figcaption><a href="https://app.zauru.com/purchases/purchase_orders/new">{"https://app.zauru.com/purchases/purchase_orders/new"}</a></figcaption>
 </figure>
 
-5.       Desplazarse al final de la página y dar click en __Crear orden de compra.__
+5.       Desplazarse al final de la página y dar click en __Crear órden de compra.__
 
 ### Partidas generadas en las ordenes de compra
 

@@ -73,11 +73,11 @@ También puede exportar las facturas no pagadas a formato XLS usando la opción 
 
 Para convertir una orden de venta en factura:
 
-1. Ir a **"Ventas"** > **"Órdenes"**.
+1. Ir a **"Ventas"** > **"Ordenes"**.
 2. Localizar la orden que desea facturar.
 3. Hacer click sobre **"Emitir Factura"**.
 
-También puede usar la opción **"Emisión Rápida"** desde los detalles de la orden para emitir la factura inmediatamente con la fecha del día actual.
+También puede usar la opción **"Emitir Factura Rápido"** desde los detalles de la orden para emitir la factura inmediatamente con la fecha del día actual.
 
 ### Editar una factura (superficialmente)
 
@@ -95,7 +95,7 @@ Para realizar esta edición:
 1. Ir a **"Ventas"** > **"Facturas no Pagadas"** (o **"Facturas Pagadas"**).
 2. Hacer click sobre **"Editar"** (El lápiz) en la factura.
 3. Realizar los cambios necesarios.
-4. Presionar **"Actualizar Factura"**.
+4. Presionar "Actualizar factura".
 
 ### Impresión de Facturas
 
@@ -114,13 +114,13 @@ Zauru permite imprimir todas las facturas no pagadas en lote dentro de un rango 
 1. Ir a **"Ventas"** > **"Facturas no Pagadas"**.
 2. Seleccionar **"Imprimir Todas"**.
 3. Coloque el rango de fechas (Desde y Hasta).
-4. Presione **"Generar Impresión"**.
+4. Presione **"Generar PDF Facturas No Pagadas"**.
 
 El sistema procesará las facturas en segundo plano y podrá monitorear el progreso. Al finalizar, se generará un archivo PDF con todas las facturas.
 
 ### Reenviar Factura por Correo
 
-Si una factura fue emitida con almacenamiento externo (FEL), puede reenviar el correo electrónico al cliente desde la página de detalles de la factura usando la opción **"Reenviar Correo"**. Esta opción solo está disponible una vez por factura.
+Si una factura fue emitida con almacenamiento externo (FEL), puede reenviar el correo electrónico al cliente desde la página de detalles de la factura usando la opción **"Reenviar correo"**. Esta opción solo está disponible una vez por factura.
 
 ### Consultar Facturas Anuladas
 
@@ -171,14 +171,14 @@ Para acceder a la importación:
 
 ### Emisión Rápida de Factura
 
-Desde una orden de venta, puede emitir la factura rápidamente usando la opción **"Emisión Rápida"** (`issue_fast`). Esta opción genera la factura inmediatamente utilizando la fecha del día actual, sin necesidad de pasar por el formulario de creación de factura.
+Desde una orden de venta, puede emitir la factura rápidamente usando la opción **"Emitir Factura Rápido"** (`issue_fast`). Esta opción genera la factura inmediatamente utilizando la fecha del día actual, sin necesidad de pasar por el formulario de creación de factura.
 
 ### Consultar Respuesta Certificada de Almacenamiento Externo (FEL)
 
 Para facturas electrónicas emitidas con almacenamiento externo (FEL), Zauru permite consultar la respuesta certificada del servicio de almacenamiento:
 
 1. Ir a la página de detalles de la factura.
-2. Seleccionar la opción de **"Respuesta Certificada"** (`external_storage_certified_response`).
+2. Seleccionar la opción de **"Respuesta Certificada del Almacenaje Externo"** (`external_storage_certified_response`).
 
 La respuesta se mostrará en formato XML o JSON dependiendo del país de configuración. En Guatemala se utiliza el formato XML estándar de la SAT.
 
@@ -187,7 +187,7 @@ La respuesta se mostrará en formato XML o JSON dependiendo del país de configu
 De manera similar, para facturas electrónicas anuladas, puede consultar la respuesta certificada de anulación:
 
 1. Ir a la página de detalles de la factura anulada.
-2. Seleccionar la opción de **"Respuesta Certificada de Anulación"** (`external_storage_certified_response_for_voiding`).
+2. Seleccionar la opción de **"Respuesta Certificada del Almacenaje Externo de la Anulación"** (`external_storage_certified_response_for_voiding`).
 
 Esta funcionalidad también está disponible para notas de crédito electrónicas, tanto para su emisión como para su anulación.
 

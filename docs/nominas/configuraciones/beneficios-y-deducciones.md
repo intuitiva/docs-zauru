@@ -1,6 +1,6 @@
 ---
-title: "Beneficios y deducciones"
-sidebar_label: "Beneficios y deducciones"
+title: "Beneficios y Deducciones de Planilla"
+sidebar_label: "Beneficios y Deducciones"
 sidebar_position: 3
 ---
 
@@ -28,73 +28,73 @@ Cuando su lista ya es larga —IGSS, bonos, préstamos, viáticos—, estos filt
 - **Tiempo Fuera Personal**: beneficios/deducciones que aplican sobre pagos de tiempo fuera personal.
 - **Inactivos**: beneficios/deducciones desactivados.
 
-## Crear un beneficio o deduccion
+## Crear un beneficio o deducción
 
 1. Hacer clic en **"Nuevo Beneficio o Deducción de Planilla"**.
 2. Completar los campos:
 
 <figure>
 
-![Formulario de nuevo beneficio o deduccion](/img/nominas/configuraciones-de-nomina-5.png)
+![Formulario de nuevo beneficio o deducción](/img/nominas/configuraciones-de-nomina-5.png)
 
 <figcaption><a href="https://app.zauru.com/payroll/settings/payroll_benefits_deductions/new">{"https://app.zauru.com/payroll/settings/payroll_benefits_deductions/new"}</a></figcaption>
 </figure>
 
 ### Datos generales
 
-- **Activa**: marcar para que el beneficio o deducción esté disponible.
-- **Aplica a**: seleccionar el ámbito: **Planillas en ciclos normales**, **Planillas fuera de ciclo** o **Tiempo Fuera Personal**. La inactividad no se elige aquí: se controla con la opción **Activa**.
-- **Nombre**: nombre del beneficio o deduccion (ej. "Prestamo personal", "Bono de productividad", "IGSS laboral").
-- **Aplicar si el salario es mayor o igual a**: umbral de salario minimo para que aplique. Dejar en blanco para que aplique siempre.
-- **Aplicar si los dias por semana con destajo bonificado son**: condicion para empleados por destajo, basada en la cantidad de dias con destajo que incluyen bonificacion.
+- **¿Activa?**: marcar para que el beneficio o deducción esté disponible.
+- **Aplica a**: seleccionar el ámbito: **Planillas en ciclos normales**, **Planillas fuera de ciclo** o **Tiempo Fuera Personal**. La inactividad no se elige aquí: se controla con la opción **¿Activa?**.
+- **Nombre**: nombre del beneficio o deducción (ej. "Prestamo personal", "Bono de productividad", "IGSS laboral").
+- **Aplicar si el salario es mayor o igual a**: umbral de salario mínimo para que aplique. Dejar en blanco para que aplique siempre.
+- **Aplicar cuando al cantidad días por semana con Destajos con Bono es**: condición para empleados por destajo, basada en la cantidad de días con destajo que incluyen bonificación.
 
-### Ciclo fuera de nomina
+### Ciclo fuera de nómina
 
-Si el beneficio/deduccion aplica fuera de ciclo, configurar el mes de inicio del ciclo:
+Si el beneficio o deducción aplica fuera de ciclo, configurar el mes de inicio del ciclo:
 
-- **Mes de inicio de ciclo anual**: seleccionar el mes (1-12).
-- **Mes de inicio de ciclo semestral**: seleccionar el mes (1-6).
-- **Mes de inicio de ciclo trimestral**: seleccionar el mes (1-3).
-- **Mes de inicio de ciclo bimestral**: seleccionar el mes (1-2).
+- **Ciclo ANUAL empieza en el mes de**: seleccionar el mes (1-12).
+- **Ciclo SEMESTRAL empieza el mes de**: seleccionar el mes (1-6).
+- **Ciclo TRIMESTRAL empieza en el mes de**: seleccionar el mes (1-3).
+- **Ciclo BIMENSUAL empieza en el mes de**: seleccionar el mes (1-2).
 
-### Configuracion del empleado
+### Configuración del empleado
 
-- **Porcentaje empleado**: porcentaje del salario que se suma (positivo) o resta (negativo) al empleado.
-- **Incluir horas extra en el calculo**: si se marca, el porcentaje se calcula sobre salario + horas extra.
-- **Incluir comisiones en el calculo**: si se marca, el porcentaje se calcula sobre salario + comisiones.
-- **Monto empleado**: monto fijo que se suma o resta al empleado.
-- **Formula empleado**: formula personalizada para calcular el monto del empleado.
-- **Monto flexible empleado**: casilla de verificacion. Si se marca, el monto del empleado es editable manualmente en cada nomina (campo abierto en la nomina). El formulario lo muestra correctamente como una casilla (si/no), no como un campo numerico.
-- **Cuenta empleado**: cuenta contable asociada al movimiento del empleado.
+- **Porcentaje del Empleado**: porcentaje del salario que se suma (positivo) o resta (negativo) al empleado.
+- **Incluir Horas Extras en el Cálculo**: si se marca, el porcentaje se calcula sobre salario + horas extra.
+- **Incluir Comisiones de Ventas en el Cálculo**: si se marca, el porcentaje se calcula sobre salario + comisiones.
+- **Monto del Empleado**: monto fijo que se suma o resta al empleado.
+- **Fórmula para calcular el monto del Empleado**: fórmula personalizada para calcular el monto del empleado.
+- **Monto Flexible**: casilla de verificación. Si se marca, el monto del empleado es editable manualmente en cada nómina (campo abierto en la nómina). El formulario lo muestra correctamente como una casilla (sí/no), no como un campo numérico.
+- **Deducción del Empleado en Cuenta**: cuenta contable asociada al movimiento del empleado.
 
-### Configuracion de la entidad
+### Configuración de la entidad
 
-- **Porcentaje entidad**: porcentaje del salario que la empresa aporta (ej. cuota patronal).
-- **Monto entidad**: monto fijo que la empresa aporta.
-- **Formula entidad**: formula personalizada para calcular el monto de la entidad.
-- **Cuenta origen entidad**: cuenta contable desde donde sale el dinero.
-- **Cuenta destino entidad**: cuenta contable hacia donde va el dinero.
+- **Porcentaje de la Entidad**: porcentaje del salario que la empresa aporta (ej. cuota patronal).
+- **Monto de la Entidad**: monto fijo que la empresa aporta.
+- **Fórmula para calcular el monto de la Entidad**: fórmula personalizada para calcular el monto de la entidad.
+- **Deducción de la Entidad en Cuenta DESDE**: cuenta contable desde donde sale el dinero.
+- **Deducción de la Entidad en Cuenta HACIA**: cuenta contable hacia donde va el dinero.
 
-### Terminacion de contrato
+### Terminación de contrato
 
-- **Aplica al calculo de liquidacion**: si se marca, este beneficio/deduccion se incluye en el calculo de liquidacion por despido o renuncia.
+- **Aplica para el cálculo de indemnización**: si se marca, este beneficio o deducción se incluye en el cálculo de indemnización por despido o renuncia.
 
 3. Hacer clic en **"Crear Beneficio o Deducción de Planilla"**.
 
-## Editar un beneficio o deduccion
+## Editar un beneficio o deducción
 
 1. En el listado, hacer clic en el ID del registro (o en el icono del ojo) para abrir el detalle.
 2. Hacer clic en **"Editar"**.
 3. Modificar los campos necesarios.
 4. Hacer clic en **"Actualizar Beneficio o Deducción de Planilla"**.
 
-## Borrar un beneficio o deduccion
+## Borrar un beneficio o deducción
 
-En el detalle, hacer clic en **"Borrar"**. Solo se pueden borrar los beneficios/deducciones que no estén asignados a ningún puesto de trabajo ni se hayan usado en nóminas; el icono de borrar aparece únicamente en esos casos.
+En el detalle, hacer clic en **"Destruirlo"**. Solo se pueden borrar los beneficios/deducciones que no estén asignados a ningún puesto de trabajo ni se hayan usado en nóminas; el icono de borrar aparece únicamente en esos casos.
 
-## Formulas
+## Fórmulas
 
-Si el cálculo que necesita no cabe en un porcentaje ni en un monto fijo, una fórmula personalizada puede resolverlo. Las fórmulas permiten cálculos personalizados para beneficios y deducciones. Se escriben usando la sintaxis de formulas del sistema. Las formulas se configuran en el modulo de configuracion general del sistema, no en el modulo de nominas. Al crear un beneficio/deduccion, se puede seleccionar una formula existente.
+Si el cálculo que necesita no cabe en un porcentaje ni en un monto fijo, una fórmula personalizada puede resolverlo. Las fórmulas permiten cálculos personalizados para beneficios y deducciones. Se escriben usando la sintaxis de fórmulas del sistema. Las fórmulas se configuran en el módulo de configuración general del sistema, no en el módulo de nóminas. Al crear un beneficio o deducción, se puede seleccionar una fórmula existente.
 
 Con sus beneficios y deducciones configurados, cada nómina los aplicará sola, tanto al empleado como a la empresa. El siguiente paso natural es asignarlos a sus puestos de trabajo, para que cada contrato nuevo los herede sin trabajo extra.
 
@@ -179,7 +179,7 @@ Esto devolverá un JSON similar a este:
 ]
 ```
 
-### Ver un beneficio o deduccion
+### Ver un beneficio o deducción
 
 ```bash
 curl -v \
@@ -225,7 +225,7 @@ Esto devolverá un JSON similar a este:
 }
 ```
 
-### Obtener estructura para crear un beneficio o deduccion
+### Obtener estructura para crear un beneficio o deducción
 
 ```bash
 curl -v \
@@ -271,7 +271,7 @@ Esto devolverá un JSON similar a este:
 }
 ```
 
-### Obtener estructura para editar un beneficio o deduccion
+### Obtener estructura para editar un beneficio o deducción
 
 ```bash
 curl -v \
@@ -317,7 +317,7 @@ Esto devolverá un JSON similar a este:
 }
 ```
 
-### Crear un beneficio o deduccion
+### Crear un beneficio o deducción
 
 ```bash
 curl -v \
@@ -376,7 +376,7 @@ Esto devolverá un JSON similar a este:
 }
 ```
 
-### Actualizar un beneficio o deduccion
+### Actualizar un beneficio o deducción
 
 ```bash
 curl -v \
@@ -429,7 +429,7 @@ Esto devolverá un JSON similar a este:
 }
 ```
 
-### Borrar un beneficio o deduccion
+### Borrar un beneficio o deducción
 
 ```bash
 curl -v \
@@ -441,4 +441,4 @@ curl -v \
   https://app.zauru.com/payroll/settings/payroll_benefits_deductions/1.json
 ```
 
-En caso de exito, retorna un codigo HTTP `204 No Content` (sin cuerpo).
+En caso de éxito, retorna un código HTTP `204 No Content` (sin cuerpo).

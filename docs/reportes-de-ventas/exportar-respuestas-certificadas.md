@@ -1,6 +1,6 @@
 ---
-title: "Exportar Respuestas Certificadas"
-sidebar_label: "Exportar Respuestas Certificadas"
+title: "Exportar respuestas certificadas"
+sidebar_label: "Exportar respuestas certificadas"
 sidebar_position: 50
 ---
 
@@ -10,7 +10,7 @@ Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
-3. Seleccionar "Exportar Respuestas Certificadas".
+3. Seleccionar "Exportar respuestas certificadas".
 4. Seleccionar el rango de fechas.
 
 La opción para incluir notas de crédito viene marcada por defecto; puede desmarcarla si solo desea las facturas.

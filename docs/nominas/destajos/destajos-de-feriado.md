@@ -1,15 +1,15 @@
 ---
-title: "Destajos de feriado"
-sidebar_label: "Destajos de feriado"
+title: "Destajos de asueto"
+sidebar_label: "Destajos de asueto"
 sidebar_position: 5
 ---
 
-Cuando la cuadrilla trabaja un día feriado, no hace falta registrar el destajo empleado por empleado. Esta función genera el destajo del día de asueto a partir del trabajo de la semana anterior y lo deja en "Destajos no pagados".
+Cuando la cuadrilla trabaja un día feriado, no hace falta registrar el destajo empleado por empleado. Esta función genera el destajo del día de asueto a partir del trabajo de la semana anterior y lo deja en "Destajos no Pagados".
 
 Para crear un destajo de feriado:
 
-1. Ir a **"Nominas"**.
-2. Seleccionar **"Destajos no pagados"**.
+1. Ir a **"Planillas"**.
+2. Seleccionar **"Destajos no Pagados"**.
 3. Hacer clic en **"Nuevo destajo de asueto"**.
 
 <figure>
@@ -36,7 +36,7 @@ El sistema genera un destajo con fecha del día del asueto para los empleados de
 2. Obtiene el salario por hora del contrato de trabajo de tipo destajo del empleado.
 3. Multiplica el mayor de los dos valores por las horas del asueto.
 
-El destajo resultante queda en "Destajos no pagados", con el nombre del tipo de destajo en las notas y un empleado asalariado de la agencia como supervisor.
+El destajo resultante queda en "Destajos no Pagados", con el nombre del tipo de destajo en las notas y un empleado asalariado de la agencia como supervisor.
 
 ## API (llamadas desde sistemas externos)
 

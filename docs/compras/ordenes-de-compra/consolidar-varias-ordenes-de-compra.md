@@ -25,7 +25,7 @@ a. Coloque el nombre de la consolidación; en el ejemplo, "Importaciones de Agos
 
 b. Seleccione las órdenes de compra a consolidar; solo aparecen las órdenes autorizadas y aún no recibidas.
 
-c. Presione "Crear Consolidado".
+c. Presione "Crear consolidado".
 
 <figure>
 
@@ -66,7 +66,7 @@ Los pasos para crear un consolidado de factura especial son:
 
 1. Ir a "Compras".
 2. Seleccionar "Consolidados".
-3. Seleccionar "Nuevo Consolidado para Factura Especial".
+3. Seleccionar "Nuevo consolidado para factura especial".
 
 <figure>
 
@@ -85,7 +85,7 @@ b. Seleccione las órdenes de compra a consolidar. A diferencia del consolidado 
 
 c. El sistema usa automáticamente el ítem configurado en las variables de compras (`item_for_consolidates`) y el término de pago de facturas especiales.
 
-d. Presione "Crear Consolidado".
+d. Presione "Crear consolidado".
 
 <figure>
 
@@ -102,7 +102,7 @@ Aparecerá un mensaje de éxito. Desde este consolidado podrá emitir la factura
 
 Para utilizar los consolidados de facturas especiales, debe tener configurado:
 
-1. Un término de pago con la opción "Forzar precio sin impuestos" (`force_price_without_taxes`) activada.
+1. Un término de pago con la opción "Forzar que los precios no incluyan impuestos" (`force_price_without_taxes`) activada.
 2. Un ítem para consolidados configurado en las variables del módulo de Compras (`item_for_consolidates`).
 3. Numeración automática de documentos para facturas especiales (FEL).
 

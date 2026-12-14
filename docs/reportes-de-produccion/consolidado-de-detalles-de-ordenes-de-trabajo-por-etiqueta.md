@@ -8,10 +8,10 @@ sidebar_position: 5
 
 Para generar este reporte:
 
-1. Ir a **"Produccion"** > **"Reportes"**.
+1. Ir a **"Producción"** > **"Reportes"**.
 2. Seleccionar **"Consolidado de Detalles de Ordenes de Trabajo por Etiqueta"**.
-3. En el formulario del reporte, seleccione la etiqueta que desea analizar.
-4. Presione **"Cambiar"**.
+3. Seleccionar el "Proyecto" que se desea consultar.
+4. Presionar "Cambiar".
 
 <figure>
 
@@ -20,7 +20,7 @@ Para generar este reporte:
 <figcaption><a href="https://app.zauru.com/production/reports/consolidated_work_order_details_by_tag">{"https://app.zauru.com/production/reports/consolidated_work_order_details_by_tag"}</a></figcaption>
 </figure>
 
-El reporte muestra por cada etiqueta:
+El reporte muestra para el proyecto seleccionado:
 
 - Items o paquetes consumidos y su cantidad.
 - Costos unitarios y totales de los consumos, con y sin IVA.
@@ -31,4 +31,4 @@ El reporte muestra por cada etiqueta:
 
 Este reporte es util para analizar la rentabilidad de proyectos, departamentos o cualquier agrupacion definida por etiquetas.
 
-Puede exportar el reporte a Excel presionando el boton **"Exportar a XLS"**.
+Puede exportar el reporte a Excel presionando el botón **"Exportar a Excel"**.

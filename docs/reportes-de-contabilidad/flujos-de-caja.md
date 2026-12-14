@@ -21,19 +21,18 @@ El flujo de caja lo localizamos en:
 
 El reporte muestra los movimientos de efectivo del mes, partiendo de la utilidad neta y ajustando por cambios en cuentas por cobrar, cuentas por pagar y otras cuentas patrimoniales.
 
-**Parametros**:
+**Parámetros**:
 
-- **Ano**: año del flujo.
-- **Mes**: permite ver el flujo acumulado hasta ese mes.
+- **Mes**: selecciona el mes y el año del flujo; permite ver el flujo acumulado hasta ese mes.
 
 **Estructura del reporte**:
 
-1. Utilidad neta del mes.
-2. Cambios en cuentas por cobrar (activos no liquidos).
-3. Cambios en cuentas por pagar (pasivos no liquidos).
-4. Cambios en cuentas de capital.
-5. Flujo de efectivo neto.
-6. Cambios en cuentas liquidas de activo y pasivo.
-7. Flujo de efectivo acumulado.
+1. **Utilidad Neta** del mes.
+2. **Cambios en Cuentas por Cobrar** (**Activos no Corrientes**).
+3. **Cambios en Cuentas por Pagar** (**Pasivos no Corrientes**).
+4. **Cambios en Capital**.
+5. **Flujo de Caja** neto.
+6. **Cambios en Cuentas Corrientes** (**Activos Corrientes y Pasivos Corrientes**).
+7. **Flujo de Caja Acumulado**.
 
 Con este reporte puede anticipar cómo estará su efectivo al cierre del mes y tomar decisiones con calma antes de que las cuentas lo tomen por sorpresa.

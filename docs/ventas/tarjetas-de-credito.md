@@ -12,7 +12,7 @@ Antes de poder agregar una tarjeta de crédito a un cliente, se debe contar con 
 
 1. El cliente debe tener configurada su **dirección** (`address_line_1`).
 2. El cliente debe tener configurado el **país**.
-3. Debe existir al menos una **configuración de gateway** activa (vea el tutorial de "Configuraciones de Gateway/Pasarela de Pago").
+3. Debe existir al menos una **configuración de gateway** activa (vea el tutorial de "Pasarelas de Pago").
 4. El gateway configurado debe tener habilitada la opción de **tokenización**.
 
 ## Agregar una Tarjeta de Crédito al Cliente (tokenizarla)
@@ -21,8 +21,8 @@ Los pasos para agregar una tarjeta de crédito a un cliente son los siguientes:
 
 1. Ir a **"Ventas"**.
 2. Seleccionar **"Clientes"**.
-3. Seleccionar el cliente al que desea agregar la tarjeta de crédito haciendo click sobre **"Verificar"** (El ojo).
-4. En la página de detalles del cliente, busque la sección de **"Tarjetas de Crédito"** y presione **"Nueva Tarjeta de Crédito"**.
+3. Seleccionar el cliente al que desea agregar la tarjeta de crédito haciendo click sobre **"Detalles"** (El ojo).
+4. En la página de detalles del cliente, busque la sección de **"Tarjetas de Crédito Asociadas"** y presione **"Asociar Tarjeta"**.
 
 <figure>
 
@@ -33,21 +33,21 @@ Los pasos para agregar una tarjeta de crédito a un cliente son los siguientes:
 
 Le aparecerán las opciones para agregar una nueva tarjeta de crédito. Los campos que debe llenar son los siguientes:
 
-a. **Gateway**: Seleccione la configuración de gateway/pasarela de pago a través de la cual se procesará la tarjeta.
+a. **Pasarela de Pagos**: Seleccione la configuración de gateway/pasarela de pago a través de la cual se procesará la tarjeta.
 
-b. **Nombre del tarjetahabiente**: Coloque el nombre que aparece en la tarjeta.
+b. **Titular de la Tarjeta**: Coloque el nombre que aparece en la tarjeta.
 
-c. **Número de tarjeta (PAN)**: Coloque el número de la tarjeta de crédito.
+c. **Número de Tarjeta**: Coloque el número de la tarjeta de crédito.
 
-d. **CVV**: Coloque el código de seguridad de 3 o 4 dígitos.
+d. **Código de Verificación de la Tarjeta (CVV)**: Coloque el código de seguridad de 3 o 4 dígitos.
 
 e. **Mes de vencimiento**: Seleccione el mes de vencimiento de la tarjeta.
 
 f. **Año de vencimiento**: Seleccione el año de vencimiento de la tarjeta.
 
-g. **Predeterminada**: Marque esta opción si desea que esta tarjeta sea la predeterminada para el cliente. Si es la primera tarjeta del cliente, se marcará automáticamente.
+g. **¿Es Predefinido?**: Marque esta opción si desea que esta tarjeta sea la predeterminada para el cliente. Si es la primera tarjeta del cliente, se marcará automáticamente.
 
-Para guardar presione **"Crear Tarjeta de Crédito"**.
+Para guardar presione **"Crear tarjeta de crédito"**.
 
 <figure>
 
@@ -66,8 +66,8 @@ Para ver los detalles de una tarjeta de crédito:
 
 1. Ir a **"Ventas"**.
 2. Seleccionar **"Clientes"**.
-3. Seleccionar el cliente y hacer click sobre **"Verificar"** (El ojo).
-4. En la sección de **"Tarjetas de Crédito"**, haga click sobre la tarjeta que desea ver.
+3. Seleccionar el cliente y hacer click sobre **"Detalles"** (El ojo).
+4. En la sección de **"Tarjetas de Crédito Asociadas"**, haga click sobre la tarjeta que desea ver.
 
 En la página de detalles de la tarjeta podrá ver:
 - Los últimos 4 dígitos de la tarjeta.
@@ -89,8 +89,8 @@ Si desea desactivar una tarjeta de crédito (no se elimina permanentemente, solo
 
 1. Ir a **"Ventas"**.
 2. Seleccionar **"Clientes"**.
-3. Seleccionar el cliente y hacer click sobre **"Verificar"** (El ojo).
-4. En la sección de **"Tarjetas de Crédito"**, haga click sobre la tarjeta que desea desactivar.
+3. Seleccionar el cliente y hacer click sobre **"Detalles"** (El ojo).
+4. En la sección de **"Tarjetas de Crédito Asociadas"**, haga click sobre la tarjeta que desea desactivar.
 5. En la página de detalles de la tarjeta, presione **"Destruirlo"** en la parte inferior.
 
 La tarjeta será desactivada (soft-delete) y ya no estará disponible para realizar pagos.

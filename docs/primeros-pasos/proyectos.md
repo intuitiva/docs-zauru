@@ -11,9 +11,9 @@ Si su negocio trabaja con proyectos — una constructora con varias obras, una d
 Antes de crear los proyectos, conviene pensar en las categorías que los agruparán, para que la estructura tenga lógica desde el inicio. Las Categorías de proyectos son contenedores que agrupan proyectos relacionados y pueden tener subcategorías, formando una jerarquía. Los pasos para crear una nueva Categoría de proyecto son:
 
 1. Ir a "Configuraciones".
-2. Seleccionar "proyectos".
-3. Seleccionar la pestaña "Categorías de proyectos".
-4. Seleccionar "Nueva Categoría de proyecto".
+2. Seleccionar "Proyectos".
+3. Seleccionar la pestaña "Grupos de Proyectos".
+4. Seleccionar "Nuevo Grupo de Proyectos".
 
 <figure>
 
@@ -36,7 +36,7 @@ e. Puede adjuntar una imagen a la categoría.
 
 f. Puede adjuntar un archivo PDF a la categoría.
 
-Para guardar los cambios presione "Crear Categoría de proyecto".
+Para guardar los cambios presione "Crear grupo de proyectos".
 
 <figure>
 
@@ -61,8 +61,8 @@ Le deberá aparecer un mensaje de éxito en la pantalla indicándole que la cate
 Zauru le permite duplicar una categoría de proyecto existente, incluyendo todas sus subcategorías hijas. La forma de duplicar una categoría de proyecto es:
 
 1. Ir a "Configuraciones".
-2. Seleccionar "proyectos".
-3. Seleccionar la pestaña "Categorías de proyectos".
+2. Seleccionar "Proyectos".
+3. Seleccionar la pestaña "Grupos de Proyectos".
 4. Hacer click en "Duplicar" sobre la categoría que desea duplicar.
 
 <figure>
@@ -80,8 +80,8 @@ Zauru le permite visualizar la jerarquía completa de sus categorías de proyect
 
 1. Ir a "Configuraciones".
 2. Seleccionar "Proyectos".
-3. Seleccionar la pestaña "Categorías de Proyectos".
-4. Hacer click en "Gráfico" sobre la categoría raíz que desea visualizar.
+3. Seleccionar la pestaña "Grupos de Proyectos".
+4. Hacer click en "Diagrama de la categoría del proyecto" sobre la categoría raíz que desea visualizar.
 
 <figure>
 
@@ -101,7 +101,7 @@ Cuando ya tenga sus categorías, crear los proyectos es cuestión de minutos; lu
 1. Ir a "Configuraciones".
 2. Seleccionar "Proyectos".
 3. Seleccionar la pestaña "Proyectos".
-4. Seleccionar "Nueva Proyecto".
+4. Seleccionar "Nuevo Proyecto".
 
 <figure>
 
@@ -124,7 +124,7 @@ e. Puede adjuntar una imagen al proyecto.
 
 f. Puede adjuntar un archivo PDF al proyecto.
 
-Para guardar los cambios presione "Crear Proyecto".
+Para guardar los cambios presione "Crear proyecto".
 
 <figure>
 

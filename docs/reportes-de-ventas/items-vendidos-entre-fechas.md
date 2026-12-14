@@ -1,6 +1,6 @@
 ---
-title: "Ítems Vendidos entre Fechas"
-sidebar_label: "Ítems Vendidos entre Fechas"
+title: "Items vendidos entre fechas"
+sidebar_label: "Items vendidos entre fechas"
 sidebar_position: 25
 ---
 
@@ -10,7 +10,7 @@ Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
-3. Seleccionar "Ítems Vendidos entre Fechas".
+3. Seleccionar "Items vendidos entre fechas".
 4. Seleccionar el rango de fechas.
 
 Con este detalle podrá presentar números sólidos en sus reuniones y detectar de qué productos viene realmente la ganancia.

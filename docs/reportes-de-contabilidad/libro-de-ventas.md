@@ -19,23 +19,23 @@ El libro de ventas lo ubicamos en:
 <figcaption><a href="https://app.zauru.com/accounting/reports/sales_ledger">{"https://app.zauru.com/accounting/reports/sales_ledger"}</a></figcaption>
 </figure>
 
-El libro de ventas es un reporte fiscal que lista todas las facturas de venta emitidas en un mes. Es esencial para la declaracion de impuestos.
+El libro de ventas es un reporte fiscal que lista todas las facturas de venta emitidas en un mes. Es esencial para la declaración de impuestos.
 
-**Parametros**:
+**Parámetros**:
 
-- **Mes y año**: mes a reportar.
-- **Agencia** (opcional): filtrar por agencia especifica. Al ingresar se muestra la primera agencia de punto de venta; elija la opcion de todas para incluir todas las agencias.
+- **Mes**: mes a reportar.
+- **Agencia** (opcional): filtrar por una agencia específica. Al ingresar se muestra la primera agencia de punto de venta; elija la opción "Todos" para incluir todas las agencias.
 
-**Informacion mostrada por factura**:
+**Información mostrada por factura**:
 
-- Numero de factura y serie.
-- NIT del cliente.
-- Nombre del cliente.
-- Monto de bienes (productos).
-- Monto de servicios.
-- Exportaciones.
+- Número de documento y serie.
+- NIT del contribuyente.
+- Nombre del contribuyente.
+- Venta de productos.
+- Venta de servicios.
+- Ventas de exportación.
 - Ventas exentas.
-- IVA de debito fiscal.
+- IVA de débito fiscal.
 - Otros impuestos.
 - Total.
 

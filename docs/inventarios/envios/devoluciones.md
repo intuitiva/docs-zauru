@@ -13,7 +13,7 @@ Los pasos para devolver una entrega son:
 1. Ir a "Inventarios".
 2. Seleccionar "Entregas".
 3. Abrir la entrega que desea devolver.
-4. Seleccionar la opción de devolver.
+4. Seleccionar "Destruirlo".
 
 <figure>
 
@@ -26,7 +26,7 @@ Al devolver una entrega:
 
 - Las existencias entregadas desaparecen de la bodega destino.
 - Los productos regresan a la bodega origen.
-- El envío pasa a la pestaña "Entregas Devueltas".
+- El envío pasa a la vista "Entregas Devueltas".
 - Los envíos devueltos no se pueden recuperar.
 
 Si el envío tenía documento electrónico emitido, consulte la "Respuesta Certificada del Almacenaje Externo de la Anulación" antes de anular el documento en el sistema de facturación electrónica.

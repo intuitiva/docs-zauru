@@ -1,6 +1,6 @@
 ---
-title: "Gestión de sincronizaciones WooCommerce"
-sidebar_label: "Gestión de sincronizaciones WooCommerce"
+title: "Sincronizadores de Items en Woocommerce"
+sidebar_label: "Sincronizadores de Items en Woocommerce"
 sidebar_position: 10
 ---
 
@@ -25,9 +25,9 @@ La vista principal muestra todas las configuraciones de sincronización de la en
 
 Para crear una nueva configuración de sincronización:
 
-1. Ir a la vista de sincronizaciones
-2. Seleccionar "Nueva sincronización"
-3. Llenar el formulario con los parámetros de conexión
+1. Ir a "e-commerce" y seleccionar "Sincronizadores de Items en Woocommerce".
+2. Seleccionar "Nuevo Sincronizador de Items en Woocommerce".
+3. Completar el formulario con los parámetros de conexión.
 
 <figure>
 

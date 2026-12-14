@@ -1,6 +1,6 @@
 ---
-title: "Registro de Clientes entre Meses"
-sidebar_label: "Registro de Clientes entre Meses"
+title: "Estado de Cuenta del Cliente"
+sidebar_label: "Estado de Cuenta del Cliente"
 sidebar_position: 38
 ---
 
@@ -10,7 +10,7 @@ Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
-3. Seleccionar "Registro de Clientes entre Meses".
+3. Seleccionar "Estado de Cuenta del Cliente".
 4. Seleccionar el cliente, el mes, el año y la cantidad de meses a consultar.
 
 <figure>

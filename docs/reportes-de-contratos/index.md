@@ -9,6 +9,6 @@ sidebar_position: 0
 ## Reportes
 
 - **[Estado Consolidado de Contratos Activos](/reportes-de-contratos/estado-consolidado-de-contratos-activos)**: Resume el estado de cada contrato activo: cuotas por generar y montos pendientes de facturar.
-- **[Contratos con Generación Pendiente](/reportes-de-contratos/contratos-con-generacion-pendiente)**: Identifica los contratos con cuotas que debieron generarse y siguen pendientes.
-- **[Contratos por Vencer](/reportes-de-contratos/contratos-por-vencer)**: Muestra los contratos próximos a completar su cantidad de cuotas en el período elegido.
-- **[Contratos Pendientes de Cierre](/reportes-de-contratos/contratos-pendientes-de-cierre)**: Lista los contratos que cumplieron todas sus cuotas pero siguen activos.
+- **[Contratos Pendientes de Generarse](/reportes-de-contratos/contratos-con-generacion-pendiente)**: identifica los contratos con cuotas que debieron generarse y siguen pendientes.
+- **[Contratos por vencer](/reportes-de-contratos/contratos-por-vencer)**: muestra los contratos próximos a completar su cantidad de cuotas en el período elegido.
+- **[Contracts overdue for automatic close](/reportes-de-contratos/contratos-pendientes-de-cierre)**: lista los contratos que cumplieron todas sus cuotas pero siguen activos.

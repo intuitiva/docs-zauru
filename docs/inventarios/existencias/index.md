@@ -4,7 +4,7 @@ sidebar_label: "Existencias"
 sidebar_position: 0
 ---
 
-La pantalla "Existencias" muestra cuánto producto hay en cada bodega: lo que está disponible, lo que está por ingresar y lo que está reservado para egresar. Tiene dos pestañas, "Existencias de ítems" y "Existencias de paquetes"; la segunda aparece solo si la entidad tiene al menos un paquete creado.
+La pantalla "Existencias" muestra cuánto producto hay en cada bodega: lo que está disponible, lo que está por ingresar y lo que está reservado para egresar. Tiene dos pestañas, "Existencias de items" y "Existencias de paquetes"; la segunda aparece solo si la entidad tiene al menos un paquete creado.
 
 <figure>
 
@@ -15,7 +15,7 @@ La pantalla "Existencias" muestra cuánto producto hay en cada bodega: lo que es
 
 ## Tutoriales
 
-1. **[Existencias de ítems](/inventarios/existencias/existencias-de-items)**: vista por bodega y vista de todas las bodegas, detalle de una existencia, detalle de un ítem, acciones (importar, vaciar, exportar) y API de stocks.
+1. **[Existencias de items](/inventarios/existencias/existencias-de-items)**: vista por bodega y vista de todas las bodegas, detalle de una existencia, detalle de un ítem, acciones (importar, vaciar, exportar) y API de stocks.
 2. **[Existencias de paquetes](/inventarios/existencias/existencias-de-paquetes)**: cálculo del disponible de un paquete, vista por bodega y vista de todas las bodegas, detalle de existencias de un paquete, exportación y API de bundle_stocks.
 
 ## Elementos compartidos

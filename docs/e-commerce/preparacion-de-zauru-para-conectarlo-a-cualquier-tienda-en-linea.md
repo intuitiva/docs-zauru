@@ -21,7 +21,7 @@ Es necesario crear un rol nuevo para este usuario recién invitado para que pued
 Luego que se haya aceptado la invitación y creado el rol, podemos unirlos por medio de la suscripción. Ver el manual de [suscripciones](https://docs.zauru.com/permisos-de-acceso/suscripciones "suscripciones")
 
 ### Permisos
-Este usuario debe tener TODOS los permisos disponibles del módulo de e-commerce. Ver el manual de [permisos personalizados](https://docs.zauru.com/permisos-de-acceso/permisos "permisos").
+Este usuario debe tener todos los permisos del módulo de e-commerce. Ver [Permisos](https://docs.zauru.com/permisos-de-acceso/permisos "Permisos").
 
 ## Habilitar e-commerce en los Items
 
@@ -48,14 +48,14 @@ La configuración del módulo e-commerce permite automatizar el procesamiento de
 
 Los campos principales que se configuran en esta sección son:
 
-1. **Método de pago predeterminado** — El método de pago que se asignará automáticamente a los pagos generados desde pedidos de e-commerce.
-2. **Plazo de pago predeterminado** — El plazo de pago que se asignará a las órdenes de venta generadas.
-3. **Bodega de despacho predeterminada** — La bodega desde donde se consolidarán y despacharán los pedidos.
-4. **Vendedor predeterminado** — El vendedor asignado a las órdenes de venta generadas.
-5. **Forzar que los pedidos requieran envío** — Si se activa, todos los pedidos requerirán envío entre bodegas.
-6. **Permitir pagos sin confirmar** — Si se activa, se registrarán pagos aunque no estén confirmados.
-7. **Usuario de e-commerce** — El usuario asignado para procesar las solicitudes de e-commerce.
-8. **URL de producción** — La URL de la tienda en línea en producción.
+1. **"Método de Pago e-commerce"** — El método de pago que se asignará automáticamente a los pagos generados desde pedidos de e-commerce.
+2. **"Término de Pago e-commerce"** — El plazo de pago que se asignará a las órdenes de venta generadas.
+3. **"Agencia e-commerce"** — La bodega desde donde se consolidarán y despacharán los pedidos.
+4. **"Vendedor e-commerce"** — El vendedor asignado a las órdenes de venta generadas.
+5. **Forzar "Necesita Entregarse" en la orden de venta**: si se activa, todos los pedidos requerirán envío entre bodegas.
+6. **"Recibir pagos como no confirmados"** — Si se activa, se registrarán pagos aunque no estén confirmados.
+7. **"Usuario de Ecommerce"** — El usuario asignado para procesar las solicitudes de e-commerce.
+8. **"URL de producción de Ecommerce"** — La URL de la tienda en línea en producción.
 9. **URL de pruebas** — La URL de la tienda en línea en pruebas.
 10. **Entregar automáticamente los envíos de abastecimiento** — Si se activa, los envíos entre bodegas que abastecen la bodega de despacho se entregan de inmediato en lugar de quedar solo registrados.
 

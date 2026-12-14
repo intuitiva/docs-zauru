@@ -10,7 +10,7 @@ Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
-3. Seleccionar "Ventas Mensuales por Vendedor y Categoría de Cliente".
+3. Seleccionar "Mensual por Categoría de Clientes" en el grupo "Vendedores".
 
 Permite:
 

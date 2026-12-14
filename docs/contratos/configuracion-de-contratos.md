@@ -4,7 +4,7 @@ sidebar_label: "Configuración"
 sidebar_position: 0.5
 ---
 
-Si cobra una mensualidad por contrato y un cliente se atrasa en el pago, o si los documentos recurrentes necesitan una referencia que le diga a qué cuota corresponden, esta página es para usted. Aquí se establecen los parámetros generales que aplican a todos los contratos de la entidad: el item y el término de pago con los que se cobran las moras, y la referencia extra de los documentos generados. Se accede desde el menú principal de Contratos haciendo clic en "Configuración" (Settings).
+Si cobra una mensualidad por contrato y un cliente se atrasa en el pago, o si los documentos recurrentes necesitan una referencia que le diga a qué cuota corresponden, esta página es para usted. Aquí se establecen los parámetros generales que aplican a todos los contratos de la entidad: el item y el término de pago con los que se cobran las moras, y la referencia extra de los documentos generados. Se accede desde el menú principal de Contratos haciendo clic en "Configuraciones" (Settings).
 
 ## Parámetros Configurables
 
@@ -45,4 +45,4 @@ Esta configuración aplica a todos los contratos de la entidad y permite identif
 
 ## Guardar Configuración
 
-Al hacer clic en "Actualizar Configuración" (Update), los cambios se aplican inmediatamente a todos los contratos de la entidad. Los cambios en item de mora y término de pago afectan las generaciones futuras de moras. El cambio en referencia extra afecta los documentos que se generen a partir de ese momento.
+Al hacer clic en "Actualizar Configuraciones" (Update), los cambios se aplican inmediatamente a todos los contratos de la entidad. Los cambios en item de mora y término de pago afectan las generaciones futuras de moras. El cambio en referencia extra afecta los documentos que se generen a partir de ese momento.

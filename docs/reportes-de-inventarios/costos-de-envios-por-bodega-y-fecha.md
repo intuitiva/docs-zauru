@@ -10,24 +10,24 @@ Para generar el reporte:
 
 1. Ir a "Inventarios" > "Reportes".
 2. Seleccionar "Costos de envios por bodega y fecha".
-3. Seleccionar las bodegas, el rango de fechas y los proveedores.
+3. Seleccionar las bodegas y el rango de fechas. Usar "Beneficiario" para limitar la consulta.
 4. Presionar "Cambiar".
 
 **Filtros**:
 
-- **Bodega origen**: bodega desde donde salieron los productos.
-- **Bodega destino**: bodega del cliente que recibió el envío. Solo se listan las bodegas virtuales de tipo cliente y se puede consultar **Todas**.
+- **Bodega Origen**: bodega desde donde salieron los productos.
+- **Bodega Destino**: bodega del cliente que recibió el envío. Solo se listan las bodegas virtuales de tipo cliente y se puede consultar "Todos".
 - **Desde** y **Hasta**: rango de fechas del envío. El reporte filtra por la fecha de creación del envío.
-- **Proveedor**: filtrar por uno o más proveedores.
+- **Beneficiario**: permite filtrar por uno o más beneficiarios.
 
-**Columnas**: referencia, número de reserva, fecha de creación, fecha de entrega, entrega planificada, costo, precio, identificación fiscal del proveedor y proveedor.
+**Columnas**: Referencia, Reservación #, Creado el, Entregado el, Entrega Estimada, Costo, Precio, NIT.
 
-**Calculo de costos**:
+**Cálculo de costos**:
 
 - El costo de cada envío se obtiene multiplicando la cantidad de cada movimiento por el costo promedio computado del producto a la fecha del movimiento.
 - Si no hay costo computado, utiliza el costo promedio del ítem.
 - El precio se obtiene del precio sugerido del producto (lista de precios general) vigente a la fecha de creación del envío; si no hay precio registrado, se muestra en cero.
 
-**Exportacion**: disponible en formato XLS.
+**Exportación**: disponible en formato XLS.
 
 Conocer el costo real de cada envío le ayuda a fijar mejores precios, defender sus márgenes y reconocer cuáles clientes justifican el esfuerzo de la entrega.

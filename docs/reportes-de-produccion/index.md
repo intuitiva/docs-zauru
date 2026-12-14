@@ -1,6 +1,6 @@
 ---
-title: "Reportes de Produccion"
-sidebar_label: "Reportes de Produccion"
+title: "Reportes de Producción"
+sidebar_label: "Reportes de Producción"
 sidebar_position: 0
 ---
 
@@ -8,7 +8,7 @@ sidebar_position: 0
 
 Para acceder a los reportes:
 
-1. Ir a **"Produccion"**.
+1. Ir a **"Producción"**.
 2. Seleccionar **"Reportes"**.
 
 <figure>
@@ -20,6 +20,6 @@ Para acceder a los reportes:
 
 ## Grupos de reportes
 
-- **[Materias primas](/reportes-de-produccion/grupo-materias-primas)**: Materias primas necesarias para las órdenes planificadas.
-- **[Órdenes de trabajo](/reportes-de-produccion/grupo-ordenes-de-trabajo)**: Detalles y consumos de las órdenes de trabajo cerradas, por etiqueta.
-- **[Órdenes de producción](/reportes-de-produccion/grupo-ordenes-de-produccion)**: Eficiencia, órdenes finalizadas y productos terminados por responsable.
+- **[Materias Primas](/reportes-de-produccion/grupo-materias-primas)**: Materias primas necesarias para las órdenes planificadas.
+- **[Ordenes de Trabajo](/reportes-de-produccion/grupo-ordenes-de-trabajo)**: Detalles y consumos de las órdenes de trabajo cerradas, por etiqueta.
+- **[Ordenes de Producción](/reportes-de-produccion/grupo-ordenes-de-produccion)**: Eficiencia, órdenes finalizadas y productos terminados por responsable.

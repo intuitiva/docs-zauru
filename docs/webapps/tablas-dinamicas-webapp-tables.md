@@ -654,13 +654,13 @@ Agrocréditos crea y actualiza programaciones con los endpoints de la API de fil
 
 Las webapps de Appocus no consultan la API de Zauru para leer; trabajan sobre una copia de los datos en una base de datos Postgres propia, sincronizada desde Zauru. La copia se configura con un AppSync:
 
-1. Ir a "WebApps" => "AppSyncs".
-2. Click sobre "add AppSync".
-3. Ingresar el nombre de la aplicación en "AppName" y marcar "Active?".
-4. En el listado de tablas, marcar la tabla "webapp_rows" y, en la columna "Options", seleccionar las webapp tables a sincronizar (en este ejemplo, "programaciones").
-5. Guardar. Zauru crea en la base de datos de Appocus una tabla por cada webapp table seleccionada, llamada `webapp_table_<nombre>_<id>` (por ejemplo, `webapp_table_programaciones_151`), con columnas tipadas según la estructura de la webapp table: `int` como entero, `boolean` como booleano, `json`, `jsonb` y `jsonb_urls` como JSONB, y los demás tipos como texto.
+1. Ir a "WebApps" => "Sincronizador de aplicaciones".
+2. Click sobre "Nuevo sincronizador de aplicaciones".
+3. Ingresar el nombre de la aplicación en "Aplicación" y marcar "¿Activa?".
+4. En el listado de tablas, marcar la tabla "webapp_rows" y, en la columna "Opciones", seleccionar las webapp tables a sincronizar (en este ejemplo, "programaciones").
+5. Guardar. Zauru crea en la base de datos de Appocus una tabla por cada webapp table seleccionada, llamada `webapp_table_<nombre>_<id>` (por ejemplo, `webapp_table_programaciones_151`), con columnas tipadas según la estructura de la webapp table: `int`, `integer` y `number` como entero; `boolean` y `bool` como booleano; `decimal` y `numeric` como numérico; `date` como fecha; `json`, `jsonb` y `jsonb_urls` como JSONB; los demás tipos como texto.
 
-El flujo habitual no requiere intervención: al crear, editar o eliminar una fila de la webapp table, Zauru encola el cambio y un job programado lo replica a la tabla remota. La pestaña "AppSyncIdsToSync" muestra la cola de cambios pendientes y permite sincronizar de inmediato; el botón "Full Refresh" del detalle de un AppSync recrea las tablas remotas desde cero.
+El flujo habitual no requiere intervención: al crear, editar o eliminar una fila de la webapp table, Zauru encola el cambio y un job programado lo replica a la tabla remota. La pestaña de IDs pendientes muestra la cola de cambios y permite sincronizar de inmediato; la acción de refresco completo del detalle de un AppSync recrea las tablas remotas desde cero.
 
 ### Consumo entre webapps
 

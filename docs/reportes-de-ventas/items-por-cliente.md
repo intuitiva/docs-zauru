@@ -1,6 +1,6 @@
 ---
-title: "Ítems por Cliente"
-sidebar_label: "Ítems por Cliente"
+title: "Items por Cliente"
+sidebar_label: "Items por Cliente"
 sidebar_position: 31
 ---
 
@@ -10,7 +10,7 @@ Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
-3. Seleccionar "Ítems por Cliente".
+3. Seleccionar "Items por Cliente".
 4. Seleccionar el cliente y el rango de fechas.
 
 Con esa lista podrá responder las consultas de sus clientes y cerrar cortes de cuenta con la información completa y ordenada.

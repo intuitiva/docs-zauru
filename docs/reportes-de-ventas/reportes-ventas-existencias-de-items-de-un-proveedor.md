@@ -1,6 +1,6 @@
 ---
-title: "Existencias de Items de un Proveedor"
-sidebar_label: "Existencias de Items de un Proveedor"
+title: "Existencias de items de un proveedor"
+sidebar_label: "Existencias de items de un proveedor"
 sidebar_position: 6
 ---
 
@@ -8,9 +8,9 @@ Si le compra ciertos productos a un proveedor fijo, conviene saber exactamente c
 
 Para ingresar al reporte es necesario seguir los siguientes pasos:
 
-1. Seleccionar Inventarios
-2. Hacer click en Reportes
-3. Seleccionar Existencias de Items de un Proveedor
+1. Seleccionar "Inventarios".
+2. Hacer click en "Reportes".
+3. Seleccionar "Existencias de items de un proveedor".
 
 <figure>
 

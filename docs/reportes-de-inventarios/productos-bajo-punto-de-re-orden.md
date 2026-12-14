@@ -1,6 +1,6 @@
 ---
-title: "Productos Bajo Punto de Re Orden"
-sidebar_label: "Productos Bajo Punto de Re Orden"
+title: "Existencias menores al punto de reorden"
+sidebar_label: "Existencias menores al punto de reorden"
 sidebar_position: 8
 ---
 
@@ -12,30 +12,30 @@ Para generar el reporte:
 
 <figure>
 
-![Pantalla del reporte 'Productos bajo punto de re orden' antes de aplicar filtros](/img/reportes-de-inventarios/productos-bajo-punto-de-re-orden-2.png)
+![Pantalla del reporte 'Existencias menores al punto de reorden' antes de aplicar filtros](/img/reportes-de-inventarios/productos-bajo-punto-de-re-orden-2.png)
 
 <figcaption><a href="https://app.zauru.com/inventories/reports/stocks_less_than_reorder_point">{"https://app.zauru.com/inventories/reports/stocks_less_than_reorder_point"}</a></figcaption>
 </figure>
 
-2. Seleccionar "Productos bajo punto de re orden".
+2. Seleccionar "Existencias menores al punto de reorden".
 3. Seleccionar la bodega.
 
 <figure>
 
 {/* screenshot: {"focusSelector":"table:not(.dictionary)","waitForSelector":["table.results","tbody tr",".export-button","h1"]} */}
 
-![Resultado del reporte después de presionar 'Generar reporte'](/img/reportes-de-inventarios/productos-bajo-punto-de-re-orden-3.png)
+![Resultado del reporte después de presionar "Cambiar"](/img/reportes-de-inventarios/productos-bajo-punto-de-re-orden-3.png)
 
 <figcaption><a href="https://app.zauru.com/inventories/reports/stocks_less_than_reorder_point">{"https://app.zauru.com/inventories/reports/stocks_less_than_reorder_point"}</a></figcaption>
 </figure>
 
-4. Presionar "Generar reporte".
+4. Presionar "Cambiar".
 
 **Filtros**:
 
-- **Bodega**: una bodega especifica o todas. Con una bodega se compara el punto de re orden de esa bodega; con todas, la suma de existencias de las bodegas contra el punto de re orden del producto.
+- **"Bodega"**: una bodega especifica o todas ("Todos"). Con una bodega se compara el "Punto de Reorden" de esa bodega; con todas, la suma de existencias de las bodegas contra el punto de reorden del producto.
 
-**Columnas**: codigo, producto, categoria, proveedor predeterminado, punto de re orden, existencia disponible, costo unitario de la ultima orden de compra recibida y fecha de la ultima orden de compra recibida.
+**Columnas**: "Código", "Item", "Categoría del Item", "Proveedor predefinido", "Punto de Reorden", "Existencia", "Ultimo Costo Unitario" y "Fecha de última compra".
 
 **Exportacion**: disponible en formato XLS.
 

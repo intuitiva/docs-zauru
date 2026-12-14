@@ -21,10 +21,10 @@ Los pasos para crear un nuevo empleado son:
 
 Los campos más importantes del formulario son los siguientes:
 
-- **¿Activo?**: si quita la marca, el empleado queda inactivo en el sistema.
+- **¿Activa?**: si quita la marca, el empleado queda inactivo en el sistema.
 - **Número de Empleado**: se genera automáticamente si tiene configurada una numeración automática de documentos (ver [Numeración Automática de Documentos](numeracion-automatica.md)).
 - **Nombre**: nombre del empleado.
-- **Categoría de Empleado**: categoría a la que pertenece el empleado (ver [Categorías de Empleados](categorias-de-empleados.md)).
+- **Categoría de empleados**: categoría a la que pertenece el empleado (ver [Categorías de Empleados](categorias-de-empleados.md)).
 
 <figure>
 
@@ -65,11 +65,11 @@ En el listado puede seleccionar una agencia en **Filtrar Agencia** y presionar "
 
 ## Importar Empleados
 
-1. En **Configuraciones → Empleados**, haga clic en **Importar**. Se abrirá **Importaciones de Datos** con **Crear Empleados** preseleccionado.
+1. En **Configuraciones → Empleados**, haga clic en **Importar**. Se abrirá **Importaciones de Datos** con **Crear empleados** preseleccionado.
 2. Descargue la plantilla del tipo elegido o prepare un archivo XLSX o CSV con una fila por empleado. Adjunte el archivo y haga clic en **Crear importación de datos**.
 3. Cuando el archivo esté listo, asigne las columnas, valide las filas, corrija los errores e importe las filas validadas.
 
-Si necesita crear los empleados y sus contratos en una sola carga, abra **Configuraciones → Importaciones de Datos → Nueva Importación de Datos**, seleccione **Crear Empleados y Contratos de Trabajo** y use la plantilla de ese tipo. Consulte [Importaciones de Datos](importaciones-de-datos.md) para el procedimiento general y [Contratos de trabajo](../nominas/contratos-de-trabajo.md#importar-contratos-de-trabajo) para distinguir las dos modalidades de carga de contratos.
+Si necesita crear los empleados y sus contratos en una sola carga, abra **Configuraciones → Importaciones de Datos → Nueva Importación de Datos**, seleccione **Crear empleados y contratos de trabajo** y use la plantilla de ese tipo. Consulte [Importaciones de Datos](importaciones-de-datos.md) para el procedimiento general y [Contratos de trabajo](../nominas/contratos-de-trabajo.md#importar-contratos-de-trabajo) para distinguir las dos modalidades de carga de contratos.
 
 ## Exportar Empleados
 

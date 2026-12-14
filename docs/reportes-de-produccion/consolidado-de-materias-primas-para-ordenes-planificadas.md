@@ -1,6 +1,6 @@
 ---
-title: "Consolidado de Materias Primas para Ordenes Planificadas"
-sidebar_label: "Consolidado de Materias Primas para Ordenes Planificadas"
+title: "Materia prima consolidada de las ordenes de producción planificadas"
+sidebar_label: "Materia prima consolidada de las ordenes de producción planificadas"
 sidebar_position: 1
 ---
 
@@ -15,7 +15,7 @@ sidebar_position: 1
 
 Para cada materia prima el reporte muestra:
 
-- Codigo y nombre del item.
+- Código y nombre del item.
 - Cantidad total requerida a lo largo del tiempo.
 - Desglose por fecha de inicio planificada (columnas de fechas).
 - Stock disponible actual del item.

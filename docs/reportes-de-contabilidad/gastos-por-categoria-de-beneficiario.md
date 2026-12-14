@@ -1,6 +1,6 @@
 ---
-title: "Gastos por Categoria de Beneficiario"
-sidebar_label: "Gastos por Categoria de Beneficiario"
+title: "Gastos de Grupo de Proveedor"
+sidebar_label: "Gastos de Grupo de Proveedor"
 sidebar_position: 32
 ---
 
@@ -10,10 +10,10 @@ Para ingresar a este reporte:
 
 1. Ir a "Contabilidad".
 2. Seleccionar "Reportes".
-3. Seleccionar "Gastos por Categoria de Beneficiario".
+3. Seleccionar "Gastos de Grupo de Proveedor".
 
-**Parametros**:
+**Parámetros**:
 
-- **Categoria de beneficiario**.
+- **Categoría de Beneficiario**.
 
 Con esta vista puede ver en qué etiquetas se concentra el gasto de esa categoría de beneficiario y evaluar si el reparto es el que esperaba.

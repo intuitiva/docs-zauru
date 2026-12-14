@@ -1,6 +1,6 @@
 ---
-title: "Ingresos del Cliente Agrupado por Proyecto"
-sidebar_label: "Ingresos del Cliente Agrupado por Proyecto"
+title: "Ingresos del cliente agrupado por proyecto"
+sidebar_label: "Ingresos del cliente agrupado por proyecto"
 sidebar_position: 18
 ---
 
@@ -8,9 +8,9 @@ sidebar_position: 18
 
 Para ingresar a este reporte es necesario seguir las siguientes instrucciones:
 
-1. Hacer click al Módulo de Contabilidad
-2. Ingresar a Reportes
-3. Seleccionar “Ingresos del Cliente Agrupado por Proyecto”
+1. Hacer click al "Módulo de Contabilidad".
+2. Ingresar a "Reportes".
+3. Seleccionar "Ingresos del cliente agrupado por proyecto".
 
 <figure>
 
@@ -20,7 +20,7 @@ Para ingresar a este reporte es necesario seguir las siguientes instrucciones:
 </figure>
 
 
-Al seleccionar al beneficiario, se enlistara la información de las transacciones que ha realizado agrupado por proyecto y totalizado.
+Al seleccionar al beneficiario, se enlistará la información de las transacciones que ha realizado agrupado por proyecto y totalizado.
 
 <figure>
 

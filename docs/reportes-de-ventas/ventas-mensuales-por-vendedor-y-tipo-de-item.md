@@ -1,6 +1,6 @@
 ---
-title: "Ventas Mensuales por Vendedor y Tipo de Ítem"
-sidebar_label: "Ventas Mensuales por Vendedor y Tipo de Ítem"
+title: "Mensual por Tipo de Item"
+sidebar_label: "Mensual por Tipo de Item"
 sidebar_position: 13
 ---
 
@@ -10,6 +10,6 @@ Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
-3. Seleccionar "Ventas Mensuales por Vendedor y Tipo de Ítem".
+3. Seleccionar "Mensual por Tipo de Item".
 
 Con esta vista puede diseñar metas más justas y promociones mejor enfocadas.

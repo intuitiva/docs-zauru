@@ -1,6 +1,6 @@
 ---
-title: "Categorías de Empleados"
-sidebar_label: "Categorías de Empleados"
+title: "Categorías de empleado"
+sidebar_label: "Categorías de empleado"
 sidebar_position: 2.5
 ---
 
@@ -165,4 +165,3 @@ curl -v \
 ```
 
 En caso de éxito, retorna un código HTTP `204 No Content` (sin cuerpo).
-

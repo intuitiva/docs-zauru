@@ -44,15 +44,15 @@ Es por eso que es importante que se tipifique correctamente la cuenta para que e
 
 ## Marcar una cuenta como Costo
 
-Al crear o editar una cuenta contable de tipo "Gastos", debe marcar la casilla **"Es costo"** (atributo `cost`) si desea que esa cuenta aparezca en la seccion de Costos del estado de resultados. Si no la marca, aparecera en la seccion de Gastos operativos.
+Al crear o editar una cuenta contable de tipo "Gastos", debe marcar el campo **"Costo"** (atributo `cost`) si desea que esa cuenta aparezca en la seccion de Costos del estado de resultados. Si no lo marca, aparecera en la seccion de Gastos operativos.
 
 Por ejemplo:
 
-- Cuenta "Costo de mercaderia vendida": marcar "Es costo" = SI
-- Cuenta "Materia prima": marcar "Es costo" = SI
-- Cuenta "Salarios administrativos": marcar "Es costo" = NO
-- Cuenta "Alquiler de oficina": marcar "Es costo" = NO
-- Cuenta "Comisiones de venta": marcar "Es costo" = SI (si es un costo de ventas)
+- Cuenta "Costo de mercaderia vendida": marcar "Costo" = SI
+- Cuenta "Materia prima": marcar "Costo" = SI
+- Cuenta "Salarios administrativos": marcar "Costo" = NO
+- Cuenta "Alquiler de oficina": marcar "Costo" = NO
+- Cuenta "Comisiones de venta": marcar "Costo" = SI (si es un costo de ventas)
 
 ## Revisar que la cuenta este correctamente tipificada
 

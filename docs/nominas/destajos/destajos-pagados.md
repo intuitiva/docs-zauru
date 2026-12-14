@@ -1,6 +1,6 @@
 ---
-title: "Destajos pagados"
-sidebar_label: "Destajos pagados"
+title: "Destajos Pagados"
+sidebar_label: "Destajos Pagados"
 sidebar_position: 4
 ---
 
@@ -8,12 +8,12 @@ Los destajos pagados son los que ya fueron incluidos en una nómina pagada. Pasa
 
 Para acceder a los destajos pagados:
 
-1. Ir a **"Nominas"**.
-2. Seleccionar **"Destajos pagados"**.
+1. Ir a "Planillas".
+2. Seleccionar **"Destajos Pagados"**.
 
 <figure>
 
-![2. Seleccionar **"Destajos pagados"**.](/img/nominas/destajos-4.png)
+![2. Seleccionar **"Destajos Pagados"**.](/img/nominas/destajos-4.png)
 
 <figcaption><a href="https://app.zauru.com/payroll/paid_pieceworks">{"https://app.zauru.com/payroll/paid_pieceworks"}</a></figcaption>
 </figure>

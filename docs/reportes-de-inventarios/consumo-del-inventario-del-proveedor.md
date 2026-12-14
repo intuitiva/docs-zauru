@@ -6,12 +6,12 @@ sidebar_position: 4
 
 Cuando esté planeando sus próximas compras, conviene saber qué tan rápido se están consumiendo los productos de cada proveedor. Este reporte le muestra el consumo de todos sus proveedores, o de uno en particular, analizando hasta doce meses hacia atrás para que pueda anticipar cuánto le durará el inventario.
 
-Para ver el reporte de consumo del inventario del proveedor debemos de:
+Para ver el reporte de consumo del inventario del proveedor es necesario seguir los siguientes pasos:
 
-- Seleccionar Inventarios
-- Click en Reportes
-- Sección de Existencias
-- Seleccionar Consumo del Inventario
+- Seleccionar "Inventarios".
+- Seleccionar "Reportes".
+- Seleccionar "Existencias".
+- Seleccionar "Consumo del Inventario del Proveedor".
 
 <figure>
 
@@ -24,16 +24,16 @@ El reporte analiza el consumo mensual promedio de los productos de cada proveedo
 
 **Filtros**:
 
-- **Meses a analizar**: cantidad de meses hacia atras para calcular el consumo promedio.
-- **Proveedor**: seleccione el proveedor o vea todos.
+- **Meses**: cantidad de meses hacia atrás para calcular el consumo promedio.
+- **Proveedor**: seleccione el proveedor o vea "Todos".
 
-**Columnas**: producto, categoria, saldo inicial, ingresos totales, egresos totales, saldo final, consumo mensual promedio, meses restantes de inventario.
+**Columnas**: Item, Categoría del Item, Balance Inicial, Entrada, Salida, Balance Final, Consumo Promedio Mensual, Meses de disponibilidad.
 
 **Indicadores clave**:
 
-- **Consumo mensual promedio**: total de egresos / meses analizados.
-- **Meses restantes**: stock actual / consumo mensual promedio.
+- **Consumo Promedio Mensual**: total de egresos / meses analizados.
+- **Meses de disponibilidad**: stock actual / consumo mensual promedio.
 
-**Exportacion**: disponible en formato XLS.
+**Exportación**: disponible en formato XLS.
 
 Con esta lectura clara del consumo y de los meses que le quedan de inventario, podrá planear sus compras sin urgencias y pedirle a cada proveedor justo lo que necesita.

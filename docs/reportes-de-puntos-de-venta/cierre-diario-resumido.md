@@ -1,6 +1,6 @@
 ---
-title: "Cierre Diario Resumido"
-sidebar_label: "Cierre Diario Resumido"
+title: "Cierre diario resumido"
+sidebar_label: "Cierre diario resumido"
 sidebar_position: 4
 ---
 
@@ -10,7 +10,7 @@ Para ingresar al reporte:
 
 1. Ir a "P.D.V.".
 2. Seleccionar "Reportes".
-3. Seleccionar "Cierre Diario Resumido".
+3. Seleccionar "Cierre diario resumido".
 
 **Parametros**:
 

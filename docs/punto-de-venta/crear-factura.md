@@ -8,8 +8,8 @@ Si atiende un mostrador o una tienda física, esta es la pantalla que más va a 
 
 ## Crear una factura
 
-1. Ir a "Punto de Venta".
-2. Seleccionar "Nueva Factura" (+ FACTURA).
+1. Ir a "P.D.V.".
+2. Seleccionar "Nueva Factura".
 
 El usuario solo puede seleccionar productos de la bodega que tiene asignada o de la bodega predeterminada en la configuración del punto de venta.
 
@@ -18,9 +18,9 @@ Los campos principales de la factura son:
 - **Referencia**: permite identificar la factura posteriormente.
 - **Cliente**: permite seleccionar un cliente existente o agregar uno nuevo.
 - **Vendedor**: identifica al vendedor de la operación.
-- **Término de pago**: define el plazo de pago del cliente.
-- **Etiquetas**: asocia etiquetas a la factura (por ejemplo, para identificar un proyecto).
-- **Código del producto**: permite escanear el código de barras o escribirlo manualmente para agregar un producto.
+- **Término de Pago**: define el plazo de pago del cliente.
+- **Proyectos**: asocia proyectos a la factura (por ejemplo, para identificar un proyecto).
+- **Código**: permite escanear el código de barras o escribirlo manualmente para agregar un producto.
 
 <figure>
 
@@ -29,7 +29,7 @@ Los campos principales de la factura son:
 <figcaption><a href="https://app.zauru.com/pos/invoices/new">{"https://app.zauru.com/pos/invoices/new"}</a></figcaption>
 </figure>
 
-Agregar los productos o servicios y especificar la cantidad. También se puede aplicar un descuento y definir si la operación registra impuestos o funciona como recibo sin impuestos. Para emitir la factura, seleccione el botón de guardado: aparece como "Imprimir" si el punto de venta tiene una plantilla de impresión configurada y como "Guardar" si no la tiene.
+Agregar los productos o servicios y especificar la cantidad. También se puede aplicar un "Descuento" y activar "Sujeto a Impuestos". Para emitir la factura, seleccione el botón "Imprimir" si el punto de venta tiene una plantilla de impresión configurada y "Guardar" si no la tiene.
 
 <figure>
 
@@ -40,10 +40,10 @@ Agregar los productos o servicios y especificar la cantidad. También se puede a
 
 La plantilla de impresión permite imprimir la factura con `Ctrl+P`. Los accesos disponibles en la parte derecha permiten:
 
-- Ir al listado de facturas no pagadas.
+- Ir al listado de "Facturas".
 - Crear una nueva factura.
-- Ver el detalle de la factura creada.
-- Cobrar la factura.
+- Ver los "Detalles" de la factura creada.
+- "Cobrar" la factura.
 
 <figure>
 
@@ -69,11 +69,11 @@ El listado incluye las facturas que cumplen estas condiciones:
 Se puede filtrar por:
 
 - **Vendedor**: muestra las facturas de un vendedor específico o de todos los vendedores.
-- **Etiquetas**: muestra las facturas que tienen las etiquetas seleccionadas.
+- **Proyectos**: muestra las facturas que tienen los proyectos seleccionados.
 
 Desde el listado se puede:
 
-- **Ver detalle**: muestra los productos, pagos, transacciones contables y otros datos.
+- **Detalles**: muestra los productos, pagos, transacciones contables y otros datos.
 - **Cobrar**: registra un pago. Consulte [Cobrar una factura o una orden de venta](/punto-de-venta/cobrar-una-factura-o-una-orden-de-venta).
 - **Imprimir**: imprime la factura con las plantillas configuradas.
 - **Anular**: anula una factura emitida por error.
@@ -82,7 +82,7 @@ Desde el listado se puede:
 
 Una orden de venta todavía no ha sido emitida y se puede modificar antes de convertirla en factura.
 
-1. Entrar al listado de órdenes de venta y seleccionar "Emitir factura".
+1. Entrar al listado de órdenes de venta y seleccionar "Emitir Factura".
 2. Modificar los productos, las cantidades, los precios o los datos generales.
 3. Seleccionar "Guardar" para emitirla con los cambios (el botón aparece como "Imprimir" si hay una plantilla de impresión configurada).
 
@@ -109,8 +109,8 @@ La factura queda anulada. Si fue creada desde una orden de venta, los productos 
 
 Para modificar datos sin alterar los productos ni los montos:
 
-1. En el detalle de la factura, seleccionar "Editar datos".
-2. Modificar el número de factura, la referencia, la fecha, el vendedor, el memo o las etiquetas.
+1. En el detalle de la factura, seleccionar "Editar superficialmente".
+2. Modificar "Factura #", "Referencia", "Fecha", "Vendedor", "Memo" o "Proyectos".
 3. Adjuntar una imagen si es necesario.
 4. Seleccionar "Actualizar factura".
 

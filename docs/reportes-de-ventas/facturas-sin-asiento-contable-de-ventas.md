@@ -1,6 +1,6 @@
 ---
-title: "Facturas Sin Asiento Contable de Ventas"
-sidebar_label: "Facturas Sin Asiento Contable de Ventas"
+title: "Facturas sin Transacción de Ventas"
+sidebar_label: "Facturas sin Transacción de Ventas"
 sidebar_position: 77
 ---
 
@@ -10,7 +10,7 @@ Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
-3. Seleccionar "Facturas sin Asiento Contable de Ventas".
+3. Seleccionar "Facturas sin Transacción de Ventas".
 4. Hacer clic en "Verificar" para generar el listado.
 
 ## API (llamadas desde sistemas externos)

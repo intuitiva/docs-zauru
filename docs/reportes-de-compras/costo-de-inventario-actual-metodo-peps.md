@@ -1,6 +1,6 @@
 ---
-title: "Costo de Inventario Actual (Metodo PEPS)"
-sidebar_label: "Costo de Inventario Actual (Metodo PEPS)"
+title: "Costo PEPS del Inventario Actual por Agencia"
+sidebar_label: "Costo PEPS del Inventario Actual por Agencia"
 sidebar_position: 3
 ---
 
@@ -10,7 +10,7 @@ Para ingresar al reporte:
 
 1. Ir a "Compras".
 2. Seleccionar "Reportes".
-3. Seleccionar "Costo de Inventario Actual (PEPS)".
+3. Seleccionar "Costo PEPS del Inventario Actual por Agencia".
 4. Seleccionar la agencia a consultar.
 
 Disponible por agencia y con exportacion SAT.

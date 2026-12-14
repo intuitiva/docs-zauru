@@ -65,42 +65,42 @@ Puede crear una transacción desde "Transacciones" o "Cuentas" y acreditar o deb
 - **Generar Impresión**: marcar si desea poder imprimir la transaccion como cheque o comprobante.
 - **No Negociable**: para cheques que requieren endoso restringido. Solo aparece cuando marca "Generar Impresión".
 - **Referencia**: texto para identificar la transaccion en listados.
-- **Factura**: numero de factura asociada.
-- **Fecha de factura**: fecha de emision de la factura.
+- **Factura #**: numero de factura asociada.
+- **Fecha de Factura**: fecha de emision de la factura.
 - **Fecha**: fecha de la transaccion contable.
-- **Cuenta principal**: cuenta desde donde sale o entra el dinero.
-- **Centro de costo**: proyecto o departamento al que se asigna la transaccion. Solo aparece si la empresa tiene centros de costo activos.
+- **Cuenta**: cuenta desde donde sale o entra el dinero.
+- **Centro de Costo**: proyecto o departamento al que se asigna la transaccion. Solo aparece si la empresa tiene centros de costo activos.
 - **Tipo de Documento Origen**: origen de la transaccion; con "Otros (Manual)" se habilita la póliza.
 - **Póliza**: numeracion secuencial del mes; solo aparece cuando el tipo de documento origen es "Otros (Manual)".
 - **Monto**: cantidad de la transaccion.
 - **Splits (desgloses)**: permite distribuir el monto entre multiples cuentas. Se pueden agregar mas filas con el boton "+".
 - **IVA**: el boton "+IVA" agrega automaticamente un split con el calculo del IVA, basado en la configuracion de la entidad; solo aparece si la entidad tiene configurada su cuenta de IVA.
-- **Etiquetas**: tags para clasificar la transaccion.
-- **Delegados**: usuarios a quienes se les asigna seguimiento de la transaccion.
-- **Razon de tarea**: motivo de la delegacion.
+- **Proyectos**: tags para clasificar la transaccion.
+- **Destinatario**: usuarios a quienes se les asigna seguimiento de la transaccion.
+- **Razón**: motivo de la delegacion.
 - **Memo**: notas internas sobre la transaccion.
 - **Imagen**: adjuntar una imagen del documento (factura, recibo, etc.).
 - **PDF**: adjuntar archivo PDF.
 
 ### Ordenes de compra asociadas
 
-Al crear una transaccion desde una orden de compra con el boton "Asociar nueva transacción", el pago queda vinculado con la compra.
+Al crear una transaccion desde una orden de compra con el boton "Asociar Nueva Transacción", el pago queda vinculado con la compra.
 
 ### Notas de credito asociadas
 
-Tambien se puede crear la transaccion desde una nota de credito con el boton "Asociar nueva transacción" para registrar su aplicacion.
+Tambien se puede crear la transaccion desde una nota de credito con el boton "Asociar Nueva Transacción" para registrar su aplicacion.
 
 ### Planillas asociadas
 
-Las transacciones pueden vincularse a planillas de sueldos para registrar el pago de salarios: cree la transaccion desde la planilla con el boton "Asociar nueva transacción".
+Las transacciones pueden vincularse a planillas de sueldos para registrar el pago de salarios: cree la transaccion desde la planilla con el boton "Asociar Nueva Transacción".
 
 ### Previsualizacion
 
-Antes de crear la transaccion, puede hacer clic en "Previsualizar" para verificar que todos los datos y calculos sean correctos.
+Antes de crear la transaccion, puede hacer clic en "Vista Previa" para verificar que todos los datos y calculos sean correctos.
 
 ### Historial de cambios (bitacora)
 
-Al editar una transaccion se genera una bitacora del historial de la misma en el detalle de la transaccion. Esto con el fin de no perder trazabilidad de los cambios que se han hecho en la transaccion. En el detalle de la transaccion, en la seccion "Historial" puede ver:
+Al editar una transaccion se genera una bitacora del historial de la misma en el detalle de la transaccion. Esto con el fin de no perder trazabilidad de los cambios que se han hecho en la transaccion. En el detalle de la transaccion, en la seccion "Historial de la Transacción" puede ver:
 
 <figure>
 

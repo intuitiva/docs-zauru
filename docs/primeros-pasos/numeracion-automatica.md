@@ -22,7 +22,7 @@ Los pasos para crear un Numero Automático de Documentos son los siguientes:
 
 1. Ir a “Configuraciones”.
 2. Seleccionar “Plantillas”.
-3. Seleccionar “Nuevo Numero Automático de Documento”.
+3. Seleccionar "Nuevo Número Automático de Documento".
 
 <figure>
 
@@ -75,7 +75,7 @@ Ahora las restricciones son: Cada vez que se emita una factura desde la agencia 
 
 Por ultimo agregaremos una restricción para que solo se genere la numeración automática de documentos de la factura, si la factura es emitida en Zona 8, este sujeta a impuestos, el vendedor sea Rodrigo Meoño y el cliente sea el Cliente A.
 
-Para guardar los cambios presione el botón de “Crear numero automático del documento”.
+Para guardar los cambios presione el botón de "Crear número automático del documento".
 
 <figure>
 

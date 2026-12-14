@@ -10,7 +10,7 @@ Para ver los detalles de un caso:
 
 1. Ir a **"Soporte"**.
 2. Seleccionar **"Casos Abiertos"** (o **"Casos Cerrados"**).
-3. Hacer click sobre **"Verificar"** (icono de ojo) en el caso deseado.
+3. Hacer click sobre **"Detalles"** (icono de ojo) en el caso deseado.
 4. O bien, hacer click sobre el **ID** del caso.
 
 <figure>

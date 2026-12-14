@@ -11,10 +11,10 @@ El listado de precios permite colocar precios de venta distintos para ciertas ca
 Para consultar la lista de listados de precios:
 
 1. Ir a **"Ventas"** > **"Configuraciones"**.
-2. Seleccionar la pestaña de **"Listado de Precios"**.
+2. Seleccionar la pestaña de **"Listados de Precios"**.
 
 Los listados de precios pueden filtrarse por estado:
-- **Activos**: Muestra solo los listados activos.
+- **Activa**: Muestra solo los listados activos.
 - **Inactivos**: Muestra solo los inactivos.
 - **Todos**: Muestra todos sin filtrar.
 
@@ -26,7 +26,7 @@ Los pasos para crear un listado de precios son los siguientes:
 
 1. Ir a **"ventas"**.
 2. Seleccionar **"Configuraciones"**.
-3. Seleccionar la pestaña de **"Listado de Precios"**.
+3. Seleccionar la pestaña de **"Listados de Precios"**.
 4. Seleccionar **"Nuevo Listado de Precio"**.
 
 <figure>
@@ -38,11 +38,11 @@ Los pasos para crear un listado de precios son los siguientes:
 
 Le aparecerán las opciones para crear un nuevo listado de precios, las opciones son las siguientes:
 
-1. Si selecciona la caja de **"Activa"**, el listado de precios estará disponible para usar en el sistema.
-2. Coloque el **nombre** del listado de precios.
-3. Coloque una **descripción** del listado de precios.
+1. Si selecciona la caja de **"¿Activa?"**, el listado de precios estará disponible para usar en el sistema.
+2. Coloque el **Nombre** del listado de precios.
+3. Coloque una **Descripción** del listado de precios.
 4. Elija la **Exclusividad** (`client_exclusive`): **Cliente** para asignar el listado a categorías de clientes específicas, o **Agencia** para asignarlo a agencias o puntos de venta.
-5. Marque **Comercio electrónico** (`ecommerce`) si este listado de precios estará disponible para ventas en línea.
+5. Marque **e-commerce** (`ecommerce`) si este listado de precios estará disponible para ventas en línea.
 6. Para guardar los cambios presione **"Crear lista de precio"**.
 
 <figure>

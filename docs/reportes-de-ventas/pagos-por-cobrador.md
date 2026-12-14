@@ -1,6 +1,6 @@
 ---
-title: "Pagos por Cobrador (Charger)"
-sidebar_label: "Pagos por Cobrador (Charger)"
+title: "Cobros mensuales por cobrador"
+sidebar_label: "Cobros mensuales por cobrador"
 sidebar_position: 16
 ---
 
@@ -10,8 +10,8 @@ Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
-3. Seleccionar "Pagos por Cobrador".
-4. Seleccionar el rango de fechas y, si lo desea, el cobrador.
-5. Marcar las casillas para incluir notas de crédito o pagos provisionales, si los necesita en el resultado.
+3. Seleccionar "Cobros mensuales por cobrador".
+4. Completar "Fecha de inicio" y "Fecha de Fin". Usar "Cobrador" para limitar la consulta.
+5. Marcar "Incluye notas de crédito" o "Incluir Pagos Provisionales" si corresponde.
 
 Con esta información puede verificar la recaudación de cada cobrador y resolver cualquier diferencia al momento, sin esperar al cierre del mes.

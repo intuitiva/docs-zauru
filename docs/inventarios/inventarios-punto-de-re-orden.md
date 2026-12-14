@@ -16,7 +16,7 @@ Los pasos para ver el punto de re orden de un producto son los siguientes:
 
 1. Ir a "Inventarios".
 2. Seleccionar "Existencias".
-3. Seleccionar "Todas las bodegas".
+3. Seleccionar "Todas las Bodegas".
 
 Aquí podrá ver todas las existencias por bodega de cada producto, en este ejemplo, lo colocamos al Producto 1 un punto de re orden global de 10, esto quiere decir que cuando el total de las existencias de todas las bodegas sea menor a 10, que nos avise para que volvamos a comprar. En la imagen se muestra el producto en rojo, notificando que ya llego a su punto de re orden.
 
@@ -58,7 +58,7 @@ a. Coloque en el punto de re orden, la cantidad mínima que tendría que tener d
 
 b. Coloque en la cantidad económica de la orden, la cantidad recomendada de re orden de este producto. Por ejemplo, si su proveedor le vende en cajas de 50 unidades, puede establecer 50 como cantidad económica de orden.
 
-c. Presione "Actualizar Existencia".
+c. Presione "Actualizar existencia".
 
 En este ejemplo establecimos que cuando el Producto 7 llegue a 30 Unidades en la Bodega Zona 8, nos notifique para re ordenar, y colocamos que la cantidad recomendada de re orden debería de ser de 50 unidades.
 
@@ -102,7 +102,7 @@ Zauru incluye un reporte específico para identificar todos los productos que es
 
 1. Ir a "Inventarios".
 2. Seleccionar "Reportes".
-3. Seleccionar "Productos bajo punto de re orden".
+3. Seleccionar "Existencias menores al punto de reorden".
 
 El reporte muestra:
 

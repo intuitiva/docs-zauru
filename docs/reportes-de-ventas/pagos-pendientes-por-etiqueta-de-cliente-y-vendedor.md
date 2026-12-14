@@ -1,6 +1,6 @@
 ---
-title: "Pagos Pendientes por Etiqueta de Cliente y Vendedor"
-sidebar_label: "Pagos Pendientes por Etiqueta de Cliente y Vendedor"
+title: "Pagos pendientes de clientes por proyecto y vendedor"
+sidebar_label: "Pagos pendientes de clientes por proyecto y vendedor"
 sidebar_position: 62
 ---
 
@@ -10,8 +10,8 @@ Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
-3. Seleccionar "Pagos Pendientes por Etiqueta de Cliente y Vendedor".
-4. Seleccionar la etiqueta de cliente y, si lo desea, el vendedor y el tipo de documento.
+3. Seleccionar "Pagos pendientes de clientes por proyecto y vendedor".
+4. Seleccionar "Etiquetas del Cliente" y, si corresponde, "Vendedor" y "Tipo de Documento".
 
 Así puede organizar la cobranza por etiqueta o por vendedor y saber exactamente dónde concentrarse.
 

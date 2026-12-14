@@ -20,7 +20,7 @@ Los pasos para registrar la transferencia monetaria a la caja chica del empleado
 
 1. Ir a "Contabilidad".
 2. Seleccionar "Transacciones".
-3. Seleccionar "Nueva transaccion".
+3. Seleccionar "Nueva Transacción".
 
 <figure>
 
@@ -33,7 +33,7 @@ En el siguiente ejemplo se registra un cheque a un empleado desde "cuenta moneta
 
 a. Coloque el nombre del empleado
 
-b. Si quiere imprimir el cheque desde el sistema coloque "Generar Impresion".
+b. Para imprimir el cheque desde el sistema, seleccionar "Generar Impresión".
 
 c. Coloque una referencia para que sea mas facil buscar el pago en el listado de transacciones.
 
@@ -45,7 +45,7 @@ f. Coloque la cantidad por la que se va emitir el cheque.
 
 g. Coloque la cuenta de la caja chica del empleado, en este ejemplo se selecciona "caja chica empleados".
 
-Para crear la transferencia seleccione "Crear transaccion". El siguiente paso es registrar los gastos que haga el empleado de viaticos por medio de una transaccion contable que salga desde "caja chica empleados" hacia "viaticos".
+Seleccionar "Crear transacción" para registrar la transferencia. Luego, registrar los gastos de viáticos del empleado en una transacción contable de "caja chica empleados" a "viaticos".
 
 <figure>
 
@@ -58,7 +58,7 @@ Los pasos para registrar los gastos de viaticos hechos por el empleado son los s
 
 1. Ir a "Contabilidad".
 2. Seleccionar "Transacciones".
-3. Seleccionar "Nueva Transaccion".
+3. Seleccionar "Nueva Transacción".
 
 <figure>
 
@@ -90,7 +90,7 @@ g. Coloque la cantidad total por la que se hizo el gasto.
 
 h. Seleccione la cuenta gasto, en este ejemplo seleccionamos "gasolina", pero tambien podria desglosar mas rubros de gastos para especificar mas los gastos de viaticos.
 
-Para crear el registro de gastos seleccione "Crear transaccion".
+Seleccionar "Crear transacción" para registrar los gastos.
 
 <figure>
 
@@ -105,7 +105,7 @@ Cuando se pagan viaticos vencidos, primero se registra el gasto que tuvo el empl
 
 1. Ir a "Contabilidad".
 2. Seleccionar "Transacciones".
-3. Seleccionar "Nueva Transaccion".
+3. Seleccionar "Nueva Transacción".
 
 <figure>
 
@@ -132,7 +132,7 @@ g. Coloque la cantidad total por la que se hizo el gasto.
 
 h. Seleccione la cuenta gasto, en este ejemplo seleccionamos "gasolina", pero tambien podria desglosar mas rubros de gastos para especificar mas los gastos de viaticos.
 
-Para crear el registro de gastos seleccione "Crear transaccion".
+Seleccionar "Crear transacción" para registrar los gastos.
 
 <figure>
 
@@ -145,7 +145,7 @@ El siguiente paso es crear el pago de los viaticos al empleado. Los pasos para c
 
 1. Ir a "Contabilidad".
 2. Seleccionar "Transacciones".
-3. Seleccionar "Nueva Transaccion".
+3. Seleccionar "Nueva Transacción".
 
 <figure>
 
@@ -158,7 +158,7 @@ En el siguiente ejemplo se registra un cheque a un empleado desde "cuenta moneta
 
 a. Coloque el nombre del empleado
 
-b. Si quiere imprimir el cheque desde el sistema coloque "Generar Impresion".
+b. Para imprimir el cheque desde el sistema, seleccionar "Generar Impresión".
 
 c. Coloque una referencia para que sea mas facil buscar el pago en el listado de transacciones.
 
@@ -170,7 +170,7 @@ f. Coloque la cantidad por la que se va emitir el cheque.
 
 g. Coloque la cuenta "cuentas por pagar a empleados".
 
-Para crear la transferencia seleccione "Crear transaccion".
+Seleccionar "Crear transacción" para registrar la transferencia.
 
 <figure>
 

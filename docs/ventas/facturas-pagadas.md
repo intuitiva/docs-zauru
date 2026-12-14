@@ -22,23 +22,23 @@ Para consultar la lista de facturas pagadas:
 
 Las facturas pagadas pueden filtrarse por:
 
-a. **Alcance (Scope)**:
-   - **Contado**: Muestra solo facturas pagadas de contado.
-   - **Crédito**: Muestra solo facturas pagadas a crédito.
-   - **Todas**: Muestra todas las facturas pagadas.
+a. **Alcance**:
+   - **"Todos"**: muestra todas las facturas pagadas.
+   - **"Contado"**: muestra solo facturas pagadas de contado.
+   - **"Crédito"**: muestra solo facturas pagadas a crédito.
 
 b. **Rango de fechas**:
-   - **Desde**: Fecha de inicio del rango de búsqueda.
-   - **Hasta**: Fecha de fin del rango de búsqueda.
+   - **"Desde"**: fecha de inicio del rango de búsqueda.
+   - **"Hasta"**: fecha de fin del rango de búsqueda.
 
-En el listado se muestra información como el número de factura, cliente, término de pago, ítems, total, fecha y punto de venta, además de las acciones disponibles para ver el detalle, editar superficialmente, anular y emitir una nota de crédito.
+En el listado se muestra información como "Factura #", "Cliente", "Término de Pago", "Items", "Total", "Fecha" y "Punto de Venta", además de las acciones disponibles: "Detalles", "Editar superficialmente", "Anular" y "NC".
 
 ## Ver Detalles de una Factura Pagada
 
 Para ver los detalles de una factura pagada:
 
 1. Ir a **"Ventas"** > **"Facturas Pagadas"**.
-2. Hacer click sobre **"Verificar"** (El ojo) en la factura que desea consultar.
+2. Hacer click en "Detalles" (el icono de ojo) en la factura que desea consultar.
 
 <figure>
 
@@ -61,8 +61,8 @@ En la página de detalles podrá encontrar:
 Para imprimir una factura pagada:
 
 1. En la página de detalles de la factura encontrará un botón de impresión por cada **plantilla de impresión** disponible en la parte inferior.
-2. Haga click sobre el botón de la plantilla que desea usar para ver la vista previa de impresión.
-3. Presione **CTRL + P** para enviar a la impresora.
+2. Hacer click en "Imprimir como" de la plantilla que desea usar.
+3. Presionar **CTRL + P** para enviar a la impresora.
 
 <figure>
 
@@ -75,26 +75,26 @@ Para imprimir una factura pagada:
 
 También puede descargar la factura como archivo PDF:
 
-1. En la página de detalles de la factura, ubique la plantilla de impresión que desea usar.
-2. Haga click sobre el botón de **descarga en PDF** de esa plantilla.
+1. En la página de detalles de la factura, localizar la plantilla de impresión que desea usar.
+2. Hacer click en "Descargar PDF como" de la plantilla que desea usar.
 
 ## Editar Metadata de una Factura Pagada
 
 Zauru permite realizar una edición superficial (shallow edit) de ciertos campos de una factura pagada sin afectar las transacciones contables. Los campos que se pueden editar son:
 
-- Número de factura.
-- Referencia.
-- Fecha.
-- Vendedor.
-- Notas/Memo.
-- Etiquetas (tags).
+- "Factura #".
+- "Referencia".
+- "Fecha".
+- "Vendedor".
+- "Memo".
+- "Proyectos".
 
 Para realizar esta edición:
 
 1. Ir a **"Ventas"** > **"Facturas Pagadas"**.
-2. Localizar la factura que desea editar y hacer click sobre **"Editar"** (El lápiz).
+2. Localizar la factura que desea editar y hacer click en "Editar superficialmente" (el icono de lápiz).
 3. Realizar los cambios necesarios.
-4. Presionar **"Actualizar Factura"**.
+4. Presionar **"Actualizar factura"**.
 
 <figure>
 
@@ -105,7 +105,7 @@ Para realizar esta edición:
 
 ## Anular una Factura Pagada
 
-Para anular una factura que ya está pagada, primero debe anular el pago asociado. Consulte el tutorial de **"Anular una factura o recibo"** para el procedimiento completo.
+Para anular una factura que ya está pagada, primero se debe anular el pago asociado. El tutorial "Anular una factura o recibo" describe el procedimiento completo.
 
 Las facturas pagadas que no tienen detalles de pago y cuyo total es cero pueden anularse directamente con la opción **"Anular"** (icono de papelera).
 
@@ -653,7 +653,7 @@ curl -v \
   https://app.zauru.com/sales/paid_invoices/1.json
 ```
 
-En caso de exito, retorna un codigo HTTP `204 No Content` (sin cuerpo).
+En caso de éxito, retorna un código HTTP `204 No Content` (sin cuerpo).
 
 ### Anular una factura pagada sin pagos asociados
 ```bash

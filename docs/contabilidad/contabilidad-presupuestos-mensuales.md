@@ -11,8 +11,8 @@ Si quiere ponerse un límite de gastos para el mes, controlar cuánto se inviert
 Zauru ofrece tres tipos de presupuestos:
 
 1. **Presupuesto mensual normal**: presupuesta montos por cuenta contable o grupo de cuenta para un mes especifico.
-2. **Presupuesto por etiqueta (tag)**: presupuesta montos por cuenta contable filtrando por una etiqueta especifica.
-3. **Presupuesto por categoria de etiqueta**: presupuesta montos por etiquetas dentro de una categoria de etiquetas, permitiendo visualizacion jerarquica.
+2. **Presupuesto por proyecto (tag)**: presupuesta montos por cuenta contable filtrando por un proyecto especifico.
+3. **Presupuesto por categoria de proyecto**: presupuesta montos por proyectos dentro de una categoria de proyectos, permitiendo visualizacion jerarquica.
 
 ## Presupuesto mensual normal
 
@@ -44,14 +44,14 @@ Los pasos para crear un presupuesto mensual son los siguientes:
 
 ### Campos del presupuesto
 
-- **Tipo de presupuesto**: indique si es un presupuesto de ingresos o de gastos. Por defecto es un presupuesto de gastos.
-- **Mes y ano**: periodo que cubre el presupuesto.
+- **Tipo de Presupuesto**: indique si es un presupuesto de ingresos o de gastos. Por defecto es un presupuesto de gastos.
+- **Mes**: periodo que cubre el presupuesto.
 - **Referencia**: texto opcional para identificar el presupuesto.
 - **Otros**: monto adicional para imprevistos o margen (afecta el total pero no se distribuye en cuentas).
 - **Detalle del presupuesto**: para cada rubro especifica:
   - **Cuenta**: cuenta contable individual, o grupo de cuenta (para agrupar varias cuentas).
   - **Monto**: cantidad presupuestada para ese rubro.
-  - **Monto dinamico**: opcionalmente, en lugar de un monto fijo, puede configurar que el monto se calcule como porcentaje de lo ejecutado en otra cuenta o grupo de cuenta. Especifique:
+  - **Monto Variable**: opcionalmente, en lugar de un monto fijo, puede configurar que el monto se calcule como porcentaje de lo ejecutado en otra cuenta o grupo de cuenta. Especifique:
     - Cuenta o grupo de cuenta de referencia.
     - Porcentaje a aplicar sobre el monto ejecutado en esa cuenta.
 
@@ -109,77 +109,77 @@ Para copiar un presupuesto al mes siguiente:
 
 El sistema creara una copia del presupuesto en el mes siguiente al ultimo mes que tenga presupuesto del mismo tipo (ingreso o gasto). Esto es especialmente util para presupuestos que se mantienen similares mes a mes.
 
-## Presupuesto por etiqueta (Tagged Budget)
+## Presupuesto por proyecto (Tagged Budget)
 
-Los presupuestos por etiqueta permiten controlar gastos o ingresos asociados a una etiqueta especifica. Por ejemplo, si etiqueta todas las transacciones de un proyecto con el tag "Proyecto Alfa", puede crear un presupuesto que solo considere las transacciones con esa etiqueta.
+Los presupuestos por proyecto permiten controlar gastos o ingresos asociados a un proyecto especifico. Por ejemplo, si asigna todas las transacciones al proyecto "Proyecto Alfa", puede crear un presupuesto que solo considere las transacciones de ese proyecto.
 
-### Crear un presupuesto por etiqueta
+### Crear un presupuesto por proyecto
 
 1. Ir a "Contabilidad".
 2. Seleccionar "Presupuestos".
-3. Seleccionar la pestana "Por Etiqueta".
-4. Hacer clic en "Nuevo Presupuesto por Etiqueta".
+3. Seleccionar la pestaña "Presupuestos de Proyectos".
+4. Hacer clic en "Nuevo Presupuesto del Proyecto".
 
 <figure>
 
-![Formulario de nuevo presupuesto por etiqueta](/img/contabilidad/contabilidad-presupuestos-mensuales-6.png)
+![Formulario de nuevo presupuesto por proyecto](/img/contabilidad/contabilidad-presupuestos-mensuales-6.png)
 
 <figcaption><a href="https://app.zauru.com/accounting/budgets/tagged_budgets/new">{"https://app.zauru.com/accounting/budgets/tagged_budgets/new"}</a></figcaption>
 </figure>
 
 Los campos son similares al presupuesto mensual normal, pero en lugar de mes y ano, debe seleccionar:
-- **Etiqueta**: el tag cuyas transacciones se presupuestan (cada etiqueta solo puede tener un presupuesto).
+- **Proyecto**: el proyecto cuyas transacciones se presupuestan (cada proyecto solo puede tener un presupuesto).
 
-El presupuesto por etiqueta no esta limitado a un mes especifico; compara lo acumulado historico de esa etiqueta contra lo presupuestado.
+El presupuesto por proyecto no esta limitado a un mes especifico; compara lo acumulado historico de ese proyecto contra lo presupuestado.
 
 ### Vistas disponibles
 
 - **Ejecutado**: comparacion de ejecutado vs. presupuestado por cuenta individual.
 - **Agrupado**: comparacion por grupo de cuenta.
-- **Otros**: gastos o ingresos etiquetados que no estan en el presupuesto.
+- **Otros**: gastos o ingresos asignados a un proyecto que no estan en el presupuesto.
 
-## Presupuesto por categoria de etiqueta (Tag Category Budget)
+## Presupuesto por categoria de proyecto (Tag Category Budget)
 
-Este tipo de presupuesto es el mas avanzado. Permite presupuestar por categoria de etiquetas, lo que abarca todas las etiquetas que pertenecen a esa categoria y sus subcategorias.
+Este tipo de presupuesto es el mas avanzado. Permite presupuestar por categoria de proyectos, lo que abarca todos los proyectos que pertenecen a esa categoria y sus subcategorias.
 
-Por ejemplo, si tiene una categoria "Proyectos" con etiquetas "Proyecto A", "Proyecto B" y una subcategoria "Proyectos Externos" con etiquetas "Cliente X", "Cliente Y", el presupuesto por categoria abarcara todas estas etiquetas.
+Por ejemplo, si tiene una categoria "Proyectos" con proyectos "Proyecto A", "Proyecto B" y una subcategoria "Proyectos Externos" con proyectos "Cliente X", "Cliente Y", el presupuesto por categoria abarcara todos estos proyectos.
 
-### Crear un presupuesto por categoria de etiqueta
+### Crear un presupuesto por categoria de proyecto
 
 1. Ir a "Contabilidad".
 2. Seleccionar "Presupuestos".
-3. Seleccionar la pestana "Por Categoria de Etiqueta".
-4. Hacer clic en "Nuevo Presupuesto por Categoria".
+3. Seleccionar la pestana "Presupuestos de Grupo de Proyectos".
+4. Hacer clic en "Nuevo Presupuesto de Grupo de Proyectos".
 
 <figure>
 
-![Formulario de nuevo presupuesto por categoria de etiqueta](/img/contabilidad/contabilidad-presupuestos-mensuales-7.png)
+![Formulario de nuevo presupuesto por categoria de proyecto](/img/contabilidad/contabilidad-presupuestos-mensuales-7.png)
 
 <figcaption><a href="https://app.zauru.com/accounting/budgets/tag_category_budgets/new">{"https://app.zauru.com/accounting/budgets/tag_category_budgets/new"}</a></figcaption>
 </figure>
 
 ### Campos
 
-- **Tipo de presupuesto**: indique si es de ingresos o de gastos.
-- **Categoria de etiqueta**: la categoria de etiquetas a presupuestar.
+- **Tipo de Presupuesto**: indique si es de ingresos o de gastos.
+- **Categoria de Proyectos**: la categoria de proyectos a presupuestar.
 - **Otros**: monto adicional para imprevistos.
 - **Detalle**: cada linea del presupuesto puede ser:
-  - Una etiqueta especifica (tag) con su monto.
-  - Una subcategoria de etiquetas con su monto (abarca todas las etiquetas dentro de esa subcategoria).
+  - Un proyecto especifico (tag) con su monto.
+  - Una subcategoria de proyectos con su monto (abarca todos los proyectos dentro de esa subcategoria).
 
 ### Grafico de arbol jerarquico
 
 La vista de detalle del presupuesto por categoria incluye un grafico de arbol interactivo que muestra:
-- La jerarquia de categorias y etiquetas.
+- La jerarquia de categorias y proyectos.
 - Para cada nodo: el monto presupuestado y el monto ejecutado.
 - Navegacion por la jerarquia haciendo clic en cada nodo.
 
-Este grafico permite visualizar rapidamente que areas estan dentro o fuera de presupuesto en toda la jerarquia de etiquetas.
+Este grafico permite visualizar rapidamente que areas estan dentro o fuera de presupuesto en toda la jerarquia de proyectos.
 
 ### Vistas disponibles
 
-- **Ejecutado**: muestra la ejecucion por cada etiqueta y subcategoria.
-- **Otros**: etiquetas con movimientos que no fueron incluidas en el presupuesto.
+- **Ejecutado**: muestra la ejecucion por cada proyecto y subcategoria.
+- **Otros**: proyectos con movimientos que no fueron incluidas en el presupuesto.
 
 Con su presupuesto creado, podrá volver a él cada vez que quiera saber si va dentro o fuera de lo planeado, y los rubros en rojo le avisarán dónde ajustar antes de cerrar el mes. Si su presupuesto se mantiene parecido mes a mes, recuerde que puede duplicarlo para no empezar de cero.
 
@@ -460,9 +460,9 @@ curl -v \
 
 En caso de exito, retorna un codigo HTTP `204 No Content` (sin cuerpo).
 
-## API de presupuestos por etiqueta (llamadas desde sistemas externos)
+## API de presupuestos por proyecto (llamadas desde sistemas externos)
 
-### Consultar listado de presupuestos por etiqueta
+### Consultar listado de presupuestos por proyecto
 ```bash
 curl -v \
   -H "Accept: application/json" \
@@ -490,7 +490,7 @@ Esto devolverá un JSON similar a este:
 ]
 ```
 
-### Obtener detalle de un presupuesto por etiqueta
+### Obtener detalle de un presupuesto por proyecto
 ```bash
 curl -v \
   -H "Accept: application/json" \
@@ -516,7 +516,7 @@ Esto devolverá un JSON similar a este:
 }
 ```
 
-### Ver el presupuesto por etiqueta agrupado
+### Ver el presupuesto por proyecto agrupado
 ```bash
 curl -v \
   -H "Accept: application/json" \
@@ -542,7 +542,7 @@ Esto devolverá un JSON similar a este:
 }
 ```
 
-### Ver los gastos no presupuestados por etiqueta (otros)
+### Ver los gastos no presupuestados por proyecto (otros)
 ```bash
 curl -v \
   -H "Accept: application/json" \
@@ -568,7 +568,7 @@ Esto devolverá un JSON similar a este:
 }
 ```
 
-### Obtener el formulario de nuevo presupuesto por etiqueta
+### Obtener el formulario de nuevo presupuesto por proyecto
 ```bash
 curl -v \
   -H "Accept: application/json" \
@@ -594,7 +594,7 @@ Esto devolverá un JSON similar a este:
 }
 ```
 
-### Obtener el formulario de edicion de un presupuesto por etiqueta
+### Obtener el formulario de edicion de un presupuesto por proyecto
 ```bash
 curl -v \
   -H "Accept: application/json" \
@@ -620,7 +620,7 @@ Esto devolverá un JSON similar a este:
 }
 ```
 
-### Crear un presupuesto por etiqueta
+### Crear un presupuesto por proyecto
 ```bash
 curl -v \
   -H "Accept: application/json" \
@@ -660,7 +660,7 @@ Esto devolverá un JSON similar a este:
 }
 ```
 
-### Actualizar un presupuesto por etiqueta
+### Actualizar un presupuesto por proyecto
 ```bash
 curl -v \
   -H "Accept: application/json" \
@@ -692,7 +692,7 @@ Esto devolverá un JSON similar a este:
 }
 ```
 
-### Borrar un presupuesto por etiqueta
+### Borrar un presupuesto por proyecto
 ```bash
 curl -v \
   -H "Accept: application/json" \
@@ -705,7 +705,7 @@ curl -v \
 
 En caso de exito, retorna un codigo HTTP `204 No Content` (sin cuerpo).
 
-## API de presupuestos por categoría de etiqueta (llamadas desde sistemas externos)
+## API de presupuestos por categoría de proyecto (llamadas desde sistemas externos)
 
 ### Obtener los datos del grafico jerarquico de un presupuesto por categoria
 ```bash

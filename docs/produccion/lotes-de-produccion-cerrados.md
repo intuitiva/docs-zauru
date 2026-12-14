@@ -1,17 +1,17 @@
 ---
-title: "Lotes de Produccion Cerrados"
-sidebar_label: "Lotes de Produccion Cerrados"
+title: "Lotes de Producción Cerrados"
+sidebar_label: "Lotes de Producción Cerrados"
 sidebar_position: 7
 ---
 
-Cuando la ultima orden de un lote se cierra, Zauru lo mueve automaticamente a esta seccion: aqui queda la historia de cada corrida terminada, lista para revisarse. Es la pantalla que consulta cuando quiere verificar el resultado de una produccion que ya termino — que se completo, que se consumio y con que progreso cerro — o cuando necesita el detalle de una corrida pasada para comparar. Los lotes cerrados son aquellos en los que todas las ordenes de produccion que los componen han sido cerradas o anuladas, y se cierran automaticamente al completarse la ultima orden activa.
+Cuando la última orden de un lote se cierra, Zauru lo mueve automáticamente a esta sección: aqui queda la historia de cada corrida terminada, lista para revisarse. Es la pantalla que consulta cuando quiere verificar el resultado de una producción que ya terminó — que se completo, que se consumió y con que progreso cerro — o cuando necesita el detalle de una corrida pasada para comparar. Los lotes cerrados son aquellos en los que todas las órdenes de producción que los componen han sido cerradas o anuladas, y se cierran automáticamente al completarse la última orden activa.
 
 ## Consultar lotes cerrados
 
-Los pasos para ver los lotes de produccion cerrados son los siguientes:
+Los pasos para ver los lotes de producción cerrados son los siguientes:
 
-1. Ir a **"Produccion"**.
-2. Seleccionar **"Lotes Cerrados"**.
+1. Ir a **"Producción"**.
+2. Seleccionar **"Lotes de Producción Cerrados"**.
 
 <figure>
 
@@ -20,15 +20,15 @@ Los pasos para ver los lotes de produccion cerrados son los siguientes:
 <figcaption><a href="https://app.zauru.com/production/closed_production_batches">{"https://app.zauru.com/production/closed_production_batches"}</a></figcaption>
 </figure>
 
-En esta pantalla vera un listado de todos los lotes de produccion que han sido cerrados, ordenados por fecha de cierre (los mas recientes primero). Para cada lote se muestra el numero de lote, la referencia, la cantidad de ordenes, el progreso final, el estado y la fecha de cierre.
+En esta pantalla verá un listado de todos los lotes de producción que han sido cerrados, ordenados por fecha de cierre (los mas recientes primero). Para cada lote se muestra el número de lote, la referencia, la cantidad de órdenes, el progreso final, el estado y la fecha de cierre.
 
 ## Ver detalle de un lote cerrado
 
-Para ver la informacion completa de un lote cerrado:
+Para ver la información completa de un lote cerrado:
 
-1. Ir a **"Produccion"**.
-2. Seleccionar **"Lotes Cerrados"**.
-3. Seleccione el lote que desea consultar.
+1. Ir a **"Producción"**.
+2. Seleccionar **"Lotes de Producción Cerrados"**.
+3. Seleccionar el lote que desea consultar.
 
 <figure>
 
@@ -37,10 +37,10 @@ Para ver la informacion completa de un lote cerrado:
 <figcaption><a href="https://app.zauru.com/production/closed_production_batches/:id">{"https://app.zauru.com/production/closed_production_batches/:id"}</a></figcaption>
 </figure>
 
-En la vista de detalle podra ver:
-- La orden raiz del lote.
-- Todas las ordenes de produccion que pertenecieron al lote.
+En la vista de detalle podrá ver:
+- La orden raíz del lote.
+- Todas las órdenes de producción que pertenecieron al lote.
 - La cantidad a producir, el progreso y el estado final de cada orden.
-- El progreso consolidado del lote segun la metrica configurada, y el progreso de cada orden segun la metrica de ordenes en ejecucion.
+- El progreso consolidado del lote segun la métrica configurada, y el progreso de cada orden segun la métrica de órdenes en ejecución.
 
-Con esto, cada corrida terminada queda documentada y a un par de clics de distancia. La proxima vez que planifique una produccion similar, puede volver aqui para comparar cantidades y tiempos, y ajustar su siguiente lote con datos reales en mano.
+Con esto, cada corrida terminada queda documentada y a un par de clics de distancia. La proxima vez que planifique una producción similar, puede volver aqui para comparar cantidades y tiempos, y ajustar su siguiente lote con datos reales en mano.

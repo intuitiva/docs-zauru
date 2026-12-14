@@ -1,19 +1,19 @@
 ---
-title: "Gestionar envios"
-sidebar_label: "Gestionar envios"
+title: "Gestionar envíos"
+sidebar_label: "Gestionar envíos"
 sidebar_position: 11
 ---
 
 Cuando despachó una reserva y la mercadería va en camino hacia otra sucursal, aquí es donde usted le da seguimiento a ese viaje. Puede ver qué envíos están en tránsito, de qué bodega salieron y hacia cuál van, y registrar la entrega cuando el camión llega a su destino para que los productos ingresen al inventario. Es la pantalla que cierra el ciclo de cada traslado entre bodegas.
 
-## Listado de envios en transito
+## Listado de envíos en tránsito
 
-Para ver los envios que estan en transito:
+Para ver los envíos que están en tránsito:
 
-1. Ir a "P.D.V."
-2. Seleccionar "Envios".
+1. Ir a "P.D.V.".
+2. Seleccionar "Envíos".
 
-Le aparecera un listado con todos los envios que estan en estado "transito" (enviados pero no entregados, no anulados y no devueltos). Puede filtrar por:
+Le aparecerá un listado con todos los envíos que están en tránsito (enviados pero no entregados, no anulados ni devueltos). Puede filtrar por:
 
 <figure>
 
@@ -22,46 +22,46 @@ Le aparecera un listado con todos los envios que estan en estado "transito" (env
 <figcaption><a href="https://app.zauru.com/pos/shipments">{"https://app.zauru.com/pos/shipments"}</a></figcaption>
 </figure>
 
-a. **Todos**: Muestra todos los envios donde la agencia del usuario es origen o destino.
+a. **Todos**: muestra todos los envíos donde la agencia del usuario es origen o destino.
 
-b. **Salidas (Outcomes)**: Muestra solo los envios donde la agencia del usuario es el origen.
+b. **Salidas**: muestra solo los envíos donde la agencia del usuario es el origen.
 
-c. **Entradas (Incomes)**: Muestra solo los envios donde la agencia del usuario es el destino.
+c. **Ingresos**: muestra solo los envíos donde la agencia del usuario es el destino.
 
-Desde el listado usted podra:
+Desde el listado usted podrá:
 
-a. **Ver detalle**: Haga click sobre un envio para ver sus productos, cantidades y estado.
+a. **Detalles**: haga click sobre un envío para ver sus productos, cantidades y estado.
 
-b. **Recibir/Entregar**: Registre la entrega de los productos cuando llegan a su destino.
+b. **Entregar**: registre la entrega de los productos cuando llegan a su destino.
 
-c. **Imprimir**: Abra el detalle del envio para imprimir el documento con las plantillas configuradas.
+c. **Imprimir**: abra el detalle del envío para imprimir el documento con las plantillas configuradas.
 
-## Entregar un envio (recepcion de transito)
+## Entregar un envío (recepción de tránsito)
 
-Cuando un envio llega a su destino, debe registrar la entrega para que los productos ingresen al inventario de la agencia destino. Los pasos son:
+Cuando un envío llega a su destino, debe registrar la entrega para que los productos ingresen al inventario de la agencia destino. Los pasos son:
 
-1. En el listado de envios, localice el envio que desea entregar.
-2. Haga click en el icono del camion ("Entregar").
+1. Localizar el envío que desea entregar en el listado de envíos.
+2. Hacer click en el icono del camión ("Entregar").
 
-Le aparecera el formulario de entrega con los productos del envio. Para cada producto:
+Le aparecerá el formulario de entrega con los productos del envío. Para cada producto:
 
-a. **Cantidad entregada**: Especifique la cantidad que efectivamente llego. Por defecto se muestra la cantidad reservada (booked). Si no se entrega la cantidad completa, el sistema generara un "back order" con la cantidad faltante.
+a. **Entregados**: especifique la cantidad que efectivamente llegó. Por defecto se muestra la cantidad reservada. Si no se entrega la cantidad completa, el sistema generará un "back order" con la cantidad faltante.
 
-b. **Lotes**: Si el producto es perecedero, se mostrara el lote asociado.
+b. **Lote**: si el producto es perecedero, se mostrará el lote asociado.
 
-c. **Referencia**: Puede agregar una referencia para cada linea (opcional).
+c. **Referencia**: puede agregar una referencia para cada línea (opcional).
 
-**Importante**: No puede entregar mas cantidad de la que fue reservada. Si intenta sobre-entregar, el sistema mostrara un error.
+**Importante**: no puede entregar más cantidad de la que fue reservada. Si intenta sobre-entregar, el sistema mostrará un error.
 
-Presione "Guardar" para registrar la entrega. Al guardar:
+Seleccione "Guardar" para registrar la entrega. Al guardar:
 
-- Los productos entregados ingresaran al inventario de la agencia destino.
-- Si se entrego la cantidad completa, el envio se marcara como "entregado".
-- Si se entrego una cantidad parcial, se creara un nuevo movimiento con la cantidad faltante (back order) y el envio original se marcara como entregado.
+- Los productos entregados ingresarán al inventario de la agencia destino.
+- Si se entregó la cantidad completa, el envío se marcará como "entregado".
+- Si se entregó una cantidad parcial, se creará un nuevo movimiento con la cantidad faltante (back order) y el envío original se marcará como entregado.
 
-## Ver detalles de un envio
+## Ver detalles de un envío
 
-Al hacer click sobre un envio en el listado, usted podra ver:
+Al hacer click sobre un envío en el listado, usted podrá ver:
 
 <figure>
 
@@ -70,13 +70,13 @@ Al hacer click sobre un envio en el listado, usted podra ver:
 <figcaption><a href="https://app.zauru.com/pos/shipments/1">{"https://app.zauru.com/pos/shipments/1"}</a></figcaption>
 </figure>
 
-a. **Datos generales**: Agencia origen, agencia destino, fecha de creacion, fecha planificada de entrega.
+a. **Datos generales**: agencia origen, agencia destino, fecha de creación, fecha planificada de entrega.
 
-b. **Productos**: Listado de productos con cantidades reservadas y entregadas.
+b. **Productos**: listado de productos con cantidades reservadas y entregadas.
 
-c. **Estado**: Estado actual del envio (reservado, en transito, entregado, etc.).
+c. **Estado**: estado actual del envío (reservado, en tránsito, entregado, etc.).
 
-d. **Imprimir**: Acceso a las plantillas de impresion configuradas para ese estado.
+d. **Imprimir**: acceso a las plantillas de impresión configuradas para ese estado.
 
 Con cada envío entregado, la mercadería que salió de una bodega ya descansa en la otra y el inventario de ambas sucursales queda al día. Si una entrega llegó incompleta, no se preocupe: el sistema le dejó el faltante pendiente para que lo complete cuando llegue el resto.
 

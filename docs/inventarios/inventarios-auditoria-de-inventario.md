@@ -1,6 +1,6 @@
 ---
-title: "Auditoria de Inventario"
-sidebar_label: "Auditoria de Inventario"
+title: "Auditoría de Inventario"
+sidebar_label: "Auditoría de Inventario"
 sidebar_position: 10
 ---
 
@@ -85,7 +85,7 @@ En los detalles de la auditoría encontrará:
 
 - **Fecha de la auditoría**.
 - **Bodega auditada**.
-- **Tipo de existencia**: "Física" o "Disponible", según la opción elegida al crear la auditoría.
+- **Tipo de Inventario**: "Física" o "Disponible", según la opción elegida al crear la auditoría.
 - **Listado de productos** con:
   - **Código** e **Ítem**.
   - **Cantidad observada**: Lo que usted contó físicamente.
@@ -114,7 +114,7 @@ Esta opción afecta cómo se calculan las diferencias y se puede modificar mient
 Si las cantidades del sistema cambiaron después de crear la auditoría (por ejemplo, porque hubo movimientos de inventario), puede actualizarlas:
 
 1. Abra los detalles de la auditoría.
-2. Seleccione "Actualizar cantidades del sistema".
+2. Seleccione "Corregir cantidades del sistema".
 
 Esto refrescará las cantidades del sistema para reflejar el estado actual del inventario. La opción solo aparece cuando al menos una cantidad del sistema ya no coincide y la auditoría no tiene envíos generados.
 
@@ -125,9 +125,9 @@ Si tiene los datos de la auditoría en una plantilla de Excel, puede reemplazar 
 1. Ir a "Inventarios".
 2. Seleccionar "Auditorías".
 3. Abrir la auditoría que desea modificar.
-4. Seleccionar "Reemplazar con Excel".
-5. Cargue el archivo Excel con los datos de la auditoría. El archivo debe tener los nombres de columna en la primera fila e incluir una columna `code` o `ean13` y una columna `quantity`.
-6. Presione "Importar item".
+4. Seleccionar "Reemplazar los detalles de la auditoría con un excel".
+5. Cargar el archivo Excel en "Archivo". La primera fila debe contener los nombres de columna: `code` o `ean13`, y `quantity`.
+6. Presionar "Importar item".
 
 Esto actualizará todas las cantidades observadas de la auditoría con los valores del archivo Excel.
 
@@ -136,7 +136,7 @@ Esto actualizará todas las cantidades observadas de la auditoría con los valor
 Una vez que ha identificado las diferencias en la auditoría, puede generar automáticamente los envíos necesarios para ajustar el inventario:
 
 1. Abra los detalles de la auditoría.
-2. Seleccione "Generar envíos".
+2. Seleccione "Generar envíos con la diferencia (cuadre)".
 
 La opción aparece cuando la auditoría tiene diferencias y todos sus envíos, si los hay, están anulados. Los ajustes se generan solo para los productos de tipo normal.
 
@@ -160,7 +160,7 @@ Los asientos contables utilizan:
 Si los asientos automáticos no se generaron (o si desea regenerarlos):
 
 1. Abra los detalles de la auditoría.
-2. Seleccione "Crear asiento contable".
+2. Seleccione "Generar transacciones".
 
 ## Desasociar envíos devueltos
 
@@ -189,7 +189,7 @@ Puede eliminar una auditoría solo si no tiene envíos generados:
 1. Ir a "Inventarios".
 2. Seleccionar "Auditorías".
 3. Buscar la auditoría que desea eliminar.
-4. Seleccionar "Eliminar".
+4. Seleccionar "Destruirlo".
 
 Con la auditoría creada y los envíos de ajuste generados, su sistema vuelve a reflejar lo que físicamente hay en la bodega. Si activó los asientos contables, esos ajustes ya quedaron registrados en su contabilidad; si no, puede crearlos manualmente desde los detalles de la auditoría. Así se cierra un conteo físico: auditó, corrigió y dejó evidencia lista para la próxima revisión.
 

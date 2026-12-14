@@ -1,6 +1,6 @@
 ---
-title: "Partidas Faltantes en Destajos"
-sidebar_label: "Partidas Faltantes en Destajos"
+title: "Transacción faltante en Destajos"
+sidebar_label: "Transacción faltante en Destajos"
 sidebar_position: 17
 ---
 
@@ -8,17 +8,17 @@ Cuando los destajos ya se pagaron pero la contabilidad no los refleja, aquí enc
 
 Para ingresar al reporte:
 
-1. Ir a **"Nominas"**.
+1. Ir a **"Planillas"**.
 2. Seleccionar **"Reportes"**.
-3. Seleccionar **"Partidas Faltantes en Destajos"**.
+3. Seleccionar **"Transacción faltante en Destajos"**.
 
 <figure>
 
-![Lista del reporte Partidas Faltantes en Destajos](/img/reportes-de-nominas/partidas-faltantes-en-destajos-1.png)
+![Lista del reporte Transacción faltante en Destajos](/img/reportes-de-nominas/partidas-faltantes-en-destajos-1.png)
 
 <figcaption><a href="https://app.zauru.com/payroll/reports/missing_entry_in_pieceworks">{"https://app.zauru.com/payroll/reports/missing_entry_in_pieceworks"}</a></figcaption>
 </figure>
 
-**Opcion de correccion**: el boton **"Corregir"** genera las partidas faltantes.
+**Opción de corrección**: el botón "Corregir Transacción faltante en Destajos" genera las partidas faltantes.
 
-Con el botón Corregir deja la contabilidad completa en un solo paso.
+Con el botón "Corregir Transacción faltante en Destajos" deja la contabilidad completa en un solo paso.

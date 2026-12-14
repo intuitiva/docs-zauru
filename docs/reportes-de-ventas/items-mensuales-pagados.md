@@ -1,6 +1,6 @@
 ---
-title: "Ítems Mensuales Pagados"
-sidebar_label: "Ítems Mensuales Pagados"
+title: "Items de facturas pagadas por mes"
+sidebar_label: "Items de facturas pagadas por mes"
 sidebar_position: 24
 ---
 
@@ -10,8 +10,8 @@ Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
-3. Seleccionar "Ítems Mensuales Pagados".
-4. Seleccionar el mes, el año y la cantidad de meses.
+3. Seleccionar "Items de facturas pagadas por mes".
+4. Seleccionar el mes y el año en "Mes". Indicar cuántos períodos consultar en "Meses".
 
 Con este análisis podrá hablar de ventas cobradas, no solo facturadas, cuando prepare sus números del mes.
 

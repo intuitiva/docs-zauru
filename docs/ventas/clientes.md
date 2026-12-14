@@ -55,7 +55,7 @@ Un cliente puede tener muchas características como por ejemplo su NIT, la moned
 
 **Notas**: notas referentes al cliente.
 
-Para guardar sus cambios haga click sobre “Crear beneficiario” o "Editar Beneficiario"
+Presionar "Crear beneficiario" para guardar un cliente nuevo o "Actualizar beneficiario" al editarlo.
 
 ## Listar Clientes
 Para consultar la lista de clientes hay que entrar a Ventas >> Clientes se desplegara los clientes previamente creados. Las opciones son las siguientes:
@@ -94,7 +94,7 @@ El listado de clientes incluye una nube de etiquetas (tag cloud) en la barra lat
 En la página de detalles de un cliente puede consultar el historial completo de facturas asociadas.
 
 1. Ir a **"Ventas"** > **"Clientes"**.
-2. Hacer click sobre **"Verificar"** (El ojo) en el cliente deseado.
+2. Hacer click sobre **"Detalles"** (El ojo) en el cliente deseado.
 
 En la página de detalles se muestra:
 

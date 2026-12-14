@@ -1,6 +1,6 @@
 ---
-title: "Costo de Inventario a una Fecha"
-sidebar_label: "Costo de Inventario a una Fecha"
+title: "Costo de inventario en fecha"
+sidebar_label: "Costo de inventario en fecha"
 sidebar_position: 4
 ---
 
@@ -10,7 +10,7 @@ Para ingresar al reporte:
 
 1. Ir a "Compras".
 2. Seleccionar "Reportes".
-3. Seleccionar "Costo de Inventario a una Fecha".
+3. Seleccionar "Costo de inventario en fecha".
 4. Seleccionar la fecha a consultar.
 
 Con este dato podrá cerrar periodos contables con el valor exacto de su inventario, sin tener que hacer cálculos manuales.

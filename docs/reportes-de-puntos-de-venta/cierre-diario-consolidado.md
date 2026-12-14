@@ -1,6 +1,6 @@
 ---
-title: "Cierre Diario Consolidado"
-sidebar_label: "Cierre Diario Consolidado"
+title: "Cierre diario consolidado"
+sidebar_label: "Cierre diario consolidado"
 sidebar_position: 5
 ---
 
@@ -10,14 +10,15 @@ Para ingresar al reporte:
 
 1. Ir a "P.D.V.".
 2. Seleccionar "Reportes".
-3. Seleccionar "Cierre Diario Consolidado".
+3. Seleccionar "Cierre diario consolidado".
 
-**Parametros**:
+**Parámetros**:
 
-- **Mes y ano**: seleccione el mes a consultar.
-- **Vendedor**: filtro por vendedor.
+- **Mes**: mes de la consulta.
+- **Año**: año de la consulta.
+- **Vendedor**: permite filtrar por vendedor o consultar "Todos".
 
-**Informacion mostrada**:
+**Información mostrada**:
 
 - Cantidad de facturas emitidas por dia.
 - Cantidad de facturas anuladas por dia.

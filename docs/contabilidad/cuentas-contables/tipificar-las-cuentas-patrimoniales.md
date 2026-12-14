@@ -25,7 +25,7 @@ Las tres son cuentas patrimoniales: se reportan en el [Balance General](/reporte
 
 Al crear o editar una cuenta de activo, pasivo o capital, el campo **"Líquido"** indica si la cuenta es corriente o con disponibilidad inmediata (30 días):
 
-- **Líquido = Sí**: dinero en caja y bancos, cuentas por cobrar a corto plazo, cuentas por pagar a proveedores, impuestos por pagar del período.
+- **Líquido = Si**: dinero en caja y bancos, cuentas por cobrar a corto plazo, cuentas por pagar a proveedores, impuestos por pagar del período.
 - **Líquido = No**: mobiliario y equipo, vehículos, inversiones a largo plazo, préstamos bancarios a varios años.
 
 El campo solo está disponible en cuentas patrimoniales; en las cuentas de gestión (ingresos y gastos) no aplica. En capital no cambia la presentación del balance general.
@@ -41,10 +41,10 @@ El campo solo está disponible en cuentas patrimoniales; en las cuentas de gesti
 
 Los activos y los pasivos se separan por liquidez:
 
-- Activos líquidos → **"Activos corrientes"**.
-- Activos no líquidos → **"Activos no corrientes"**.
-- Pasivos líquidos → **"Pasivos corrientes"**.
-- Pasivos no líquidos → **"Pasivos no corrientes"**.
+- Activos líquidos → **"Activos Corrientes"**.
+- Activos no líquidos → **"Activos No Corrientes"**.
+- Pasivos líquidos → **"Pasivos Corrientes"**.
+- Pasivos no líquidos → **"Pasivos No Corrientes"**.
 
 El capital aparece completo en su sección. El resumen del reporte calcula la liquidez (activos líquidos - pasivos líquidos) y el patrimonio neto (activos totales - pasivos totales), por moneda.
 
@@ -60,7 +60,7 @@ El capital aparece completo en su sección. El resumen del reporte calcula la li
 1. Ir a "Contabilidad".
 2. Seleccionar "Cuentas".
 3. Entrar a la cuenta desde el listado.
-4. En el detalle aparece el renglón **"Líquido"** con Sí o No.
+4. En el detalle aparece el renglón **"Líquido"** con Si o No.
 5. Si está incorrecto, seleccionar "Editar", cambiar el campo **"Líquido"** y guardar con "Actualizar cuenta".
 
 El tipo de cuenta y la moneda quedan bloqueados cuando la cuenta tiene movimientos; la liquidez se puede cambiar en cualquier momento.

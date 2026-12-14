@@ -52,7 +52,7 @@ Los pasos para emitir un cheque para pagar prestaciones son los siguientes:
 
 1. Ir a “Contabilidad”.
 2. Seleccionar “Transacciones”.
-3. Seleccionar “Nueva transacción”.
+3. Seleccionar “Nueva Transacción”.
 
 <figure>
 

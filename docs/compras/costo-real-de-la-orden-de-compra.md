@@ -9,7 +9,7 @@ Los pasos para ver el costo real de sus productos en una orden de compra son los
 
 1. Ir a “Compras”.
 2. Seleccionar “Ordenes de Compra”.
-3. Seleccionar “Verificar” (El Ojo).
+3. Seleccionar “Detalles” (El Ojo).
 
 <figure>
 
@@ -18,7 +18,7 @@ Los pasos para ver el costo real de sus productos en una orden de compra son los
 <figcaption><a href="https://app.zauru.com/purchases/purchase_orders">{"https://app.zauru.com/purchases/purchase_orders"}</a></figcaption>
 </figure>
 
-Le aparecerán los detalles de la orden de compra, en la parte inferior de la página podrá encontrar los costos unitarios preliminares, como se muestra en la imagen, en donde podrá ver como aumenta el costo de sus productos con cada cargo o arancel agregado a la orden de compra.
+Le aparecerán los detalles de la orden de compra, en la parte inferior de la página podrá encontrar los costos unitarios preliminares, como se muestra en la imagen, en donde podrá ver cómo aumenta el costo de sus productos con cada cargo o arancel agregado a la orden de compra.
 
 <figure>
 

@@ -1,6 +1,6 @@
 ---
-title: "Contratos Pendientes de Cierre"
-sidebar_label: "Contratos Pendientes de Cierre"
+title: "Contracts overdue for automatic close"
+sidebar_label: "Contracts overdue for automatic close"
 sidebar_position: 4
 ---
 
@@ -9,7 +9,7 @@ sidebar_position: 4
 Por cada contrato muestra:
 
 - Número, Beneficiario, ID, Referencia.
-- Fecha de Inicio, Total de Cuotas, Cuota Actual.
+- Fecha de inicio, Cuotas, Cuota Actual.
 - Periodicidad, Fecha Esperada de Cierre.
 
 **Cómo funciona:** identifica los contratos en los que la cuota actual es mayor o igual al total de cuotas configuradas y cuya fecha de próxima cuota ya pasó o es hoy.

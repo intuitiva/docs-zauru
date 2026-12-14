@@ -120,7 +120,7 @@ k. Etiquetas (tags).
 <figcaption><a href="https://app.zauru.com/purchases/closed_purchase_orders/:id">{"https://app.zauru.com/purchases/closed_purchase_orders/:id"}</a></figcaption>
 </figure>
 
-Al terminar de editar, presione "Actualizar" para guardar los cambios.
+Al terminar de editar, presione "Actualizar órden de compra" para guardar los cambios.
 
 ## Reabrir una orden de compra cerrada
 
@@ -131,7 +131,7 @@ Los pasos para reabrir una orden de compra cerrada son:
 1. Ir a "Compras".
 2. Seleccionar "Ordenes de Compra Cerradas".
 3. Seleccionar "Detalles" en la orden que desea reabrir.
-4. En "Recepciones asociadas", seleccione "Devolver" en la recepcion de la orden.
+4. En "Recepciones asociadas", seleccione "Devolver" en la recepción de la orden.
 
 <figure>
 

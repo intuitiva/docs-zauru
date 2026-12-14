@@ -8,7 +8,7 @@ Cuando su bodega se queda corta de mercadería o hay que pagar el alquiler del l
 
 ## Crear una orden de compra de productos
 
-1. Ir a "P.D.V."
+1. Ir a "P.D.V.".
 2. Seleccionar "Nueva Compra".
 
 <figure>
@@ -26,11 +26,11 @@ b. **Proveedor**: seleccione el proveedor al que le está comprando; puede busca
 
 c. **Comprador**: empleado que realiza la compra. Por defecto se asigna el usuario actual si está configurado como comprador.
 
-d. **Término de cargo**: condiciones de pago al proveedor. Por defecto se asigna el configurado en las preferencias del punto de venta.
+d. **Término de Pago**: condiciones de pago al proveedor. Por defecto se asigna el configurado en las preferencias del punto de venta.
 
-e. **Sujeto a impuestos**: marque si la compra está sujeta a impuestos. Por defecto toma el valor configurado en las preferencias.
+e. **Sujeto a Impuestos**: marque si la compra está sujeta a impuestos. Por defecto toma el valor configurado en las preferencias.
 
-f. **Fecha de envío** (si está visible según configuración): fecha estimada en que el proveedor enviará los productos.
+f. **Fecha de Despacho** (si está visible según configuración): fecha estimada en que el proveedor enviará los productos.
 
 g. **Código de barras / código del producto**: escanee el código de barras o coloque el código manual para agregar el producto.
 
@@ -38,7 +38,7 @@ h. **Selección de productos**: si no usa códigos, navegue por las categorías 
 
 i. **Cantidad**: ajuste la cantidad con los botones "+" y "-".
 
-j. **Costo unitario**: costo al que compra el producto. Si el sistema tiene registrado el último costo, lo muestra como referencia.
+j. **Costo Unitario**: costo al que compra el producto. Si el sistema tiene registrado el último costo, lo muestra como referencia.
 
 k. **Descuento** (si está visible según configuración): aplique un descuento global a la orden.
 
@@ -50,7 +50,7 @@ Presione "Guardar". El sistema autoriza la orden y crea una recepción pendiente
 
 ## Crear una compra de gastos
 
-Para registrar gastos o servicios que no son productos de inventario (alquileres, servicios, etc.), seleccione "Nueva Compra de Gastos". Los campos son los mismos de la compra de productos, con estas diferencias:
+Para registrar gastos o servicios que no son productos de inventario (alquileres, servicios, etc.), seleccione "Nuevo gasto". Los campos son los mismos de la compra de productos, con estas diferencias:
 
 a. En lugar de productos del inventario, seleccione **cuentas contables** de gasto.
 
@@ -74,7 +74,7 @@ c. **Imprimir**: use las plantillas de impresión configuradas.
 
 Cuando el proveedor entregue la mercadería:
 
-1. Ir a "P.D.V."
+1. Ir a "P.D.V.".
 2. Seleccionar "Recepciones".
 3. Seleccionar la orden de compra pendiente de recibir.
 4. Confirme las cantidades recibidas (y lotes o números de serie si el producto lo requiere) y guarde la recepción.

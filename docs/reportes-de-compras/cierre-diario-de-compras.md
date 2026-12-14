@@ -1,6 +1,6 @@
 ---
-title: "Cierre Diario de Compras"
-sidebar_label: "Cierre Diario de Compras"
+title: "Cierre Diario"
+sidebar_label: "Cierre Diario"
 sidebar_position: 19
 ---
 
@@ -10,7 +10,7 @@ Para ingresar al reporte:
 
 1. Ir a "Compras".
 2. Seleccionar "Reportes".
-3. Seleccionar "Cierre Diario de Compras".
+3. Seleccionar "Cierre Diario".
 4. Seleccionar la fecha a consultar, el almacén y el comprador.
 
 <figure>

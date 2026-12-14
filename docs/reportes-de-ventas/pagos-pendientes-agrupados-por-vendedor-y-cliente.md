@@ -1,6 +1,6 @@
 ---
-title: "Pagos Pendientes Agrupados por Vendedor y Cliente"
-sidebar_label: "Pagos Pendientes Agrupados por Vendedor y Cliente"
+title: "Facturas agrupadas por cliente del vendedor"
+sidebar_label: "Facturas agrupadas por cliente del vendedor"
 sidebar_position: 58
 ---
 
@@ -10,7 +10,7 @@ Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
-3. Seleccionar "Pagos Pendientes Agrupados por Vendedor y Cliente".
+3. Seleccionar "Facturas agrupadas por cliente del vendedor".
 
 <figure>
 

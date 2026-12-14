@@ -1,6 +1,6 @@
 ---
-title: "Nóminas no pagadas"
-sidebar_label: "Nóminas no pagadas"
+title: "Nóminas no Pagadas"
+sidebar_label: "Nóminas no Pagadas"
 sidebar_position: 1
 ---
 
@@ -8,7 +8,7 @@ Las nóminas no pagadas son las nóminas del periodo pendientes de pago: aquí s
 
 Para acceder:
 
-1. Ir a **"Nóminas"**.
+1. Ir a **"Planillas"**.
 2. Seleccionar **"Nóminas no Pagadas"**.
 
 ## Listado de nóminas no pagadas
@@ -22,14 +22,15 @@ El listado muestra todas las nóminas pendientes en formato de tabla con las sig
 <figcaption><a href="https://app.zauru.com/payroll/unpaid_payroll_runs">{"https://app.zauru.com/payroll/unpaid_payroll_runs"}</a></figcaption>
 </figure>
 
-- ID (zid): identificador único de la nómina.
-- Nombre: nombre descriptivo de la nómina.
-- Fecha de inicio y fecha de fin: rango de fechas que cubre la nómina.
-- Empleados: cantidad de empleados incluidos.
-- Pago total: suma de todos los pagos a empleados.
-- Costo total: suma del costo total para la empresa (pago a empleados + aportes patronales).
-- Estado: situación actual de la nómina (Borrador, Aprobada o Pagado).
-- Acciones: iconos para cada operación disponible.
+- **ID**: identificador único (zid) de la nómina.
+- **Nombre**: nombre descriptivo de la nómina.
+- **Fecha de inicio**: primer día que cubre la nómina.
+- **Fecha de Fin**: último día que cubre la nómina.
+- **Empleados**: cantidad de empleados incluidos.
+- **Pago Total**: suma de todos los pagos a empleados.
+- **Costo Total**: suma del costo total para la empresa (pago a empleados + aportes patronales).
+- **Estado**: situación actual de la nómina (Borrador, Aprobada o Pagado).
+- **Acciones**: iconos para cada operación disponible.
 
 ## Acciones disponibles en el listado
 
@@ -55,7 +56,7 @@ El sistema calcula las nóminas según los calendarios configurados en las confi
 - **Catorcenal**: nóminas que cubren catorce días.
 - **Semanal**: nóminas que cubren una semana de trabajo.
 
-Para cada tipo de nómina programada se muestra un botón con el nombre de la frecuencia y el rango de fechas (inicio - fin); si la empresa maneja varios tipos de contrato, el botón también indica el tipo de contrato. Hacer clic en el botón genera automáticamente la nómina con todas las nóminas individuales.
+Para cada tipo de nómina programada se muestra un botón con el nombre de la frecuencia ("Nómina Mensual", "Nómina Quincenal", "Nómina Catorcenal" o "Nómina Semanal") y el rango de fechas (inicio - fin); si la empresa maneja varios tipos de contrato, el botón también indica el tipo de contrato. Hacer clic en el botón genera automáticamente la nómina con todas las nóminas individuales.
 
 El sistema maneja la sincronización de calendarios: si la fecha de inicio del ciclo de pago no coincide con el inicio natural, la primera nómina se ajusta para alinear el calendario (por ejemplo, si el ciclo quincenal inicia el día 5, la primera quincena puede ser más corta).
 
@@ -77,9 +78,9 @@ Para cada nómina fuera de ciclo se muestra un botón con el nombre del benefici
 
 - **Nombre**: nombre descriptivo de la nómina (por ejemplo, "Nómina julio 2024").
 - **Fecha de inicio**: primer día que cubre la nómina. Solo se define al crear.
-- **Fecha de fin**: último día que cubre la nómina. Solo se define al crear.
+- **Fecha de Fin**: último día que cubre la nómina. Solo se define al crear.
 - **Término del Contrato de Trabajo**: tipo de contrato que incluye la nómina (tiempo indefinido, plazo fijo u obra determinada).
-- **Frecuencia del pago de salario**: mensual, quincenal, catorcenal, semanal, dos variantes adicionales de pago quincenal o fuera de ciclo.
+- **Frecuencia del pago de salario**: mensual, quincenal, catorcenal, semanal, "Quincenal (100% la 1ra quincena y 0% la 2da quincena)", "Quincenal (0% la 1ra quincena y 100% la 2da quincena)" o "Fuera de Ciclo".
 
 3. Hacer clic en **"Crear Nómina"**.
 
@@ -95,10 +96,9 @@ Para cada nómina fuera de ciclo se muestra un botón con el nombre del benefici
 En el listado, hacer clic en el nombre o ID de la nómina. El detalle muestra:
 
 - **Datos generales**: nombre, frecuencia de pago, rango de fechas, días pagados, pago total, costo total y estado.
-- **Nóminas incluidas**: tabla con todas las nóminas individuales. Cada fila muestra: número de empleado, empleado, agencia, salario, horas extra, jornada nocturna, comisiones y bonificación (cuando el puesto las tiene habilitadas), pago total, costo total, método de pago, así como la cantidad de beneficios, deducciones e incidentes, la cantidad de destajos y la cantidad de partidas contables.
-- **Conteo de detalles de destajos**: cantidad de destajos incluidos en cada nómina individual.
-- **Partidas contables asociadas**: enlace a las transacciones contables generadas por la nómina.
-- **Formularios asociados**: plantillas de impresión vinculadas.
+- **Empleados en la Nómina**: tabla con todas las nóminas individuales. Cada fila muestra: **Número de Empleado**, **Empleado**, **Agencia**, **Salario**, **Salario por Horas Extras**, **Salario por Horas Extras Nocturnas**, **Bonificación-Incentivo (Decreto 78-89)**, **Comisiones de Ventas**, **Pago Total**, **Costo Total**, **Método de Pago**, **Beneficios, Deducciones o Incidentes**, **Destajos** y **Transacciones**.
+- **Transacciones Asociadas**: tabla con las transacciones contables generadas por la nómina.
+- **Formularios Asociados**: plantillas de impresión vinculadas.
 
 <figure>
 

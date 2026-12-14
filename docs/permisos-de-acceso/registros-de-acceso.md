@@ -8,7 +8,7 @@ sidebar_position: 4
 
 La opción sigue disponible en el menú:
 
-1. Ir a “Control de Acceso”.
+1. Ir a "Control de Accesos".
 2. Seleccionar “Registros de Acceso”.
 
 <figure>
@@ -18,7 +18,7 @@ La opción sigue disponible en el menú:
 <figcaption><a href="https://app.zauru.com/access_control/access_logs">{"https://app.zauru.com/access_control/access_logs"}</a></figcaption>
 </figure>
 
-La pantalla conserva los filtros “Desde” y “Hasta”, el botón “Filtrar por fecha” y el botón “Cambiar Usuario”, pero el listado de movimientos queda siempre vacío.
+La pantalla conserva los filtros “Desde” y “Hasta”, el botón “Filtrar por Fecha” y el botón “Cambiar Usuario”, pero el listado de movimientos queda siempre vacío.
 
 <figure>
 

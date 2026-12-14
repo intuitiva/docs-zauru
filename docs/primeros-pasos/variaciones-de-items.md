@@ -26,30 +26,30 @@ Cuando actualiza el maestro, los hijos heredan automáticamente las claves de su
 
 Las variaciones son ítems normales de su catálogo. Antes de vincularlas:
 
-1. Cree el ítem que será el maestro.
-2. Cree los ítems que serán las variaciones (uno por cada versión).
+1. Crear el ítem que será el maestro.
+2. Crear los ítems que serán las variaciones (uno por cada versión).
 
 Después las vincula desde el editor de variaciones o desde el formulario del propio ítem.
 
 ## Agregar o editar variaciones
 
-1. Abra el detalle del ítem maestro.
-2. Seleccione "Editar Variaciones".
+1. Abrir el detalle del ítem maestro.
+2. Seleccionar "Editar variaciones del item".
 
 Si abre las variaciones desde un ítem hijo, Zauru lo lleva directamente al maestro.
 
 En el editor podrá:
 
 - **Agregar un atributo** ("Nuevo Atributo"): crea una columna que se aplica a todas las variaciones.
-- **Agregar una variación**: elija un ítem de la lista de "ítems similares" y quedará vinculado como hijo.
-- **Editar valores**: escriba el valor de cada atributo y ajuste su color.
+- **Agregar un ítem**: seleccione un ítem en la lista y presione "Agregar Item"; quedará vinculado como hijo.
+- **Editar valores**: escriba el valor de cada atributo y ajuste su "Color".
 - **Quitar una variación**: desvincula el ítem hijo del maestro, sin borrarlo.
 
-Para guardar, presione "Actualizar Variaciones".
+Para guardar, presione "Actualizar Variaciones del Item".
 
 ### Ítems similares
 
-La lista para agregar variaciones muestra los ítems activos con código o nombre similar que aún no tengan maestro. Si necesita vincular cualquier ítem, active la opción "Mostrar todos los ítems al editar variaciones" en [Configuraciones de la Entidad](/primeros-pasos/configuraciones-entidad).
+La lista para agregar variaciones muestra los ítems activos con código o nombre similar que aún no tengan maestro. Si necesita vincular cualquier ítem, active la opción "Mostrar todos los items cuando se editan variaciones" en [Configuraciones de la Entidad](/primeros-pasos/configuraciones-entidad).
 
 ## Vincular un ítem desde su formulario
 

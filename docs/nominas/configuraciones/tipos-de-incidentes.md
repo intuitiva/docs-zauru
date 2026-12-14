@@ -23,7 +23,7 @@ Para gestionar tipos de incidentes:
 <figcaption><a href="https://app.zauru.com/payroll/settings/incident_types/new">{"https://app.zauru.com/payroll/settings/incident_types/new"}</a></figcaption>
 </figure>
 
-- **Activo**: marcar para que este disponible.
+- **¿Activa?**: seleccionar "Si" para que el tipo esté disponible.
 - **Categoría**: clasificación del tipo de incidente.
 - **Código**: código corto opcional para identificar el tipo.
 - **Nombre**: nombre del tipo (ej. "Llegada tarde", "Ausencia injustificada").
@@ -36,11 +36,11 @@ Para gestionar tipos de incidentes:
 - **Deducción en porcentaje o fórmula en Cuenta**: cuenta donde se registra el descuento por porcentaje o fórmula.
 - **Descripción**: descripción opcional del tipo de incidente.
 
-3. Hacer clic en **"Crear tipo de incidente"**.
+3. Hacer clic en **"Crear Tipo de Incidente"**.
 
 ## Editar y borrar tipos de incidentes
 
-Similar a las demas configuraciones: desde el detalle del tipo de incidente, usar los botones **"Editar"** y **"Borrar"**.
+Similar a las demás configuraciones: desde el detalle del tipo de incidente, usar los botones **"Editar"** y **"Destruirlo"**.
 
 Con los tipos configurados, registrar una llegada tarde o un adelanto de salario será cuestión de segundos: el sistema sabrá cuánto descontar y a qué cuenta. El paso siguiente es registrar los incidentes del día a día, para que aparezcan descontados en la próxima nómina.
 
@@ -314,4 +314,4 @@ curl -v \
   https://app.zauru.com/payroll/settings/incident_types/1.json
 ```
 
-En caso de exito, retorna un codigo HTTP `204 No Content` (sin cuerpo).
+En caso de éxito, retorna un código HTTP `204 No Content` (sin cuerpo).

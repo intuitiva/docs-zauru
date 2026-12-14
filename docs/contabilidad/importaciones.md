@@ -32,7 +32,7 @@ Permite cargar masivamente cuentas contables desde un archivo CSV. Util para cua
 </figure>
 
 4. Seleccionar el archivo (CSV, Excel u ODS) con el formato requerido.
-5. Hacer clic en "Importar".
+5. Hacer clic en "Importar cuenta".
 
 El sistema procesara el archivo y creara las cuentas contables automaticamente. Se mostrara un mensaje confirmando que las cuentas se importaron exitosamente.
 
@@ -62,7 +62,7 @@ Permite cargar masivamente transacciones contables desde un archivo CSV. Util pa
 </figure>
 
 4. Seleccionar el archivo (CSV, Excel u ODS) con el formato requerido.
-5. Hacer clic en "Importar".
+5. Hacer clic en "Importar importar transacciones".
 
 El sistema procesara el archivo y creara las transacciones. Si alguna fila no puede ser importada, se mostrara un mensaje indicando cuantas filas no se pudieron procesar correctamente.
 
@@ -73,7 +73,7 @@ Permite cargar masivamente grupos de cuentas desde un archivo CSV, Excel (.xls) 
 ### Pasos para importar grupos de cuentas
 
 1. Ir a "Contabilidad".
-2. Seleccionar "Cuentas", luego la pestana "Grupo de Cuentas".
+2. Seleccionar "Cuentas", luego la pestaña "Grupos de Cuentas".
 
 <figure>
 
@@ -94,7 +94,7 @@ Permite cargar masivamente grupos de cuentas desde un archivo CSV, Excel (.xls) 
 </figure>
 
 4. Seleccionar el archivo.
-5. Hacer clic en "Importar".
+5. Hacer clic en "Importar grupo de cuenta".
 
 ### Formato del archivo para grupos de cuentas
 

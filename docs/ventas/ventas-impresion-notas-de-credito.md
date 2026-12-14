@@ -6,11 +6,9 @@ sidebar_position: 15
 
 ¿Emite una nota de crédito y su cliente quiere llevarse el documento impreso para sus archivos? Este tutorial le muestra los pasos para imprimir una nota de crédito desde Zauru, desde ubicarla en el listado hasta confirmar la impresora y el número de copias.
 
-1.       Seleccionar Ventas.
-
-2.       Seleccionar Notas de Ventas.
-
-3.       Pestaña Notas de Crédito.
+1. Ir a "Ventas".
+2. Seleccionar "Notas de Venta".
+3. Seleccionar la pestaña "Notas de Crédito".
 
 <figure>
 
@@ -21,7 +19,7 @@ sidebar_position: 15
 
 
 
-Seleccionar la Nota de Crédito que desea imprimir en el ícono de Detalles Normal.
+Hacer clic en "Detalles" (icono de ojo) en la nota de crédito que se desea imprimir.
 
 <figure>
 
@@ -32,7 +30,7 @@ Seleccionar la Nota de Crédito que desea imprimir en el ícono de Detalles Norm
 
 
 
-A continuación le desplegara el detalle de todos los movimientos implicados en la Nota de Crédito (Detalle NC, Cliente, Memo, Proyectos, Transacciones, Envíos Asociados, Cobros Asociados, Flujo de Trabajo), Mostrando al final del documento la opción para imprimir la Nota de Crédito. Las opciones de impresión aparecen solo si la empresa tiene plantillas de impresión configuradas para notas de crédito.
+La página muestra los datos del "Cliente", el "Memo", los "Proyectos" y las secciones "Detalles", "Transacciones Asociadas", "Intentos de publicar FEL", "Envíos Asociados", "Cobros Asociados", "Flujo de Trabajo", "Formularios Asociados" e "Información Adicional". Al final aparecen las opciones para imprimir la nota de crédito con cada plantilla configurada.
 
 <figure>
 
@@ -43,13 +41,13 @@ A continuación le desplegara el detalle de todos los movimientos implicados en 
 
 
 
-Acontinuación presione las teclas “CTRL + P”  para enviar  a la impresora predeterminada normal.
+Seleccionar "Imprimir como" con la plantilla deseada. Después presionar "CTRL + P" para enviar el documento a la impresora predeterminada.
 
 ![imagen4](/img/ventas/ventas-impresion-notas-de-credito-4.png)
 
 
 
-Verifique en Nombre que la impresora es la correcta, en Número de copias la cantidad de hojas a imprimir y luego click en aceptar normal.
+Verificar en "Nombre" que la impresora es la correcta y en "Número de copias" la cantidad de hojas que se imprimirán.
 
 ![imagen5](/img/ventas/ventas-impresion-notas-de-credito-5.png)
 

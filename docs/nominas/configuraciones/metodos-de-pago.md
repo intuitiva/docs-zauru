@@ -1,44 +1,44 @@
 ---
-title: "Metodos de pago"
-sidebar_label: "Metodos de pago"
+title: "Métodos de Pago para la Planilla"
+sidebar_label: "Métodos de Pago"
 sidebar_position: 4
 ---
 
 Cuando paga planilla, cada empleado puede recibir su dinero por depósito bancario, efectivo o cheque, y cada forma de pago necesita sus cuentas contables para que la contabilidad cuadre. Los métodos de pago definen esas cuentas, tanto para pagos individuales como para el pago consolidado de toda la nómina.
 
-Para gestionar metodos de pago:
+Para gestionar métodos de pago:
 
 1. Ir a **"Planillas"**.
 2. En **"Configuraciones"**, seleccionar **"Métodos de Pago"**.
 
-## Crear un metodo de pago
+## Crear un método de pago
 
 1. Hacer clic en **"Nuevo Método de Pago para la Planilla"**.
 2. Completar los campos:
 
 <figure>
 
-![Formulario de nuevo metodo de pago](/img/nominas/configuraciones-de-nomina-6.png)
+![Formulario de nuevo método de pago](/img/nominas/configuraciones-de-nomina-6.png)
 
 <figcaption><a href="https://app.zauru.com/payroll/settings/payroll_payment_methods/new">{"https://app.zauru.com/payroll/settings/payroll_payment_methods/new"}</a></figcaption>
 </figure>
 
-- **Activa**: marcar para que el método de pago esté disponible.
-- **Nombre**: nombre descriptivo del metodo (ej. "Deposito bancario", "Efectivo", "Cheque").
+- **¿Activa?**: marcar para que el método de pago esté disponible.
+- **Nombre**: nombre descriptivo del método (ej. "Depósito bancario", "Efectivo", "Cheque").
 - **Cuenta DESDE para transacción por empleado**: cuenta contable de la transacción que se genera por cada empleado. Es obligatoria.
 - **Cuenta DESDE para transacción por método de pago para nómina**: cuenta contable de la transacción consolidada que se genera al pagar la nómina con este método. Es opcional; si se deja en blanco, se usa la cuenta por empleado.
 
-3. Hacer clic en **"Crear método de pago de planilla"**.
+3. Hacer clic en **"Crear Método de Pago de Planilla"**.
 
-## Asignar metodo de pago a un contrato
+## Asignar un método de pago a un contrato
 
-Cada contrato de trabajo puede tener un metodo de pago por defecto. El metodo de pago se selecciona al crear o editar el contrato de trabajo, en el campo **"Método de pago predeterminado para la nómina"**.
+Cada contrato de trabajo puede tener un método de pago por defecto. El método de pago se selecciona al crear o editar el contrato de trabajo, en el campo **"Método de pago predefinido para la nómina"**.
 
 Con los métodos de pago definidos, cada contrato puede traer el suyo por defecto y las nóminas sabrán a qué cuentas contables mover el dinero. El siguiente paso es configurar los puestos de trabajo, para que cada contrato nuevo herede la configuración correcta desde el primer día.
 
 ## API (llamadas desde sistemas externos)
 
-### Listar metodos de pago
+### Listar métodos de pago
 
 ```bash
 curl -v \
@@ -81,7 +81,7 @@ Esto devolverá un JSON similar a este:
 ]
 ```
 
-### Ver un metodo de pago
+### Ver un método de pago
 
 ```bash
 curl -v \
@@ -109,7 +109,7 @@ Esto devolverá un JSON similar a este:
 }
 ```
 
-### Obtener estructura para crear un metodo de pago
+### Obtener estructura para crear un método de pago
 
 ```bash
 curl -v \
@@ -137,7 +137,7 @@ Esto devolverá un JSON similar a este:
 }
 ```
 
-### Obtener estructura para editar un metodo de pago
+### Obtener estructura para editar un método de pago
 
 ```bash
 curl -v \
@@ -165,7 +165,7 @@ Esto devolverá un JSON similar a este:
 }
 ```
 
-### Crear un metodo de pago
+### Crear un método de pago
 
 ```bash
 curl -v \
@@ -202,7 +202,7 @@ Esto devolverá un JSON similar a este:
 }
 ```
 
-### Actualizar un metodo de pago
+### Actualizar un método de pago
 
 ```bash
 curl -v \
@@ -236,7 +236,7 @@ Esto devolverá un JSON similar a este:
 }
 ```
 
-### Borrar un metodo de pago
+### Borrar un método de pago
 
 ```bash
 curl -v \
@@ -248,4 +248,4 @@ curl -v \
   https://app.zauru.com/payroll/settings/payroll_payment_methods/1.json
 ```
 
-En caso de exito, retorna un codigo HTTP `204 No Content` (sin cuerpo).
+En caso de éxito, retorna un código HTTP `204 No Content` (sin cuerpo).

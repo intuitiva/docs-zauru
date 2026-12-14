@@ -1,6 +1,6 @@
 ---
-title: "Eficiencia de Ordenes de Produccion"
-sidebar_label: "Eficiencia de Ordenes de Produccion"
+title: "Eficiencia de las Ordenes de Producción"
+sidebar_label: "Eficiencia de las Ordenes de Producción"
 sidebar_position: 4
 ---
 
@@ -8,8 +8,8 @@ sidebar_position: 4
 
 Para generar este reporte:
 
-1. Ir a **"Produccion"** > **"Reportes"**.
-2. Seleccionar **"Eficiencia de Ordenes de Produccion"**.
+1. Ir a **"Producción"** > **"Reportes"**.
+2. Seleccionar **"Eficiencia de las Ordenes de Producción"**.
 3. Seleccione el rango de fechas.
 4. Presione **"Cambiar"**.
 
@@ -30,6 +30,6 @@ El reporte muestra:
 - Campo extra (si esta habilitado).
 - Diferencia entre el consumo (materias primas y subproductos) y el resultado obtenido.
 
-Puede exportar el reporte a Excel presionando el boton **"Exportar a XLS"**.
+Puede exportar el reporte a Excel presionando el botón **"Exportar a Excel"**.
 
 Con la diferencia entre el consumo y la cantidad completada puede detectar qué órdenes consumieron de más y ajustar la planeación de las siguientes.

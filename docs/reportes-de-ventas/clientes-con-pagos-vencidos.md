@@ -1,6 +1,6 @@
 ---
-title: "Clientes con Pagos Vencidos"
-sidebar_label: "Clientes con Pagos Vencidos"
+title: "Clientes con pagos vencidos"
+sidebar_label: "Clientes con pagos vencidos"
 sidebar_position: 56
 ---
 
@@ -10,7 +10,7 @@ Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
-3. Seleccionar "Clientes con Pagos Vencidos".
+3. Seleccionar "Clientes con pagos vencidos".
 
 ## API (llamadas desde sistemas externos)
 

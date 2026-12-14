@@ -1,6 +1,6 @@
 ---
-title: "Destajos: Empleados por Fecha"
-sidebar_label: "Destajos: Empleados por Fecha"
+title: "Destajos y Empleados en Fechas"
+sidebar_label: "Destajos y Empleados en Fechas"
 sidebar_position: 6
 ---
 
@@ -8,9 +8,9 @@ Cuando un empleado le pregunta cuánto ganó por cada tipo de tarea en un perío
 
 Para ingresar al reporte:
 
-1. Ir a **"Nominas"**.
-2. Seleccionar **"Reportes"**.
-3. Seleccionar **"Destajos: Empleados por Fecha"**.
+1. Ir a "Planillas".
+2. Seleccionar "Reportes".
+3. Seleccionar "Destajos y Empleados en Fechas".
 
 <figure>
 
@@ -19,12 +19,12 @@ Para ingresar al reporte:
 <figcaption><a href="https://app.zauru.com/payroll/reports/pieceworks_employees_per_date">{"https://app.zauru.com/payroll/reports/pieceworks_employees_per_date"}</a></figcaption>
 </figure>
 
-**Parametros**:
+**Parámetros**:
 
-- Rango de fechas.
-- Ubicación.
-- Columna de ubicación (por ubicación del destajo o por la ubicación actual del empleado).
+- "Fecha de inicio" y "Fecha de Fin": rango de fechas del reporte.
+- "Locación": locación del destajo, con la opción "Todos".
+- "Columna de Locación": tipo de columna de ubicación, con las opciones "Locación del Destajo (Múltiples Locaciones por Empleado)" o "Locación Actual del Empleado (Una Locación por Empleado)".
 
-**Opcion de exportacion**: descarga en Excel (XLS).
+**Opción de exportación**: descarga en Excel (XLS).
 
 Es la referencia rápida para revisar o confirmar los pagos de destajo de todo el equipo en un solo lugar.

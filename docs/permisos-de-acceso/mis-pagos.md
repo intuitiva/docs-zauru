@@ -17,7 +17,7 @@ Con esta página tiene a la vista todo lo que su entidad ha pagado a Zauru a lo 
 
 ## API (llamadas desde sistemas externos)
 
-Las rutas bajo `/access_control/billings` trabajan con las cuotas de pago de Zauru (modelo `Fee`). En la interfaz, estas cuotas aparecen como **Mis Pagos**.
+Las rutas bajo `/access_control/billings` trabajan con las cuotas de pago de Zauru (modelo `Fee`). En la interfaz, estas cuotas se administran en "Mis Pagos".
 
 Reemplace el correo y el token de los ejemplos por sus credenciales de Zauru.
 

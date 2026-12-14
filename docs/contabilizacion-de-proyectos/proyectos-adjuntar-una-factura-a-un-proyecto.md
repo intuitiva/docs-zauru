@@ -46,7 +46,7 @@ Ya tiene su factura asociada al proyecto. Ahora que los ingresos y los gastos de
 
 ### Crear una factura adjunta a un proyecto
 
-El proyecto es una etiqueta (tag), por lo que se adjunta a la factura con `tag_ids`. La transaccion de venta asociada a la factura quedara reflejada en el balance del proyecto.
+El proyecto es una etiqueta (tag), por lo que se adjunta a la factura con `tag_ids`. La transacción de venta asociada a la factura quedará reflejada en el balance del proyecto.
 
 ```bash
 curl -v \

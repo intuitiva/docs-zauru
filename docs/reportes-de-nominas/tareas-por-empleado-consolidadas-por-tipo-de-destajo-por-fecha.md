@@ -1,6 +1,6 @@
 ---
-title: "Tareas por Empleado Consolidadas por Tipo de Destajo por Fecha"
-sidebar_label: "Tareas por Empleado Consolidadas por Tipo de Destajo por Fecha"
+title: "Tareas de empleado consolidadas por destajo en fecha"
+sidebar_label: "Tareas de empleado consolidadas por destajo en fecha"
 sidebar_position: 4
 ---
 
@@ -10,20 +10,20 @@ Para ingresar al reporte:
 
 <figure>
 
-![Pantalla del reporte 'Tareas por Empleado Consolidadas por Tipo de Destajo por Fecha' mostrando filtros de empleado y rango de fechas, y la tabla de resultados consolidados.](/img/reportes-de-nominas/tareas-por-empleado-consolidadas-por-tipo-de-destajo-por-fecha-1.png)
+![Pantalla del reporte 'Tareas de empleado consolidadas por destajo en fecha' mostrando filtros de empleado y rango de fechas, y la tabla de resultados consolidados.](/img/reportes-de-nominas/tareas-por-empleado-consolidadas-por-tipo-de-destajo-por-fecha-1.png)
 
 <figcaption><a href="https://app.zauru.com/payroll/reports/employee_tasks_consolidated_by_piecework_per_date">{"https://app.zauru.com/payroll/reports/employee_tasks_consolidated_by_piecework_per_date"}</a></figcaption>
 </figure>
 
-1. Ir a **"Nominas"**.
+1. Ir a **"Planillas"**.
 2. Seleccionar **"Reportes"**.
-3. Seleccionar **"Tareas por Empleado Consolidadas por Tipo de Destajo por Fecha"**.
+3. Seleccionar **"Tareas de empleado consolidadas por destajo en fecha"**.
 
-**Parametros**:
+**Parámetros**:
 
-- Empleado.
-- Rango de fechas.
+- "Empleado": el empleado cuyas tareas se muestran.
+- "Fecha de inicio" y "Fecha de Fin": rango de fechas del reporte.
 
-**Opcion de exportacion**: descarga en Excel (XLS).
+**Opción de exportación**: descarga en Excel (XLS).
 
 El Excel se descarga ya resumido, listo para leer o compartir.

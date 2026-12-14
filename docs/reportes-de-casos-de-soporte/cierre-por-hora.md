@@ -1,6 +1,6 @@
 ---
-title: "Cierre por Hora"
-sidebar_label: "Cierre por Hora"
+title: "Cierre por horas"
+sidebar_label: "Cierre por horas"
 sidebar_position: 2
 ---
 
@@ -10,7 +10,7 @@ Para ingresar al reporte:
 
 1. Ir a "Soporte".
 2. Seleccionar "Reportes".
-3. Seleccionar "Cierre por Hora".
+3. Seleccionar "Cierre por horas".
 
 **Parámetros:**
 

@@ -54,13 +54,13 @@ Debe:
    - **Beneficiario**: persona o empresa a la que se le paga o de quien se recibe.
    - **Referencia**: texto para identificar la liquidacion.
    - **Fecha**: fecha de la transaccion.
-   - **Cuenta origen/destino**: desde donde sale o entra el dinero (ej. cuenta de banco).
+   - **DESDE**: cuenta desde donde sale o entra el dinero (ej. cuenta de banco).
    - **Monto**: se calcula automaticamente como la suma de las partidas seleccionadas.
 
 ### 3. Crear la liquidacion
 
-1. Haga clic en "Previsualizar" para verificar los datos antes de crear la transaccion.
-2. Si todo esta correcto, haga clic en "Crear Transaccion".
+1. Haga clic en "Vista Previa" para verificar los datos antes de crear la transaccion.
+2. Si todo esta correcto, haga clic en "Crear transacción".
 
 El sistema creara:
 - Una nueva transaccion contable por el monto total.
@@ -79,7 +79,7 @@ Estos gastos se registraron en "Cuentas por Pagar a Empleados" (cuenta reconcili
 2. Marque las 3 partidas de gastos (Q500 + Q300 + Q800).
 3. Seleccione la cuenta de banco desde donde se pagara.
 4. El monto total (Q1,600) se calcula automaticamente.
-5. Haga clic en "Crear Transaccion".
+5. Haga clic en "Crear transacción".
 
 Se genera una transaccion desde "Banco" hacia "Cuentas por Pagar a Empleados" por Q1,600 y todas las partidas quedan reconciliadas.
 

@@ -12,8 +12,8 @@ Para imprimir un caso:
 
 1. Ir a **"Soporte"**.
 2. Seleccionar **"Casos Abiertos"**.
-3. Hacer click sobre **"Verificar"** (ojo) en el caso deseado.
-4. En la pagina de detalles, localice los botones de impresion: por cada plantilla de impresion disponible aparecen dos botones, **"Imprimir como «plantilla»"** y **"Descargar PDF como «plantilla»"**.
+3. Hacer click sobre **"Detalles"** (ojo) en el caso deseado.
+4. En la página de detalles, localizar los botones de impresión: por cada plantilla de impresión disponible aparecen dos botones, **"Imprimir como «plantilla»"** y **"Descargar PDF como «plantilla»"**.
 
 <figure>
 
@@ -22,16 +22,16 @@ Para imprimir un caso:
 <figcaption><a href="https://app.zauru.com/support/cases/:id/print">{"https://app.zauru.com/support/cases/:id/print"}</a></figcaption>
 </figure>
 
-5. Haga click sobre **"Imprimir como «plantilla»"** para abrir la vista previa del documento con esa plantilla.
-6. Presione **CTRL + P** para enviar a la impresora.
+5. Hacer click sobre **"Imprimir como «plantilla»"** para abrir la vista previa del documento con esa plantilla.
+6. Presionar **CTRL + P** para enviar a la impresora.
 
 ## Descargar como PDF
 
 Para descargar un caso en formato PDF:
 
-1. Siga los mismos pasos anteriores para ubicar los botones de impresion en la pagina de detalles.
-2. En lugar de hacer click en **"Imprimir como «plantilla»"**, haga click sobre **"Descargar PDF como «plantilla»"**.
-3. El sistema generara el archivo PDF y lo descargara automaticamente.
+1. Seguir los mismos pasos anteriores para ubicar los botones de impresión en la página de detalles.
+2. En lugar de hacer click en **"Imprimir como «plantilla»"**, hacer click sobre **"Descargar PDF como «plantilla»"**.
+3. El sistema generará el archivo PDF y lo descargará automáticamente.
 
 <figure>
 
@@ -40,15 +40,15 @@ Para descargar un caso en formato PDF:
 <figcaption><a href="https://app.zauru.com/support/cases/:id">{"https://app.zauru.com/support/cases/:id"}</a></figcaption>
 </figure>
 
-## Plantillas de Impresion
+## Plantillas de Impresión
 
-La plantilla define cómo se verá el documento final: su membrete, sus columnas, su orden. Las plantillas de impresion disponibles dependen de la configuracion de la entidad. Pueden filtrarse por:
+La plantilla define cómo se verá el documento final: su membrete, sus columnas, su orden. Las plantillas de impresión disponibles dependen de la configuración de la entidad. Pueden filtrarse por:
 - **Agencia** (punto de soporte)
 - **Responsable** del caso
 - **Creador** del caso
-- **Estado** (garantia, cortesia, cerrado)
+- **Estado** (garantía, cortesía, cerrado)
 
-Si no tiene plantillas configuradas, contacte a su administrador del sistema para que configure las plantillas de impresion para casos de soporte.
+Si no tiene plantillas configuradas, contacte a su administrador del sistema para que configure las plantillas de impresión para casos de soporte.
 
 Con el documento en mano — impreso o en PDF — el caso ya se puede entregar al cliente o archivarse. El siguiente paso natural es enviar el resumen por correo o cerrar el caso para dar por terminada la atención.
 
@@ -65,7 +65,7 @@ curl -v \
   https://app.zauru.com/support/cases/1/print
 ```
 
-Esta llamada retorna la vista previa de impresion del caso en formato HTML, usando la plantilla de impresion indicada por el parametro `print_template`.
+Esta llamada retorna la vista previa de impresión del caso en formato HTML, usando la plantilla de impresión indicada por el parámetro `print_template`.
 
 ### descargar PDF de un caso
 
@@ -78,4 +78,4 @@ curl -v \
   https://app.zauru.com/support/cases/1/download_pdf?print_template=1
 ```
 
-El parametro `print_template` indica el ID de la plantilla de impresion a utilizar. La respuesta sera el archivo PDF generado.
+El parámetro `print_template` indica el ID de la plantilla de impresión a utilizar. La respuesta será el archivo PDF generado.

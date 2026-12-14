@@ -14,7 +14,7 @@ Para ingresar a este reporte:
 
 **Parametros**:
 
-- **Ano y mes** de inicio.
-- **Cantidad de meses** a mostrar.
+- **Mes** y **año** de inicio.
+- **Meses** a mostrar.
 
 Así tiene a la mano, mes a mes y proveedor por proveedor, el detalle fiscal que su contador necesita.

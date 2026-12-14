@@ -17,11 +17,11 @@ Cuando ya son varios pedidos al día, los filtros le ayudan a concentrarse únic
 
 Las solicitudes de e-commerce se pueden filtrar por su estado de procesamiento:
 
-1. **Pendientes** (`scope=pending`): Muestra únicamente las solicitudes que aún no han sido procesadas, es decir, aquellas cuyas facturas asociadas no han sido emitidas. Este es el filtro predeterminado.
-2. **Emitidas** (`scope=issued`): Muestra las solicitudes que ya fueron procesadas exitosamente y cuyas facturas asociadas ya fueron emitidas.
-3. **Todas** (`scope=all`): Muestra todas las solicitudes activas (no anuladas) sin importar su estado de procesamiento.
+1. **"No Emitidas"** (`scope=pending`): Muestra únicamente las solicitudes que aún no han sido procesadas, es decir, aquellas cuyas facturas asociadas no han sido emitidas. Este es el filtro predeterminado.
+2. **"Emitido"** (`scope=issued`): Muestra las solicitudes que ya fueron procesadas exitosamente y cuyas facturas asociadas ya fueron emitidas.
+3. **"Todos"** (`scope=all`): Muestra todas las solicitudes activas (no anuladas) sin importar su estado de procesamiento.
 
-Adicionalmente, existe una vista de **solicitudes anuladas** que muestra todas las solicitudes que han sido anuladas (`voided: true`).
+Adicionalmente, existe una vista de **"Solicitudes de e-commerce anuladas"** que muestra todas las solicitudes que han sido anuladas (`voided: true`).
 
 ## Solicitudes no procesadas
 Cuando por alguna razón, las solicitudes no han sido procesadas el error va a aparecer en la sección de errores y esto me va a permitir tomar acción para corregirla y reprocesarla o destruirla.
@@ -64,7 +64,7 @@ Las solicitudes se pueden anular en lugar de eliminar. Al anular (`destroy`), se
 Si la anulación falla, se muestra un mensaje de error con los detalles.
 
 ### Procesar una solicitud (generar movimientos, orden de venta y pago)
-Desde la vista de detalle de una solicitud, se puede ejecutar manualmente el procesamiento completo a través del botón **Procesar** (`generate_movements_order_and_payments`). Esto ejecuta el método `EcommerceRequest.generate_movements_order_and_payments` que:
+Desde la vista de detalle de una solicitud, se puede ejecutar manualmente el procesamiento completo a través del botón "Procesar" (`generate_movements_order_and_payments`). Esto ejecuta el método `EcommerceRequest.generate_movements_order_and_payments` que:
 1. Crea o encuentra el cliente
 2. Genera los envíos entre bodegas necesarios
 3. Crea la orden de venta

@@ -49,7 +49,7 @@ Le aparecerán las opciones para crear una nueva transacción contable. En la si
 </figure>
 
 
-Le deberá aparecer un mensaje de éxito notificándole que la transacción fue creada exitosamente. Para imprimir el cheque creado presione el botón de “Imprimir como Cheque”.
+Una vez creada la transacción, presionar "Imprimir como Cheque" si la plantilla se llama "Cheque". El botón muestra el nombre de la plantilla configurada.
 
 <figure>
 
@@ -144,7 +144,7 @@ Le aparecerán las opciones para crear una nueva transacción, los pasos para cr
 </figure>
 
 
-Le deberá aparecer un mensaje de éxito notificándole que se creo la transacción exitosamente. Para imprimir el cheque presione el botón de “Imprimir como cheque”.
+Una vez creada la transacción, usar "Imprimir como" con la plantilla de cheque configurada.
 
 <figure>
 

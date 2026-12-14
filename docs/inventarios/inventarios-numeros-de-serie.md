@@ -68,7 +68,7 @@ Si necesita crear varios números de serie a la vez (por ejemplo, para un lote d
 
 1. Ir a "Inventarios".
 2. Seleccione "Números de Serie".
-3. Seleccione "Nuevo múltiple".
+3. Seleccione "Nuevos Números de Serie (10)".
 
 Esto abrirá un formulario donde podrá crear hasta 10 números de serie simultáneamente:
 
@@ -95,7 +95,7 @@ Para ver todos los números de serie en todas las bodegas:
 
 1. Ir a "Inventarios".
 2. Seleccionar "Números de Serie".
-3. Seleccionar la pestaña "Todas las bodegas".
+3. Seleccionar la pestaña "Todas las Bodegas".
 
 Esta vista muestra todos los números de serie con su ubicación actual.
 
@@ -168,7 +168,7 @@ Para eliminar un número de serie:
 1. Ir a "Inventarios".
 2. Seleccionar "Números de Serie".
 3. Buscar el número de serie que desea eliminar.
-4. Seleccionar "Eliminar".
+4. Seleccionar "Destruirlo".
 
 Para crear una reservación de números de serie desde el proveedor, ver [Reservación de números de serie](/inventarios/envios/reservaciones/reservacion-de-numeros-de-serie).
 

@@ -22,7 +22,7 @@ Para un envío sin transporte, la reservación se entrega directamente desde su 
 <figcaption><a href="https://app.zauru.com/inventories/bookings/:id">{"https://app.zauru.com/inventories/bookings/:id"}</a></figcaption>
 </figure>
 
-El envío pasa a la pestaña "Entregas" y los productos aparecen en la bodega destino.
+El envío pasa a la vista "Entregas" y los productos aparecen en la bodega destino.
 
 <figure>
 
@@ -38,7 +38,7 @@ Los pasos para ver las entregas son:
 1. Ir a "Inventarios".
 2. Seleccionar "Entregas".
 
-La tabla muestra las columnas "ID", "Reservación #", "Referencia", "Necesita Transporte", "Entrega Estimada", "Entregado el", "Origen", "Destino", "Tipo", "Items" y "Memo". Los filtros de alcance, rango de fechas y etiquetas se describen en [Envíos](/inventarios/envios/).
+La tabla muestra las columnas "ID", "Reservación #", "Referencia", "Necesita Transporte", "Entrega Estimada", "Entregado el", "Origen", "Destino", "Tipo", "Items" y "Memo". Los filtros de alcance, rango de fechas y proyectos se describen en [Envíos](/inventarios/envios/).
 
 ## Editar una entrega
 
@@ -55,7 +55,7 @@ Podrá modificar:
 - **Transportista**
 - **Entregado el** (fecha de entrega)
 - **Memo** (notas)
-- **Etiquetas**
+- **Proyectos**
 - **Imagen** del envío
 
 ## Imprimir una entrega
@@ -63,7 +63,7 @@ Podrá modificar:
 1. Ir a "Inventarios".
 2. Seleccionar "Entregas".
 3. Abrir la entrega que desea imprimir.
-4. Seleccionar "Imprimir".
+4. Seleccionar "Imprimir como" y la plantilla de impresión deseada.
 
 ## Exportar movimientos a Excel
 
@@ -141,7 +141,7 @@ curl -v \
 ```
 
 ### Actualizar una entrega
-Actualiza los campos editables de una entrega: referencia, transportista, fecha de entrega, notas, etiquetas e imagen.
+Actualiza los campos editables de una entrega: "Referencia", "Transportista", "Entregado el", "Memo", "Proyectos" e "Imagen".
 ```bash
 curl -v \
   -H "Accept: application/json" \

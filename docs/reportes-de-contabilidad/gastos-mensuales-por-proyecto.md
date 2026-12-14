@@ -4,13 +4,13 @@ sidebar_label: "Gastos Mensuales por Proyecto"
 sidebar_position: 8
 ---
 
-¿Está llevando un proyecto y quiere saber cuánto dinero se le ha ido en él este mes? El reporte de Gastos Mensuales por Proyecto resume los gastos de un proyecto específico (su etiqueta) dentro de un mes específico. Es útil para conocer a tiempo real cuál ha sido la cantidad de dinero que se ha utilizado.
+El reporte "Gastos Mensuales por Proyecto" resume los gastos del proyecto y el mes seleccionados.
 
 Para ingresar a este reporte es necesario seguir las siguientes instrucciones:
 
-1. Hacer click al Módulo de Contabilidad
-2. Ingresar a Reportes
-3. Hacer click en Gastos Mensual por Proyectos
+1. Ir a "Contabilidad".
+2. Seleccionar "Reportes".
+3. Seleccionar "Gastos Mensuales por Proyecto".
 
 <figure>
 
@@ -20,7 +20,7 @@ Para ingresar a este reporte es necesario seguir las siguientes instrucciones:
 </figure>
 
 
-Una vez se haya ingresado al reporte, aparecerán varias casillas para seleccionar el mes y el año, la etiqueta que corresponde al proyecto y si se quiere agrupar la información por grupo de cuenta.
+En "Mes", seleccionar el mes y el año de la consulta. Seleccionar el "Proyecto" y usar "Agrupado" para mostrar los gastos por grupo de cuenta.
 
 <figure>
 

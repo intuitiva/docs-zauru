@@ -1,6 +1,6 @@
 ---
-title: "Ordenes de Compra Sin Recibir"
-sidebar_label: "Ordenes de Compra Sin Recibir"
+title: "Ordenes de compra no recibidas"
+sidebar_label: "Ordenes de compra no recibidas"
 sidebar_position: 20
 ---
 
@@ -10,7 +10,7 @@ Para ingresar al reporte:
 
 1. Ir a "Compras".
 2. Seleccionar "Reportes".
-3. Seleccionar "Ordenes de Compra sin Recibir".
+3. Seleccionar "Ordenes de compra no recibidas".
 
 Con este listado puede dar seguimiento a cada orden pendiente y asegurarse de que todo lo pendiente termine recibido y registrado.
 

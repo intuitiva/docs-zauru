@@ -12,8 +12,8 @@ Los pasos para registrar una entrada en la bitacora son:
 
 1. Ir a **"Soporte"**.
 2. Seleccionar **"Casos Abiertos"**.
-3. Hacer click sobre **"Verificar"** (ojo) en el caso deseado.
-4. En la pagina de detalles, ubique la seccion de **Bitacora del Caso**.
+3. Hacer click sobre **"Detalles"** (ojo) en el caso deseado.
+4. En la página de detalles, ubique la sección de **Bitácoras**.
 
 <figure>
 
@@ -25,13 +25,13 @@ Los pasos para registrar una entrada en la bitacora son:
 </figure>
 
 5. Complete los campos de la nueva entrada:
-   - **Fecha**: Fecha de la actividad registrada.
-   - **Bitacora**: Descripcion detallada de la actividad, nota o avance realizado.
-   - **Imagen**: Puede adjuntar una imagen como evidencia (foto del equipo, captura de pantalla, etc.).
-   - **PDF**: Puede adjuntar un documento PDF relacionado.
-   - **Delegados**: Si la entrada debe ser visible para usuarios especificos, seleccionelos aqui.
+   - **Fecha**: fecha de la actividad registrada.
+   - **Bitácora**: descripción detallada de la actividad, nota o avance realizado.
+   - **Imagen**: puede adjuntar una imagen como evidencia (foto del equipo, captura de pantalla, etc.).
+   - **PDF**: puede adjuntar un documento PDF relacionado.
+   - **Destinatarios**: seleccione los usuarios que deben recibir la notificación de la nueva entrada.
 
-6. Presione **"Crear Bitacora"**.
+6. Presione **"Crear Bitácora"**.
 
 <figure>
 

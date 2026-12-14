@@ -1,6 +1,6 @@
 ---
-title: "Facturas por Transportista (Shipper)"
-sidebar_label: "Facturas por Transportista (Shipper)"
+title: "Facturas por Transportista"
+sidebar_label: "Facturas por Transportista"
 sidebar_position: 70
 ---
 

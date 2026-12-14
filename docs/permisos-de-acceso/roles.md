@@ -8,7 +8,7 @@ Cuando contrata a su primer cajero, cuando un empleado renuncia y llega su reemp
 
 Los pasos para crear un nuevo rol son los siguientes:
 
-1. Ir a “Control de Acceso”.
+1. Ir a "Control de Accesos".
 2. Seleccionar “Roles”.
 3. Seleccionar el botón de “Nuevo Rol”.
 
@@ -23,7 +23,7 @@ Le aparecerán las opciones para crear el nuevo rol, en el ejemplo se crea un ro
 
 1. Coloque el nombre del rol
 2. Coloque una breve descripción de para que sirve este rol.
-3. Seleccione “Crear rol” para aplicar los cambios.
+3. Seleccione “Crear Rol” para aplicar los cambios.
 
 Si su empresa tiene contratado el CRM, el formulario también muestra las opciones para marcar el rol como usuario, supervisor o administrador de CRM; puede marcarlas o dejarlas sin marcar.
 

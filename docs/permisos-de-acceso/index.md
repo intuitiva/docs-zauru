@@ -1,6 +1,6 @@
 ---
-title: "Permisos de Acceso"
-sidebar_label: "Permisos de Acceso"
+title: "Control de Accesos"
+sidebar_label: "Control de Accesos"
 sidebar_position: 0
 ---
 

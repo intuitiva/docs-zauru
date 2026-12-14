@@ -12,7 +12,7 @@ Cada grupo tiene:
 
 - **Código**: identificador del grupo (ej. "1", "1.1"). Ordena las cuentas y los subtotales en los reportes.
 - **Nombre**: nombre del rubro (ej. "Activos Corrientes").
-- **Tipo de cuenta**: activo, pasivo, capital, gastos o ingresos.
+- **Tipo de Cuenta**: activo, pasivo, capital, gastos o ingresos.
 - **Moneda**: moneda de las cuentas del grupo.
 - **Descripción**: opcional.
 - **Color**: opcional, para identificar el grupo visualmente.
@@ -23,7 +23,7 @@ El tipo de cuenta y la moneda del grupo se aplican a todas sus cuentas: al asign
 
 1. Ir a "Contabilidad".
 2. Seleccionar "Cuentas".
-3. Seleccionar la pestaña "Grupo de Cuentas".
+3. Seleccionar la pestaña "Grupos de Cuentas".
 4. Click sobre "Nuevo Grupo de Cuentas".
 
 <figure>
@@ -37,7 +37,7 @@ Los campos a llenar son:
 
 - **Nombre**: nombre del rubro.
 - **Código**: código del grupo, que sirve de prefijo a las cuentas que agrupa.
-- **Tipo de cuenta**: a la que pertenece el grupo (activo, pasivo, capital, gastos o ingresos).
+- **Tipo de Cuenta**: a la que pertenece el grupo (activo, pasivo, capital, gastos o ingresos).
 - **Moneda**: en que se manejan las cuentas del grupo.
 - **Descripción**: nota sobre el uso del grupo.
 - **Color**: opcional.
@@ -55,7 +55,7 @@ Para guardar los cambios presione "Crear grupo de cuenta".
 
 1. Ir a "Contabilidad".
 2. Seleccionar "Cuentas".
-3. Crear una nueva cuenta y seleccionar el grupo en "Grupo de cuenta".
+3. Crear una nueva cuenta y seleccionar el grupo en "Grupo de Cuenta".
 
 <figure>
 

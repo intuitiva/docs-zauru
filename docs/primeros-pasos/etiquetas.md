@@ -1,71 +1,63 @@
 ---
-title: "Etiquetas (Tags)"
-sidebar_label: "Etiquetas (Tags)"
+title: "Crear proyectos y grupos de proyectos"
+sidebar_label: "Crear proyectos y grupos de proyectos"
 sidebar_position: 13
 ---
 
-Cuando sus listados crecen, encontrar un producto o un cliente específico puede volverse cuesta arriba. Las etiquetas le permiten categorizar y filtrar diferentes elementos del sistema — como ítems, beneficiarios y envíos — para ubicarlos al instante; por ejemplo, puede marcar a sus clientes VIP o a los productos de una temporada. Las etiquetas se organizan en categorías de etiquetas y pueden tener una estructura jerárquica.
+En "Proyectos" se pueden clasificar y filtrar artículos, beneficiarios y envíos. Los proyectos pueden organizarse en grupos con una jerarquía de grupos padre e hijo.
 
-## Categoría de Etiquetas
-
-Si su negocio maneja muchas etiquetas, agruparlas en categorías evita que la lista se vuelva interminable. Las categorías de etiquetas le permiten agrupar etiquetas relacionadas, y pueden tener categorías padre, formando una estructura de árbol.
-
-Los pasos para crear una nueva categoría de etiqueta son:
+## Crear un grupo de proyectos {#categoría-de-etiquetas}
 
 1. Ir a "Configuraciones".
-2. Seleccionar "Etiquetas".
+2. Seleccionar "Proyectos".
 
 <figure>
 
-![Listado de etiquetas y categorías en Configuraciones > Etiquetas](/img/primeros-pasos/etiquetas-1.png)
+![Listado de proyectos y grupos en Configuraciones](/img/primeros-pasos/etiquetas-1.png)
 
 <figcaption><a href="https://app.zauru.com/settings/tags">{"https://app.zauru.com/settings/tags"}</a></figcaption>
 </figure>
 
-3. Seleccionar la pestaña "Categoría de Etiquetas".
+3. Seleccionar la pestaña "Grupos de Proyectos".
 
 <figure>
 
 {/* screenshot: {"actions":[{"click":"a[href='/settings/tags/tag_categories']"}]} */}
 
-![Pestaña de categorías de etiquetas y botón nueva categoría](/img/primeros-pasos/etiquetas-2.png)
+![Pestaña Grupos de Proyectos y botón Nuevo Grupo de Proyectos](/img/primeros-pasos/etiquetas-2.png)
 
 <figcaption><a href="https://app.zauru.com/settings/tags">{"https://app.zauru.com/settings/tags"}</a></figcaption>
 </figure>
 
-4. Seleccionar "Nueva Categoría de Etiqueta".
+4. Seleccionar "Nuevo Grupo de Proyectos".
 
 <figure>
 
-![Formulario de nueva categoría de etiqueta](/img/primeros-pasos/etiquetas-3.png)
+![Formulario Nuevo Grupo de Proyectos](/img/primeros-pasos/etiquetas-3.png)
 
 <figcaption><a href="https://app.zauru.com/settings/tags/tag_categories/new">{"https://app.zauru.com/settings/tags/tag_categories/new"}</a></figcaption>
 </figure>
 
-## Nueva Etiqueta
-
-Los pasos para crear una nueva etiqueta son:
+## Crear un proyecto {#nueva-etiqueta}
 
 1. Ir a "Configuraciones".
-2. Seleccionar "Etiquetas".
-3. Seleccionar "Nueva Etiqueta".
+2. Seleccionar "Proyectos".
+3. Seleccionar "Nuevo Proyecto".
 
 <figure>
 
-![Formulario de nueva etiqueta](/img/primeros-pasos/etiquetas-4.png)
+![Formulario Nuevo Proyecto](/img/primeros-pasos/etiquetas-4.png)
 
 <figcaption><a href="https://app.zauru.com/settings/tags/new">{"https://app.zauru.com/settings/tags/new"}</a></figcaption>
 </figure>
 
-4. Colocar el nombre de la etiqueta.
-5. Seleccionar la categoría a la que pertenece (opcional).
-6. Presionar "Crear Etiqueta".
+4. Escribir el nombre del proyecto.
+5. Seleccionar el grupo al que pertenece, si corresponde.
+6. Presionar "Crear proyecto".
 
-## Grafo de Categorías de Etiquetas
+## Grafo de grupos de proyectos {#grafo-de-categorías-de-etiquetas}
 
-Zauru le permite visualizar la estructura jerárquica de sus categorías de etiquetas y las etiquetas contenidas en ellas por medio de un grafo interactivo. Este grafo le muestra de forma visual cómo se organizan sus etiquetas y categorías.
-
-Ya tiene sus etiquetas y categorías listas. Ahora puede asignarlas a sus ítems y beneficiarios para filtrar sus listados con un solo clic; el grafo le ayudará a mantener a la vista cómo está organizada toda su estructura.
+El grafo muestra la jerarquía de grupos y los proyectos que contiene cada uno.
 
 ## API (llamadas desde sistemas externos)
 

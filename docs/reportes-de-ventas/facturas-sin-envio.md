@@ -1,6 +1,6 @@
 ---
-title: "Facturas Sin Envío"
-sidebar_label: "Facturas Sin Envío"
+title: "Facturas sin Envío"
+sidebar_label: "Facturas sin Envío"
 sidebar_position: 75
 ---
 

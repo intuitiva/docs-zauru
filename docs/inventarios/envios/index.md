@@ -41,6 +41,6 @@ Las vistas de Reservaciones y Entregas comparten estos filtros:
 
 - **Alcance**: "Ingresos" (envíos que entran a las bodegas), "Salidas" (envíos que salen), "Transferencias" (envíos entre bodegas) o "Todos".
 - **Rango de fechas**: filtra por fecha de entrega estimada, con los campos "Desde" y "Hasta".
-- **Etiquetas**: filtrado por etiquetas asignadas a los envíos, con nube de etiquetas.
+- **Proyectos**: filtrado por proyectos asignados a los envíos, con nube de proyectos.
 
 La vista de Tránsitos solo muestra el filtro de alcance.

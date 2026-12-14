@@ -1,6 +1,6 @@
 ---
-title: "Tiempo fuera personal"
-sidebar_label: "Tiempo fuera personal"
+title: "Tiempo Fuera Personal"
+sidebar_label: "Tiempo Fuera Personal"
 sidebar_position: 6
 ---
 
@@ -12,8 +12,8 @@ Cuando un empleado le pide una semana libre, ese pedido nace aquí como una soli
 
 Para acceder a las solicitudes:
 
-1. Ir a **"Nominas"**.
-2. En **"Tiempo fuera personal"**, seleccionar **"Solicitudes"**.
+1. Ir a **"Planillas"**.
+2. En **"Tiempo Fuera Personal"**, seleccionar **"Solicitudes de tiempo fuera"**.
 
 ### Listado de solicitudes
 
@@ -26,8 +26,8 @@ El listado muestra todas las solicitudes con su estado:
 <figcaption><a href="https://app.zauru.com/payroll/personal_time_off/personal_time_off_requests">{"https://app.zauru.com/payroll/personal_time_off/personal_time_off_requests"}</a></figcaption>
 </figure>
 
-- **En proceso** (icono azul): solicitud pendiente de aprobacion.
-- **Aprobado** (icono verde con una verificacion): solicitud aprobada pero aun no gozada.
+- **En Proceso** (icono azul): solicitud pendiente de aprobación.
+- **Aprobada** (icono verde con una verificación): solicitud aprobada pero aún no gozada.
 - **Rechazado** (icono rojo): solicitud rechazada.
 - **Gozado** (icono verde con doble verificacion): solicitud aprobada y ya gozada.
 
@@ -35,7 +35,7 @@ Cada fila muestra: ID, empleado, tipo de tiempo fuera personal, fecha de inicio,
 
 ### Crear una solicitud de tiempo fuera personal
 
-1. Hacer clic en **"Nuevo"**.
+1. Hacer clic en **"Nueva solicitud de tiempo fuera"**.
 2. Completar los campos:
 
 <figure>
@@ -46,16 +46,16 @@ Cada fila muestra: ID, empleado, tipo de tiempo fuera personal, fecha de inicio,
 </figure>
 
 - **Empleado**: seleccionar el empleado solicitante.
-- **Tipo de tiempo fuera personal**: seleccionar el tipo (vacaciones, enfermedad, permiso personal, etc.).
-- **Fecha de inicio**: primer dia de la ausencia.
-- **Fecha de fin**: ultimo dia de la ausencia.
-- **Dias**: cantidad de dias habiles solicitados.
-- **Notas** (dentro de **"Informacion Adicional"**): motivo o descripcion de la solicitud.
+- **Tipo de Tiempo Fuera Personal**: seleccionar el tipo (vacaciones, enfermedad, permiso personal, etc.).
+- **Fecha de inicio**: primer día de la ausencia.
+- **Fecha de Fin**: último día de la ausencia.
+- **Días**: cantidad de días hábiles solicitados.
+- **Notas** (dentro de **"Información Adicional"**): motivo o descripción de la solicitud.
 
 3. Opcionalmente, adjuntar archivos PDF de respaldo (certificado medico, carta de solicitud, etc.).
-4. Hacer clic en **"Crear"**.
+4. Hacer clic en **"Crear Solicitud de tiempo fuera"**.
 
-La solicitud queda en estado **"En proceso"**.
+La solicitud queda en estado **"En Proceso"**.
 
 ### Ver detalle de una solicitud
 
@@ -84,12 +84,12 @@ Para empleados contratados bajo la modalidad de destajo, el sistema muestra el c
 
 - Tabla con las nominas recientes usadas para el calculo del promedio: rango de fechas de cada nomina, dias trabajados y monto.
 - Total de dias y monto considerado.
-- **Promedio diario**: resultado de dividir el monto total entre los dias.
-- **Subtotal de pago de tiempo fuera personal**: promedio diario multiplicado por los dias de la solicitud.
+- **Promedio Diario**: resultado de dividir el monto total entre los días.
+- **Subtotal del pago por vacaciones**: promedio diario multiplicado por los días de la solicitud.
 - Para cada beneficio/deduccion aplicable a tiempo fuera personal: nombre y monto calculado.
-- **Total a pagar**: subtotal mas beneficios/deducciones asociados.
+- **Total**: subtotal más beneficios/deducciones asociados.
 
-Este calculo se basa en la cantidad de nominas recientes configurada en **"Configuraciones generales"** para el promedio diario.
+Este cálculo se basa en la cantidad de nóminas recientes configurada en **"Configuraciones"** para el promedio diario.
 
 #### Documentos adjuntos
 
@@ -99,20 +99,20 @@ Si se adjuntaron archivos PDF, se muestran como enlaces de descarga.
 
 Muestra las fases del flujo de trabajo con fecha, usuario e informacion relevante:
 
-- **En proceso**: quien creo la solicitud y cuando.
-- **Aprobado**: quien aprobo la solicitud y cuando.
-- **Gozado**: cuando se marco como gozada.
-- **Rechazado**: quien rechazo, la razon del rechazo y cuando (solo si aplica).
+- **En Proceso**: quién creó la solicitud y cuándo.
+- **Aprobada**: quién aprobó la solicitud y cuándo.
+- **Gozado**: cuándo se marcó como gozada.
+- **Rechazado**: quién rechazó, la razón del rechazo y cuándo (solo si aplica).
 
 ### Aprobar una solicitud
 
 1. En el detalle de la solicitud, hacer clic en **"Aprobar"** (icono de pulgar arriba).
-2. La solicitud cambia a estado **"Aprobado"**.
+2. La solicitud cambia a estado **"Aprobada"**.
 
 ### Rechazar una solicitud
 
 1. En el detalle de la solicitud, hacer clic en **"Rechazar"** (icono de pulgar abajo).
-2. Se abre un dialogo donde debe ingresar la **"Razon del rechazo"**.
+2. Se abre un diálogo donde debe ingresar la **"Razón de Rechazo"**.
 3. Hacer clic en **"Rechazar"**.
 4. La solicitud cambia a estado **"Rechazado"**.
 
@@ -121,38 +121,38 @@ Muestra las fases del flujo de trabajo con fecha, usuario e informacion relevant
 Si una solicitud fue aprobada pero aun no ha sido gozada, se puede revertir la aprobacion:
 
 1. En el detalle de la solicitud aprobada, hacer clic en **"Desaprobar"**.
-2. La solicitud regresa a estado **"En proceso"**.
+2. La solicitud regresa a estado **"En Proceso"**.
 
 ### Revertir un rechazo
 
 Si una solicitud fue rechazada pero aun no ha sido gozada, se puede revertir el rechazo:
 
-1. En el detalle de la solicitud rechazada, hacer clic en **"Desrechazar"**.
-2. La solicitud regresa a estado **"En proceso"**.
+1. En el detalle de la solicitud rechazada, hacer clic en **"Des Rechazar"**.
+2. La solicitud regresa a estado **"En Proceso"**.
 
 ### Editar una solicitud
 
 1. En el detalle de la solicitud, hacer clic en **"Editar"**.
-2. Solo se pueden editar solicitudes que esten en estado **"En proceso"** (no aprobadas ni rechazadas).
+2. Solo se pueden editar solicitudes que estén en estado **"En Proceso"** (no aprobadas ni rechazadas).
 3. Modificar los campos necesarios.
-4. Hacer clic en **"Actualizar"**.
+4. Hacer clic en **"Actualizar Solicitud de tiempo fuera"**.
 
 ### Borrar una solicitud
 
-En el detalle, hacer clic en **"Borrar"**. Solo se pueden borrar solicitudes que esten en estado **"En proceso"** (no aprobadas ni rechazadas ni gozadas).
+En el detalle, hacer clic en **"Destruirlo"**. Solo se pueden borrar solicitudes que estén en estado **"En Proceso"** (no aprobadas ni rechazadas ni gozadas).
 
 ### Imprimir una solicitud
 
-En el detalle de la solicitud, hacer clic en **"Imprimir"** para generar una version imprimible usando la plantilla configurada.
+En el detalle de la solicitud, hacer clic en **"Imprimir como"** seguido del nombre de la plantilla para generar una versión imprimible.
 
-## Saldos de tiempo fuera personal
+## Balance de tiempo fuera {#saldos-de-tiempo-fuera-personal}
 
 Antes de aprobar unas vacaciones, conviene mirar aquí cuántos días le quedan al empleado y por qué. Los saldos de tiempo fuera personal muestran la cantidad de días disponibles para cada empleado y el historial de movimientos.
 
 Para acceder a los saldos:
 
-1. Ir a **"Nominas"**.
-2. En **"Tiempo fuera personal"**, seleccionar **"Saldos"**.
+1. Ir a **"Planillas"**.
+2. En **"Tiempo Fuera Personal"**, seleccionar **"Balance de tiempo fuera"**.
 
 ### Listado de saldos
 
@@ -182,7 +182,7 @@ En el listado, hacer clic en el ID del saldo para ver el historial completo:
 <figcaption><a href="https://app.zauru.com/payroll/personal_time_off/personal_time_off_balances/1">{"https://app.zauru.com/payroll/personal_time_off/personal_time_off_balances/1"}</a></figcaption>
 </figure>
 
-- **Saldo actual**: dias disponibles.
+- **Días Disponibles**: cantidad de días con saldo disponible.
 - **Historial de movimientos**: tabla con cada movimiento que afecta el saldo:
   - Solicitudes de tiempo fuera personal (dias gozados).
   - Incidentes que descuentan días de tiempo fuera personal.

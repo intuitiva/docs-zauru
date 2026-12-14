@@ -1,6 +1,6 @@
 ---
-title: "Detalle de Envios Hacia Produccion"
-sidebar_label: "Detalle de Envios Hacia Produccion"
+title: "Detalles de los envíos hacia producción en el mes"
+sidebar_label: "Detalles de los envíos hacia producción en el mes"
 sidebar_position: 10
 ---
 
@@ -16,15 +16,15 @@ Para generar el reporte:
 </figure>
 
 1. Ir a "Inventarios" > "Reportes".
-2. Seleccionar "Detalle de envios hacia produccion".
-3. Seleccionar el mes y año.
+2. Seleccionar "Detalles de los envíos hacia producción en el mes".
+3. Seleccionar "Mes" y "Año".
 4. Presionar "Cambiar".
 
 **Filtros**:
 
-- **Mes y año**: periodo a consultar.
+- **Mes** y **Año**: periodo a consultar.
 
-**Columnas**: ID, número de reserva, proveedor, referencia del envio, requiere transporte, fecha de entrega, bodega origen, empleado que reservo, codigo del producto, producto, cantidad, referencia del movimiento.
+**Columnas**: ID, "Reservación #", "Beneficiario", "Referencia", "Necesita Transporte", "Entregado el", "Origen", "Solicitante", "Código", "Item", "Cantidad", "Referencia".
 
 **Exportacion**: disponible en formato XLS.
 

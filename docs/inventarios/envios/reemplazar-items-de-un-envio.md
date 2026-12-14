@@ -22,7 +22,7 @@ Los pasos para importar los movimientos de un envío son:
 3. Abrir la reservación cuyos movimientos desea reemplazar.
 4. Seleccionar "Reemplazar items de un envío".
 
-Se abre el formulario de [Importaciones de Datos](../../primeros-pasos/importaciones-de-datos.md) con el tipo **Reemplazar Movimientos** (`replace_movements`) y el envío ya seleccionados. El formulario muestra la bodega de origen y la de destino.
+Se abre el formulario de [Importaciones de Datos](../../primeros-pasos/importaciones-de-datos.md) con el tipo **Reemplazar items de un envío** (`replace_movements`) y el envío ya seleccionados. El formulario muestra la bodega de origen y la de destino.
 
 5. Descargar la plantilla de Excel desde el enlace de descarga.
 6. Completar la plantilla con los items y cantidades del envío.

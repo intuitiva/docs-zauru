@@ -7,8 +7,8 @@ sidebar_position: 1
 ¿Quiere ver de un vistazo cómo va toda su cartera de contratos activos? Este reporte le presenta un resumen del estado de cada contrato, para que sepa cuántas cuotas faltan por generar, cuánto está pendiente de facturar y en qué punto del flujo van sus documentos. Por cada contrato muestra:
 
 - ID, Beneficiario, Referencia.
-- Total de Cuotas y Cuota Actual.
-- Monto Total del contrato.
+- Cantidad de Cuotas y Cuota Actual.
+- Monto total del contrato.
 - Cantidad de cuotas no generadas y su monto.
 - Cantidad y monto de los documentos generados, en columnas por estado del flujo de trabajo del tipo elegido (por ejemplo, Ordenes, Facturas Impagas, Facturas Pagadas y Anuladas cuando el tipo de documento es Orden).
 
@@ -21,7 +21,7 @@ Para ingresar al reporte:
 **Filtros disponibles:**
 
 - Tipo de Documento (Orden, Factura no Pagada, Caso, Orden de Compra).
-- Incluir Contratos Cerrados (checkbox).
+- "¿Incluir Contratos Cerrados?" (checkbox).
 
 El reporte se puede exportar a Excel para análisis externo.
 

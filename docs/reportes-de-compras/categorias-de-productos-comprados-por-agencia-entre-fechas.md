@@ -1,6 +1,6 @@
 ---
-title: "Categorias de Productos Comprados por Agencia entre Fechas"
-sidebar_label: "Categorias de Productos Comprados por Agencia entre Fechas"
+title: "Categorías de items comprados entre fechas por agencia"
+sidebar_label: "Categorías de items comprados entre fechas por agencia"
 sidebar_position: 13
 ---
 
@@ -10,7 +10,7 @@ Para ingresar al reporte:
 
 1. Ir a "Compras".
 2. Seleccionar "Reportes".
-3. Seleccionar "Categorias de Productos Comprados por Agencia entre Fechas".
+3. Seleccionar "Categorías de items comprados entre fechas por agencia".
 4. Seleccionar la fecha de inicio, la cantidad de días y, si lo desea, la categoría y las agencias.
 
 <figure>

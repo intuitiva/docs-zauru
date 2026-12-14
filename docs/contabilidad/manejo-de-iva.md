@@ -12,9 +12,9 @@ Zauru lleva el registro de IVA por pagar (IVA debito fiscal), que es el IVA que 
 
 Cada vez que usted emite una factura sujeta a impuestos no de exportacion, Zauru genera automaticamente una transaccion de IVA por pagar, o sea alimenta el pasivo. Los pasos para verificar esta transacciones son los siguientes:
 
-1. Ir a ventas.
-2. Ir a Facturas Pagas
-3. Seleccionar "Ver" en la factura que desea verificar.
+1. Ir a "Ventas".
+2. Ir a "Facturas Pagadas".
+3. Seleccionar "Detalles" (icono de ojo) en la factura que desea consultar.
 
 <figure>
 
@@ -44,7 +44,7 @@ En el siguiente ejemplo se muestra la transaccion contable de Compras. Los pasos
 
 1. Ir a "Compras".
 2. Seleccionar "Ordenes de Compra".
-3. Seleccione "Ver".
+3. Seleccionar "Detalles" (icono de ojo) en la orden de compra.
 
 <figure>
 
@@ -68,7 +68,7 @@ Cuando usted registra una compra o un gasto por medio de una transaccion contabl
 
 1. Ir a "Contabilidad".
 2. Seleccionar "Transacciones".
-3. Seleccionar "Nueva Transaccion".
+3. Seleccionar "Nueva Transacción".
 
 <figure>
 
@@ -88,7 +88,7 @@ El sistema calcula el IVA basado en la configuracion de la entidad. Existen dos 
 
 La cuenta de IVA utilizada es la configurada en [Configuraciones](configuraciones) como "vat_to_charge".
 
-Para crear la transaccion presione el boton "Crear Transaccion" que se encuentra al final de la pagina.
+Para crear la transaccion presione el boton "Crear transacción" que se encuentra al final de la pagina.
 
 <figure>
 

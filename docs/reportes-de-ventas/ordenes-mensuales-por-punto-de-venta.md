@@ -1,6 +1,6 @@
 ---
-title: "Órdenes Mensuales por Punto de Venta"
-sidebar_label: "Órdenes Mensuales por Punto de Venta"
+title: "Ordenes Mensuales"
+sidebar_label: "Ordenes Mensuales"
 sidebar_position: 45
 ---
 
@@ -10,7 +10,7 @@ Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
-3. Seleccionar "Órdenes Mensuales por Punto de Venta".
+3. Seleccionar "Ordenes Mensuales".
 4. Seleccionar el punto de venta.
 5. Seleccionar el mes y año.
 

@@ -1,6 +1,6 @@
 ---
-title: "Categoría de Gastos por Proyecto"
-sidebar_label: "Categoría de Gastos por Proyecto"
+title: "Categoría de Gasto por Proyecto"
+sidebar_label: "Categoría de Gasto por Proyecto"
 sidebar_position: 6
 ---
 
@@ -8,9 +8,9 @@ sidebar_position: 6
 
 Para ingresar a este reporte es necesario seguir las siguientes instrucciones:
 
-1. Hacer click al Módulo de Contabilidad
-2. Ingresar a Reportes
-3. Seleccionar Categoria de Gastos por Proyecto
+1. Ir a "Contabilidad".
+2. Seleccionar "Reportes".
+3. Seleccionar "Categoría de Gasto por Proyecto".
 
 <figure>
 

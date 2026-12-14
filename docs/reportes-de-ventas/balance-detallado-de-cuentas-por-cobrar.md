@@ -1,6 +1,6 @@
 ---
-title: "Balance Detallado de Cuentas por Cobrar"
-sidebar_label: "Balance Detallado de Cuentas por Cobrar"
+title: "Detalle de clientes con pagos pendientes"
+sidebar_label: "Detalle de clientes con pagos pendientes"
 sidebar_position: 82
 ---
 
@@ -10,6 +10,6 @@ Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
-3. Seleccionar "Balance Detallado de Cuentas por Cobrar".
+3. Seleccionar "Detalle de clientes con pagos pendientes".
 
 Con ese balance puede anticipar los cobros del mes, priorizar a los clientes con facturas más viejas y presentar la cartera en la reunión sin preparar nada extra.

@@ -1,6 +1,6 @@
 ---
-title: "Balance mensual del proyecto"
-sidebar_label: "Balance mensual del proyecto"
+title: "Balance del Proyecto"
+sidebar_label: "Balance del Proyecto"
 sidebar_position: 5
 ---
 
@@ -21,7 +21,7 @@ Los pasos para ver el balance mensual del proyecto son los siguientes:
 
 
 
-Le aparecerá el balance del proyecto, para cambiar de proyecto, seleccione el proyecto que desea ver y presione cambiar.
+Le aparecerá el balance del proyecto, para cambiar de proyecto, seleccione el proyecto que desea ver y presione "Cambiar".
 
 El balance se debe leer desde abajo hacia arriba, las transacciones están ordenadas por orden cronológico.
 

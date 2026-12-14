@@ -39,25 +39,21 @@ Le aparecerán las opciones para crear un nuevo pago, los campos que debe llenar
 <figcaption><a href="https://app.zauru.com/sales/payments/new">{"https://app.zauru.com/sales/payments/new"}</a></figcaption>
 </figure>
 
-a. Coloque la fecha en que se esta haciendo el cobro.
+a. Completar "Fecha" con la fecha del cobro.
 
-b. Coloque el punto de pago.
+b. Seleccionar el "Punto de Pago".
 
-c. Coloque el método de pago, (redención de nota de crédito).
+c. Seleccionar el "Método de Pago" de redención de la nota de crédito.
 
-d. Coloque una breve referencia sobre el pago. Para que Zauru asocie el pago con la nota de crédito, escriba en este campo el número de la nota de crédito.
+d. Completar "Referencia" con una breve referencia del pago. Para asociar el pago con la nota de crédito, escribir el número de la nota en este campo.
 
-e. Si usted le emitió un recibo al cliente coloque el numero de recibo.
+e. Si se emitió un recibo al cliente, completar "Recibo" con su número.
 
-f. Coloque la cantidad de la nota de crédito.
+f. Completar el "Monto" de la nota de crédito que se aplica.
 
-g. Por ultimo presione crear pago.
+g. Presionar "Crear pago".
 
-
-Le aparecerá un mensaje en la pantalla notificándole que el pago fue creado exitosamente.
-
-
-Regresamos a facturas no pagadas, si el cliente cancelo se aplica el pago normal de lo contrario seguira en faturas no pagadas hasta que cancele la cantidad pendiente.
+Al guardar aparecerá un mensaje de éxito. Si el cliente cancela la factura, el pago se aplica con normalidad; si queda un saldo, la factura seguirá en "Facturas no Pagadas" por la diferencia.
 
 Así quedó aplicada la nota de crédito: si cubría todo el saldo, la factura desaparece de las pendientes; si no, seguirá apareciendo por la diferencia hasta que el cliente la cancele. La próxima vez que ese cliente vuelva, podrá repetir el proceso con cualquier otra nota de crédito que tenga a su favor.
 

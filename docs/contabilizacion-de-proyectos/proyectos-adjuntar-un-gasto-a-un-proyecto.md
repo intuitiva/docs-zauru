@@ -44,9 +44,9 @@ Ya tiene su gasto asociado al proyecto. Si quiere verlo reflejado junto con todo
 
 ## API (llamadas desde sistemas externos)
 
-### Crear una transaccion de gasto adjunta a un proyecto
+### Crear una transacción de gasto adjunta a un proyecto
 
-El proyecto es una etiqueta (tag), por lo que se adjunta a la transaccion de gasto con `tag_ids`. El gasto quedara reflejado en el balance mensual del proyecto.
+El proyecto es una etiqueta (tag), por lo que se adjunta a la transacción de gasto con `tag_ids`. El gasto quedará reflejado en el balance mensual del proyecto.
 
 ```bash
 curl -v \

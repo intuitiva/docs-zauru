@@ -1,6 +1,6 @@
 ---
-title: "Cierre por Hora"
-sidebar_label: "Cierre por Hora"
+title: "Cierre por horas"
+sidebar_label: "Cierre por horas"
 sidebar_position: 41
 ---
 
@@ -10,7 +10,7 @@ Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
-3. Seleccionar "Cierre por Hora".
+3. Seleccionar "Cierre por horas".
 4. Seleccionar el punto de venta, la fecha y la ventana de horas.
 
 Así puede cuadrar cada turno por separado y detectar rápidamente cualquier diferencia de caja.

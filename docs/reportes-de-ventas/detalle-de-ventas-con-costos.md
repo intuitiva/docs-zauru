@@ -1,6 +1,6 @@
 ---
-title: "Detalle de Ventas con Costos"
-sidebar_label: "Detalle de Ventas con Costos"
+title: "Detalle de ventas con costos"
+sidebar_label: "Detalle de ventas con costos"
 sidebar_position: 68
 ---
 
@@ -10,6 +10,6 @@ Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
-3. Seleccionar "Detalle de Ventas con Costos".
+3. Seleccionar "Detalle de ventas con costos".
 
 Con esa información decide qué productos conviene impulsar y cuáles le están quitando margen.

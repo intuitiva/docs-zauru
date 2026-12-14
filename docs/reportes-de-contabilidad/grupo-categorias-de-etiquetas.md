@@ -1,11 +1,9 @@
 ---
-title: "Reportes de Categorías de Etiquetas"
-sidebar_label: "Categorías de etiquetas"
+title: "Grupos de Proyectos"
+sidebar_label: "Grupos de Proyectos"
 unlisted: true
 ---
 
-Resultados consolidados por categoría de etiqueta.
-
-- **[Reportes por Categoría de Etiqueta](/reportes-de-contabilidad/reportes-por-categoria-de-etiqueta)**: Presenta los resultados consolidados de un área o departamento usando sus categorías de etiqueta.
+- **[Reportes de Grupos de Proyectos](/reportes-de-contabilidad/reportes-por-categoria-de-etiqueta)**: resultados consolidados de los proyectos de un grupo.
 
 Volver a [Reportes de Contabilidad](/reportes-de-contabilidad).

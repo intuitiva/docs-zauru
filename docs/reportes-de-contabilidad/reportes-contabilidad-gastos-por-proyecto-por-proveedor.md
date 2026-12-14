@@ -8,9 +8,9 @@ En un proyecto participan muchos proveedores que aportan materiales, mano de obr
 
 Para ingresar a este reporte es necesario seguir las siguientes instrucciones:
 
-1. Hacer click al Módulo de Contabilidad
-2. Ingresar a Reportes
-3. Seleccionar Gastos por Proyecto por Proveedor
+1. Hacer click al "Módulo de Contabilidad".
+2. Ingresar a "Reportes".
+3. Seleccionar "Gastos por Proyecto por Proveedor".
 
 <figure>
 

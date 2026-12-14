@@ -1,6 +1,6 @@
 ---
-title: "Proveedores - Saldos Pendientes de Pago"
-sidebar_label: "Proveedores - Saldos Pendientes de Pago"
+title: "Pagos pendientes a Proveedores"
+sidebar_label: "Pagos pendientes a Proveedores"
 sidebar_position: 6
 ---
 
@@ -10,7 +10,7 @@ Para ingresar al reporte:
 
 1. Ir a "Compras".
 2. Seleccionar "Reportes".
-3. Seleccionar "Proveedores - Saldos Pendientes de Pago".
+3. Seleccionar "Pagos pendientes a Proveedores".
 
 Desde el formulario puede elegir cuántos periodos mostrar y cuántos días abarca cada uno. Agrupa los saldos por proveedor y por moneda, mostrando el saldo pendiente de cada periodo y el total por proveedor. Exportable a XLS.
 

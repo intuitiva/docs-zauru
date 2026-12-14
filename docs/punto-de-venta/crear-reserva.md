@@ -10,10 +10,10 @@ Si su negocio mueve mercadería entre sucursales o aparta productos para un clie
 
 Para ver las reservas existentes:
 
-1. Ir a "P.D.V."
-2. Seleccionar "Reservas".
+1. Ir a "P.D.V.".
+2. Seleccionar "Reservaciones".
 
-Le aparecera un listado con todas las reservas que no han sido enviadas, entregadas, anuladas ni devueltas, filtradas por la agencia del usuario actual.
+Le aparecerá un listado con todas las reservas que no han sido enviadas, entregadas, anuladas ni devueltas, filtradas por la agencia del usuario actual.
 
 <figure>
 
@@ -22,15 +22,15 @@ Le aparecera un listado con todas las reservas que no han sido enviadas, entrega
 <figcaption><a href="https://app.zauru.com/pos/bookings">{"https://app.zauru.com/pos/bookings"}</a></figcaption>
 </figure>
 
-Desde el listado usted podra:
+Desde el listado usted podrá:
 
-a. **Ver detalle**: Haga click sobre una reserva para ver sus detalles.
+a. **Detalles**: haga click sobre una reserva para ver sus detalles.
 
-b. **Editar**: Si la reserva aun no ha sido enviada, puede editarla para modificar productos, cantidades o agencia destino.
+b. **Editar**: si la reserva aún no ha sido enviada, puede editarla para modificar productos, cantidades o agencia destino.
 
-c. **Enviar (Ship)**: Marque la reserva como enviada, lo que la convierte en un transito. Este icono aparece cuando la reserva necesita transporte; si no lo necesita, el icono permite entregarla directamente.
+c. **Despachar**: marque la reserva como enviada, lo que la convierte en un tránsito. Este icono aparece cuando la reserva necesita transporte; si no lo necesita, el icono "Entregar" permite registrarla directamente.
 
-d. **Anular**: Anule la reserva si ya no es necesaria.
+d. **Anular**: anule la reserva si ya no es necesaria.
 
 La impresión de la reserva está disponible en su detalle, con las plantillas configuradas.
 
@@ -38,10 +38,10 @@ La impresión de la reserva está disponible en su detalle, con las plantillas c
 
 Los pasos para crear una nueva reserva son:
 
-1. Ir a "P.D.V."
-2. Seleccionar "Nueva Reserva".
+1. Ir a "P.D.V.".
+2. Seleccionar "Nueva Reservación".
 
-Le apareceran las opciones para crear una nueva reserva. Los campos que debe llenar son:
+Le aparecerán las opciones para crear una nueva reserva. Los campos que debe llenar son:
 
 <figure>
 
@@ -50,47 +50,47 @@ Le apareceran las opciones para crear una nueva reserva. Los campos que debe lle
 <figcaption><a href="https://app.zauru.com/pos/bookings/new">{"https://app.zauru.com/pos/bookings/new"}</a></figcaption>
 </figure>
 
-a. **Agencia origen**: La bodega desde donde se reservaran los productos. Se completa automaticamente con la agencia del empleado o con la agencia predeterminada configurada para el punto de venta, y no se edita en el formulario.
+a. **Origen**: la bodega desde donde se reservarán los productos. Se completa automáticamente con la agencia del empleado o con la agencia predeterminada configurada para el punto de venta, y no se edita en el formulario.
 
-b. **Agencia destino**: Seleccione la bodega hacia donde se trasladaran los productos. Si la configuracion de "filtrar agencias por categoria" esta activa, solo se mostraran agencias de la misma categoria.
+b. **Destino**: seleccione la bodega hacia donde se trasladarán los productos. Si la configuración de "Mostrar solo agencias de la misma categoría" está activa, solo se mostrarán agencias de la misma categoría.
 
-c. **Fecha de entrega planificada**: Fecha en la que se espera realizar el traslado. Por defecto es la fecha actual.
+c. **Entrega Estimada**: fecha en la que se espera realizar el traslado. Por defecto es la fecha actual.
 
-d. **Responsable de la reserva (Booker)**: Empleado que realiza la reserva. Se propone el primer empleado de la lista y puede cambiarlo en el campo "Booker".
+d. **Solicitante**: empleado que realiza la reserva. Se propone el primer empleado de la lista y puede cambiarlo en el campo "Solicitante".
 
-e. **Referencia**: Coloque una breve referencia para identificar la reserva (opcional).
+e. **Referencia**: coloque una breve referencia para identificar la reserva (opcional).
 
-f. **Necesita transporte**: El sistema lo determina automaticamente y viene activado por defecto. Se desactiva cuando la agencia destino tiene configurada la opcion "No establecer transito en destino".
+f. **Necesita Entregarse**: el sistema lo determina automáticamente y viene activado por defecto. Se desactiva cuando la agencia destino tiene configurada la opción "Envío sin tránsito cuando la bodega de destino es".
 
-g. **Productos**: Navegue por las categorias y seleccione los productos que desea reservar. Puede filtrar por marcas, categorias y super categorias.
+g. **Items**: navegue por las categorías y seleccione los items que desea reservar. Puede filtrar por marcas, categorías y supercategorías.
 
-h. **Paquetes (Bundles)**: Si tiene paquetes configurados, puede seleccionarlos y el sistema desglosara automaticamente sus componentes.
+h. **Paquetes**: si tiene paquetes configurados, puede seleccionarlos y el sistema desglosará automáticamente sus componentes.
 
-i. **Cantidad**: Ajuste la cantidad de cada producto usando los botones "+" y "-".
+i. **Cantidad**: ajuste la cantidad de cada producto usando los botones "+" y "-".
 
-j. **Lotes**: Para productos perecederos, el sistema seleccionara automaticamente el primer lote disponible (ordenado por fecha de vencimiento). Puede seleccionar un lote diferente si lo desea.
+j. **Lote**: para productos perecederos, el sistema seleccionará automáticamente el primer lote disponible (ordenado por fecha de vencimiento). Puede seleccionar un lote diferente si lo desea.
 
-k. **Series**: Para productos identificables (con numero de serie), podra seleccionar el numero de serie especifico.
+k. **# de Serie**: para productos identificables (con número de serie), podrá seleccionar el número de serie específico.
 
-El formulario tambien incluye el campo opcional "Transportista".
+El formulario también incluye el campo opcional "Transportista".
 
-Presione "Guardar" para crear la reserva.
+Seleccione "Guardar" para crear la reserva.
 
 ### Crear reserva desde una solicitud de traslado
 
-Si usted tiene una solicitud de traslado pendiente, puede crear una reserva directamente desde ella. Al crear la reserva, los productos y cantidades de la solicitud de traslado se copiaran automaticamente a la reserva, junto con la agencia origen, destino y fecha de entrega planificada.
+Si usted tiene una solicitud de traslado pendiente, puede crear una reserva directamente desde ella. Al crear la reserva, los productos y cantidades de la solicitud de traslado se copiarán automáticamente a la reserva, junto con la agencia origen, destino y fecha de entrega planificada.
 
-## Convertir una reserva en envio (transito)
+## Convertir una reserva en envío (tránsito)
 
-Una vez que la reserva esta lista para ser despachada:
+Una vez que la reserva está lista para ser despachada:
 
-1. En el listado de reservas, localice la reserva que desea enviar.
-2. Presione el boton de "Enviar" (Ship).
-3. La reserva cambiara su estado a "transito" y aparecera en la seccion de envios.
+1. Localizar la reserva que desea enviar en el listado de reservas.
+2. Seleccionar el botón "Despachar".
+3. La reserva cambiará su estado a "tránsito" y aparecerá en la sección de "Envíos".
 
-## Entregar un envio
+## Entregar un envío
 
-Cuando el envio llega a su destino, debe ser entregado para que los productos ingresen al inventario de la agencia destino. Vea el tutorial "Gestionar envios" para mas detalles.
+Cuando el envío llega a su destino, debe ser entregado para que los productos ingresen al inventario de la agencia destino. Vea el tutorial "Gestionar envíos" para más detalles.
 
 Con la reserva creada y convertida en envío, la mercadería queda en camino y la bodega destino sabe exactamente qué esperar. Cuando el camión llegue a la otra sucursal, registre la entrega y el inventario de ambas bodegas quedará al día.
 

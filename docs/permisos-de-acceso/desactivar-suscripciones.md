@@ -8,9 +8,9 @@ Cuando un empleado sale de su empresa o necesita dejar de usar Zauru por un tiem
 
 Los pasos para desactivar un usuario son los siguientes:
 
-1. Ir a “Control de Acceso”.
-2. Seleccionar “Suscripciones”.
-3. Identificar el usuario a desactivar y dar clic en el ícono de editar “Ícono con forma de lápiz”.
+1. Ir a "Control de Accesos".
+2. Seleccionar "Suscripciones".
+3. Identificar el usuario a desactivar y dar clic en "Editar".
 
 <figure>
 
@@ -21,13 +21,13 @@ Los pasos para desactivar un usuario son los siguientes:
 
 Le aparecerán las opciones para editar el usuario a desactivar:
 
-1. ¿Activa?
-2. ¿Solo Lectura?
-3. Usuario*
-4. Rol*
-5. Notas
+1. "¿Activa?"
+2. "¿Solo Lectura?"
+3. "Usuario"*
+4. "Rol"*
+5. "Notas"
 
-Para desactivar únicamente necesita seleccionar la opción “No” en ¿Activa? y presionar el botón de __Actualizar suscripción__.
+Para desactivar únicamente necesita seleccionar la opción "No" en "¿Activa?" y presionar el botón "Actualizar Suscipción".
 
 <figure>
 
@@ -36,11 +36,11 @@ Para desactivar únicamente necesita seleccionar la opción “No” en ¿Activa
 <figcaption><a href="https://app.zauru.com/access_control/subscriptions/:id/edit">{"https://app.zauru.com/access_control/subscriptions/:id/edit"}</a></figcaption>
 </figure>
 
-Con ¿Activa? en “No”, el usuario ya no podrá ingresar a Zauru. Si más adelante esa persona vuelve a su equipo, el proceso es igual de sencillo: edite su suscripción, seleccione de nuevo “Sí” en ¿Activa? y presione el botón Actualizar suscripción.
+Con "¿Activa?" en "No", el usuario ya no podrá ingresar a Zauru. Si más adelante esa persona vuelve a su equipo, el proceso es igual de sencillo: edite su suscripción, seleccione de nuevo "Si" en "¿Activa?" y presione el botón "Actualizar Suscipción".
 
 ## API (llamadas desde sistemas externos)
 
-### Obtener los datos de la suscripcion a editar
+### Obtener los datos de la suscripción a editar
 
 ```bash
 curl -v \
@@ -69,9 +69,9 @@ Esto devolverá un JSON similar a este:
 }
 ```
 
-### Desactivar una suscripcion
+### Desactivar una suscripción
 
-Para desactivar una suscripcion, actualice el campo `active` a `false` (equivale a quitar la opcion "¿Activa?" en la interfaz). Tambien puede actualizar `read_only`, `user_id`, `role_id` y `notes`.
+Para desactivar una suscripción, actualice el campo `active` a `false` (equivale a quitar la opción "¿Activa?" en la interfaz). También puede actualizar `read_only`, `user_id`, `role_id` y `notes`.
 
 ```bash
 curl -v \
@@ -88,4 +88,4 @@ curl -v \
   https://app.zauru.com/access_control/subscriptions/1.json
 ```
 
-En caso de exito, retorna un codigo HTTP `200 OK` (sin cuerpo).
+En caso de éxito, retorna un código HTTP `200 OK` (sin cuerpo).

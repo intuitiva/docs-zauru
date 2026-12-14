@@ -1,6 +1,6 @@
 ---
-title: "Contratos con Generación Pendiente"
-sidebar_label: "Contratos con Generación Pendiente"
+title: "Contratos Pendientes de Generarse"
+sidebar_label: "Contratos Pendientes de Generarse"
 sidebar_position: 2
 ---
 
@@ -19,7 +19,7 @@ Para ingresar al reporte:
 
 1. Ir a "Contratos".
 2. Seleccionar "Reportes".
-3. Seleccionar "Contratos con Generación Pendiente".
+3. Seleccionar "Contratos Pendientes de Generarse".
 
 **Filtro disponible:** Tipo de Documento.
 

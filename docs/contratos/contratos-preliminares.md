@@ -111,8 +111,8 @@ Los contratos pueden tener formularios dinámicos asociados. En el detalle del c
 El editar un contrato presenta el formulario de Nuevo Contrato exactamente igual. Por lo que podemos cambiar parámetros en donde hubo un error o un cambio solicitado.
 
 Los botones adicionales en el formulario de edición son:
-- **Previsualizar (Preview)**: Recalcula y muestra los totales sin guardar.
-- **Actualizar (Refresh)**: Recalcula fórmulas y actualiza la vista sin guardar.
+- **Vista Previa (Preview)**: Recalcula y muestra los totales sin guardar.
+- **Refrescar**: recalcula las fórmulas y actualiza la vista sin guardar.
 - **+ Item**: Agrega una nueva línea de detalle al contrato.
 - **+ Entry**: Agrega una nueva entrada contable.
 - **+ Split**: Agrega un nuevo desglose a una entrada contable existente.

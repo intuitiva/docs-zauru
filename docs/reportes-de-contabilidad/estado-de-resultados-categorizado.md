@@ -8,15 +8,15 @@ sidebar_position: 16
 
 Los pasos para ingresar a ver el estado de resultados categorizado son los siguientes:
 
-  1. Ir a “Contabilidad.
-  2. Seleccionar “Reportes”.
-  3. Seleccionar “Estado de Resultados Categorizado”.
+1. Ir a "Contabilidad".
+2. Seleccionar "Reportes".
+3. Seleccionar "Estado de Resultados Categorizado".
 
 Puede ver su estado de resultados categorizado global o puede seleccionar los detalles por mes.
 
-**Parametros**:
+**Parámetros**:
 
-- **Fecha de inicio** y **Fecha de fin**: periodo del reporte. Si no se especifica, muestra el mes actual.
+- **Fecha de inicio** y **Fecha de Fin**: periodo del reporte. Si no se especifica, muestra el mes actual.
 
 <figure>
 

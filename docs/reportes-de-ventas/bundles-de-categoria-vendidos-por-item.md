@@ -1,16 +1,16 @@
 ---
-title: "Bundles de Categoría Vendidos por Item"
-sidebar_label: "Bundles de Categoría Vendidos por Item"
+title: "Paquete de Categoría Vendido por Item Seleccionado"
+sidebar_label: "Paquete de Categoría Vendido por Item Seleccionado"
 sidebar_position: 84
 ---
 
-Este reporte tiene el mismo aspecto que el reporte de ventas de un vendedor, pero está agrupado por ítem. Le permite ver, para cada item, los bundles de categoría que se vendieron, mostrando la información del bundle padre (cantidad, precio prorrateado y fecha) y un total por item.
+Este reporte tiene el mismo aspecto que el reporte de ventas de un vendedor, pero está agrupado por ítem. Le permite ver, para cada item, los paquetes de categoría que se vendieron, mostrando la información del paquete padre (cantidad, precio prorrateado y fecha) y un total por item.
 
 Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
-3. Seleccionar "Bundles de Categoría Vendidos por Item".
+3. Seleccionar "Paquete de Categoría Vendido por Item Seleccionado".
 
 <figure>
 
@@ -33,9 +33,9 @@ Solo necesita indicar el **rango de fechas** (fecha inicial y fecha final) del p
 El reporte muestra una tabla por cada item, con las siguientes columnas:
 
 - **Fecha**: fecha del documento.
-- **Número de documento**: número de factura o de orden asociada.
-- **Bundle**: nombre del bundle de categoría vendido.
-- **Cantidad**: cantidad correspondiente al bundle padre.
-- **Precio**: precio prorrateado del bundle padre.
+- **Número de Documento**: número de factura o de orden asociada.
+- **Paquete**: nombre del paquete de categoría vendido.
+- **Cantidad**: cantidad correspondiente al paquete padre.
+- **Precio**: precio prorrateado del paquete padre.
 
-Al final de cada item aparece un **Total** con la cantidad y el monto sumados de sus bundles. También puede exportar el resultado a Excel.
+Al final de cada item aparece un **Total** con la cantidad y el monto sumados de sus paquetes. También puede exportar el resultado a Excel.

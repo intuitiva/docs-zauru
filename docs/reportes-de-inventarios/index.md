@@ -9,6 +9,6 @@ Los reportes de inventarios le ayudan a responder las preguntas que importan en 
 ## Grupos de reportes
 
 - **[Producción](/reportes-de-inventarios/grupo-produccion)**: Producciones mensuales y envíos desde y hacia la bodega de Producción.
-- **[Balances de bodega](/reportes-de-inventarios/grupo-balances-de-bodega)**: Entradas, salidas y saldo mensual por proveedor y categoría.
+- **[Balances de bodegas](/reportes-de-inventarios/grupo-balances-de-bodega)**: Entradas, salidas y saldo mensual por proveedor y categoría.
 - **[Existencias](/reportes-de-inventarios/grupo-existencias)**: Existencias por proveedor, consumo y productos bajo punto de re orden.
 - **[Movimientos](/reportes-de-inventarios/grupo-movimientos)**: Traslados entre bodegas, últimos movimientos y costos de envíos.

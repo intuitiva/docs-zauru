@@ -83,7 +83,7 @@ m. Si selecciona esta opción tendrá una última fila al final de la impresión
 
 n. Aquí selecciona cuántas impresiones salen por página; para facturas, por ejemplo, pueden ser dos o tres copias: cliente, contador y registro de la empresa. También puede indicar la brecha en cm. entre impresiones.
 
-Por último seleccione "Crear Plantilla de impresión" para guardar los cambios.
+Por último seleccione "Crear plantilla de impresión" para guardar los cambios.
 
 <figure>
 

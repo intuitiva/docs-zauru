@@ -6,9 +6,9 @@ sidebar_position: 10
 
 Piense en un proyecto grande: el cliente acepta la orden, pero antes de empezar usted necesita un adelanto para comprar materiales o asegurar el trabajo. Ese cobro antes de facturar es un anticipo, y este tutorial le muestra cómo registrarlo sobre una orden de venta. Los pasos para cobrar un anticipo a una orden de venta son los siguientes:
 
-1. Ir a “Ventas”.
-2. Seleccionar “Ordenes”.
-3. Seleccionar “Cobrar” (La tarjeta)
+1. Ir a "Ventas".
+2. Seleccionar "Ordenes".
+3. Seleccionar "Cobrar" (La tarjeta)
 
 <figure>
 
@@ -35,7 +35,7 @@ f. Si no tiene una numeración automática de recibos, coloque manualmente el nu
 g. Coloque la cantidad del pago, en este ejemplo colocamos la mitad del total de la factura como anticipo.
 
 
-Para crear el anticipo presione “Crear Pago”.
+Para crear el anticipo presione "Crear pago".
 
 <figure>
 

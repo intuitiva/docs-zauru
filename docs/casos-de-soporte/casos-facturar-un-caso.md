@@ -20,7 +20,7 @@ Los pasos para facturar un caso son los siguientes:
 </figure>
 
 
-Le aparecerán las opciones para crear un nuevo caso. Al guardarlo, el sistema crea automaticamente una factura asociada a nombre del cliente por la cantidad que usted coloque en los "Detalles" del caso; esa factura queda como pedido y se emite cuando se cierra el caso. Si marca el caso como garantía o cortesía, el total del caso y de la factura queda en cero.
+Le aparecerán las opciones para crear un nuevo caso. Al guardarlo, el sistema crea automáticamente una factura asociada a nombre del cliente por la cantidad que usted coloque en los "Detalles" del caso; esa factura queda como pedido y se emite cuando se cierra el caso. Si marca el caso como garantía o cortesía, el total del caso y de la factura queda en cero.
 
 <figure>
 
@@ -31,7 +31,7 @@ Le aparecerán las opciones para crear un nuevo caso. Al guardarlo, el sistema c
 
 
 
-Luego de crear el caso usted puede verificar la factura asociada haciendo click en “Verificar”.
+Luego de crear el caso usted puede verificar la factura asociada haciendo click en “Detalles”.
 
 <figure>
 
@@ -42,7 +42,7 @@ Luego de crear el caso usted puede verificar la factura asociada haciendo click 
 
 
 
-Le aparecerán los detalles del caso, en la parte inferior de la pagina podrá encontrar las facturas asociadas, en donde podrá ver la factura que se creo automáticamente luego de crear el caso. La factura saldrá por la cantidad que usted coloque en los detalles del caso.
+Le aparecerán los detalles del caso, en la parte inferior de la página podrá encontrar las facturas asociadas, en donde podrá ver la factura que se creó automáticamente luego de crear el caso. La factura saldrá por la cantidad que usted coloque en los detalles del caso.
 
 <figure>
 
@@ -91,7 +91,7 @@ Esto devolverá un JSON similar a este:
 ```
 
 ### Crear un caso facturable
-Crea el caso y genera automaticamente la factura por la cantidad colocada en los detalles; la factura se emite al cerrar el caso. Las banderas `warranty` y `courtesy` controlan si el caso se cobra: con garantía o cortesía el total del caso queda en cero.
+Crea el caso y genera automáticamente la factura por la cantidad colocada en los detalles; la factura se emite al cerrar el caso. Las banderas `warranty` y `courtesy` controlan si el caso se cobra: con garantía o cortesía el total del caso queda en cero.
 ```bash
 curl -v \
   -H "Accept: application/json" \
@@ -165,7 +165,7 @@ Esto devolverá un JSON similar a este:
 ```
 
 ### Ver un caso y sus facturas asociadas
-El 1 al final de la URL es el ID del caso. Incluye las facturas creadas automaticamente al facturar el caso.
+El 1 al final de la URL es el ID del caso. Incluye las facturas creadas automáticamente al facturar el caso.
 ```bash
 curl -v \
   -H "Accept: application/json" \
@@ -283,4 +283,4 @@ curl -v \
   https://app.zauru.com/support/cases/1.json
 ```
 
-En caso de exito, retorna un codigo HTTP `204 No Content` (sin cuerpo).
+En caso de éxito, retorna un código HTTP `204 No Content` (sin cuerpo).

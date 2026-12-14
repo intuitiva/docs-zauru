@@ -10,10 +10,10 @@ Zauru tiene un mecanismo sumamente sencillo para realizar ese proceso:
 
 ## Cierre mensual
 
-1. Entrar a contabilidad >> cuentas y hacer click al boton que dice "Generar cierre mensual del estado de resultados"
-2. Seleccionar el mes (con ano) que queremos cerrar
-3. Seleccionar la cuenta a donde van a caer los resultados (una cuenta de capital como resultados del periodo)
-4. Hacer clic en "Generar"
+1. Entrar a "Contabilidad" >> "Cuentas" y hacer clic en el botón que dice "Generar cierre mensual del estado de resultados".
+2. Seleccionar el mes (con su año) que queremos cerrar.
+3. Seleccionar la cuenta a donde van a caer los resultados (una cuenta de capital como resultados del periodo).
+4. Hacer clic en "Generar".
 
 <figure>
 
@@ -22,14 +22,14 @@ Zauru tiene un mecanismo sumamente sencillo para realizar ese proceso:
 <figcaption><a href="https://app.zauru.com/accounting/accounts/automatic_monthly_close">{"https://app.zauru.com/accounting/accounts/automatic_monthly_close"}</a></figcaption>
 </figure>
 
-Este proceso generara una sola transaccion donde consolida los saldos mensuales de los ingresos (en positivo) y los egresos (en negativo) y el saldo incrementara (en caso de ganancias mensuales) o decrementara (en caso de perdidas mensuales) la cuenta de capital seleccionada, usualmente "utilidades del mes". La transaccion se crea de inmediato y los saldos se calculan en segundo plano; el sistema lo lleva a la partida de cierre, donde puede revisar el resultado.
+Este proceso generará una sola transacción donde consolida los saldos mensuales de los ingresos (en positivo) y los egresos (en negativo) y el saldo incrementará (en caso de ganancias mensuales) o decrementará (en caso de pérdidas mensuales) la cuenta de capital seleccionada, usualmente "utilidades del mes". La transacción se crea de inmediato y los saldos se calculan en segundo plano; el sistema lo lleva a la partida de cierre, donde puede revisar el resultado.
 
 ## Cierre anual
 
-El cierre anual funciona de la misma manera que el cierre mensual, pero en lugar de cerrar un solo mes, cierra todos los meses de un ano completo. Es util al finalizar el ejercicio fiscal.
+El cierre anual funciona de la misma manera que el cierre mensual, pero en lugar de cerrar un solo mes, cierra todos los meses de un año completo. Es útil al finalizar el ejercicio fiscal.
 
-1. Entrar a contabilidad >> cuentas >> "Generar cierre anual del estado de resultados".
-2. Seleccionar el ano a cerrar.
+1. Entrar a "Contabilidad" >> "Cuentas" >> "Generar cierre anual del estado de resultados".
+2. Seleccionar el año a cerrar.
 3. Seleccionar la cuenta de capital destino (ej. "Resultados acumulados").
 4. Hacer clic en "Generar".
 
@@ -39,7 +39,7 @@ En las [Configuraciones](configuraciones) de contabilidad puede establecer una c
 
 ## Fecha de cierre contable
 
-En las configuraciones puede establecer una fecha de cierre ("closed until date"). Cuando esta fecha esta configurada, el sistema protege todas las transacciones anteriores a esa fecha: no podran ser editadas ni borradas. Esto permite cerrar periodos contables ya revisados y declarados.
+En las configuraciones puede establecer una fecha de cierre ("Cerrado hasta"). Cuando esta fecha está configurada, el sistema protege todas las transacciones anteriores a esa fecha: no podrán ser editadas ni borradas. Esto permite cerrar periodos contables ya revisados y declarados.
 
 Con el cierre generado, las cuentas de ingresos y gastos quedan saldadas y la utilidad del mes queda reflejada en el capital, lista para presentarse en el estado de resultados. Cuando lo considere listo, puede fijar la fecha de cierre contable para proteger ese periodo contra ediciones.
 
@@ -47,7 +47,7 @@ Con el cierre generado, las cuentas de ingresos y gastos quedan saldadas y la ut
 
 ### Consultar el formulario de cierre mensual del estado de resultados
 
-Obtiene los datos del formulario para generar el cierre mensual del estado de resultados (cuenta de capital destino, mes y ano). La generacion del cierre solo responde HTML desde la interfaz web, por lo que el cierre se ejecuta desde la pantalla de cuentas.
+Obtiene los datos del formulario para generar el cierre mensual del estado de resultados (cuenta de capital destino, mes y año). La generación del cierre solo responde HTML desde la interfaz web, por lo que el cierre se ejecuta desde la pantalla de cuentas.
 
 ```bash
 curl -v \
@@ -58,7 +58,7 @@ curl -v \
   https://app.zauru.com/accounting/accounts/automatic_monthly_close.json
 ```
 
-En caso de exito, retorna un codigo HTTP `204 No Content` (sin cuerpo).
+En caso de éxito, retorna un código HTTP `204 No Content` (sin cuerpo).
 
 ### Consultar el formulario de cierre anual del estado de resultados
 
@@ -73,4 +73,4 @@ curl -v \
   https://app.zauru.com/accounting/accounts/automatic_annual_close.json
 ```
 
-En caso de exito, retorna un codigo HTTP `204 No Content` (sin cuerpo).
+En caso de éxito, retorna un código HTTP `204 No Content` (sin cuerpo).

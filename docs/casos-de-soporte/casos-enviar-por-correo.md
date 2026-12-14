@@ -23,7 +23,7 @@ Las configuraciones disponibles incluyen:
 
 1. Ir a **"Soporte"**.
 2. Seleccionar **"Casos Abiertos"** (o **"Casos Cerrados"**).
-3. Hacer click sobre **"Verificar"** (ojo) en el caso deseado.
+3. Hacer click sobre **"Detalles"** (ojo) en el caso deseado.
 4. En la pagina de detalles, seleccione la opcion **"Enviar Correo"**.
 
 El boton **"Enviar Correo"** solo aparece cuando el remitente configurado es **Zauru** y el cliente tiene un correo electronico valido registrado en su ficha.

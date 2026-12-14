@@ -17,7 +17,7 @@ Al ingresar a la sección de Contratos Cerrados se muestra una tabla con todos l
 <figcaption><a href="https://app.zauru.com/contracts/closed_contracts">{"https://app.zauru.com/contracts/closed_contracts"}</a></figcaption>
 </figure>
 
-Las columnas del listado incluyen: ID, Tipo de Documento, Número de Contrato, Referencia, Beneficiario, Cuotas, Periodicidad, Fecha de Inicio, Fecha de Cierre, Monto y Acciones.
+Las columnas del listado incluyen: ID, Tipo de Documento, Número de contrato, Referencia, Beneficiario, Cuotas, Periodicidad, Fecha de inicio, Fecha de Cierre, Monto y Acciones.
 
 ## Detalle de un Contrato Cerrado
 
@@ -45,7 +45,7 @@ Si por alguna razón se necesita que un contrato cerrado vuelva a generar cuotas
 
 Para re-abrir un contrato cerrado:
 1. Ingresar al detalle del contrato cerrado.
-2. Hacer clic en el botón "Re-abrir" (Unclose).
+2. Hacer clic en el botón "Re-Abrir" (Unclose).
 3. El contrato pasará a ser un Contrato Preliminar y aparecerá en esa sección.
 
 ## Imprimir Contrato Cerrado

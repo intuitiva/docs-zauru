@@ -21,17 +21,17 @@ Puede ver su estado de resultados global o puede seleccionar los detalles por me
 <figcaption><a href="https://app.zauru.com/accounting/reports/profit_loss">{"https://app.zauru.com/accounting/reports/profit_loss"}</a></figcaption>
 </figure>
 
-**Parametros**:
+**Parámetros**:
 
-- **Fecha de inicio** y **Fecha de fin**: periodo del reporte. Si no se especifica, muestra el mes actual.
+- **Fecha de inicio** y **Fecha de Fin**: periodo del reporte. Si no se especifica, muestra el mes actual.
 
 **Estructura**:
 
-1. **Ingresos**: por cuenta individual, ordenadas por grupo de cuenta.
+1. **Ventas**: por cuenta individual, ordenadas por grupo de cuenta.
 2. **Costos**: costo de ventas y costos operativos.
 3. **Gastos**: gastos operativos y administrativos.
-4. **Utilidad bruta**: ingresos - costos.
-5. **Utilidad neta**: utilidad bruta - gastos.
+4. **Utilidad Bruta**: ventas - costos.
+5. **Utilidad Neta**: utilidad bruta - gastos.
 
 Para ver el consolidado por grupo de cuenta use el reporte "Estado de Resultados Categorizado".
 

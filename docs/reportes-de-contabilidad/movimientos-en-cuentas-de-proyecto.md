@@ -1,6 +1,6 @@
 ---
-title: "Movimientos en Cuentas de Proyecto"
-sidebar_label: "Movimientos en Cuentas de Proyecto"
+title: "Movimientos en cuenta de un proyecto"
+sidebar_label: "Movimientos en cuenta de un proyecto"
 sidebar_position: 34
 ---
 
@@ -10,12 +10,12 @@ Para ingresar a este reporte:
 
 1. Ir a "Contabilidad".
 2. Seleccionar "Reportes".
-3. Seleccionar "Movimientos en Cuentas de Proyecto".
+3. Seleccionar "Movimientos en cuenta de un proyecto".
 
-**Parametros**:
+**Parámetros**:
 
 - **Cuenta**: cuenta contable del proyecto.
-- **Etiqueta**: tag asociado al proyecto.
+- **Proyecto**: etiqueta asociada al proyecto.
 
 Así podrá revisar cada movimiento de la cuenta del proyecto y confirmar que el balance coincida con lo que espera.
 

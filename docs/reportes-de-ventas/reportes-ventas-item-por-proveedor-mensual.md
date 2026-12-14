@@ -1,6 +1,6 @@
 ---
-title: "Item por Proveedor Mensual"
-sidebar_label: "Item por Proveedor Mensual"
+title: "Items del Proveedor Mensual"
+sidebar_label: "Items del Proveedor Mensual"
 sidebar_position: 9
 ---
 
@@ -8,9 +8,9 @@ Fijar un precio no basta con restar el costo: hay que sumar impuestos y otros ca
 
 Para ingresar a este reporte hay que seguir los siguientes pasos:
 
-1. Seleccionar Ventas
-2. Hacer click en Reportes
-3. Seleccionar al lado izquierdo Item por Proveedor Mensual
+1. Seleccionar "Ventas".
+2. Hacer click en "Reportes".
+3. Seleccionar "Items del Proveedor Mensual".
 
 <figure>
 

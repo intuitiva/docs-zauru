@@ -43,7 +43,7 @@ e. Si usted le dio un recibo al cliente, coloque el numero de recibo.
 f. Coloque la cantidad que el cliente pagó, en este ejemplo colocamos la mitad del total de la factura.
 
 
-Presione “Crear Pago”
+Presionar "Crear pago".
 
 
 <figure>
@@ -117,7 +117,7 @@ Zauru permite editar ciertos campos de un pago existente sin afectar las transac
 1. Ir a **"Ventas"** > **"Pagos"**.
 2. Hacer click sobre **"Editar"** (El lápiz) en el pago.
 3. Modificar los campos permitidos: número de recibo, referencia, fecha, memo, cobrador y etiquetas.
-4. Presionar **"Actualizar Pago"**.
+4. Presionar "Actualizar pago".
 
 También puede adjuntar imágenes al pago (ej. comprobante de transferencia) las cuales se almacenan en Cloudinary.
 
@@ -126,7 +126,7 @@ También puede adjuntar imágenes al pago (ej. comprobante de transferencia) las
 Para imprimir un recibo de pago:
 
 1. En la página de detalles del pago, seleccione la plantilla de impresión.
-2. Haga click sobre **"Imprimir"** para ver la vista previa.
+2. Haga click sobre **"Imprimir como"** (el ícono de la plantilla de impresión) para ver la vista previa.
 3. Presione **CTRL + P** para enviar a la impresora.
 
 También puede **descargar como PDF** desde la opción disponible.

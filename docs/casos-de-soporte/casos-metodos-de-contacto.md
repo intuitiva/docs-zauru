@@ -6,10 +6,10 @@ sidebar_position: 14
 
 Cada caso entra por una vía distinta: un cliente llama, otro escribe por WhatsApp y otro llega a la recepción de su taller. Los métodos de contacto registran la vía por la cual el cliente se comunicó para reportar el caso (teléfono, correo electrónico, presencial, chat, etc.), y este tutorial le muestra cómo administrarlos para que cada caso quede clasificado desde el primer minuto.
 
-## Listar Metodos de Contacto
+## Listar Métodos de Contacto
 
 1. Ir a **"Soporte"**.
-2. Seleccionar **"Metodos de Contacto"** (o acceder a `/support/contact_methods`).
+2. Seleccionar **"Métodos de Contacto"** (o acceder a `/support/contact_methods`).
 
 <figure>
 
@@ -18,15 +18,15 @@ Cada caso entra por una vía distinta: un cliente llama, otro escribe por WhatsA
 <figcaption><a href="https://app.zauru.com/support/contact_methods">{"https://app.zauru.com/support/contact_methods"}</a></figcaption>
 </figure>
 
-Le aparecera el listado de metodos de contacto configurados en su entidad. Para cada metodo se muestra:
+Le aparecerá el listado de métodos de contacto configurados en su entidad. Para cada método se muestra:
 
-- **Nombre** del metodo (Ej: "Telefono", "Correo Electronico", "Presencial")
-- **Descripcion** del metodo
-- **Acciones**: Verificar, Editar, Eliminar
+- **Nombre** del método (Ej: "Teléfono", "Correo Electrónico", "Presencial")
+- **Descripción** del método
+- **Acciones**: "Detalles", "Editar", "Destruirlo"
 
-## Crear un Nuevo Metodo de Contacto
+## Crear un Nuevo Método de Contacto
 
-1. En el listado de metodos de contacto, seleccione **"Nuevo Metodo de Contacto"**.
+1. En el listado de métodos de contacto, seleccionar **"Nuevo Método de Contacto"**.
 
 <figure>
 
@@ -35,29 +35,29 @@ Le aparecera el listado de metodos de contacto configurados en su entidad. Para 
 <figcaption><a href="https://app.zauru.com/support/contact_methods/new">{"https://app.zauru.com/support/contact_methods/new"}</a></figcaption>
 </figure>
 
-2. Complete los campos:
-   - **Nombre**: Nombre descriptivo del metodo (Ej: "WhatsApp", "Chat en Vivo", "Visita Tecnica").
-   - **Descripcion**: Detalle adicional sobre el metodo de contacto.
+2. Completar los campos:
+   - **Nombre**: Nombre descriptivo del método (Ej: "WhatsApp", "Chat en Vivo", "Visita Técnica").
+   - **Descripción**: Detalle adicional sobre el método de contacto.
 
-3. Presione **"Crear Metodo de Contacto"**.
+3. Presionar **"Crear Método de Contacto"**.
 
-## Editar un Metodo de Contacto
+## Editar un Método de Contacto
 
-1. En el listado, haga click sobre **"Editar"** (lapiz) en el metodo deseado.
-2. Modifique los campos necesarios.
-3. Presione **"Actualizar Metodo de Contacto"**.
+1. En el listado, hacer click sobre **"Editar"** (lápiz) en el método deseado.
+2. Modificar los campos necesarios.
+3. Presionar **"Actualizar Método de Contacto"**.
 
-## Eliminar un Metodo de Contacto
+## Eliminar un Método de Contacto
 
-1. En el listado, haga click sobre **"Eliminar"** (basurero) en el metodo deseado.
+1. En el listado, hacer click sobre **"Destruirlo"** (basurero) en el método deseado.
 
-**Nota**: Solo puede eliminar un metodo de contacto si no esta siendo utilizado por ningun caso existente.
+**Nota**: Solo puede eliminar un método de contacto si no está siendo utilizado por ningún caso existente.
 
 Con los métodos de contacto definidos, cada caso nuevo quedará clasificado según la vía por la que llegó y sus reportes de soporte serán más claros. El siguiente paso natural es crear un caso usando estos métodos, o ajustar las configuraciones de correo para que las notificaciones salgan a la medida de su empresa.
 
 ## API (llamadas desde sistemas externos)
 
-### listar metodos de contacto
+### listar métodos de contacto
 
 ```bash
 curl -v \
@@ -82,7 +82,7 @@ Esto devolverá un JSON similar a este:
 ]
 ```
 
-### obtener formulario de nuevo metodo de contacto
+### obtener formulario de nuevo método de contacto
 
 ```bash
 curl -v \
@@ -105,9 +105,9 @@ Esto devolverá un JSON similar a este:
 }
 ```
 
-Retorna un objeto vacio de metodo de contacto que puede usar como base para crear uno nuevo.
+Retorna un objeto vacío de método de contacto que puede usar como base para crear uno nuevo.
 
-### crear metodo de contacto
+### crear método de contacto
 
 ```bash
 curl -v \
@@ -137,7 +137,7 @@ Esto devolverá un JSON similar a este:
 }
 ```
 
-### ver detalle de un metodo de contacto
+### ver detalle de un método de contacto
 
 ```bash
 curl -v \
@@ -160,7 +160,7 @@ Esto devolverá un JSON similar a este:
 }
 ```
 
-### obtener formulario de edicion de un metodo de contacto
+### obtener formulario de edición de un método de contacto
 
 ```bash
 curl -v \
@@ -183,9 +183,9 @@ Esto devolverá un JSON similar a este:
 }
 ```
 
-Retorna el metodo de contacto con sus datos actuales, que puede usar como base para editarlo.
+Retorna el método de contacto con sus datos actuales, que puede usar como base para editarlo.
 
-### editar metodo de contacto
+### editar método de contacto
 
 ```bash
 curl -v \
@@ -215,7 +215,7 @@ Esto devolverá un JSON similar a este:
 }
 ```
 
-### eliminar metodo de contacto
+### eliminar método de contacto
 
 ```bash
 curl -v \
@@ -227,4 +227,4 @@ curl -v \
   https://app.zauru.com/support/contact_methods/1.json
 ```
 
-En caso de exito, retorna un codigo HTTP `204 No Content` (sin cuerpo).
+En caso de éxito, retorna un código HTTP `204 No Content` (sin cuerpo).

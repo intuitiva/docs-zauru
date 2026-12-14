@@ -1,6 +1,6 @@
 ---
-title: "Kardex de Producto entre Fechas"
-sidebar_label: "Kardex de Producto entre Fechas"
+title: "Kardex del producto entre fechas"
+sidebar_label: "Kardex del producto entre fechas"
 sidebar_position: 25
 ---
 
@@ -10,12 +10,12 @@ Para ingresar al reporte:
 
 1. Ir a "Compras".
 2. Seleccionar "Reportes".
-3. Seleccionar "Kardex de Producto entre Fechas".
+3. Seleccionar "Kardex del producto entre fechas".
 4. Seleccionar el producto o paquete, el mes inicial y el mes final.
 
 <figure>
 
-![Vista del reporte Kardex de Producto entre Fechas con filtros de producto y rango de fechas](/img/reportes-de-compras/kardex-de-producto-entre-fechas-1.png)
+![Reporte Kardex del producto entre fechas con filtros de producto y fechas](/img/reportes-de-compras/kardex-de-producto-entre-fechas-1.png)
 
 <figcaption><a href="https://app.zauru.com/purchases/reports/product_kardex_between_dates">{"https://app.zauru.com/purchases/reports/product_kardex_between_dates"}</a></figcaption>
 </figure>

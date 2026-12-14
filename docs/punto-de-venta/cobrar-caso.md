@@ -6,7 +6,7 @@ sidebar_position: 6
 
 Cuando un cliente llega a recoger el equipo que dejó en servicio técnico y paga la reparación al momento de la entrega, aquí es donde registra ese cobro. Este tutorial también le será útil cada vez que un caso del punto de venta tenga una factura pendiente y quiera cobrarla desde la misma pantalla. Los pasos para cobrar un caso son los siguientes:
 
-1. Ir a “P.D.V.”
+1. Ir a "P.D.V.".
 2. Seleccionar “Casos”.
 3. Seleccionar el icono de “Cobrar”.
 
@@ -20,11 +20,11 @@ Cuando un cliente llega a recoger el equipo que dejó en servicio técnico y pag
 
 Le aparecerán los detalles de la factura no pagada y abajo las opciones para crear el nuevo cobro. Los campos que debe colocar son:
 
-a. Seleccione el método de pago en el que se le cobro al cliente.
+a. Seleccione el **Método de Pago** en el que se le cobró al cliente.
 
-b. Coloque una breve referencia sobre el cobro que esta realizando. (opcional)
+b. Coloque una breve **Referencia** sobre el cobro que está realizando. (opcional)
 
-c. Coloque la cantidad que se esta cobrando en el método de pago especificado.
+c. Coloque la cantidad que se está cobrando en el **Método de Pago** especificado.
 
 * Si el cliente pago en dos métodos de pago, digamos efectivo y tarjeta de crédito, presione el mas para especificar el otro método de pago y la cantidad que pago en ese método de pago.
 
@@ -50,7 +50,7 @@ Le aparecerá un mensaje notificando que el cobro fue creado exitosamente. Este 
 
 Para que el pago se registre definitivamente y la factura del caso se marque como pagada:
 
-1. Ir a "P.D.V."
+1. Ir a "P.D.V.".
 2. Seleccionar "Cobros".
 3. Localizar el cobro del caso en el listado de cobros sin confirmar.
 4. Presionar el boton de "Confirmar".

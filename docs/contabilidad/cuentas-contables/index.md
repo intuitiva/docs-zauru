@@ -1,6 +1,6 @@
 ---
-title: "Cuentas Contables"
-sidebar_label: "Cuentas Contables"
+title: "Cuentas"
+sidebar_label: "Cuentas"
 sidebar_position: 1
 ---
 
@@ -50,17 +50,17 @@ Zauru le permite tener la nomenclatura de cuentas que usted desee, con los rubro
 
 Los pasos para crear una cuenta están en [Grupos de cuentas](/contabilidad/cuentas-contables/grupos-de-cuentas). Los campos del formulario son los siguientes:
 
-- **Tipo de cuenta**: Activo, Pasivo, Capital, Gastos o Ingresos.
-- **Activa**: si la cuenta esta activa para uso.
+- **Tipo de Cuenta**: Activo, Pasivo, Capital, Gastos o Ingresos.
+- **¿Activa?**: si la cuenta esta activa para uso.
 - **Líquido**: si es una cuenta corriente o con disponibilidad inmediata (30 días). Afecta cómo se muestra en el balance general (corriente vs no corriente) y en el flujo de efectivo. Ver [Tipificar las cuentas patrimoniales](/contabilidad/cuentas-contables/tipificar-las-cuentas-patrimoniales).
 - **Reconciliable**: si la cuenta puede ser utilizada para reconciliaciones y liquidaciones. Conviene marcar como reconciliables las cuentas por cobrar y por pagar; si quedan con saldo pendiente, aparecen en los reportes de partidas no conciliadas.
-- **Es costo**: para cuentas de gastos, marcar si es un costo (en lugar de un gasto operativo). Los costos aparecen en una seccion separada del estado de resultados.
-- **Codigo**: codigo de la cuenta, que deberia de comenzar con el codigo del grupo de cuentas.
+- **Costo**: para cuentas de gastos, marcar si es un costo (en lugar de un gasto operativo). Los costos aparecen en una seccion separada del estado de resultados.
+- **Código**: codigo de la cuenta, que deberia de comenzar con el codigo del grupo de cuentas.
 - **Nombre**: nombre de la cuenta.
-- **Grupo de cuenta**: a que grupo de cuentas pertenece.
+- **Grupo de Cuenta**: a que grupo de cuentas pertenece.
 - **Moneda**: en que moneda se maneja la cuenta.
-- **Limite de credito**: monto maximo de credito; el campo se muestra en cuentas de pasivo y capital.
-- **Descripcion**: breve descripcion de la cuenta.
+- **Límite de Crédito**: monto maximo de credito; el campo se muestra en cuentas de pasivo y capital.
+- **Descripción**: breve descripcion de la cuenta.
 - **Color**: color opcional para identificacion visual de la cuenta.
 
 Para guardar los cambios presione click en "Crear cuenta".
@@ -79,9 +79,9 @@ Desde el listado de cuentas, puede exportar toda la nomenclatura contable a un a
 ### Filtrar cuentas
 
 El listado de cuentas permite filtrar por:
-- **Activas**: muestra solo cuentas activas.
-- **Inactivas**: muestra cuentas desactivadas.
-- **Todas**: muestra todas las cuentas sin filtrar.
+- **Activos**: muestra solo cuentas activas.
+- **Inactivos**: muestra cuentas desactivadas.
+- **Todos**: muestra todas las cuentas sin filtrar.
 
 ### Importar cuentas
 
@@ -122,7 +122,7 @@ Los pasos para crear una nueva transaccion de saldos iniciales son los siguiente
 6. Colocar la cantidad de la transaccion.
 7. Si es un saldo a proveedores colocar el gasto, si es un saldo de clientes colocar cuentas por cobrar.
 8. Si lleva IVA seleccione el boton de +IVA, el sistema automaticamente calculara su IVA por cobrar (Proveedores) o IVA por pagar (Clientes).
-9. Para Guardar sus cambios seleccione el boton de "Crear transaccion".
+9. Para Guardar sus cambios seleccione el boton de "Crear transacción".
 
 <figure>
 

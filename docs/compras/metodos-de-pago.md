@@ -1,6 +1,6 @@
 ---
-title: "Metodos de pago"
-sidebar_label: "Metodos de pago"
+title: "Métodos de Pago"
+sidebar_label: "Métodos de Pago"
 sidebar_position: 3
 ---
 
@@ -8,7 +8,7 @@ Cuando llega el momento de pagarle a un proveedor, usted decide de qué forma sa
 
 Para configurar los métodos de pago:
 
-1. Ir a “compras”.
+1. Ir a “Compras”.
 2. Seleccionar el icono de configuraciones.
 
 <figure>
@@ -22,7 +22,7 @@ Para configurar los métodos de pago:
 
 Los pasos para crear un nuevo método de pago son los siguientes:
 
-1. Seleccione la pestaña de “Métodos de pago” en las configuraciones de compras.
+1. Seleccione la pestaña de “Métodos de Pago” en las configuraciones de compras.
 2. Presione “Nuevo Método de Pago”.
 
 <figure>
@@ -34,11 +34,11 @@ Los pasos para crear un nuevo método de pago son los siguientes:
 
 A continuación aparecerán las opciones de configuración del Nuevo Método de Pago. Las opciones son las siguientes:
 
-1. Coloque el nombre del Metodo de Pago.
+1. Coloque el nombre del Método de Pago.
 2. Seleccione de que cuenta saldrá el pago cuando se seleccione este método de pago.
 3. Para guardar los cambios presione “Crear método de pago”.
 
-Además del nombre y la cuenta, el formulario ofrece tres opciones: “Activo?” para habilitar o deshabilitar el método, “Generar impresión” para imprimir el comprobante del pago y “No negociable” para restringir su endoso.
+Además del nombre y la cuenta, el formulario ofrece tres opciones: “¿Activa?” para habilitar o deshabilitar el método, “Generar Impresión” para imprimir el comprobante del pago y “No Negociable” para restringir su endoso.
 
 Le deberá aparecer un mensaje de éxito en la pantalla notificándole que se creo el método de pago.
 

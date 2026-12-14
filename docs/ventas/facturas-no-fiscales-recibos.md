@@ -8,9 +8,9 @@ sidebar_position: 18
 
 Los pasos para crear un recibo son los siguientes:
 
-1. Ir a “Ventas”.
-2. Seleccionar “Facturas no Pagadas”.
-3. Seleccionar “Nueva Factura”.
+1. Ir a "Ventas".
+2. Seleccionar "Facturas no Pagadas".
+3. Seleccionar "Nueva Factura".
 
 <figure>
 
@@ -20,7 +20,7 @@ Los pasos para crear un recibo son los siguientes:
 </figure>
 
 
-Para que esta transacción no registre impuestos remueva el cheque de “Sujeto a Impuestos”.
+Para que esta transacción no registre impuestos, quitar el cheque de "Sujeto a Impuestos".
 
 <figure>
 
@@ -29,19 +29,19 @@ Para que esta transacción no registre impuestos remueva el cheque de “Sujeto 
 <figcaption><a href="https://app.zauru.com/sales/unpaid_invoices/new">{"https://app.zauru.com/sales/unpaid_invoices/new"}</a></figcaption>
 </figure>
 
-Luego de remover el cheque de “Sujeto a impuestos” deberá llenar los siguientes campos como comúnmente lo hace:
+Luego de quitar el cheque de "Sujeto a Impuestos", llenar los siguientes campos:
 
-a. Coloque la fecha en que se emite el recibo.
+a. Colocar la fecha en que se emite el recibo.
 
-b. Seleccione desde que punto de venta se esta vendiendo y presione refrescar.
+b. Seleccionar el "Punto de Venta" desde el que se está vendiendo y presionar "Refrescar".
 
-c. Seleccione el vendedor.
+c. Seleccionar el "Vendedor".
 
-d. Seleccione el cliente o agregue uno nuevo.
+d. Seleccionar el "Cliente" o agregar uno nuevo.
 
-e. Coloque los productos o servicios que va vender, la cantidad y el precio unitario.
+e. Colocar los productos o servicios que va a vender, la cantidad y el precio unitario.
 
-Para generar la factura sin impuestos o recibo seleccione “Crear factura”.
+Para generar la factura sin impuestos o el recibo, seleccionar "Crear factura".
 
 <figure>
 
@@ -56,7 +56,7 @@ El recibo quedó emitido y la venta no registró impuestos, justo lo que buscaba
 
 ### Obtener estructura para crear una factura
 
-Devuelve la factura en borrador junto con los catalogos necesarios para crearla (productos, paquetes, terminos de pago, descuentos, vendedores y transportistas).
+Devuelve la factura en borrador junto con los catálogos necesarios para crearla (productos, paquetes, términos de pago, descuentos, vendedores y transportistas).
 
 ```bash
 curl -v \
@@ -98,7 +98,7 @@ Esto devolverá un JSON similar a este:
 
 ### Crear un recibo (factura sin impuestos)
 
-Para que la factura no registre impuestos, envie `"taxable": false` (equivale a quitar el cheque de "Sujeto a Impuestos" en la interfaz).
+Para que la factura no registre impuestos, enviar `"taxable": false` (equivale a quitar el cheque de "Sujeto a Impuestos" en la interfaz).
 
 ```bash
 curl -v \

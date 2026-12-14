@@ -1,6 +1,6 @@
 ---
-title: "Productos Terminados por Responsable"
-sidebar_label: "Productos Terminados por Responsable"
+title: "Productos terminados por responsable"
+sidebar_label: "Productos terminados por responsable"
 sidebar_position: 2
 ---
 
@@ -8,10 +8,10 @@ sidebar_position: 2
 
 Para generar este reporte:
 
-1. Ir a **"Produccion"** > **"Reportes"**.
-2. Seleccionar **"Productos Terminados por Responsable"**.
-3. Seleccione el rango de fechas (fecha inicial y fecha final) y, si lo desea, el responsable.
-4. Presione **"Cambiar"**.
+1. Ir a "Producción" y seleccionar "Reportes".
+2. Seleccionar "Productos terminados por responsable".
+3. Completar "Fecha de inicio" y "Fecha de Fin". Usar "Responsable" para limitar la consulta a una persona.
+4. Presionar "Cambiar".
 
 <figure>
 
@@ -23,10 +23,10 @@ Para generar este reporte:
 El reporte muestra:
 
 - Empleado responsable.
-- Codigo del item.
+- Código del item.
 - Item producido.
 - Cantidad total completada.
 
-Puede exportar el reporte a Excel presionando el boton **"Exportar a XLS"**.
+Presionar "Exportar a Excel" para descargar el reporte.
 
 Con el detalle por empleado puede reconocer el trabajo bien hecho o reacomodar la carga cuando alguien queda más recargado.

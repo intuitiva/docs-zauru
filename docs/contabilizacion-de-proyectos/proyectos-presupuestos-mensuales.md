@@ -8,10 +8,10 @@ sidebar_position: 4
 
 Los pasos para crear un presupuesto mensual por proyecto son los siguientes:
 
-1. Ir a “Contabilidad”.
-2. Seleccionar “Presupuestos”.
-3. Seleccionar la pestaña “Presupuestos por Proyecto”.
-4. Seleccionar “Nuevo Presupuesto del Proyecto”.
+1. Ir a "Contabilidad".
+2. Seleccionar "Presupuestos".
+3. Seleccionar la pestaña "Presupuestos de Proyectos".
+4. Seleccionar "Nuevo Presupuesto del Proyecto".
 
 <figure>
 
@@ -50,7 +50,7 @@ Cuando termine de especificar los gastos presupuestados para el proyecto presion
 
 
 
-Le deberá aparecer un mensaje de éxito en la pantalla notificándole que se creo el presupuesto exitosamente. Podrá ver los detalles de su proyecto en el botón de “Ver” (ojo).
+Le deberá aparecer un mensaje de éxito en la pantalla notificándole que se creo el presupuesto exitosamente. Podrá ver los detalles de su proyecto en el botón de “Detalles” (ojo).
 
 <figure>
 

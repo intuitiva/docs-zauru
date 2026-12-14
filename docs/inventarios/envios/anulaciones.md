@@ -20,12 +20,12 @@ Los pasos para anular una reservación son:
 1. Ir a "Inventarios".
 2. Seleccionar "Reservaciones".
 3. Abrir la reservación que desea anular.
-4. Seleccionar la opción de anular.
+4. Seleccionar "Destruirlo".
 
 Al anular una reservación:
 
 - Se liberan todas las reservas de productos en la bodega origen.
-- El envío pasa a la pestaña "Reservaciones Anuladas".
+- El envío pasa a la vista "Reservaciones Anuladas".
 - Los envíos anulados no se pueden recuperar ni editar.
 
 La anulación solo aplica mientras el envío esté en estado de Reservación. Si el envío ya fue despachado, debe recibirse en la bodega destino desde [Tránsitos](/inventarios/envios/transitos). Si ya fue entregado, se debe usar [Devoluciones](/inventarios/envios/devoluciones) para revertirlo.

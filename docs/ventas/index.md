@@ -17,7 +17,7 @@ Si necesita tener claras las respuestas a cuánto le debe cada cliente y si la m
 
 ## Órdenes de venta y facturas
 
-4. **[Órdenes de Venta](/ventas/ordenes-de-venta)**: creación y edición de órdenes de venta (pre-facturas), conversión en factura con emisión rápida, edición del número y la fecha de creación, marcado como regalo, exportación y consulta de anuladas.
+4. **[Ordenes](/ventas/ordenes-de-venta)**: creación y edición de órdenes de venta, emisión de facturas, exportación y consulta de órdenes anuladas.
 5. **[Facturas](/ventas/facturas)**: creación de facturas, listado de facturas no pagadas, emisión desde una orden, edición superficial, impresión individual y masiva, reenvío por correo, consulta de anuladas e importación.
 6. **[Consolidar Ordenes](/ventas/consolidad-ordenes)**: consolidación de múltiples órdenes de venta en una sola factura.
 7. **[Facturas Electrónicas en Guatemala](/ventas/facturas-electronicas-en-guatemala)**: emisión de facturas electrónicas (FEL) con integración a certificadores y consulta de respuestas certificadas del almacenamiento externo.
@@ -63,4 +63,4 @@ Si necesita tener claras las respuestas a cuánto le debe cada cliente y si la m
 35. **[Costos, márgenes y rentabilidad](/reportes-de-ventas/ventas-con-costos-resumen)**: ventas con costos y detalle de ventas con costos y pagos.
 36. **[Órdenes, envíos y entregas](/reportes-de-ventas/ordenes-diarias-por-punto-de-venta)**: órdenes por punto de venta, facturas sin envío, ítems no entregados y variación entre facturas y envíos.
 37. **[Reportes operativos y administrativos](/reportes-de-ventas/numeros-de-factura-duplicados)**: números de factura duplicados y facturas sin asiento contable de ventas.
-38. **[Mis clientes y mis facturas](/reportes-de-ventas/mis-clientes)**: reportes del vendedor actual: sus clientes y sus facturas.
+38. **[Mis Facturas](/reportes-de-ventas/mis-facturas-vendedor-actual)**: facturas del vendedor actual. Para consultar clientes por vendedor y mes, usar [Clientes Mensuales del Vendedor](/reportes-de-ventas/clientes-mensuales-por-vendedor).

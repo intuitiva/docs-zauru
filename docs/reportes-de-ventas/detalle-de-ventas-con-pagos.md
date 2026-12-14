@@ -1,6 +1,6 @@
 ---
-title: "Detalle de Ventas con Pagos"
-sidebar_label: "Detalle de Ventas con Pagos"
+title: "Detalles de ventas con pagos"
+sidebar_label: "Detalles de ventas con pagos"
 sidebar_position: 65
 ---
 
@@ -10,7 +10,7 @@ Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
-3. Seleccionar "Detalle de Ventas con Pagos".
+3. Seleccionar "Detalles de ventas con pagos".
 
 Así revisa los pagos asociados a cada venta sin ir a buscarlos uno por uno.
 

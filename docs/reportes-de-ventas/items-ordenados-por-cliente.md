@@ -1,6 +1,6 @@
 ---
-title: "Ítems Ordenados por Cliente"
-sidebar_label: "Ítems Ordenados por Cliente"
+title: "Items Solicitados por Cliente"
+sidebar_label: "Solicitados por Cliente"
 sidebar_position: 33
 ---
 
@@ -10,7 +10,7 @@ Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
-3. Seleccionar "Ítems Ordenados por Cliente".
+3. Seleccionar "Solicitados por Cliente".
 4. Seleccionar el mes y el año.
 5. Seleccionar el ítem o paquete.
 6. Opcionalmente, seleccionar el cliente.

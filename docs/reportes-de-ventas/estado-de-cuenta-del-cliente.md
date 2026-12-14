@@ -1,6 +1,6 @@
 ---
-title: "Estado de Cuenta del Cliente"
-sidebar_label: "Estado de Cuenta del Cliente"
+title: "Estado de Cuenta del Cliente Diario"
+sidebar_label: "Estado de Cuenta del Cliente Diario"
 sidebar_position: 39
 ---
 
@@ -10,7 +10,7 @@ Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
-3. Seleccionar "Estado de Cuenta del Cliente".
+3. Seleccionar "Estado de Cuenta del Cliente Diario".
 4. Seleccionar el cliente.
 5. Indicar la fecha inicial y la cantidad de días.
 

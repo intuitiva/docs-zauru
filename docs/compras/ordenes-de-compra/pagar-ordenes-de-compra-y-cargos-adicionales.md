@@ -1,6 +1,6 @@
 ---
-title: "Pagar ordenes de compra y cargos adicionales"
-sidebar_label: "Pagar ordenes de compra y cargos adicionales"
+title: "Pagar órdenes de compra y cargos adicionales"
+sidebar_label: "Pagar órdenes de compra y cargos adicionales"
 sidebar_position: 7
 ---
 
@@ -48,7 +48,7 @@ g. Presione "Vista Previa" para refrescar la página.
 
 Las órdenes marcadas desaparecerán del listado.
 
-Por último, presione "Crear Pago" para realizar el pago.
+Por último, presione "Crear pago" para realizar el pago.
 
 <figure>
 
@@ -95,7 +95,7 @@ e. Coloque el monto a pagar, total o parcial.
 
 * Si no desea pagar todos los cargos de la lista, marque la casilla de la papelera en los que no va a pagar.
 
-f. Presione "Crear Pago".
+f. Presione "Crear pago".
 
 <figure>
 
@@ -113,7 +113,7 @@ Aparecerá un mensaje de éxito.
 <figcaption><a href="https://app.zauru.com/purchases/discharges">{"https://app.zauru.com/purchases/discharges"}</a></figcaption>
 </figure>
 
-Con el pago registrado, Zauru deja constancia de cuánto le queda debiendo a cada proveedor. Cuando una orden esté totalmente recibida y pagada, pasará automáticamente a Órdenes de Compra Cerradas; recuerde que sus cargos se pagan aparte y pueden seguir pendientes.
+Con el pago registrado, Zauru deja constancia de cuánto le queda debiendo a cada proveedor. Cuando una orden esté totalmente recibida y pagada, pasará automáticamente a Ordenes de Compra Cerradas; recuerde que sus cargos se pagan aparte y pueden seguir pendientes.
 
 ## API (llamadas desde sistemas externos)
 

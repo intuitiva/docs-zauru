@@ -1,6 +1,6 @@
 ---
-title: "Libro de Ventas Consolidado"
-sidebar_label: "Libro de Ventas Consolidado"
+title: "Libro de Ventas consolidado"
+sidebar_label: "Libro de Ventas consolidado"
 sidebar_position: 10
 ---
 
@@ -21,9 +21,9 @@ Los pasos para localizar el libro de ventas son:
 
 El libro de ventas consolidado agrupa las facturas por serie de numeracion correlativa.
 
-**Parametros**:
+**Parámetros**:
 
-- **Mes y año**: mes a reportar.
-- **Agrupar por factura electrónica** (opcional): agrupa las facturas por su número de FEL en lugar de por el número de documento.
+- **Mes**: mes a reportar.
+- **Agrupar por factura electronica** (opcional): agrupa las facturas por su número de FEL en lugar de por el número de documento.
 
 Con este reporte podrá revisar sus ventas del mes, serie por serie, y entregar a su contador la información lista para la declaración de impuestos.

@@ -58,8 +58,8 @@ Para consultar los lotes y sus existencias en una bodega específica:
 
 Podrá ver todos los lotes que tienen existencias en esa bodega, con su cantidad disponible, entrante y saliente. También puede filtrar los lotes por estado:
 
-- **Activos**: Lotes que aún no han expirado.
-- **Expirados**: Lotes cuya fecha de expiración ya pasó.
+- **Lotes no expirados**: Lotes que aún no han expirado.
+- **Lotes expirados**: Lotes cuya fecha de expiración ya pasó.
 - **Todos**: Muestra todos los lotes sin filtrar por estado.
 
 ## Ver lotes en todas las bodegas
@@ -68,7 +68,7 @@ Para ver todos los lotes en todas las bodegas:
 
 1. Ir a "Inventarios".
 2. Seleccionar "Lotes".
-3. Seleccionar la pestaña "Todas las bodegas".
+3. Seleccionar la pestaña "Todas las Bodegas".
 
 Esta vista muestra una cuadrícula con los lotes y sus cantidades disponibles en cada bodega.
 
@@ -93,7 +93,7 @@ Para ver el detalle de existencias de un lote específico en una bodega específ
 
 1. Ir a "Inventarios".
 2. Seleccionar "Lotes".
-3. Seleccionar la pestaña "Todas las bodegas".
+3. Seleccionar la pestaña "Todas las Bodegas".
 4. Hacer clic sobre la cantidad del lote en la bodega deseada.
 
 Esto mostrará:
@@ -139,7 +139,7 @@ Para eliminar un lote:
 1. Ir a "Inventarios".
 2. Seleccionar "Lotes".
 3. Buscar el lote que desea eliminar.
-4. Seleccionar "Eliminar".
+4. Seleccionar "Destruirlo".
 
 ## Vaciar existencias de lotes
 

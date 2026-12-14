@@ -36,7 +36,7 @@ e. Si no tiene numeración automática de recibos provisionales, coloque aquí e
 
 f. Coloque la cantidad del pago.
 
-Presione “Crear Pago”.
+Presionar "Crear pago".
 
 <figure>
 
@@ -74,7 +74,7 @@ Luego de que se confirme que el pago que hizo el cliente se pudo cobrar deberá 
 </figure>
 
 
-Le aparecerá un mensaje notificándole que se creo el pago, para imprimir el recibo de caja presione “Imprimir como Recibo”.
+Le aparecerá un mensaje notificándole que se creó el pago. Para imprimir el recibo de caja, haga click sobre **“Imprimir como”** (el ícono de la plantilla de impresión) y seleccione la plantilla.
 
 <figure>
 

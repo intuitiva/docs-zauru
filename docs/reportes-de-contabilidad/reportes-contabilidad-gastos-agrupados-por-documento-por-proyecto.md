@@ -1,6 +1,6 @@
 ---
-title: "Gastos Agrupados por Documento por Proyecto "
-sidebar_label: "Gastos Agrupados por Documento por Proyecto "
+title: "Gastos Agrupados por Documento por Proyecto"
+sidebar_label: "Gastos Agrupados por Documento por Proyecto"
 sidebar_position: 3
 ---
 
@@ -8,9 +8,9 @@ sidebar_position: 3
 
 Para ingresar a este reporte es necesario seguir las siguientes instrucciones:
 
-1. Hacer click al Módulo de Contabilidad
-2. Ingresar a Reportes
-3. Seleccionar Gastos Agrupados por Documento por Proyecto
+1. Ir a "Contabilidad".
+2. Seleccionar "Reportes".
+3. Seleccionar "Gastos Agrupados por Documento por Proyecto".
 
 <figure>
 
@@ -20,7 +20,7 @@ Para ingresar a este reporte es necesario seguir las siguientes instrucciones:
 </figure>
 
 
-Al ingresar al reporte se tiene que seleccionar el proyecto y de qué fecha a qué fecha debe de aparecer la información enlistada. Después se podrá ver la información destallada de las distintas transacciones con la información del documento.
+Seleccionar "Proyecto" y completar "Desde" y "Hasta" para consultar las transacciones y sus documentos.
 
 <figure>
 

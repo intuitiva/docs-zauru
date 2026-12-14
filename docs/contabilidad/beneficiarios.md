@@ -13,13 +13,13 @@ El listado de beneficiarios permite consultar y filtrar las personas o empresas 
 - **Todos**: muestra todos los beneficiarios.
 - **Clientes**: muestra solo los beneficiarios marcados como compradores.
 - **Proveedores**: muestra solo los beneficiarios marcados como vendedores.
-- **Clientes y Proveedores**: muestra los beneficiarios marcados como ambos.
+- **Clientes/Proveedores**: muestra los beneficiarios marcados como ambos.
 
-También se pueden filtrar por etiquetas (tags) utilizando la nube de etiquetas.
+También se pueden filtrar por proyectos utilizando la nube de proyectos.
 
 <figure>
 
-![Listado de beneficiarios con filtros Todos, Clientes, Proveedores y Clientes y Proveedores](/img/contabilidad/beneficiarios-1.png)
+![Listado de beneficiarios con filtros Todos, Clientes, Proveedores y Clientes/Proveedores](/img/contabilidad/beneficiarios-1.png)
 
 <figcaption><a href="https://app.zauru.com/accounting/payees">{"https://app.zauru.com/accounting/payees"}</a></figcaption>
 </figure>
@@ -45,36 +45,36 @@ Los pasos para crear un nuevo beneficiario son:
 
 - **Nombre**: nombre de la persona o empresa.
 - **Referencia**: nombre común o apodo con el que identifica al beneficiario.
-- **Es proveedor**: marcar si el beneficiario es proveedor de bienes o servicios.
-- **Tipo de proveedor**: al marcar "Es proveedor", elegir si es proveedor de bienes o de servicios.
-- **Es cliente**: marcar si el beneficiario es cliente.
-- **Categoría de beneficiario**: clasificación del beneficiario (ej. nacional, extranjero, empleado, etc.).
+- **Proveedor**: marcar si el beneficiario es proveedor de bienes o servicios.
+- **Tipo de Proveedor**: al marcar "Proveedor", elegir si es "Proveedor de Bienes" o "Proveedor de Servicios".
+- **Cliente**: marcar si el beneficiario es cliente.
+- **Categoría de Beneficiario**: clasificación del beneficiario (ej. nacional, extranjero, empleado, etc.).
 - **NIT**: número de identificación tributaria.
 - **Moneda**: moneda en la que opera el beneficiario.
-- **Etiquetas**: etiquetas para clasificar y filtrar al beneficiario.
-- **Término de pago por defecto**: plazo de pago que se asigna automáticamente en transacciones. Se muestra al marcar "Es cliente".
-- **DPI**: documento personal de identificación (para personas individuales).
+- **Proyectos**: proyectos para clasificar y filtrar al beneficiario.
+- **Término de Pago Predeterminado**: plazo de pago que se asigna automáticamente en transacciones. Se muestra al marcar "Cliente".
+- **CUI**: documento personal de identificación (para personas individuales).
 
 ### Datos fiscales
 
 - **Exento**: marcar si el beneficiario está exento de IVA.
-- **Pequeño contribuyente**: marcar si aplica el régimen de pequeño contribuyente.
+- **Pequeño Contribuyente**: marcar si aplica el régimen de pequeño contribuyente.
 - **Gran contribuyente**: marcar si es gran contribuyente.
-- **Registro tributario**: número de registro fiscal extendido (solo El Salvador).
-- **Actividad económica**: giro o actividad del beneficiario (solo El Salvador).
+- **NRC**: número de registro de contribuyente (solo El Salvador).
+- **Actividad Económica**: giro o actividad del beneficiario (solo El Salvador).
 
 ### Datos de contacto y ubicación
 
-- **Dirección** (línea 1 y 2): dirección física del beneficiario.
-- **País**: país de residencia fiscal. Se muestra al marcar "Es extranjero".
+- **Dirección**: dirección física del beneficiario (líneas 1 y 2).
+- **Pais**: país de residencia fiscal. Se muestra al marcar "¿Extranjero?".
 - **Ciudad**: ciudad de ubicación.
 - **Teléfono**: número de contacto.
-- **Correo electrónico**: email de contacto.
-- **Página web**: sitio web del beneficiario.
+- **Correo Electrónico**: email de contacto.
+- **Página Web**: sitio web del beneficiario.
 - **Contacto**: nombre de la persona de contacto.
-- **Teléfono del contacto**: teléfono directo del contacto.
-- **Email del contacto**: correo del contacto.
-- **Es extranjero**: marcar si el beneficiario es del extranjero.
+- **Teléfono del Contacto**: teléfono directo del contacto.
+- **Correo Electrónico del Contacto**: correo del contacto.
+- **¿Extranjero?**: marcar si el beneficiario es del extranjero.
 
 La ciudad aparece después de seleccionar el estado o departamento, y el distrito después de elegir la ciudad (si tiene distritos registrados).
 
@@ -110,11 +110,11 @@ Al ver el detalle de un beneficiario se muestra:
 3. Seleccionar el beneficiario que desea modificar.
 4. Hacer clic en "Editar".
 5. Actualizar la información necesaria.
-6. Guardar los cambios.
+6. Hacer clic en "Actualizar Beneficiario".
 
 ## Numeración automática
 
-Si la numeración automática de documentos está configurada, el campo "Número de beneficiario" se asigna automáticamente con un ID único secuencial.
+Si la "Numeración Automática de Documentos" está configurada, el campo "Beneficiario #" se asigna automáticamente con un ID único secuencial.
 
 ## API (llamadas desde sistemas externos)
 

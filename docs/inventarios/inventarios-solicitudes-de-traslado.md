@@ -28,8 +28,8 @@ Una solicitud de traslado (Transfer Request) es un documento que permite solicit
 Los pasos para crear una nueva solicitud de traslado son los siguientes:
 
 1. Ir a "Inventarios".
-2. Seleccionar "Solicitudes de Traslado".
-3. Seleccionar "Nueva Solicitud de Traslado".
+2. Seleccionar "Solicitudes de Traslado Abiertas".
+3. Seleccionar "Nueva solicitud de traslado".
 
 Le aparecerán los campos para crear la solicitud, los cuales debe llenar de la siguiente manera:
 
@@ -40,20 +40,20 @@ Le aparecerán los campos para crear la solicitud, los cuales debe llenar de la 
 <figcaption><a href="https://app.zauru.com/inventories/open_transfer_requests/new">{"https://app.zauru.com/inventories/open_transfer_requests/new"}</a></figcaption>
 </figure>
 
-a. **Bodega origen**: Seleccione la bodega desde donde se solicita el traslado de los productos. Solo se muestran bodegas activas, no virtuales y que sean almacén.
+a. **Origen**: bodega desde la que se solicita el traslado. Solo se muestran bodegas activas, no virtuales y de tipo almacén.
 
-b. **Bodega destino**: Seleccione la bodega hacia donde se desea trasladar los productos. Por defecto se preselecciona la primera bodega disponible.
+b. **Destino**: bodega que recibirá los productos. Por defecto se selecciona la primera bodega disponible.
 
-c. **Solicitante**: Seleccione el empleado que está solicitando el traslado. Solo se muestran empleados activos marcados como "Controlador de Inventario". Por defecto se selecciona al empleado asociado al usuario actual.
+c. **Solicitante**: Seleccione el empleado que está solicitando el traslado. Solo se muestran empleados activos marcados como "Controlador de Inventarios". Por defecto se selecciona al empleado asociado al usuario actual.
 
-d. **Fecha de entrega planificada**: Fecha estimada para la entrega de los productos.
+d. **Entrega Estimada**: fecha prevista para la entrega de los productos.
 
-e. **Productos solicitados**: Agregue los productos y las cantidades que desea trasladar. Puede usar los botones:
+e. **Carga**: productos y cantidades del traslado. Puede usar los botones:
    - **"+"**: Agregar una fila.
-   - **Vista previa**: Revisar la solicitud antes de crearla.
+   - **Vista Previa**: revisar la solicitud antes de crearla.
    - **Refrescar**: Actualizar las opciones del formulario.
 
-f. **Referencia**: Campo opcional para identificar fácilmente la solicitud. Puede agregar una referencia por cada producto solicitado.
+f. **Referencia**: indica el motivo de la solicitud. También se puede agregar una referencia por cada producto de la carga.
 
 g. Presione "Crear solicitud de traslado".
 
@@ -84,7 +84,7 @@ Esta información le ayuda a decidir si:
 Para ver las solicitudes que están activas:
 
 1. Ir a "Inventarios".
-2. Seleccionar "Solicitudes de Traslado".
+2. Seleccionar "Solicitudes de Traslado Abiertas".
 
 La vista principal muestra las solicitudes abiertas. Puede filtrar por:
 
@@ -95,9 +95,9 @@ La vista principal muestra las solicitudes abiertas. Puede filtrar por:
 <figcaption><a href="https://app.zauru.com/inventories/open_transfer_requests/index">{"https://app.zauru.com/inventories/open_transfer_requests/index"}</a></figcaption>
 </figure>
 
-- **Nuevas (Open)**: Solicitudes recién creadas sin envíos generados.
-- **En proceso (In Progress)**: Solicitudes con al menos un envío parcial generado.
-- **Todas**: Todas las solicitudes activas (abiertas y en proceso).
+- **Nuevo**: solicitudes recién creadas sin envíos generados.
+- **En Progreso**: solicitudes con al menos un envío parcial generado.
+- **Todos**: solicitudes nuevas y en progreso.
 
 ## Ver solicitudes de traslado cerradas
 
@@ -120,7 +120,7 @@ Aquí podrá ver el historial de solicitudes que ya fueron completadas. También
 Mientras la solicitud esté en estado "Abierta" o "En proceso", puede editarla:
 
 1. Ir a "Inventarios".
-2. Seleccionar "Solicitudes de Traslado".
+2. Seleccionar "Solicitudes de Traslado Abiertas".
 3. Buscar la solicitud que desea editar.
 4. Seleccionar "Editar".
 
@@ -136,9 +136,9 @@ Podrá modificar:
 Solo puede anular solicitudes que estén en estado "Abierta" (sin envíos generados):
 
 1. Ir a "Inventarios".
-2. Seleccionar "Solicitudes de Traslado".
+2. Seleccionar "Solicitudes de Traslado Abiertas".
 3. Buscar la solicitud que desea anular.
-4. Seleccionar "Eliminar".
+4. Seleccionar "Destruirlo".
 
 La solicitud será marcada como anulada (voided) y ya no aparecerá en las listas activas.
 
@@ -157,7 +157,7 @@ Cuando una solicitud de traslado tiene productos sin stock suficiente en la bode
 <figcaption><a href="https://app.zauru.com/inventories/open_transfer_requests/:id">{"https://app.zauru.com/inventories/open_transfer_requests/:id"}</a></figcaption>
 </figure>
 
-2. Seleccione "Crear requisición de compra".
+2. Seleccione "Crear Requisición de Compra con Productos Faltantes".
 
 Esto generará una requisición de compra en el módulo de Compras con:
 - Los productos que tienen stock insuficiente.
@@ -197,7 +197,7 @@ Al crear el envío, las cantidades reservadas se descuentan de las cantidades so
 
 ## Autorizar solo el stock disponible
 
-Además del botón "Autorizar", en los detalles de una solicitud de traslado abierta aparece el botón "Autorizar solo stock disponible". Ambos botones aparecen cuando al menos un producto de la solicitud tiene existencias en la bodega origen. Este botón le permite generar el envío (reservación) reservando únicamente la cantidad de stock que realmente está disponible en la bodega origen, en lugar de la cantidad completa solicitada.
+Además del botón "Autorizar", en los detalles de una solicitud de traslado abierta aparece el botón "Autorizar SOLO los que sí tengan existencia". Ambos botones aparecen cuando al menos un producto de la solicitud tiene existencias en la bodega origen. Este botón le permite generar el envío (reservación) reservando únicamente la cantidad de stock que realmente está disponible en la bodega origen, en lugar de la cantidad completa solicitada.
 
 <figure>
 
@@ -210,7 +210,7 @@ Además del botón "Autorizar", en los detalles de una solicitud de traslado abi
 
 1. Abra los detalles de una solicitud de traslado abierta.
 
-2. Seleccione "Autorizar solo stock disponible".
+2. Seleccione "Autorizar SOLO los que sí tengan existencia".
 
 Esto abrirá el formulario de reservación con los datos precargados desde la solicitud, pero con las siguientes diferencias respecto a la autorización normal:
 

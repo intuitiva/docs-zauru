@@ -1,6 +1,6 @@
 ---
-title: "Ventas Mensuales de Ítems"
-sidebar_label: "Ventas Mensuales de Ítems"
+title: "Items vendidos por mes"
+sidebar_label: "Items vendidos por mes"
 sidebar_position: 19
 ---
 
@@ -10,7 +10,7 @@ Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
-3. Seleccionar "Ventas Mensuales de Ítems".
+3. Seleccionar "Items vendidos por mes".
 
 Permite filtrar por rango de fechas y exportar a Excel o JSON.
 

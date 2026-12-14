@@ -1,6 +1,6 @@
 ---
-title: "Estructura de Documentos"
-sidebar_label: "Estructura de Documentos"
+title: "Estructuras de los Documentos"
+sidebar_label: "Estructuras de los Documentos"
 sidebar_position: 3
 ---
 

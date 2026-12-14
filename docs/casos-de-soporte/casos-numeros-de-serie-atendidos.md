@@ -6,9 +6,9 @@ sidebar_position: 12
 
 Cuando un cliente trae a soporte un producto que usted le vendió, conviene saber exactamente cuál es y cuántas veces ha pasado por el taller. Este tutorial le muestra la creación de casos con números de serie y cómo consultar el detalle de costos asociados a cada número de serie, para que conozca la historia completa de cada equipo que atiende.
 
-## Usar un Numero de Serie al Crear un Caso
+## Usar un Número de Serie al Crear un Caso
 
-Para registrar un numero de serie cuando usted crea un caso, primero debe colocar el nombre del cliente y la informacion del caso que se esta atendiendo y luego refrescar la pantalla, como se muestra en la siguiente imagen.
+Para registrar un número de serie cuando usted crea un caso, primero debe colocar el nombre del cliente y la información del caso que se está atendiendo y luego refrescar la pantalla, como se muestra en la siguiente imagen.
 
 <figure>
 
@@ -17,7 +17,7 @@ Para registrar un numero de serie cuando usted crea un caso, primero debe coloca
 <figcaption><a href="https://app.zauru.com/support/cases/new">{"https://app.zauru.com/support/cases/new"}</a></figcaption>
 </figure>
 
-Luego de refrescar, podra seleccionar el numero de serie del producto que el cliente compro. El buscador le muestra los numeros de serie que ya fueron vendidos y se encuentran en la bodega de los clientes.
+Luego de refrescar, podrá seleccionar el número de serie del producto que el cliente compró. El buscador le muestra los números de serie que ya fueron vendidos y se encuentran en la bodega de los clientes.
 
 <figure>
 
@@ -28,7 +28,7 @@ Luego de refrescar, podra seleccionar el numero de serie del producto que el cli
 <figcaption><a href="https://app.zauru.com/support/cases/new">{"https://app.zauru.com/support/cases/new"}</a></figcaption>
 </figure>
 
-Despues de crear el caso automaticamente quedara un registro de los numeros de serie que se han atendido.
+Después de crear el caso automáticamente quedará un registro de los números de serie que se han atendido.
 
 <figure>
 
@@ -37,9 +37,9 @@ Despues de crear el caso automaticamente quedara un registro de los numeros de s
 <figcaption><a href="https://app.zauru.com/support/cases/:id">{"https://app.zauru.com/support/cases/:id"}</a></figcaption>
 </figure>
 
-## Ver Numeros de Serie Atendidos
+## Ver Números de Serie Atendidos
 
-Para ver el registro de los numeros de serie atendidos debera seleccionar **"Numeros de Serie Atendidos"**.
+Para ver el registro de los números de serie atendidos, deberá seleccionar **"Números de Serie Atendidos"**.
 
 <figure>
 
@@ -48,20 +48,20 @@ Para ver el registro de los numeros de serie atendidos debera seleccionar **"Num
 <figcaption><a href="https://app.zauru.com/support/serials_attended">{"https://app.zauru.com/support/serials_attended"}</a></figcaption>
 </figure>
 
-En este listado podra ver:
-- **Numero de Serie** (ID interno)
-- **Nombre** del numero de serie
+En este listado podrá ver:
+- **# de Serie** (ID interno)
+- **Nombre** del número de serie
 - **Item** (producto) asociado
-- **Descripcion**
-- **Veces Atendido**: Cantidad de casos en los que este numero de serie ha sido registrado
+- **Descripción**
+- **Veces Atendido**: Cantidad de casos en los que este número de serie ha sido registrado
 
-## Ver Detalle de un Numero de Serie Atendido
+## Ver Detalle de un Número de Serie Atendido
 
-Para ver el detalle de un numero de serie atendido:
+Para ver el detalle de un número de serie atendido:
 
 1. Ir a **"Soporte"**.
-2. Seleccionar **"Numeros de Serie Atendidos"**.
-3. Hacer click sobre **"Verificar"** (ojo) en el numero de serie deseado.
+2. Seleccionar **"Números de Serie Atendidos"**.
+3. Hacer click sobre **"Detalles"** (ojo) en el número de serie deseado.
 
 <figure>
 
@@ -70,24 +70,24 @@ Para ver el detalle de un numero de serie atendido:
 <figcaption><a href="https://app.zauru.com/support/serials_attended/:id">{"https://app.zauru.com/support/serials_attended/:id"}</a></figcaption>
 </figure>
 
-En la pagina de detalle podra ver los datos del numero de serie y, debajo, el listado de todos los casos de soporte en los que este numero de serie ha sido atendido. En cada fila, ademas de los datos del caso, se muestra:
+En la página de detalle podrá ver los datos del número de serie y, debajo, el listado de todos los casos de soporte en los que este número de serie ha sido atendido. En cada fila, además de los datos del caso, se muestra:
 
-- **Costo de Suministros**: costo de los suministros (productos) utilizados, calculado a partir del costo promedio de los items facturados.
-- **Costo de Horas**: costo de las horas de trabajo de los agentes de soporte, calculado como:
+- **Costo de suministros**: costo de los suministros (productos) utilizados, calculado a partir del costo promedio de los items facturados.
+- **Costo de mano de obra**: costo de las horas de trabajo de los agentes de soporte, calculado como:
   - Horas ordinarias x tarifa horaria ordinaria
   - + Horas extraordinarias diurnas x tarifa horaria diurna
   - + Horas extraordinarias nocturnas x tarifa horaria nocturna
-- **Total de Ordenes de Compra**: total de las ordenes de compra asociadas al caso.
+- **Costo por compras**: total de las órdenes de compra asociadas al caso.
 
-Esta informacion le permite evaluar el costo total de atencion de un numero de serie a lo largo de su vida util.
+Esta información le permite evaluar el costo total de atención de un número de serie a lo largo de su vida útil.
 
-## Crear un Nuevo Numero de Serie (en Bodega Cliente)
+## Crear un Nuevo Número de Serie (en Bodega Cliente)
 
-Puede crear un nuevo numero de serie directamente desde el modulo de soporte. Esto es util para registrar productos que fueron vendidos fuera de Zauru pero que ahora requieren soporte.
+Puede crear un nuevo número de serie directamente desde el módulo de soporte. Esto es útil para registrar productos que fueron vendidos fuera de Zauru pero que ahora requieren soporte.
 
 1. Ir a **"Soporte"**.
-2. Seleccionar **"Numeros de Serie Atendidos"**.
-3. Seleccionar **"Nuevo Numero de Serie"**.
+2. Seleccionar **"Números de Serie Atendidos"**.
+3. Seleccionar **"Nuevo Número de Serie del Cliente"**.
 
 <figure>
 
@@ -96,23 +96,23 @@ Puede crear un nuevo numero de serie directamente desde el modulo de soporte. Es
 <figcaption><a href="https://app.zauru.com/support/serials_attended/new">{"https://app.zauru.com/support/serials_attended/new"}</a></figcaption>
 </figure>
 
-Complete los campos:
-- **Nombre** del numero de serie
-- **Producto** asociado
-- **Descripcion**
-- **ID interno** (se genera automaticamente)
+Completar los campos:
+- **Nombre** del número de serie
+- **Item** asociado
+- **Descripción**
+- **# de Serie** (se genera automáticamente)
 - **Cliente** propietario del producto
 
-Al crear el numero de serie, el sistema automaticamente:
-- Crea el numero de serie en la bodega virtual del cliente
-- Genera un envio desde la bodega del proveedor hacia la bodega del cliente
-- Entrega automaticamente el envio
+Al crear el número de serie, el sistema automáticamente:
+- Crea el número de serie en la bodega virtual del cliente
+- Genera un envío desde la bodega del proveedor hacia la bodega del cliente
+- Entrega automáticamente el envío
 
-Esto permite que el numero de serie quede disponible para ser seleccionado al crear un nuevo caso de soporte.
+Esto permite que el número de serie quede disponible para ser seleccionado al crear un nuevo caso de soporte.
 
 ## API (llamadas desde sistemas externos)
 
-### listado de numeros de serie atendidos
+### listado de números de serie atendidos
 
 ```bash
 curl -v \
@@ -128,9 +128,9 @@ Esto devolverá un JSON similar a este:
 []
 ```
 
-Retorna todos los numeros de serie que se encuentran en la bodega virtual del cliente, sin paginar.
+Retorna todos los números de serie que se encuentran en la bodega virtual del cliente, sin páginar.
 
-### listado de numeros de serie atendidos (datatables)
+### listado de números de serie atendidos (datatables)
 
 ```bash
 curl -v \
@@ -158,7 +158,7 @@ curl -v \
 
 Columnas disponibles para ordenar: `serials.id_number`, `serials.order_number`, `serials.name`, `serials.item`, `serials.description`, `serials.times_attended`.
 
-### ver detalle de un numero de serie atendido
+### ver detalle de un número de serie atendido
 
 ```bash
 curl -v \
@@ -174,7 +174,7 @@ Esto devolverá un JSON similar a este:
 {}
 ```
 
-### obtener formulario de nuevo numero de serie
+### obtener formulario de nuevo número de serie
 
 ```bash
 curl -v \
@@ -201,9 +201,9 @@ Esto devolverá un JSON similar a este:
 }
 ```
 
-Retorna un objeto vacio de numero de serie con un `id_number` autogenerado, que puede usar como base para crear uno nuevo.
+Retorna un objeto vacío de número de serie con un `id_number` autogenerado, que puede usar como base para crear uno nuevo.
 
-### Crear un numero de serie para un caso (en bodega destino Cliente)
+### Crear un número de serie para un caso (en bodega destino Cliente)
 
 ```bash
 curl -v \
@@ -216,7 +216,7 @@ curl -v \
     "serial": {
       "name": "serie654321",
       "item_id": "1",
-      "description": "Producto especial y unico ya vendido",
+      "description": "Producto especial y único ya vendido",
       "payee_id": "1"
     }
   }' \
@@ -232,7 +232,7 @@ Esto devolverá un JSON similar a este:
 }
 ```
 
-Tambien puede crear un numero de serie y ser redirigido a la pagina de creacion de caso o a otra pagina de destino:
+También puede crear un número de serie y ser redirigido a la página de creación de caso o a otra página de destino:
 
 ```bash
 curl -v \
@@ -245,7 +245,7 @@ curl -v \
     "serial": {
       "name": "serie654321",
       "item_id": "1",
-      "description": "Producto especial y unico ya vendido",
+      "description": "Producto especial y único ya vendido",
       "payee_id": "1"
     },
     "dest_controller": "support/cases",

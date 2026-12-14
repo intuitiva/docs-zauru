@@ -1,6 +1,6 @@
 ---
-title: "Totales de Beneficios y Deducciones por Agencia entre Fechas"
-sidebar_label: "Totales de Beneficios y Deducciones por Agencia entre Fechas"
+title: "Tipo de Beneficio/Deducción en Locación entre Fechas"
+sidebar_label: "Tipo de Beneficio/Deducción en Locación entre Fechas"
 sidebar_position: 14
 ---
 
@@ -10,21 +10,21 @@ Para ingresar al reporte:
 
 <figure>
 
-![Filtro de rango de fechas del reporte Totales de Beneficios y Deducciones por Agencia entre Fechas](/img/reportes-de-nominas/totales-de-beneficios-y-deducciones-por-agencia-entre-fechas-1.png)
+![Filtro de rango de fechas del reporte Tipo de Beneficio/Deducción en Locación entre Fechas](/img/reportes-de-nominas/totales-de-beneficios-y-deducciones-por-agencia-entre-fechas-1.png)
 
 <figcaption><a href="https://app.zauru.com/payroll/reports/benefit_deduction_type_in_agency_between_dates">{"https://app.zauru.com/payroll/reports/benefit_deduction_type_in_agency_between_dates"}</a></figcaption>
 </figure>
 
-1. Ir a **"Nominas"**.
+1. Ir a **"Planillas"**.
 2. Seleccionar **"Reportes"**.
-3. Seleccionar **"Totales de Beneficios/Deducciones por Agencia entre Fechas"**.
+3. Seleccionar **"Tipo de Beneficio/Deducción en Locación entre Fechas"**.
 
-**Parametros**:
+**Parámetros**:
 
-- Rango de fechas.
-- Ubicación.
-- Beneficio o deducción.
+- "Fecha de inicio" y "Fecha de Fin".
+- "Locación".
+- "Beneficio/Deducción".
 
-**Opcion de exportacion**: descarga en Excel (XLS).
+**Opción de exportación**: "Exportar a Excel" descarga el reporte en formato XLS.
 
 Con la exportación a Excel, cada agencia queda lista para su análisis.

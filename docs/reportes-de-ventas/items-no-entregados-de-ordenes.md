@@ -1,6 +1,6 @@
 ---
-title: "Ítems No Entregados de Órdenes"
-sidebar_label: "Ítems No Entregados de Órdenes"
+title: "Items no entregados: selección de órdenes"
+sidebar_label: "Items no entregados: selección de órdenes"
 sidebar_position: 72
 ---
 
@@ -10,9 +10,9 @@ Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
-3. Seleccionar "Ítems No Entregados".
-4. Opcionalmente, filtrar por tipo de pago (todas, contado o crédito) o por etiqueta.
-5. Marcar las órdenes y hacer click en el botón que calcula los ítems no entregados.
+3. Seleccionar "Items no entregados".
+4. Seleccionar "Todos", "Contado" o "Crédito". Usar "Proyectos" si corresponde.
+5. Marcar las órdenes y presionar "Calcular Items no entregados".
 
 Con esa lista podrá priorizar las entregas y llamar a los clientes que más tiempo llevan esperando, antes de que se impacienten.
 

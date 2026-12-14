@@ -24,22 +24,22 @@ Si su taller usa otro sistema para el inventario o la mensajería, los webhooks 
 
 ### Webhook al Crear un Caso
 
-- **Enviar Webhook al Crear**: Active esta casilla para habilitar el envio de webhooks cuando se crea un nuevo caso.
-- **URL del Webhook (crear)**: La URL a la que Zauru enviara una solicitud HTTP con los datos del caso recien creado.
+- **Enviar datos del caso creado a webhook**: Active esta casilla para habilitar el envio de webhooks cuando se crea un nuevo caso.
+- **URL del webhook a enviar la información del caso creado**: La URL a la que Zauru enviara una solicitud HTTP con los datos del caso recien creado.
 
 ### Webhook al Actualizar un Caso
 
-- **Enviar Webhook al Actualizar**: Active esta casilla para habilitar el envio de webhooks cuando se actualiza un caso existente.
-- **URL del Webhook (actualizar)**: La URL a la que Zauru enviara una solicitud HTTP con los datos del caso actualizado.
+- **Enviar datos del caso actualizado a webhook**: Active esta casilla para habilitar el envio de webhooks cuando se actualiza un caso existente.
+- **URL del webhook a enviar la información del caso actualizado**: La URL a la que Zauru enviara una solicitud HTTP con los datos del caso actualizado.
 
 ### Webhook al Cerrar un Caso
 
-- **Enviar Webhook al Cerrar**: Active esta casilla para habilitar el envio de webhooks cuando se cierra un caso.
-- **URL del Webhook (cerrar)**: La URL a la que Zauru enviara una solicitud HTTP con los datos del caso cerrado.
+- **Enviar datos del caso cerrado a webhook**: Active esta casilla para habilitar el envio de webhooks cuando se cierra un caso.
+- **URL del webhook a enviar la información del caso cerrado**: La URL a la que Zauru enviara una solicitud HTTP con los datos del caso cerrado.
 
 ## Configuracion de Correo Electronico
 
-Cuando el cliente reciba el correo con el resumen de su caso, conviene que el remitente sea su empresa y que la respuesta llegue a la persona correcta. Estas opciones controlan el envio de correos electronicos al utilizar la funcion **"Enviar por Correo"** en un caso.
+Cuando el cliente reciba el correo con el resumen de su caso, conviene que el remitente sea su empresa y que la respuesta llegue a la persona correcta. Estas opciones controlan el envio de correos electronicos al utilizar la funcion **"Enviar Correo"** en un caso.
 
 ### Remitente del Correo
 
@@ -68,7 +68,7 @@ Cuando el cliente reciba el correo con el resumen de su caso, conviene que el re
 
 ## Guardar Configuraciones
 
-Despues de realizar los cambios, presione el boton de guardar. Las configuraciones se aplican de inmediato y afectan a todos los casos de soporte de la entidad.
+Despues de realizar los cambios, presione el boton **"Actualizar Configuraciones"**. Las configuraciones se aplican de inmediato y afectan a todos los casos de soporte de la entidad.
 
 Con las configuraciones guardadas, cada correo y cada notificación saldrá con la identidad de su empresa sin que tenga que escribirla cada vez. El siguiente paso natural es probar el flujo completo: cree un caso de prueba y envíe el correo al cliente para ver cómo queda con su plantilla.
 

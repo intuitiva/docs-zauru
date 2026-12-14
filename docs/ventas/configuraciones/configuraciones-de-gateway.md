@@ -1,18 +1,18 @@
 ---
-title: "Configuraciones de Gateway / Pasarela de Pago"
-sidebar_label: "Configuraciones de Gateway"
+title: "Pasarelas de Pago"
+sidebar_label: "Pasarelas de Pago"
 sidebar_position: 6
 ---
 
 ¿Quiere cobrarle a sus clientes con tarjeta sin volver a pedirles el número cada vez? Para eso hay que conectar Zauru con su procesador de pagos mediante una configuración de gateway. Este tutorial le muestra cómo crear, editar y gestionar estas configuraciones, que permiten integrar Zauru con procesadores de pago para tokenizar tarjetas de crédito, procesar pagos recurrentes y manejar reembolsos.
 
-## Listar Configuraciones de Gateway
+## Listar Pasarelas de Pago
 
 Para consultar la lista de configuraciones de gateway:
 
 1. Ir a **"Ventas"**.
 2. Seleccionar **"Configuraciones"**.
-3. Seleccionar la pestaña de **"Configuraciones de Gateway"**.
+3. Seleccionar la pestaña de **"Pasarelas de Pago"**.
 
 <figure>
 
@@ -22,18 +22,18 @@ Para consultar la lista de configuraciones de gateway:
 </figure>
 
 Las configuraciones de gateway pueden filtrarse por estado:
-- **Activas**: Muestra solo las configuraciones activas.
-- **Inactivas**: Muestra solo las configuraciones inactivas.
-- **Todas**: Muestra todas las configuraciones.
+- **Activa**: Muestra solo las configuraciones activas.
+- **Inactivos**: Muestra solo las configuraciones inactivas.
+- **Todos**: Muestra todas las configuraciones.
 
-## Crear una Nueva Configuración de Gateway
+## Crear una Nueva Pasarela de Pago
 
 Los pasos para crear una nueva configuración de gateway son los siguientes:
 
 1. Ir a **"Ventas"**.
 2. Seleccionar **"Configuraciones"**.
-3. Seleccionar la pestaña de **"Configuraciones de Gateway"**.
-4. Presionar **"Nueva Configuración de Gateway"**.
+3. Seleccionar la pestaña de **"Pasarelas de Pago"**.
+4. Presionar **"Nueva Pasarela de Pago"**.
 
 <figure>
 
@@ -44,9 +44,9 @@ Los pasos para crear una nueva configuración de gateway son los siguientes:
 
 Le aparecerán las opciones para crear una nueva configuración de gateway. Los campos que debe llenar son los siguientes:
 
-a. **Gateway**: Seleccione el gateway/procesador de pago que desea configurar (ej. Stripe, Cybersource, etc.).
+a. **Pasarela de Pagos**: Seleccione el gateway/procesador de pago que desea configurar (ej. Stripe, Cybersource, etc.).
 
-b. **Modo de prueba**: Marque esta opción si desea que las operaciones se realicen en modo de prueba/sandbox.
+b. **Forzar ambiente de pruebas**: Marque esta opción si desea que las operaciones se realicen en modo de prueba/sandbox.
 
 c. **Usuario**: Coloque el usuario o API key proporcionado por el gateway.
 
@@ -62,13 +62,13 @@ h. **ID de adquirente**: Coloque el identificador del banco adquirente si el gat
 
 i. **Certificado**: Adjunte el archivo de certificado si el gateway lo requiere (ej. archivo .p12 o .pfx).
 
-j. **Activo**: Marque esta opción para que la configuración esté disponible para su uso.
+j. **¿Activa?**: Marque esta opción para que la configuración esté disponible para su uso.
 
-k. **Predeterminado**: Marque esta opción si desea que esta sea la configuración predeterminada.
+k. **Predefinido**: Marque esta opción si desea que esta sea la configuración predeterminada.
 
 l. **CVV requerido**: Elija si desea requerir el CVV de la tarjeta en los pagos.
 
-Para guardar presione **"Crear Configuración de Gateway"**.
+Para guardar presione **"Crear Pasarela de Pago"**.
 
 <figure>
 
@@ -79,26 +79,26 @@ Para guardar presione **"Crear Configuración de Gateway"**.
 <figcaption><a href="https://app.zauru.com/sales/gateway_configs/new">{"https://app.zauru.com/sales/gateway_configs/new"}</a></figcaption>
 </figure>
 
-### Opciones Avanzadas del Gateway
+### Opciones Avanzadas de la Pasarela de Pago
 
 Dependiendo del gateway seleccionado, podrá habilitar funcionalidades adicionales:
 
-- **Cuotas/Installments**: Permite configurar si el gateway soporta pagos en cuotas y su configuración.
-- **Reembolsos/Refunds**: Permite configurar si el gateway soporta reembolsos y su configuración.
-- **3D Secure**: Permite configurar si el gateway soporta autenticación 3D Secure.
-- **Pagos recurrentes**: Permite configurar si el gateway soporta pagos recurrentes.
-- **Tokenización**: Permite configurar si el gateway soporta tokenización de tarjetas.
+- **¿Permitir cuotas?**: habilita los pagos en cuotas si la pasarela los admite.
+- **¿Permitir reembolsos?**: habilita los reembolsos si la pasarela los admite.
+- **¿Permitir 3DS?**: habilita la autenticación 3D Secure.
+- **¿Permitir Recurrencias del Autorizador?**: habilita los pagos recurrentes del autorizador.
+- **¿Permitir tokenización de tarjetas?**: habilita la tokenización de tarjetas.
 
 Cada una de estas opciones tiene su propia configuración en formato JSON que debe ser proporcionada según la documentación del gateway.
 
-## Editar una Configuración de Gateway
+## Editar una Pasarela de Pago
 
 Para editar una configuración de gateway existente:
 
-1. Ir a **"Ventas"** > **"Configuraciones"** > **"Configuraciones de Gateway"**.
+1. Ir a **"Ventas"** > **"Configuraciones"** > **"Pasarelas de Pago"**.
 2. Localizar la configuración que desea editar y presionar **"Editar"**.
 3. Realizar los cambios necesarios.
-4. Presionar **"Actualizar Configuración de Gateway"**.
+4. Presionar **"Actualizar Pasarela de Pago"**.
 
 <figure>
 
@@ -109,11 +109,11 @@ Para editar una configuración de gateway existente:
 
 **Nota**: Si deja el campo de contraseña en blanco al editar, la contraseña existente no se modificará.
 
-## Eliminar una Configuración de Gateway
+## Eliminar una Pasarela de Pago
 
 Para eliminar una configuración de gateway:
 
-1. Ir a **"Ventas"** > **"Configuraciones"** > **"Configuraciones de Gateway"**.
+1. Ir a **"Ventas"** > **"Configuraciones"** > **"Pasarelas de Pago"**.
 2. Localizar la configuración que desea eliminar y presionar **"Destruirlo"**.
 3. Confirmar la eliminación.
 

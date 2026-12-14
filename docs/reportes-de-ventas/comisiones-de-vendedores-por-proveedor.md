@@ -1,6 +1,6 @@
 ---
-title: "Comisiones de Vendedores por Proveedor"
-sidebar_label: "Comisiones de Vendedores por Proveedor"
+title: "Facturas de vendedor por Proveedor"
+sidebar_label: "Facturas de vendedor por Proveedor"
 sidebar_position: 17
 ---
 
@@ -10,11 +10,11 @@ Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
-3. Seleccionar "Comisiones de Vendedores por Proveedor".
+3. Seleccionar "Facturas de vendedor por Proveedor".
 
 <figure>
 
-![Reporte de Comisiones de Vendedores por Proveedor mostrando facturas desglosadas por proveedor.](/img/reportes-de-ventas/comisiones-de-vendedores-por-proveedor-1.png)
+![Reporte de Facturas de vendedor por Proveedor mostrando facturas desglosadas por proveedor.](/img/reportes-de-ventas/comisiones-de-vendedores-por-proveedor-1.png)
 
 <figcaption><a href="https://app.zauru.com/sales/reports/seller_invoices_by_vendor">{"https://app.zauru.com/sales/reports/seller_invoices_by_vendor"}</a></figcaption>
 </figure>

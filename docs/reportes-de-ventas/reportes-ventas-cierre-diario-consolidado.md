@@ -1,16 +1,16 @@
 ---
-title: "Cierre Diario Consolidado"
-sidebar_label: "Cierre Diario Consolidado"
+title: "Cierre diario consolidado"
+sidebar_label: "Cierre diario consolidado"
 sidebar_position: 10
 ---
 
 Si su contador le pide el resumen del mes con facturas, pagos y notas de crédito, este reporte se lo entrega completo en segundos. Reúne el movimiento de cada día del mes para que no tenga que armar nada a mano.
 
-Para ingresar al Cierre Diario Consolidado hay que seguir los siguientes pasos:
+Para ingresar al Cierre diario consolidado hay que seguir los siguientes pasos:
 
 1. Seleccionar el Módulo de Ventas
 2. Hacer click en Reportes
-3. Seleccionar el Cierre Diario Consolidado
+3. Seleccionar el Cierre diario consolidado
 
 <figure>
 

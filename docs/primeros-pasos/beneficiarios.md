@@ -48,7 +48,7 @@ Estos son los campos del nuevo beneficiario, en el orden del formulario:
 4. **NIT**: número de identificación tributaria.
 5. **Moneda**: moneda en que se factura o compra.
 6. **Dirección**: dirección del beneficiario.
-7. **Dirección (Línea 2)**: segunda línea de la dirección.
+7. **Dirección (Linea 2)**: segunda línea de la dirección.
 8. **Dirección de Entrega**: dirección de entrega de los productos.
 9. **Página Web**: sitio web del beneficiario.
 10. **Teléfono**: número de teléfono del beneficiario.
@@ -64,7 +64,7 @@ Estos son los campos del nuevo beneficiario, en el orden del formulario:
 20. **Correo Electrónico del Contacto 2**: correo del segundo contacto.
 21. **Notas**: notas sobre el beneficiario.
 22. **Vendedor Exclusivo**: vendedor asignado, se selecciona de la lista de empleados.
-23. Click en "Crear beneficiario" para guardar.
+23. Click en "Crear Beneficiario" para guardar.
 
 <figure>
 
@@ -78,7 +78,7 @@ Estos son los campos del nuevo beneficiario, en el orden del formulario:
 Además de los campos del formulario, un beneficiario puede tener:
 
 - **Actividad económica**: actividad del beneficiario.
-- **Tipo de contribuyente**: Pequeño Contribuyente, Gran Contribuyente o Exento.
+- **Tipo de contribuyente**: Pequeño Contribuyente, Gran contribuyente o Exento.
 - **Agente de retención**: si el beneficiario es agente de retención de impuestos.
 - **Sujeto a retención de impuestos**: si el beneficiario está sujeto a retenciones.
 - **Cliente para exportación**: si el beneficiario es cliente de exportación.
@@ -107,7 +107,7 @@ El listado tiene filtros por tipo y una nube de etiquetas:
 - **Todos**: todos los beneficiarios.
 - **Clientes**: solo clientes.
 - **Proveedores**: solo proveedores.
-- **Clientes y Proveedores**: clientes y proveedores a la vez.
+- **Clientes/Proveedores**: clientes y proveedores a la vez.
 
 También puede seleccionar una etiqueta de la nube para mostrar solo los beneficiarios que la tengan asignada.
 
@@ -119,9 +119,9 @@ También puede seleccionar una etiqueta de la nube para mostrar solo los benefic
 
 Si hay un filtro de etiquetas activo, la exportación incluye solo esos beneficiarios.
 
-## Sincronizar con CRM
+## Sincronizar en CRM
 
-Si su entidad tiene activo el módulo de CRM, en el detalle del beneficiario seleccione "Sincronizar con CRM" para crear o actualizar su contacto en el CRM.
+Si su entidad tiene activo el módulo de CRM, en el detalle del beneficiario seleccione "Sincronizar en CRM" para crear o actualizar su contacto en el CRM.
 
 ## Buscar por NIT o CUI
 

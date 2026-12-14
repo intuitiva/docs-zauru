@@ -1,6 +1,6 @@
 ---
-title: "Estado de Cuenta de Proveedor por Meses"
-sidebar_label: "Estado de Cuenta de Proveedor por Meses"
+title: "Estado de Cuenta del Proveedor"
+sidebar_label: "Estado de Cuenta del Proveedor"
 sidebar_position: 9
 ---
 
@@ -17,7 +17,7 @@ Para ingresar al reporte:
 
 1. Ir a "Compras".
 2. Seleccionar "Reportes".
-3. Seleccionar "Estado de Cuenta de Proveedor por Meses".
+3. Seleccionar "Estado de Cuenta del Proveedor".
 4. Seleccionar el proveedor, el mes inicial y la cantidad de meses.
 
 Calcula el saldo corriente (compras + cargos - pagos) incluyendo documentos emitidos fuera del periodo que tengan pagos dentro del periodo.

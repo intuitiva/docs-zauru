@@ -10,7 +10,7 @@ Los pasos para hacer una reservación de entrada de un producto con número de s
 
 1. Ir a "Inventarios".
 2. Seleccionar "Reservaciones".
-3. Seleccionar "Nueva reservación de #s de Serie".
+3. Seleccionar "Nueva Reservación de #s de Serie".
 
 <figure>
 

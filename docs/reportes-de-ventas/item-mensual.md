@@ -1,6 +1,6 @@
 ---
-title: "Ítem Mensual"
-sidebar_label: "Ítem Mensual"
+title: "Item Mensual"
+sidebar_label: "Item Mensual"
 sidebar_position: 20
 ---
 
@@ -10,7 +10,7 @@ Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
-3. Seleccionar "Ítem Mensual".
-4. Seleccionar el ítem, el punto de venta y el rango de meses (desde y hasta).
+3. Seleccionar "Item Mensual".
+4. Completar "Desde el Mes" y "Hasta el Mes". Seleccionar el "Punto de Venta" y el "Item".
 
 Con ese desglose puede evaluar a sus vendedores, comparar el desempeño de sus tiendas y planear las compras del próximo mes.

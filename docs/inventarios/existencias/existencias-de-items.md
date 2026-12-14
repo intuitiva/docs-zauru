@@ -1,10 +1,10 @@
 ---
-title: "Existencias de ítems"
-sidebar_label: "Existencias de ítems"
+title: "Existencias de items"
+sidebar_label: "Existencias de items"
 sidebar_position: 1
 ---
 
-La pestaña "Existencias de ítems" muestra las existencias de cada producto por bodega. Algunas columnas de la tabla son enlaces a vistas con más detalle; esta página explica qué información contiene cada una.
+La pestaña "Existencias de items" muestra las existencias de cada producto por bodega. Algunas columnas de la tabla son enlaces a vistas con más detalle; esta página explica qué información contiene cada una.
 
 ## Vista por bodega
 
@@ -65,7 +65,7 @@ Contiene tres bloques:
 
 1. **Agencia**: nombre, tipo, supervisor, dirección y teléfono de la bodega. El nombre de la bodega es un enlace a su configuración.
 2. **Ítem**: ID, código, EAN13, nombre, categoría, punto de reorden, cantidad económica de la orden y etiquetas. El nombre del ítem es un enlace a su configuración.
-3. **Cantidades**: "Disponible", "Por Ingresar", "Por Egresar", "Físicas", "Punto de Reorden" y "Cantidad Económica de la Orden" de esa existencia.
+3. **Cantidades**: "Disponibles", "Por Ingresar", "Por Egresar", "Físicas", "Punto de Reorden" y "Cantidad Económica de la Orden" de esa existencia.
 
 Debajo aparece la tabla "Envíos", con el historial de reservaciones y entregas que afectaron esa existencia en la bodega.
 
@@ -109,8 +109,8 @@ Esta vista se abre al hacer clic sobre el Nombre o el ID de un producto (en cual
 Contiene:
 
 1. **Datos del ítem**: ID, código, EAN13, nombre, punto de reorden, cantidad económica de la orden y etiquetas. El nombre del ítem es un enlace a su configuración. Si el ítem tiene imagen, se muestra a la derecha.
-2. **Tabla por bodega**: una fila por métrica ("Disponible", "Por Ingresar", "Por Egresar", "Físicas") y una columna por bodega, más una columna "Total". En las bodegas no virtuales, el valor de "Disponible" es un enlace a "Detalles de la Existencia" de ese producto en esa bodega. En las bodegas virtuales, los valores son texto plano.
-3. **Botón "Detalles del Ítem"**: enlace a la configuración completa del producto.
+2. **Tabla por bodega**: una fila por métrica ("Disponibles", "Por Ingresar", "Por Egresar", "Físicas") y una columna por bodega, más una columna "Total". En las bodegas no virtuales, el valor de "Disponibles" es un enlace a "Detalles de la Existencia" de ese producto en esa bodega. En las bodegas virtuales, los valores son texto plano.
+3. **Botón "Detalles del Item"**: enlace a la configuración completa del producto.
 4. **Tabla "Envíos"**: historial completo de envíos que incluyen ese producto, con filtros por tipo de movimiento ("Todos", "Ingresos", "Salidas", "Transferencias").
 
 <figure>
@@ -131,7 +131,7 @@ Cada fila muestra el identificador, la referencia, si necesita transporte, la fe
 
 ## Acciones
 
-Desde la pestaña "Existencias de ítems" están disponibles:
+Desde la pestaña "Existencias de items" están disponibles:
 
 - **Todas las Bodegas**: cambia a la vista matriz de todas las bodegas.
 - **Importar**: abre el formulario para cargar existencias iniciales desde un archivo. El procedimiento está en [Subir existencias iniciales](/inventarios/inventarios-existencia).

@@ -14,7 +14,7 @@ Para consultar la lista de métodos de pago:
 2. Seleccionar la pestaña de **"Métodos de Pago"**.
 
 Los métodos de pago pueden filtrarse por estado:
-- **Activos**: Muestra solo los métodos de pago activos.
+- **Activa**: Muestra solo los métodos de pago activos.
 - **Inactivos**: Muestra solo los inactivos.
 - **Todos**: Muestra todos sin filtrar.
 
@@ -25,7 +25,7 @@ Al seleccionar un método de pago de la lista, se muestran sus detalles completo
 La forma de configurar los métodos de pago es la siguiente:
 
 1. Ir a Métodos de pago en las configuraciones de ventas.
-2. Seleccionar "Nuevo Método de Pago".
+2. Seleccionar **"Nuevo Método de Pago"**.
 
 <figure>
 
@@ -36,14 +36,14 @@ La forma de configurar los métodos de pago es la siguiente:
 
 Le aparecerán las opciones para crear un nuevo Método de Pago, las opciones son las siguientes:
 
-1. Coloque el **nombre** del método de pago.
+1. Coloque el **Nombre** del método de pago.
 2. Coloque hacia qué **cuenta principal** se transferirá el pago cuando se cobre una factura con este método de pago.
 3. Seleccione una **segunda cuenta** a la que también se afectará cuando se cobre (opcional).
-4. Seleccione qué **porcentaje del pago** se transferirá a esta segunda cuenta (`account2_rate`). Para 6.11% coloque 0.0611.
+4. Seleccione el **Por (%)** (`account2_rate`) que se transferirá a esta segunda cuenta. Para 6.11% coloque 0.0611.
 5. Coloque un **monto fijo** que se transferirá a la segunda cuenta (`account2_fixed_amount`) independientemente del porcentaje.
-6. Marque **Generar impresión** (`printable_entry`) para que la transacción contable del pago quede marcada como imprimible en los reportes.
-7. Marque **Evitar mostrar cambio en sobrepagos** (`avoid_overpay_showing_change`) para que, cuando un cliente pague de más, el monto del pago se limite al saldo pendiente de la factura en lugar de mostrar cambio.
-8. Marque **Comercio electrónico** (`ecommerce`) si este método de pago estará disponible para pagos en línea.
+6. Marque **Generar Impresión** (`printable_entry`) para que la transacción contable del pago quede marcada como imprimible en los reportes.
+7. Marque **Evitar sobrepagos mostrando el Cambio (vuelto) a devolver al cliente** (`avoid_overpay_showing_change`) para que, cuando un cliente pague de más, el monto del pago se limite al saldo pendiente de la factura en lugar de mostrar cambio.
+8. Marque **e-commerce** (`ecommerce`) si este método de pago estará disponible para pagos en línea.
 9. Para guardar los cambios presione **"Crear método de pago"**.
 
 <figure>

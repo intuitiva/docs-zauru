@@ -1,6 +1,6 @@
 ---
-title: "Pagos Pendientes por Categoría de Cliente"
-sidebar_label: "Pagos Pendientes por Categoría de Cliente"
+title: "Pagos pendientes de la Categoría de Clientes"
+sidebar_label: "Pagos pendientes de la Categoría de Clientes"
 sidebar_position: 57
 ---
 
@@ -10,8 +10,8 @@ Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
-3. Seleccionar "Pagos Pendientes por Categoría de Cliente".
-4. Seleccionar la categoría de cliente y el tipo de documento (facturas, órdenes o ambas).
+3. Seleccionar "Pagos pendientes de la Categoría de Clientes".
+4. Seleccionar la "Categoría de Cliente" y el "Tipo de Documento".
 
 Con esta vista puede revisar categoría por categoría, decidir a cuáles conviene cobrarles primero y revisar los pagos provisionales antes de darlos por confirmados.
 

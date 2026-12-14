@@ -1,6 +1,6 @@
 ---
-title: "Terminos de pago"
-sidebar_label: "Terminos de pago"
+title: "Términos de Pago"
+sidebar_label: "Términos de Pago"
 sidebar_position: 1
 ---
 
@@ -8,7 +8,7 @@ sidebar_position: 1
 
 La forma de configurar sus compras es la siguiente:
 
-1. Ir a “compras”.
+1. Ir a "Compras".
 2. Seleccionar el icono de configuraciones.
 
 <figure>
@@ -18,9 +18,9 @@ La forma de configurar sus compras es la siguiente:
 <figcaption><a href="https://app.zauru.com/purchases/index">{"https://app.zauru.com/purchases/index"}</a></figcaption>
 </figure>
 
-## Crear un termino de pago
+## Crear un término de pago
 
-Para crear un nuevo termino de pago debe hacer click en “Nuevo Termino de Pago”. (1)
+Hacer clic en "Nuevo Término de Pago".
 
 <figure>
 
@@ -31,13 +31,13 @@ Para crear un nuevo termino de pago debe hacer click en “Nuevo Termino de Pago
 
 A continuación le aparecerán los opciones para crear un nuevo término de pago, las opciones son las siguientes:
 
-1. Con ¿Activo? en “Sí”, el término de pago estará activo y se podrá usar en el sistema. Para desactivarlo seleccione “No”.
+1. Seleccionar "Si" en "¿Activa?" para habilitar el término de pago o "No" para desactivarlo.
 2. Coloque el nombre del término de pago.
 3. Coloque desde que cuenta saldrá la transacción de la compra, recomendamos que la transacción salga desde Cuentas por Pagar, ya sea crédito o contado.
-4. Coloque hasta que cuenta saldrá la transacción, recomendamos que todas las transacciones de compras vayan hasta la cuenta “Inventario de Mercadería”, al momento de vender, se genera una transacción automática al gasto de venta. Si usted coloca una cuenta de Gasto en el termino de pago, se duplicara la transacción de gasto al momento de vender
+4. Coloque hasta que cuenta saldrá la transacción, recomendamos que todas las transacciones de compras vayan hasta la cuenta “Inventario de Mercadería”, al momento de vender, se genera una transacción automática al gasto de venta. Si usted coloca una cuenta de Gasto en el término de pago, se duplicará la transacción de gasto al momento de vender
 5. Coloque el porcentaje de crédito que tendrá este término de pago. Para 100% coloque 1. Si es al contado coloque 0.
-6. Coloque la cantidad de días de crédito que tendrá este termino de pago.
-7. Presione “Crear término de pago” para guardar los cambios.
+6. Coloque la cantidad de días de crédito que tendrá este término de pago.
+7. Presionar "Crear término de pago" para guardar los cambios.
 
 <figure>
 
@@ -46,7 +46,7 @@ A continuación le aparecerán los opciones para crear un nuevo término de pago
 <figcaption><a href="https://app.zauru.com/purchases/settings/charge_terms/new">{"https://app.zauru.com/purchases/settings/charge_terms/new"}</a></figcaption>
 </figure>
 
-Le deberá aparecer un mensaje de éxito en la pantalla notificándole que se creo el término de pago exitosamente.  Ahora al momento de hacer una compra podrá seleccionar el nuevo termino de pago que ha creado.
+Le deberá aparecer un mensaje de éxito en la pantalla notificándole que se creó el término de pago exitosamente.  Ahora al momento de hacer una compra podrá seleccionar el nuevo término de pago que ha creado.
 
 <figure>
 
@@ -191,7 +191,7 @@ curl -v \
   https://app.zauru.com/purchases/settings/charge_terms/1.json
 ```
 
-En caso de exito, retorna un codigo HTTP `204 No Content` (sin cuerpo).
+En caso de éxito, retorna un código HTTP `204 No Content` (sin cuerpo).
 
 ### Eliminar un término de pago
 ```bash
@@ -204,4 +204,4 @@ curl -v \
   https://app.zauru.com/purchases/settings/charge_terms/1.json
 ```
 
-En caso de exito, retorna un codigo HTTP `204 No Content` (sin cuerpo).
+En caso de éxito, retorna un código HTTP `204 No Content` (sin cuerpo).

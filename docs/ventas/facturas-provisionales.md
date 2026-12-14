@@ -24,7 +24,7 @@ Desde la página de detalles de una factura provisional:
 
 ## Mensaje de factura anulada (VOIDED)
 
-Si la factura provisional ha sido **anulada**, la impresión y el PDF ahora muestran automáticamente un mensaje de **"ANULADO" (VOIDED)**, de modo que el documento impreso refleje claramente su estado.
+Si la factura provisional ha sido **anulada**, la impresión y el PDF ahora muestran automáticamente un mensaje de **"Anulado" (VOIDED)**, de modo que el documento impreso refleje claramente su estado.
 
 <figure>
 

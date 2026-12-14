@@ -1,6 +1,6 @@
 ---
-title: "Ítems"
-sidebar_label: "Ítems"
+title: "Items"
+sidebar_label: "Items"
 sidebar_position: 7
 ---
 
@@ -11,8 +11,8 @@ Antes de vender o comprar su primer producto, necesita registrarlo como ítem en
 Antes de vender o comprar, hay que crear el ítem con su nombre y especificaciones. Los pasos para crear un ítem son los siguientes:
 
 1. Ir a "Configuraciones".
-2. Seleccionar "Ítems".
-3. Seleccionar "Nuevo Ítem".
+2. Seleccionar "Items".
+3. Seleccionar "Nuevo Item".
 
 <figure>
 
@@ -23,7 +23,7 @@ Antes de vender o comprar, hay que crear el ítem con su nombre y especificacion
 
 ## Tipos de Ítems según su Inventario
 
-Al crear un ítem, defina si es un producto que se almacena o un servicio. Los productos son almacenables y registran existencias; los servicios no. Al marcar la casilla de "Almacenable" (Paso 1), Zauru registra existencias del ítem; al dejarla vacía, lo trata como servicio.
+Al crear un ítem, defina si es un producto que se almacena o un servicio. Los productos son almacenables y registran existencias; los servicios no. Al marcar la casilla de "¿Almacenable?" (Paso 1), Zauru registra existencias del ítem; al dejarla vacía, lo trata como servicio.
 
 ### Tipos de productos (ítems no servicios)
 
@@ -46,7 +46,7 @@ En el "Tipo de Producto" (Paso 2) hay 3 opciones:
 
 El formulario del ítem permite especificar, entre otras, las siguientes características:
 
-- **Activa**: si está marcada, el ítem se puede usar en el sistema.
+- **¿Activa?**: si está marcada, el ítem se puede usar en el sistema.
 - **Nombre**: nombre del producto; no se recomienda tener productos con el mismo nombre.
 - **Código**: código propio del producto, si tiene.
 - **EAN13**: código de barras o ISBN, para que pueda ser leído por el lector de códigos.
@@ -61,9 +61,9 @@ El formulario del ítem permite especificar, entre otras, las siguientes caracte
 - **Descripción**: características que no se pudieron especificar en los campos anteriores.
 - **Imagen**: imágenes del producto, visibles en el módulo de punto de venta (P.O.S).
 - **PDF**: documento PDF adjunto.
-- **Proveedor predeterminado**: proveedor definido del producto o servicio.
+- **Proveedor predefinido**: proveedor definido del producto o servicio.
 
-Para guardar los cambios, presionar "Crear Ítem".
+Para guardar los cambios, presionar "Crear item".
 
 El único campo obligatorio del ítem es el nombre; todos los demás son opcionales.
 

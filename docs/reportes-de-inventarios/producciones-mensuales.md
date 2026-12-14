@@ -1,6 +1,6 @@
 ---
-title: "Producciones Mensuales"
-sidebar_label: "Producciones Mensuales"
+title: "Envíos de Producción"
+sidebar_label: "Envíos de Producción"
 sidebar_position: 7
 ---
 
@@ -9,19 +9,19 @@ Al finalizar el mes, este reporte le ofrece un panorama completo de la producci�
 Para generar el reporte:
 
 1. Ir a "Inventarios" > "Reportes".
-2. Seleccionar "Producciones mensuales".
-3. Seleccionar el mes y año.
-4. Presionar "Generar reporte".
+2. Seleccionar "Envíos de Producción".
+3. Seleccionar "Mes" y "Año".
+4. Presionar "Cambiar".
 
 **Filtros**:
 
-- **Mes y año**: seleccione el periodo a consultar.
+- **"Mes"** y **"Año"**: seleccione el periodo a consultar.
 
-**Columnas**: empleado, cantidad de envios de produccion realizados.
+**Columnas**: "Solicitante" y "Envíos".
 
 <figure>
 
-![Resultado del reporte Producciones mensuales mostrando la tabla con empleado y cantidad de envíos de producción realizados.](/img/reportes-de-inventarios/producciones-mensuales-2.png)
+![Resultado del reporte Envíos de Producción mostrando la tabla con solicitante y cantidad de envíos de producción realizados.](/img/reportes-de-inventarios/producciones-mensuales-2.png)
 
 <figcaption><a href="https://app.zauru.com/inventories/reports/monthly_productions">{"https://app.zauru.com/inventories/reports/monthly_productions"}</a></figcaption>
 </figure>

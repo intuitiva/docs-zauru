@@ -19,7 +19,7 @@ Los pasos para crear un paquete en Zauru son los siguientes:
 
 1. Ir a "Inventarios".
 2. Seleccionar "Paquetes".
-3. Seleccionar "Crear nuevo paquete".
+3. Seleccionar "Nuevo Paquete".
 
 <figure>
 
@@ -68,8 +68,8 @@ Para crear un paquete dinámico:
 
 1. Ir a "Inventarios".
 2. Seleccionar "Paquetes".
-3. Seleccionar "Crear nuevo paquete".
-4. En la sección **Detalles del paquete por categoría**, agregue una fila con los botones "+ 1", "+ 2" o "+ 5".
+3. Seleccionar "Nuevo Paquete".
+4. En la sección **Detale de categorías**, agregue una fila con los botones "+ 1", "+ 2" o "+ 5".
 5. Seleccione la categoría de ítems que agrupará los productos del paquete y su cantidad.
 6. Los productos se seleccionarán automáticamente de esa categoría.
 
@@ -124,7 +124,7 @@ En la vista de paquetes, puede filtrar por etiquetas usando la nube de etiquetas
 
 1. Ir a "Inventarios".
 2. Seleccionar "Paquetes".
-3. Expandir el panel "Etiquetas".
+3. Expandir el panel "Proyectos".
 
 Esto mostrará las etiquetas disponibles para filtrar los paquetes.
 

@@ -71,13 +71,13 @@ Contiene:
 
 1. **Agencia**: nombre de la bodega.
 2. **Paquete**: ID, código, nombre y categoría. El nombre del paquete es un enlace a la configuración del paquete en [Paquetes](/inventarios/inventarios-paquetes).
-3. **Métricas del paquete**: "Disponible", "Por Ingresar", "Por Egresar" y "Físicas" del paquete en esa bodega.
+3. **Métricas del paquete**: "Disponibles", "Por Ingresar", "Por Egresar" y "Físicas" del paquete en esa bodega.
 4. **Tabla "Items"**: desglose de componentes. Para cada componente muestra:
    - **Código**: código del ítem.
    - **Nombre**: enlace a la configuración del ítem.
    - **Cantidad**: cantidad del ítem que requiere el paquete.
-   - **Existencia del ítem**: "Disponible", "Por Ingresar" y "Por Egresar" del ítem en esa bodega.
-   - **Existencia del paquete**: "Disponible", "Por Ingresar" y "Por Egresar" del paquete calculadas a partir del ítem, dividiendo las existencias del ítem entre la cantidad requerida.
+   - **Existencia del ítem**: "Disponibles", "Por Ingresar" y "Por Egresar" del ítem en esa bodega.
+   - **Existencia del paquete**: "Disponible por paquete", "Por ingresar por paquete" y "Por egresar por paquete" del paquete calculadas a partir del ítem, dividiendo las existencias del ítem entre la cantidad requerida.
 
 ## Detalle de existencias de paquetes en todas las bodegas
 
@@ -86,7 +86,7 @@ Esta vista se abre al hacer clic sobre el Nombre o el ID de un paquete (en cualq
 Contiene:
 
 1. **Datos del paquete**: ID, código, nombre y etiquetas. El nombre del paquete es un enlace a su configuración en [Paquetes](/inventarios/inventarios-paquetes). Si el paquete tiene imagen, se muestra a la derecha.
-2. **Tabla por bodega**: una fila por métrica ("Disponible", "Por Ingresar", "Por Egresar", "Físicas") y una columna por bodega, más una columna "Total". En las bodegas no virtuales, el valor de "Disponible" es un enlace a "Detalle de existencias de paquetes" en esa bodega. En las bodegas virtuales, los valores son texto plano.
+2. **Tabla por bodega**: una fila por métrica ("Disponibles", "Por Ingresar", "Por Egresar", "Físicas") y una columna por bodega, más una columna "Total". En las bodegas no virtuales, el valor de "Disponibles" es un enlace a "Detalle de existencias de paquetes" en esa bodega. En las bodegas virtuales, los valores son texto plano.
 3. **Botón "Detalles del Paquete"**: enlace a la configuración completa del paquete.
 
 ## Acciones

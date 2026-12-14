@@ -1,6 +1,6 @@
 ---
-title: "Operaciones de Gateway - Bitácora"
-sidebar_label: "Operaciones de Gateway"
+title: "Intentos de Operación de la Pasarela de Pagos"
+sidebar_label: "Intentos de Operación de la Pasarela de Pagos"
 sidebar_position: 7
 ---
 
@@ -14,7 +14,7 @@ Los pasos para consultar la bitácora son los siguientes:
 
 1. Ir a **"Ventas"**.
 2. Seleccionar **"Configuraciones"**.
-3. Seleccionar la pestaña de **"Operaciones de Gateway"**.
+3. Seleccionar la pestaña de **"Intentos de Operación de la Pasarela de Pagos"**.
 
 <figure>
 
@@ -30,7 +30,7 @@ La bitácora de operaciones puede filtrarse por:
 a. **Alcance (Scope)**:
    - **Sin errores**: Muestra solo las operaciones que se completaron exitosamente.
    - **Con errores**: Muestra solo las operaciones que tuvieron algún error.
-   - **Todas**: Muestra todas las operaciones sin filtrar.
+   - **Todos**: Muestra todas las operaciones sin filtrar.
 
 b. **Rango de fechas**:
    - **Desde**: Fecha de inicio del rango de búsqueda.

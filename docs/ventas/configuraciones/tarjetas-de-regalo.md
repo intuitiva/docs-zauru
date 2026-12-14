@@ -51,19 +51,19 @@ Los pasos para crear un nuevo tipo de tarjeta de regalo son los siguientes:
 
 Le aparecerán las opciones para crear un nuevo tipo de tarjeta de regalo. Los campos que debe llenar son los siguientes:
 
-a. **Activo**: Marque esta opción para que el tipo de tarjeta esté disponible para su uso.
+a. **¿Activa?**: Seleccione **Sí** para que el tipo de tarjeta esté disponible para su uso.
 
 b. **Nombre**: Coloque el nombre del tipo de tarjeta de regalo (ej. "Gift Card Navideña", "Tarjeta de Regalo Corporativa").
 
-c. **Ítem asociado**: Seleccione el ítem/producto que representa físicamente la tarjeta de regalo. Este ítem debe ser **no vendible**, **almacenable** y de tipo producto normal, y debe estar previamente creado en el módulo de inventario.
+c. **Item**: Seleccione el ítem/producto que representa físicamente la tarjeta de regalo. Este ítem debe ser **no vendible**, **almacenable** y de tipo producto normal, y debe estar previamente creado en el módulo de inventario.
 
 d. **Código**: Coloque un código único para identificar el tipo de tarjeta de regalo.
 
 e. **Moneda**: Seleccione la moneda en la que operará este tipo de tarjeta de regalo.
 
-f. **Valor fijo**: Si la tarjeta de regalo tiene un valor predefinido (ej. Q100, Q200), coloque el valor aquí. Si se deja en blanco, el valor será definido al momento de la venta.
+f. **Monto Fijo**: Si la tarjeta de regalo tiene un valor predefinido (ej. Q100, Q200), coloque el valor aquí. Si se deja en blanco, el valor será definido al momento de la venta.
 
-Para guardar presione **"Crear Tipo de Tarjeta de Regalo"**.
+Para guardar presione **"Crear"**.
 
 <figure>
 
@@ -99,11 +99,11 @@ Para consultar la lista de tarjetas de regalo emitidas:
 </figure>
 
 Las tarjetas de regalo pueden filtrarse por estado:
-- **Activas**: Tarjetas con saldo disponible y listas para usar.
+- **Activa**: Tarjetas con saldo disponible y listas para usar.
 - **Redimidas**: Tarjetas cuyo saldo ya fue utilizado completamente.
-- **Anuladas**: Tarjetas que han sido anuladas.
+- **Anulado**: Tarjetas que han sido anuladas.
 - **Pendientes**: Tarjetas generadas pero aún no emitidas (ej. desde una orden de venta no facturada).
-- **Todas**: Muestra todas las tarjetas sin filtrar.
+- **Todos**: Muestra todas las tarjetas sin filtrar.
 
 Para cada tarjeta se muestra:
 - El ID.
@@ -138,8 +138,8 @@ En la página de detalles podrá ver:
 La consulta de saldo se hace al momento de canjear la tarjeta en una factura u orden de venta:
 
 1. Abra el detalle de la factura u orden de venta.
-2. Presione **"Canjear tarjeta de regalo"**.
-3. Escriba el número de identificación de la tarjeta y presione **"Validar"**.
+2. Presione **"Canjear Tarjeta de Regalo"**.
+3. Escriba el número de identificación de la tarjeta y presione **"Validar Tarjeta de Regalo"**.
 
 El sistema mostrará el **tipo de tarjeta de regalo** y el **saldo disponible** si la tarjeta es válida. Si la tarjeta no es válida, se mostrará un mensaje indicando el motivo (tarjeta no encontrada, anulada, sin saldo, no emitida).
 
@@ -148,8 +148,8 @@ El sistema mostrará el **tipo de tarjeta de regalo** y el **saldo disponible** 
 Para redimir (usar) una tarjeta de regalo en una factura u orden de venta:
 
 1. Abra el detalle de la factura u orden de venta y ubique la fila de descuento por tarjeta de regalo.
-2. Presione **"Canjear tarjeta de regalo"**.
-3. Escriba el número de identificación de la tarjeta y presione **"Validar"**.
+2. Presione **"Canjear Tarjeta de Regalo"**.
+3. Escriba el número de identificación de la tarjeta y presione **"Validar Tarjeta de Regalo"**.
 4. Indique el **monto a canjear** (no puede superar el saldo disponible) y presione **"Aplicar"**.
 
 El saldo se descuenta del total de la factura y la tarjeta queda registrada como descuento en el documento.

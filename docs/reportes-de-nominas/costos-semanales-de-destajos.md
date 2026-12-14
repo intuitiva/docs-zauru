@@ -1,6 +1,6 @@
 ---
-title: "Costos Semanales de Destajos"
-sidebar_label: "Costos Semanales de Destajos"
+title: "Costos de los destajos en semana"
+sidebar_label: "Costos de los destajos en semana"
 sidebar_position: 2
 ---
 
@@ -8,9 +8,9 @@ sidebar_position: 2
 
 Para ingresar al reporte:
 
-1. Ir a **"Nominas"**.
+1. Ir a "Planillas".
 2. Seleccionar **"Reportes"**.
-3. Seleccionar **"Costos Semanales de Destajos"**.
+3. Seleccionar **"Costos de los destajos en semana"**.
 
 <figure>
 
@@ -19,11 +19,11 @@ Para ingresar al reporte:
 <figcaption><a href="https://app.zauru.com/payroll/reports/weekly_pieceworks_costs">{"https://app.zauru.com/payroll/reports/weekly_pieceworks_costs"}</a></figcaption>
 </figure>
 
-**Parametros**:
+**Parámetros**:
 
-- Semana.
-- Ubicación.
+- "Semana": semana a revisar.
+- "Locación": ubicación del destajo, con la opción "Todos".
 
-**Opcion de exportacion**: descarga en Excel (XLS).
+**Opción de exportación**: descarga en Excel (XLS).
 
 Es una forma sencilla de ver hacia dónde se va el dinero de sus destajos y planear con calma las próximas semanas.

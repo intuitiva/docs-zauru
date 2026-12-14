@@ -1,18 +1,16 @@
 ---
-title: "Balance de Bodega Mensual por Proveedor"
-sidebar_label: "Balance de Bodega Mensual por Proveedor"
+title: "Balance de bodega mensual por proveedor"
+sidebar_label: "Balance de bodega mensual por proveedor"
 sidebar_position: 2
 ---
 
 Si quiere ver qué recibió, qué vendió y qué le quedó de cada proveedor durante el mes, este reporte le da el balance completo de los ítems que maneja cada uno. Es la manera más directa de saber cómo se movió cada proveedor sin tener que revisar documento por documento.
 
-Lo podemos localizar en:
+Para ingresar al "Balance de bodega mensual por proveedor" es necesario seguir los siguientes pasos:
 
-  -  Inventarios
-  -  Reportes
-  -  Balance de bodega mensual por proveedor
-
-Acá podemos visualizar el balance inicial, entrada, salida que nos da el balance final por línea.
+- Hacer click en "Inventarios".
+- Seleccionar "Reportes".
+- Seleccionar "Balance de bodega mensual por proveedor".
 
 <figure>
 
@@ -23,10 +21,11 @@ Acá podemos visualizar el balance inicial, entrada, salida que nos da el balanc
 
 **Filtros**:
 
-- **Mes y año**: periodo a consultar.
-- **Bodega**: bodega especifica o todas.
+- **Mes**: mes a consultar.
+- **Año**: año a consultar.
+- **Bodega**: bodega específica o todas.
 - **Proveedor**: seleccione el proveedor a analizar.
 
-**Exportacion**: disponible en formato XLS.
+**Exportación**: disponible en formato XLS.
 
 Con este reporte tendrá a la vista el balance de cada proveedor para comparar su rotación, preparar sus pedidos y respaldar sus decisiones de compra.

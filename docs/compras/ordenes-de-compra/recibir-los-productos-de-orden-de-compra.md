@@ -1,6 +1,6 @@
 ---
-title: "Crear recepciones para recibir ordenes de compra"
-sidebar_label: "Crear recepciones para recibir ordenes de compra"
+title: "Crear recepciones para recibir órdenes de compra"
+sidebar_label: "Crear recepciones para recibir órdenes de compra"
 sidebar_position: 2
 ---
 
@@ -8,9 +8,9 @@ La mercadería que usted ordenó por fin llegó a su bodega, y ese es el momento
 
 Los pasos para recibir una orden de compra son los siguientes:
 
-1. Ir a “Compras”.
-2. Seleccionar “Ordenes de Compra”.
-3. Seleccionar “Nueva recepción” (La Caja).
+1. Ir a "Compras".
+2. Seleccionar "Ordenes de Compra".
+3. Seleccionar "Nueva recepción" (La Caja).
 
 <figure>
 
@@ -21,7 +21,7 @@ Los pasos para recibir una orden de compra son los siguientes:
 
 Le aparecerán las opciones para recibir una orden de compra, los campos que debe llenar son los siguientes:
 
-a. Coloque la bodega destino en la que ingresaran sus productos.
+a. Coloque la bodega destino en la que ingresarán sus productos.
 
 b. Si la moneda de la orden es distinta a la de la cuenta del término de pago, coloque el tipo de cambio de la moneda en la que se hizo la compra; este campo solo aparece en ese caso.
 
@@ -29,9 +29,9 @@ c. Coloque la fecha en que fue entregada la mercadería.
 
 d. Coloque la cantidad entregada de cada uno de sus productos ordenados.
 
-e. Por ultimo presione “Crear recepción”.
+e. Por último presione "Crear recepción".
 
-Si la orden de compra aún no tiene un número de factura registrado, el formulario muestra además el campo “Factura” (o su serial y número, según la configuración de la empresa). También puede marcar “Necesita transporte” si la mercadería quedará en tránsito antes de llegar a la bodega destino.
+Si la orden de compra aún no tiene un número de factura registrado, el formulario muestra además el campo "Factura" (o su serial y número, según la configuración de la empresa). También puede marcar "Necesita Transporte" si la mercadería quedará en tránsito antes de llegar a la bodega destino.
 
 <figure>
 
@@ -49,7 +49,7 @@ Le aparecerá un mensaje notificándole que se recibió la orden de compra exito
 <figcaption><a href="https://app.zauru.com/purchases/purchase_orders">{"https://app.zauru.com/purchases/purchase_orders"}</a></figcaption>
 </figure>
 
-Con la recepción creada, la mercadería ingresa a su inventario y queda lista para la venta (si marcó “Necesita transporte”, quedará en tránsito hasta que se registre la entrega). Si el proveedor le entregó menos de lo ordenado, puede crear otra recepción por lo que falte; y si algo llegó dañado o equivocado, puede devolver la recepción desde los detalles de la orden de compra.
+Con la recepción creada, la mercadería ingresa a su inventario y queda lista para la venta (si marcó "Necesita Transporte", quedará en tránsito hasta que se registre la entrega). Si el proveedor le entregó menos de lo ordenado, puede crear otra recepción por lo que falte; y si algo llegó dañado o equivocado, puede devolver la recepción desde los detalles de la orden de compra.
 
 ## API (llamadas desde sistemas externos)
 

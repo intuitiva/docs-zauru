@@ -1,6 +1,6 @@
 ---
-title: "Ítem Semanal"
-sidebar_label: "Ítem Semanal"
+title: "Item Semanal"
+sidebar_label: "Item Semanal"
 sidebar_position: 21
 ---
 
@@ -17,7 +17,7 @@ Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
-3. Seleccionar "Ítem Semanal".
+3. Seleccionar "Item Semanal".
 4. Seleccionar el ítem o paquete y el periodo a consultar.
 
 Con ese seguimiento semanal podrá notar las tendencias con anticipación y planificar sus compras o promociones con datos reales.

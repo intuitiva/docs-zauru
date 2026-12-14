@@ -1,17 +1,17 @@
 ---
-title: "Ordenes de Produccion Cerradas"
-sidebar_label: "Ordenes de Produccion Cerradas"
+title: "Ordenes de Producción Cerradas"
+sidebar_label: "OP Cerrada"
 sidebar_position: 5
 ---
 
-Cuando una corrida termina y el producto ya entro a la bodega, la orden pasa a esta seccion con toda su contabilidad e inventario ya aplicados. Es el lugar indicado para verificar que se fabrico y que se consumio en corridas pasadas, para imprimir un comprobante de una produccion ya entregada, o para corregir un cierre que se hizo por error. Las ordenes de produccion cerradas son aquellas que ya han completado su ciclo de manufactura, con los movimientos de inventario y contabilidad procesados.
+Cuando una corrida termina y el producto ya entró a la bodega, la orden pasa a esta sección con toda su contabilidad e inventario ya aplicados. Es el lugar indicado para verificar que se fabrico y que se consumió en corridas pasadas, para imprimir un comprobante de una producción ya entregada, o para corregir un cierre que se hizo por error. Las órdenes de producción cerradas son aquellas que ya han completado su ciclo de manufactura, con los movimientos de inventario y contabilidad procesados.
 
-## Consultar ordenes cerradas
+## Consultar órdenes cerradas
 
-Los pasos para ver las ordenes de produccion cerradas son los siguientes:
+Los pasos para ver las órdenes de producción cerradas son los siguientes:
 
-1. Ir a **"Produccion"**.
-2. Seleccionar **"Ordenes Cerradas"**.
+1. Ir a **"Producción"**.
+2. Seleccionar "OP Cerrada".
 
 <figure>
 
@@ -20,14 +20,14 @@ Los pasos para ver las ordenes de produccion cerradas son los siguientes:
 <figcaption><a href="https://app.zauru.com/production/closed_production_orders">{"https://app.zauru.com/production/closed_production_orders"}</a></figcaption>
 </figure>
 
-En esta pantalla vera un listado de todas las ordenes de produccion que han sido cerradas. Puede filtrar por lote de produccion utilizando el selector en la parte superior. Para cada orden se muestra informacion como: referencia, item fabricado, cantidad objetivo, cantidad completada, responsable, fecha de cierre y tiempo acumulado de ejecucion.
+En esta pantalla verá un listado de todas las órdenes de producción que han sido cerradas. Puede filtrar por lote de producción utilizando el selector en la parte superior. Para cada orden se muestra información como: referencia, item fabricado, cantidad objetivo, cantidad completada, responsable, fecha de cierre y tiempo acumulado de ejecución.
 
 ## Ver detalle de una orden cerrada
 
-Para ver la informacion completa de una orden cerrada:
+Para ver la información completa de una orden cerrada:
 
-1. Ir a **"Produccion"**.
-2. Seleccionar **"Ordenes Cerradas"**.
+1. Ir a **"Producción"**.
+2. Seleccionar "OP Cerrada".
 3. Seleccione la orden que desea consultar.
 
 <figure>
@@ -37,23 +37,23 @@ Para ver la informacion completa de una orden cerrada:
 <figcaption><a href="https://app.zauru.com/production/closed_production_orders/:id">{"https://app.zauru.com/production/closed_production_orders/:id"}</a></figcaption>
 </figure>
 
-En la vista de detalle podra ver:
+En la vista de detalle podrá ver:
 - Datos generales de la orden (referencia, fecha, responsable, lote).
 - Lista de materiales utilizada.
 - Cantidad objetivo vs cantidad completada.
 - Detalle de materias primas consumidas con cantidades requeridas y entregadas.
 - Subproductos generados.
-- Bitacora de eventos (inicio, pausas, reanudaciones, cierre).
-- Tiempo acumulado de ejecucion.
+- Bitácora de eventos (inicio, pausas, reanudaciones, cierre).
+- Tiempo acumulado de ejecución.
 
-## Devolver una orden cerrada a en ejecucion
+## Devolver una orden cerrada a en ejecución
 
-Si necesita reabrir una orden de produccion ya cerrada:
+Si necesita reabrir una orden de producción ya cerrada:
 
-1. Ir a **"Produccion"**.
-2. Seleccionar **"Ordenes Cerradas"**.
+1. Ir a **"Producción"**.
+2. Seleccionar "OP Cerrada".
 3. Seleccione la orden que desea devolver.
-4. Presione el boton **"Devolver a Ejecucion"**.
+4. Presione el botón **"Devolver a en Ejecución"**.
 
 <figure>
 
@@ -64,23 +64,23 @@ Si necesita reabrir una orden de produccion ya cerrada:
 <figcaption><a href="https://app.zauru.com/production/closed_production_orders/:id">{"https://app.zauru.com/production/closed_production_orders/:id"}</a></figcaption>
 </figure>
 
-El sistema realizara las siguientes operaciones:
+El sistema realizará las siguientes operaciones:
 - Eliminara los subproductos registrados.
 - Revertira los movimientos de inventario de entrega.
-- Re-creara los movimientos de inventario de materias primas.
+- Re-creará los movimientos de inventario de materias primas.
 - Eliminara los asientos contables generados.
-- Restaurara el estado de la orden a en ejecucion.
+- Restaurara el estado de la orden a en ejecución.
 
-Le aparecera un mensaje de exito notificandole que la orden ha sido devuelta a ejecucion y aparecera nuevamente en la seccion de ordenes en ejecucion.
+Le aparecerá un mensaje de éxito notificándole que la orden ha sido devuelta a ejecución y aparecerá nuevamente en la sección de órdenes en ejecución.
 
-## Impresion de ordenes cerradas
+## Impresión de órdenes cerradas
 
-Para imprimir una orden de produccion cerrada:
+Para imprimir una orden de producción cerrada:
 
-1. Ir a **"Produccion"**.
-2. Seleccionar **"Ordenes Cerradas"**.
+1. Ir a **"Producción"**.
+2. Seleccionar "OP Cerrada".
 3. Seleccione la orden que desea imprimir.
-4. Elija el enlace **"Imprimir como …"** de la plantilla que desea utilizar.
+4. Elija el enlace **"Imprimir como"** de la plantilla que desea utilizar.
 
 <figure>
 
@@ -91,13 +91,13 @@ Para imprimir una orden de produccion cerrada:
 <figcaption><a href="https://app.zauru.com/production/closed_production_orders/:id">{"https://app.zauru.com/production/closed_production_orders/:id"}</a></figcaption>
 </figure>
 
-Existe un enlace de impresion por cada plantilla configurada. Tambien puede descargar la orden en formato PDF con el enlace **"Descargar PDF como …"** de la plantilla correspondiente.
+Existe un enlace de impresión por cada plantilla configurada. También puede descargar la orden en formato PDF con el enlace **"Descargar PDF como"** de la plantilla correspondiente.
 
-Con esto, el historial de su produccion queda completo y trazable. Si luego quiere analizar cuanto rindio cada responsable o comparar el consumo contra lo producido, los reportes de produccion le dan ese panorama a partir de las ordenes cerradas que aprendio a consultar aqui.
+Con esto, el historial de su producción queda completo y trazable. Si luego quiere analizar cuánto rindió cada responsable o comparar el consumo contra lo producido, los reportes de producción le dan ese panorama a partir de las órdenes cerradas que aprendió a consultar aquí.
 
 ## API (llamadas desde sistemas externos)
 
-### Obtener listado de ordenes cerradas
+### Obtener listado de órdenes cerradas
 ```bash
 curl -v \
   -H "Accept: application/json" \
@@ -115,7 +115,7 @@ Esto devolverá un JSON similar a este:
 ]
 ```
 
-### Obtener listado de ordenes cerradas en formato DataTables
+### Obtener listado de órdenes cerradas en formato DataTables
 
 Endpoint optimizado para la libreria DataTables con paginacion, ordenamiento y busqueda.
 
@@ -145,9 +145,9 @@ Esto devolverá un JSON similar a este:
 }
 ```
 
-### Devolver una orden cerrada a en ejecucion
+### Devolver una orden cerrada a en ejecución
 
-Reabre una orden de produccion ya cerrada: elimina los subproductos registrados, revierte los movimientos de inventario de entrega, re-crea los movimientos de materias primas, elimina los asientos contables generados y restaura el estado a en ejecucion.
+Reabre una orden de producción ya cerrada: elimina los subproductos registrados, revierte los movimientos de inventario de entrega, re-crea los movimientos de materias primas, elimina los asientos contables generados y restaurará el estado a en ejecución.
 
 ```bash
 curl -v \

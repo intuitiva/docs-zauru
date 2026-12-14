@@ -1,6 +1,6 @@
 ---
-title: "Existencias de Items de un Proveedor"
-sidebar_label: "Existencias de Items de un Proveedor"
+title: "Existencias de items de un proveedor"
+sidebar_label: "Existencias de items de un proveedor"
 sidebar_position: 5
 ---
 
@@ -8,10 +8,10 @@ Antes de llamar a su proveedor o de preparar una orden de compra, es bueno tener
 
 Para visualizar el reporte de Existencias de ítems de un proveedor debemos de:
 
-- Seleccionar Inventarios
-- Click en Reportes
-- Sección de Existencias
-- Seleccionar Existencias de ítems de un proveedor.
+- Seleccionar "Inventarios".
+- Hacer clic en "Reportes".
+- Seleccionar la sección "Existencias".
+- Seleccionar "Existencias de items de un proveedor".
 
 <figure>
 
@@ -33,7 +33,7 @@ El reporte muestra el nivel actual de existencias de todos los productos de un p
 
 - **Proveedor**: seleccione el proveedor a consultar.
 
-**Columnas**: codigo, EAN13, producto, disponible, saliente, entrante, faltante para el punto de re orden.
+**Columnas**: "Código", "EAN13", "Nombre", "Disponible", "Saliente", "Por ingresar", "Re-ordenar".
 
 **Exportacion**: disponible en formato XLS.
 

@@ -1,17 +1,17 @@
 ---
-title: "Listas de Materiales"
-sidebar_label: "Listas de Materiales"
+title: "Lista de Materiales"
+sidebar_label: "Lista de Materiales"
 sidebar_position: 2
 ---
 
-Cuando le piden fabricar un producto — ya sea una tanda de panes, un lote de cosmeticos o un mueble ensamblado — la lista de materiales es la receta que garantiza que cada corrida consuma exactamente lo que debe. Es el punto de partida de todo el modulo: sin lista de materiales no hay orden de produccion. Una lista de materiales (Bill of Materials o BOM) define que materias primas se necesitan para fabricar un producto, en que cantidades y desde que bodegas se consumiran, y tambien permite registrar los subproductos que se espera obtener durante el proceso de manufactura.
+Cuando le piden fabricar un producto — ya sea una tanda de panes, un lote de cosmeticos o un mueble ensamblado — la lista de materiales es la receta que garantiza que cada corrida consuma exactamente lo que debe. Es el punto de partida de todo el módulo: sin lista de materiales no hay orden de producción. Una lista de materiales (Bill of Materials o BOM) define que materias primas se necesitan para fabricar un producto, en que cantidades y desde que bodegas se consumiran, y también permite registrar los subproductos que se espera obtener durante el proceso de manufactura.
 
 ## Crear una lista de materiales
 
 Los pasos para crear una lista de materiales son los siguientes:
 
-1. Ir a **"Produccion"**.
-2. Seleccionar **"Listas de Materiales"**.
+1. Ir a **"Producción"**.
+2. Seleccionar **"Lista de Materiales"**.
 3. Seleccionar **"Nueva Lista de Materiales"**.
 
 <figure>
@@ -25,25 +25,23 @@ Los pasos para crear una lista de materiales son los siguientes:
 
 Le aparecera el formulario para crear una nueva lista de materiales. Los campos que debe llenar son los siguientes:
 
-a. **Item Manufacturable**: Seleccione el producto que se va a fabricar con esta lista de materiales. Puede buscarlo por nombre o codigo en la lista desplegable de items agrupados por categoria.
+a. **Item**: Seleccione el producto que se va a fabricar con esta lista de materiales. Puede buscarlo por nombre o código en la lista desplegable de items agrupados por categoría.
 
-b. **Bodega por Defecto para Producto Terminado**: Seleccione la bodega donde se recibira el producto terminado al cerrar una orden de produccion que utilice esta lista de materiales.
+b. **Tiempo de ejecución estimado en segundos**: Indique la duración estimada del proceso de fabricación para una unidad del producto.
 
-c. **Detalles (Materias Primas)**: Agregue las materias primas necesarias para fabricar el producto. Por cada materia prima debe especificar:
-   - **Item**: El item de inventario que se consumira como materia prima.
-   - **Cantidad**: La cantidad requerida del item para producir una unidad del producto terminado.
-   - **Descripcion**: Un texto libre para identificar o detallar la linea.
+c. **Tamaño de producción predeterminado**: Defina la cantidad predeterminada a producir cuando se crea una orden de producción a partir de esta lista de materiales.
 
-   Para agregar mas lineas de detalle, presione el boton **"+"**, **"+2"** o **"+5"** segun la cantidad de filas que desee agregar.
+d. **Bodega destino predeterminada**: Seleccione la bodega donde se recibira el producto terminado al cerrar una orden de producción que utilice esta lista de materiales.
 
-d. **Subproductos**: Si su proceso de manufactura genera subproductos, puede definirlos en esta seccion. Por cada subproducto debe especificar:
-   - **Item**: El item que se generara como subproducto.
-   - **Cantidad Esperada**: La cantidad que se espera obtener del subproducto por cada unidad de producto terminado.
-   - **Referencia**: Un texto libre para identificar el subproducto.
+e. **Requiere Maquina**: Active este cheque si la producción de esta lista de materiales requiere una máquina.
 
-   Al igual que con las materias primas, use los botones **"+"**, **"+2"** o **"+5"** para agregar filas de subproductos.
+f. **Permite Desensamblaje**: Active este cheque si se permite desensamblar el producto.
 
-El formulario incluye tambien los campos **Activo**, **Duracion Esperada en Segundos** (por unidad), **Tamano de Produccion por Defecto**, **Requiere Maquina** (con **Maquina por Defecto**, obligatoria cuando se activa), **Permite Desensamblaje** y **Descripcion**.
+g. **Maquina por Defecto**: Seleccione la máquina predeterminada para esta lista de materiales.
+
+h. **Descripción**: Un texto libre para detallar el proceso de fabricación.
+
+Las secciones de detalle y subproductos se describen a continuacion.
 
 <figure>
 
@@ -52,9 +50,29 @@ El formulario incluye tambien los campos **Activo**, **Duracion Esperada en Segu
 <figcaption><a href="https://app.zauru.com/production/bill_of_materials/new">{"https://app.zauru.com/production/bill_of_materials/new"}</a></figcaption>
 </figure>
 
-Cuando haya completado todos los campos, presione **"Crear Lista de Materiales"**.
+#### Detalles de la Lista de Materiales para 1 unidad
 
-Le aparecera un mensaje de exito notificandole que la lista de materiales fue creada exitosamente.
+Agregue las materias primas necesarias para fabricar el producto. Por cada materia prima debe especificar:
+
+- **Item**: El item de inventario que se consumirá como materia prima.
+- **Cantidad**: La cantidad requerida del item para producir una unidad del producto terminado.
+- **Descripción**: Un texto libre para identificar o detallar la línea.
+
+Para agregar mas líneas de detalle, presione el botón **"+"**, **"+2"** o **"+5"** segun la cantidad de filas que desee agregar.
+
+#### Posibles Subproductos
+
+Si su proceso de manufactura genera subproductos, puede definirlos en esta sección. Por cada subproducto debe especificar:
+
+- **Item**: El item que se generará como subproducto.
+- **Cantidad Esperada**: La cantidad que se espera obtener del subproducto por cada unidad de producto terminado.
+- **Referencia**: Un texto libre para identificar el subproducto.
+
+Al igual que con las materias primas, use los botones **"+"**, **"+2"** o **"+5"** para agregar filas de subproductos.
+
+Cuando haya completado todos los campos, presione **"Crear Listado de Materiales"**.
+
+Le aparecera un mensaje de éxito notificándole que la lista de materiales fue creada exitosamente.
 
 <figure>
 
@@ -69,10 +87,10 @@ Le aparecera un mensaje de exito notificandole que la lista de materiales fue cr
 
 Para editar una lista de materiales existente:
 
-1. Ir a **"Produccion"**.
-2. Seleccionar **"Listas de Materiales"**.
+1. Ir a **"Producción"**.
+2. Seleccionar **"Lista de Materiales"**.
 3. Seleccione la lista de materiales que desea editar de la lista.
-4. Presione el boton **"Editar"**.
+4. Presione el botón **"Editar"**.
 
 <figure>
 
@@ -81,32 +99,32 @@ Para editar una lista de materiales existente:
 <figcaption><a href="https://app.zauru.com/production/bill_of_materials/:id/edit">{"https://app.zauru.com/production/bill_of_materials/:id/edit"}</a></figcaption>
 </figure>
 
-Realice los cambios necesarios en los campos y lineas de detalle. Puede:
+Realice los cambios necesarios en los campos y líneas de detalle. Puede:
 - Modificar las cantidades de las materias primas existentes.
 - Agregar nuevas materias primas con los botones **"+"**, **"+2"** o **"+5"**.
-- Eliminar materias primas existentes marcando la casilla de eliminacion en la fila correspondiente.
+- Eliminar materias primas existentes marcando la casilla de eliminación en la fila correspondiente.
 - Agregar o modificar subproductos.
 
-Cuando termine, presione **"Actualizar Lista de Materiales"**.
+Cuando termine, presione **"Actualizar Listado de Materiales"**.
 
-Le aparecera un mensaje de exito notificandole que la lista de materiales fue actualizada.
+Le aparecera un mensaje de éxito notificándole que la lista de materiales fue actualizada.
 
 ## Eliminar una lista de materiales
 
-Solo puede eliminar una lista de materiales que no tenga ordenes de produccion ni ordenes de desensamblaje asociadas. Para eliminarla:
+Solo puede eliminar una lista de materiales que no tenga órdenes de producción ni órdenes de desensamblaje asociadas. Para eliminarla:
 
-1. Ir a **"Produccion"**.
-2. Seleccionar **"Listas de Materiales"**.
+1. Ir a **"Producción"**.
+2. Seleccionar **"Lista de Materiales"**.
 3. Seleccione la lista de materiales que desea eliminar.
-4. Presione el boton **"Eliminar"**.
+4. Presionar "Destruirlo".
 
-Confirme la eliminacion cuando se le solicite. Le aparecera un mensaje de exito confirmando la eliminacion.
+Confirme la eliminación cuando se le solicite. Le aparecera un mensaje de éxito confirmando la eliminación.
 
 ## Vista previa de la lista de materiales
 
-Mientras esta creando o editando una lista de materiales, puede presionar **"Refrescar"** para validar el formulario y volver a mostrarlo con los valores ingresados, sin guardar la lista. Esto es util para revisar que todas las cantidades y asignaciones sean correctas.
+Mientras esta creando o editando una lista de materiales, puede presionar **"Refrescar"** para validar el formulario y volver a mostrarlo con los valores ingresados, sin guardar la lista. Esto es útil para revisar que todas las cantidades y asignaciones sean correctas.
 
-Con sus listas de materiales creadas y revisadas, ya tiene la base de todo el flujo de manufactura. El siguiente paso natural es planificar ordenes de produccion que usen esas recetas, asignar un responsable y poner la corrida en marcha.
+Con sus listas de materiales creadas y revisadas, ya tiene la base de todo el flujo de manufactura. El siguiente paso natural es planificar órdenes de producción que usen esas recetas, asignar un responsable y poner la corrida en marcha.
 
 ## API (llamadas desde sistemas externos)
 
@@ -239,24 +257,24 @@ Los campos disponibles para crear una lista de materiales son:
 | --- | --- | --- |
 | `item_id` | entero | ID del item manufacturable que se va a fabricar. |
 | `default_agency_id` | entero | ID de la bodega donde se recibira el producto terminado. |
-| `description` | texto | Descripcion de la lista de materiales. |
-| `expected_duration_in_seconds` | entero | Duracion estimada del proceso de produccion en segundos. |
+| `description` | texto | Descripción de la lista de materiales. |
+| `expected_duration_in_seconds` | entero | Duración estimada del proceso de producción en segundos. |
 | `active` | booleano | Indica si la lista de materiales esta activa. |
 
 Para las materias primas (`bill_of_material_details_attributes`):
 
 | Campo | Tipo | Descripción |
 | --- | --- | --- |
-| `item_id` | entero | ID del item de inventario que se consumira como materia prima. |
+| `item_id` | entero | ID del item de inventario que se consumirá como materia prima. |
 | `quantity` | decimal | Cantidad requerida por unidad de producto terminado. |
-| `description` | texto | Descripcion del detalle. |
+| `description` | texto | Descripción del detalle. |
 | `_destroy` | booleano | Marcar como `true` para eliminar el detalle (solo al editar). |
 
 Para los subproductos (`bill_of_material_subproducts_attributes`):
 
 | Campo | Tipo | Descripción |
 | --- | --- | --- |
-| `item_id` | entero | ID del item que se generara como subproducto. |
+| `item_id` | entero | ID del item que se generará como subproducto. |
 | `expected_quantity` | decimal | Cantidad esperada por unidad de producto terminado. |
 | `reference` | texto | Referencia del subproducto. |
 | `_destroy` | booleano | Marcar como `true` para eliminar el subproducto (solo al editar). |
@@ -321,4 +339,4 @@ curl -v \
   https://app.zauru.com/production/bill_of_materials/1.json
 ```
 
-En caso de exito, retorna un codigo HTTP `204 No Content` (sin cuerpo).
+En caso de éxito, retorna un código HTTP `204 No Content` (sin cuerpo).

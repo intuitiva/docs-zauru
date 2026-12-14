@@ -1,6 +1,6 @@
 ---
-title: "Productos Vendidos en el Dia"
-sidebar_label: "Productos Vendidos en el Dia"
+title: "Items vendidos por día en agencia"
+sidebar_label: "Items vendidos por día en agencia"
 sidebar_position: 7
 ---
 
@@ -17,22 +17,22 @@ Para ingresar al reporte:
 
 1. Ir a "P.D.V.".
 2. Seleccionar "Reportes".
-3. Seleccionar "Productos Vendidos en el Dia".
+3. Seleccionar "Items vendidos por día en agencia".
 
-**Parametros**:
+**Parámetros**:
 
-- **Fecha**: seleccione el dia a consultar.
+- **Fecha**: seleccione el día a consultar.
 - **Vendedor**: filtro por vendedor.
-- **Incluir notas de credito**: active para descontar las notas de credito.
+- **Incluye notas de crédito**: active para descontar las notas de crédito.
 
-**Informacion mostrada**:
+**Información mostrada**:
 
 - Productos vendidos con cantidad total.
 - Paquetes (bundles) vendidos con cantidad total.
 - Precio promedio de venta por producto.
 - Total de venta por producto.
-- Gran total de ventas del dia.
+- Gran total de ventas del día.
 
-**Exportacion**: este reporte se puede exportar a formato XLS.
+**Exportación**: este reporte se puede exportar a formato XLS.
 
 Con esta vista, usted se lleva el día claro: qué se vendió, cuánto de cada cosa y cuánto dinero entró.

@@ -1,6 +1,6 @@
 ---
-title: "Reportes de Puntos de Venta"
-sidebar_label: "Reportes de Puntos de Venta"
+title: "Reportes del P.D.V."
+sidebar_label: "Reportes del P.D.V."
 sidebar_position: 0
 ---
 

@@ -10,7 +10,7 @@ Antes de registrar su primera orden de compra necesita tener al proveedor en el 
 
 Cada vez que empieza a comprarle a alguien nuevo, ese contacto se convierte en un proveedor en Zauru. Aquí aprenderá a crear y editar proveedores de bienes o servicios, y a mantener sus datos al día para ubicarlos fácilmente en cada compra.
 
-Para guardar sus cambios haga click sobre “Crear beneficiario” o "Actualizar beneficiario"
+Para guardar sus cambios haga click sobre “Crear Proveedor” o "Actualizar Proveedor"
 
 ## Características del Proveedor:
 
@@ -22,13 +22,13 @@ Un proveedor puede tener muchas características como por ejemplo si es un prove
     Referencia (Nombre común o sobrenombre), Ejemplo: (McDonald´s).
     Notas referente al proveedor.
     NIT (Numero de identificación de impuestos).
-    Excento, Pequeño o Gran contribuyente (Son registros opcionales)
+    "Exento", "Pequeño Contribuyente" o "Gran contribuyente" (opcional).
     Coloque la dirección.
-    Segunda línea para la dirección del beneficiario.
+    Dirección (Linea 2), segunda línea para la dirección del proveedor.
     Latitud.
     Longitud.
-    Segmento de Comunicación (Campos opcionales para guardar información información de la empresa).
-    Segmento de Contacto (Campos opcionales para guardar información información de contacto con el proveedor).
+    Comunicación (Campos opcionales para guardar información de la empresa).
+    Contactos (Campos opcionales para guardar información de contacto con el proveedor).
 
 ## Listar Proveedores:
 
@@ -45,9 +45,9 @@ Como norma general no recomendamos eliminar ningún proveedor debido a su histor
 
 Los pasos para crear un nuevo proveedor son los siguientes:
 
-1. Seleccionar "compras"
-2. Seleccionar "proveedores"
-3. Seleccionar "nuevo proveedor"
+1. Seleccionar "Compras"
+2. Seleccionar "Proveedores"
+3. Seleccionar "Nuevo Proveedor"
 
 <figure>
 
@@ -71,13 +71,13 @@ Le deberán aparecer las siguientes opciones para crear un nuevo proveedor:
 4. Referencia (Nombre común o sobrenombre), Ejemplo: (McDonald´s).
 5. Notas referente al proveedor.
 6. NIT (Numero de identificación de impuestos).
-7. Puede seleccionar una de esas opciones: Excento, Pequeño o Gran contribuyente (Son registros opcionales).
+7. Seleccionar "Exento", "Pequeño Contribuyente" o "Gran contribuyente" (opcional).
 8. Llenar la dirección del proveedor.
 9. Segunda línea para la dirección del proveedor.
 10. Latitud y Longitud, utilizando herramientas para encontrar esta información basándose en la ubicación o dirección de su proveedor, puede llenar la información para ubicarlos posteriormente de una forma más sencilla.
-11. Segmento de Comunicación (Campos opcionales para guardar información información de la empresa).
-12. Segmento de Contacto (Campos opcionales para guardar información información de contacto con el proveedor).
-13. Seleccionar "Crear beneficiario" para completar el proceso de crear el proveedor.
+11. Comunicación (Campos opcionales para guardar información de la empresa).
+12. Contactos (Campos opcionales para guardar información de contacto con el proveedor).
+13. Seleccionar "Crear Proveedor" para completar el proceso de crear el proveedor.
 
 Con el proveedor creado, ya puede seleccionarlo al momento de hacer sus órdenes de compra, y Zauru irá acumulando su historial de facturas pagadas y saldos pendientes para que lo consulte cuando quiera. Si un proveedor deja de trabajar con usted, no lo elimine: es preferible desactivarlo, así conserva todo su historial contable intacto.
 

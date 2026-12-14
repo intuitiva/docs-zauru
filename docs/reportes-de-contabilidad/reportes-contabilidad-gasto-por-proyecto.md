@@ -8,9 +8,9 @@ En muchas ocasiones conviene llevar control de un gasto en específico dentro de
 
 Para ingresar a este reporte es necesario seguir las siguientes instrucciones:
 
-1. Hacer click al Módulo de Contabilidad
-2. Ingresar a Reportes
-3. Seleccionar Gasto por Proyecto
+1. Ir a "Contabilidad".
+2. Seleccionar "Reportes".
+3. Seleccionar "Gasto por Proyecto".
 
 <figure>
 
@@ -20,7 +20,7 @@ Para ingresar a este reporte es necesario seguir las siguientes instrucciones:
 </figure>
 
 
-Una vez hayan ingresado al reporte, hay que seleccionar el proyecto y el nombre del gasto A continuación se ve enlistado todas las transacciones que se han realizado con el gasto seleccionado.
+Seleccionar "Proyecto" y "Gasto" para ver las transacciones de la cuenta de gasto seleccionada.
 
 <figure>
 

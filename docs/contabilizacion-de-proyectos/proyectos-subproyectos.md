@@ -12,7 +12,7 @@ Ya conoce cómo dividir sus proyectos en subproyectos. Al organizar cada fase po
 
 ## API (llamadas desde sistemas externos)
 
-Los subproyectos se manejan como categorias de etiquetas (grupos de proyectos), que pueden tener una categoria padre (`parent_tag_category_id`) para armar la jerarquia de subproyectos.
+En la API, los "Grupos de Proyectos" se representan como categorías de etiquetas. El campo `parent_tag_category_id` identifica la categoría padre en la jerarquía de subproyectos.
 
 ### Consultar listado de grupos de proyectos (subproyectos)
 ```bash

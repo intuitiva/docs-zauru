@@ -1,6 +1,6 @@
 ---
-title: "Mis Facturas (Vendedor Actual)"
-sidebar_label: "Mis Facturas (Vendedor Actual)"
+title: "Mis Facturas"
+sidebar_label: "Mis Facturas"
 sidebar_position: 12
 ---
 

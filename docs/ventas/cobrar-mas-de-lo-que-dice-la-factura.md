@@ -34,7 +34,7 @@ e. Si usted le emitió un recibo al cliente coloque el numero de recibo.
 
 f. Coloque la cantidad que el cliente pagó, en este ejemplo la factura esta por Q500 pero el cliente pago Q550.
 
-Por ultimo presione crear pago.
+Presionar "Crear pago".
 
 <figure>
 

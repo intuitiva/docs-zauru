@@ -1,6 +1,6 @@
 ---
-title: "Almacenamiento Consolidado de Facturas Electrónicas"
-sidebar_label: "Almacenamiento Consolidado de Facturas Electrónicas"
+title: "Formato Consolidado de Resguardo de Facturas"
+sidebar_label: "Formato Consolidado de Resguardo de Facturas"
 sidebar_position: 48
 ---
 
@@ -10,7 +10,7 @@ Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
-3. Seleccionar "Almacenamiento Consolidado de Facturas Electrónicas".
+3. Seleccionar "Formato Consolidado de Resguardo de Facturas".
 
 Con este consolidado puede verificar de un vistazo que las facturas electrónicas del período estén completas y tener respaldada su documentación tributaria sin buscar documento por documento.
 

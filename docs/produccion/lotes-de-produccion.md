@@ -1,17 +1,17 @@
 ---
-title: "Lotes de Produccion"
-sidebar_label: "Lotes de Produccion"
+title: "Lotes de Producción Abiertos"
+sidebar_label: "Lotes de Producción Abiertos"
 sidebar_position: 6
 ---
 
-Si una corrida de produccion involucra varias ordenes relacionadas — por ejemplo, el producto final y sus sub-ensamblajes — agruparlas en un lote le permite ver el avance de todo de un solo vistazo, en lugar de revisar orden por orden. Es especialmente util cuando fabrica productos compuestos o cuando quiere entregar a su equipo un panorama consolidado de una corrida grande. Los lotes de produccion permiten agrupar multiples ordenes de produccion relacionadas para monitorear su progreso de forma consolidada: un lote puede contener una orden raiz y sus ordenes hijas de sub-ensamblajes, o cualquier conjunto de ordenes que desee agrupar.
+Si una corrida de producción involucra varias órdenes relacionadas — por ejemplo, el producto final y sus sub-ensamblajes — agruparlas en un lote le permite ver el avance de todo de un solo vistazo, en lugar de revisar orden por orden. Es especialmente útil cuando fabrica productos compuestos o cuando quiere entregar a su equipo un panorama consolidado de una corrida grande. Los lotes de producción permiten agrupar múltiples órdenes de producción relacionadas para monitorear su progreso de forma consolidada: un lote puede contener una orden raíz y sus órdenes hijas de sub-ensamblajes, o cualquier conjunto de órdenes que desee agrupar.
 
-## Ver lotes de produccion abiertos
+## Ver lotes de producción abiertos
 
-Los pasos para ver los lotes de produccion abiertos son los siguientes:
+Los pasos para ver los lotes de producción abiertos son los siguientes:
 
-1. Ir a **"Produccion"**.
-2. Seleccionar **"Lotes de Produccion"**.
+1. Ir a **"Producción"**.
+2. Seleccionar **"Lotes de Producción Abiertos"**.
 
 <figure>
 
@@ -20,15 +20,15 @@ Los pasos para ver los lotes de produccion abiertos son los siguientes:
 <figcaption><a href="https://app.zauru.com/production/production_batches">{"https://app.zauru.com/production/production_batches"}</a></figcaption>
 </figure>
 
-En esta pantalla vera un listado de todos los lotes de produccion que se encuentran en estado abierto. Para cada lote se muestra el progreso segun la metrica configurada (tiempo, conteo parcial u ordenes completadas).
+En esta pantalla verá un listado de todos los lotes de producción que se encuentran en estado abierto. Para cada lote se muestra el progreso segun la métrica configurada (tiempo, conteo parcial u órdenes completadas).
 
-## Ver detalle de un lote de produccion
+## Ver detalle de un lote de producción
 
-Para ver la informacion completa de un lote:
+Para ver la información completa de un lote:
 
-1. Ir a **"Produccion"**.
-2. Seleccionar **"Lotes de Produccion"**.
-3. Seleccione el lote que desea consultar.
+1. Ir a **"Producción"**.
+2. Seleccionar **"Lotes de Producción Abiertos"**.
+3. Seleccionar el lote que desea consultar.
 
 <figure>
 
@@ -37,21 +37,21 @@ Para ver la informacion completa de un lote:
 <figcaption><a href="https://app.zauru.com/production/production_batches/:id">{"https://app.zauru.com/production/production_batches/:id"}</a></figcaption>
 </figure>
 
-En la vista de detalle podra ver:
-- La orden raiz del lote.
-- Todas las ordenes de produccion que pertenecen al lote.
+En la vista de detalle podrá ver:
+- La orden raíz del lote.
+- Todas las órdenes de producción que pertenecen al lote.
 - El progreso individual de cada orden.
 - El progreso consolidado del lote.
-- La metrica de progreso configurada.
+- La métrica de progreso configurada.
 
-## Mover ordenes entre lotes
+## Mover órdenes entre lotes
 
-Para reagrupar ordenes de produccion entre lotes abiertos:
+Para reagrupar órdenes de producción entre lotes abiertos:
 
-1. Ir a **"Produccion"**.
-2. Seleccionar **"Lotes de Produccion"**.
-3. Seleccione el lote que contiene la orden que desea mover.
-4. En la orden deseada, seleccione **"Mover a Lote"** y elija el lote de destino de la lista de lotes abiertos disponibles.
+1. Ir a **"Producción"**.
+2. Seleccionar **"Lotes de Producción Abiertos"**.
+3. Seleccionar el lote que contiene la orden que desea mover.
+4. En la orden deseada, seleccionar **"Mover al Lote"** y elegir el lote de destino de la lista de lotes abiertos disponibles.
 
 <figure>
 
@@ -62,18 +62,18 @@ Para reagrupar ordenes de produccion entre lotes abiertos:
 <figcaption><a href="https://app.zauru.com/production/production_batches/:id">{"https://app.zauru.com/production/production_batches/:id"}</a></figcaption>
 </figure>
 
-Tambien puede remover una orden de su lote actual sin asignarla a otro lote.
+También puede remover una orden de su lote actual sin asignarla a otro lote.
 
-Le aparecera un mensaje de exito notificandole que la orden fue movida exitosamente.
+Le aparecera un mensaje de éxito notificándole que la orden fue movida exitosamente.
 
-## Anular un lote de produccion
+## Anular un lote de producción
 
-Solo puede anular un lote de produccion que este en estado abierto y cuyas ordenes esten todas en estado planificada. Para anular un lote:
+Solo puede anular un lote de producción que este en estado abierto y cuyas órdenes esten todas en estado planificada. Para anular un lote:
 
-1. Ir a **"Produccion"**.
-2. Seleccionar **"Lotes de Produccion"**.
-3. Seleccione el lote que desea anular.
-4. Presione el boton **"Anular"**.
+1. Ir a **"Producción"**.
+2. Seleccionar **"Lotes de Producción Abiertos"**.
+3. Seleccionar el lote que desea anular.
+4. Presionar el botón **"Anular"**.
 
 <figure>
 
@@ -84,25 +84,25 @@ Solo puede anular un lote de produccion que este en estado abierto y cuyas orden
 <figcaption><a href="https://app.zauru.com/production/production_batches/:id">{"https://app.zauru.com/production/production_batches/:id"}</a></figcaption>
 </figure>
 
-Al anular el lote, todas las ordenes de produccion que contiene tambien seran anuladas y sus movimientos de inventario revertidos.
+Al anular el lote, todas las órdenes de producción que contiene también seran anuladas y sus movimientos de inventario revertidos.
 
-Le aparecera un mensaje de exito confirmando que el lote y sus ordenes fueron anulados.
+Le aparecera un mensaje de éxito confirmando que el lote y sus órdenes fueron anulados.
 
 ## Ver lotes anulados
 
 Para consultar lotes que han sido anulados:
 
-1. Ir a **"Produccion"**.
-2. Seleccionar **"Lotes de Produccion"**.
-3. Presione el boton **"Lotes de Produccion Anulados"** para abrir la lista de lotes anulados.
+1. Ir a **"Producción"**.
+2. Seleccionar **"Lotes de Producción Abiertos"**.
+3. Presionar el botón **"Lotes de Producción Anulados"** para abrir la lista de lotes anulados.
 
-En esta vista podra ver todos los lotes que fueron anulados, incluyendo informacion sobre quien los anulo y cuando.
+En esta vista podrá ver todos los lotes que fueron anulados, incluyendo información sobre quien los anulo y cuando.
 
-Cuando todas las ordenes de un lote se completan, el lote se cierra automaticamente y pasa a la seccion de lotes cerrados, donde podra revisar el resultado final de la corrida cuando lo necesite.
+Cuando todas las órdenes de un lote se completan, el lote se cierra automáticamente y pasa a la sección de lotes cerrados, donde podrá revisar el resultado final de la corrida cuando lo necesite.
 
 ## API (llamadas desde sistemas externos)
 
-### Listar lotes de produccion abiertos
+### Listar lotes de producción abiertos
 
 ```bash
 curl -v \
@@ -121,9 +121,9 @@ Esto devolverá un JSON similar a este:
 ]
 ```
 
-### Ver un lote de produccion
+### Ver un lote de producción
 
-Devuelve el lote con su orden raiz y todas las ordenes de produccion que lo componen, junto con el progreso individual y consolidado.
+Devuelve el lote con su orden raíz y todas las órdenes de producción que lo componen, junto con el progreso individual y consolidado.
 
 ```bash
 curl -v \

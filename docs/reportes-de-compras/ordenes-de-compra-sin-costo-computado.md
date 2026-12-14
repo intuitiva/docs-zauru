@@ -1,6 +1,6 @@
 ---
-title: "Ordenes de Compra Sin Costo Computado"
-sidebar_label: "Ordenes de Compra Sin Costo Computado"
+title: "Órdenes de compra sin costo computado"
+sidebar_label: "Órdenes de compra sin costo computado"
 sidebar_position: 24
 ---
 
@@ -10,6 +10,6 @@ Para ingresar al reporte:
 
 1. Ir a "Compras".
 2. Seleccionar "Reportes".
-3. Seleccionar "Ordenes de Compra sin Costo Computado".
+3. Seleccionar "Órdenes de compra sin costo computado".
 
 Con esta lista sabrá exactamente qué órdenes debe revisar para completar los costos y mantener su inventario correctamente valorado.

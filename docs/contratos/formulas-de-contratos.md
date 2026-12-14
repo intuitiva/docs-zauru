@@ -21,7 +21,7 @@ Estas fórmulas ya vienen listas y cubren el caso más común: calcular el capit
 
    **Ejemplo:** un préstamo de Q10,000 a 12 meses con un interés mensual del 1% produce una cuota nivelada de Q888.49.
 
-3. **Diferencia de saldos de capital entre períodos (capital a pagar)**: Calcula cuánto capital —no intereses— conforma una cuota específica de la cuota nivelada. Usa la cuota actual y todos los parámetros de la cuota nivelada. **Ejemplo:** en el préstamo anterior, la primera cuota incluye Q788.49 de capital.
+3. **Diferencia de saldos de capital entre periodos (capital a pagar)**: Calcula cuánto capital —no intereses— conforma una cuota específica de la cuota nivelada. Usa la cuota actual y todos los parámetros de la cuota nivelada. **Ejemplo:** en el préstamo anterior, la primera cuota incluye Q788.49 de capital.
 
 4. **Diferencia de cuota nivelada y capital a pagar (intereses)**: Calcula cuánto interés conforma una cuota específica. **Ejemplo:** en la primera cuota del préstamo anterior, el interés es de Q100.00.
 
@@ -33,7 +33,7 @@ Las fórmulas se agrupan según dónde se aplican:
 
 1. **Detalles del Contrato (contract_details)**: Calculan el precio unitario de los items y bundles del contrato.
 2. **Entradas Extra (extra_entries)**: Calculan los montos de las entradas adicionales del término de pago.
-3. **Splits Extra (extra_splits)**: Calculan los montos de los desgloses contables adicionales.
+3. **Extra Splits (extra_splits)**: Calculan los montos de los desgloses contables adicionales.
 4. **Moras (arrears)**: Calculan los montos de mora.
 
 > **Nota:** Las transacciones asociadas a los documentos generados solo aplican cuando el contrato genera FACTURAS. No aplican para órdenes de venta, casos ni órdenes de compra.

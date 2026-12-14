@@ -1,6 +1,6 @@
 ---
-title: "Órdenes Diarias por Punto de Venta"
-sidebar_label: "Órdenes Diarias por Punto de Venta"
+title: "Ordenes Diarias"
+sidebar_label: "Ordenes Diarias"
 sidebar_position: 44
 ---
 
@@ -10,7 +10,7 @@ Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
-3. Seleccionar "Órdenes Diarias por Punto de Venta".
+3. Seleccionar "Ordenes Diarias".
 4. Seleccionar el punto de venta.
 5. Seleccionar la fecha a consultar.
 

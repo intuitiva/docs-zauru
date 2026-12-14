@@ -1,6 +1,6 @@
 ---
-title: "Tipos de cargos"
-sidebar_label: "Tipos de cargos"
+title: "Tipos de Cargos"
+sidebar_label: "Tipos de Cargos"
 sidebar_position: 2
 ---
 
@@ -8,7 +8,7 @@ Cada vez que importa mercadería, sobre ella viajan gastos extra: fletes, seguro
 
 Para configurar los tipos de cargos:
 
-1. Ir a “compras”.
+1. Ir a "Compras".
 2. Seleccionar el icono de configuraciones.
 
 <figure>
@@ -22,8 +22,8 @@ Para configurar los tipos de cargos:
 
 Para crear un nuevo tipo de cargo debe:
 
-1. Seleccionar la pestaña de Tipos de Cargos en las Configuraciones de Compras.
-2. Seleccionar “Nuevo Tipo de Cargo”.
+1. Seleccionar la pestaña "Tipos de Cargos".
+2. Seleccionar "Nuevo Tipo de Cargo".
 
 <figure>
 
@@ -35,9 +35,9 @@ Para crear un nuevo tipo de cargo debe:
 A continuación le aparecerán las opciones para crear un nuevo tipo de cargo, las opciones son las siguientes:
 
 1. Coloque el nombre del tipo de cargo.
-2. Seleccione hacia que cuenta se registrara el cargo, recomendamos que se seleccione Inventario de Mercadería, porque al momento de vender su producto, Zauru genera una transacción automática desde Inventario de Mercadería al Costo de Venta por el monto total del Costo de su producto.
-3. Para que este cargo sea incluido en el costo de su producto seleccione “Sí” en Incluido en el costo (viene seleccionado “Sí” de forma predeterminada).
-4. Para guardar los cambios presione “Crear tipo de cargo”.
+2. Seleccione hacia que cuenta se registrará el cargo, recomendamos que se seleccione Inventario de Mercadería, porque al momento de vender su producto, Zauru genera una transacción automática desde Inventario de Mercadería al Costo de Venta por el monto total del Costo de su producto.
+3. Seleccionar "Si" en "Incluir en el Costo" para sumar el cargo al costo del producto. Es la opción predeterminada.
+4. Presionar "Crear tipo de cargo" para guardar los cambios.
 
 <figure>
 
@@ -46,7 +46,7 @@ A continuación le aparecerán las opciones para crear un nuevo tipo de cargo, l
 <figcaption><a href="https://app.zauru.com/purchases/settings/charge_types/new">{"https://app.zauru.com/purchases/settings/charge_types/new"}</a></figcaption>
 </figure>
 
-Le deberá aparecer un mensaje de éxito en la pantalla notificando que se creo el tipo de cargo exitosamente.
+Le deberá aparecer un mensaje de éxito en la pantalla notificando que se creó el tipo de cargo exitosamente.
 
 <figure>
 
@@ -134,7 +134,7 @@ curl -v \
   https://app.zauru.com/purchases/settings/charge_types/1.json
 ```
 
-En caso de exito, retorna un codigo HTTP `204 No Content` (sin cuerpo).
+En caso de éxito, retorna un código HTTP `204 No Content` (sin cuerpo).
 
 ### Eliminar un tipo de cargo
 ```bash
@@ -147,4 +147,4 @@ curl -v \
   https://app.zauru.com/purchases/settings/charge_types/1.json
 ```
 
-En caso de exito, retorna un codigo HTTP `204 No Content` (sin cuerpo).
+En caso de éxito, retorna un código HTTP `204 No Content` (sin cuerpo).

@@ -12,26 +12,26 @@ Zauru soporta la importación de los siguientes tipos de documentos:
 
 | Tipo de documento | `file_type` en el API | Qué permite cargar |
 | --- | --- | --- |
-| Crear Ítems con Precios | `items_with_prices` | [Ítems nuevos](items.md) y, opcionalmente, su precio sugerido. |
-| Actualizar Ítems | `items_update` | Ítems existentes y, opcionalmente, un nuevo precio sugerido. |
-| Crear Beneficiarios | `payees_create` | [Clientes y proveedores](beneficiarios.md#importar-beneficiarios) nuevos. |
-| Actualizar Beneficiarios | `payees_update` | Clientes y proveedores existentes. |
-| Reemplazar Movimientos | `replace_movements` | Movimientos de un [envío existente](../inventarios/envios/reemplazar-items-de-un-envio.md). |
-| Reemplazar Detalles de Órdenes de Compra | `replace_purchase_order_details` | [Detalles de una orden de compra existente](../compras/ordenes-de-compra/crear-ordenes-de-compra.md#reemplazar-detalles-de-una-orden-desde-un-archivo). |
-| Crear Empleados | `employees` | [Empleados](empleados.md#importar-empleados) nuevos. |
-| Crear Agencias | `agencies` | La plantilla no incluye la dirección que exige una agencia física. Para crearla, use el [formulario de Agencias](agencias.md). |
-| Crear Contratos de Trabajo | `work_contracts` | [Contratos](../nominas/contratos-de-trabajo.md#importar-contratos-de-trabajo) para empleados existentes. |
-| Crear Empleados y Contratos de Trabajo | `employee_work_contracs` | Empleados nuevos junto con sus contratos. |
-| Crear Gastos | `expenses` | [Gastos](../compras/ordenes-de-compra/crear-ordenes-de-compra.md#importar-gastos) con sus detalles de órdenes de compra y cuentas contables. |
+| Crear items con precio | `items_with_prices` | [Ítems nuevos](items.md) y, opcionalmente, su precio sugerido. |
+| Actualizar items | `items_update` | Ítems existentes y, opcionalmente, un nuevo precio sugerido. |
+| Crear beneficiarios | `payees_create` | [Clientes y proveedores](beneficiarios.md#importar-beneficiarios) nuevos. |
+| Actualizar beneficiarios | `payees_update` | Clientes y proveedores existentes. |
+| Reemplazar items de un envío | `replace_movements` | Movimientos de un [envío existente](../inventarios/envios/reemplazar-items-de-un-envio.md). |
+| Reemplazar items de una orden de compra | `replace_purchase_order_details` | [Detalles de una orden de compra existente](../compras/ordenes-de-compra/crear-ordenes-de-compra.md#reemplazar-detalles-de-una-orden-desde-un-archivo). |
+| Crear empleados | `employees` | [Empleados](empleados.md#importar-empleados) nuevos. |
+| Crear agencias | `agencies` | La plantilla no incluye la dirección que exige una agencia física. Para crearla, use el [formulario de Agencias](agencias.md). |
+| Crear contratos de trabajo | `work_contracts` | [Contratos](../nominas/contratos-de-trabajo.md#importar-contratos-de-trabajo) para empleados existentes. |
+| Crear empleados y contratos de trabajo | `employee_work_contracs` | Empleados nuevos junto con sus contratos. |
+| Crear gastos | `expenses` | [Gastos](../compras/ordenes-de-compra/crear-ordenes-de-compra.md#importar-gastos) con sus detalles de órdenes de compra y cuentas contables. |
 | Crear Incidentes | `incidents` | [Incidentes de nómina](../nominas/incidentes.md#importación-masiva-de-incidentes) para empleados existentes. |
 | Crear Paquetes con Precios | `bundles_with_prices` | [Paquetes nuevos](../inventarios/inventarios-paquetes.md), su composición y, opcionalmente, su precio sugerido. |
 | Actualizar Paquetes | `bundles_update` | Datos de paquetes existentes, con opción de reemplazar la composición o agregar un precio sugerido. |
 
 ### Ítems, precios sugeridos y existencias
 
-Para cargar un catálogo nuevo, elija **Crear Ítems con Precios**. Cada fila puede incluir los datos del ítem y de su precio. Por ejemplo, mapee «Código», «Nombre», «Precio» y «Moneda del precio» a `code`, `name`, `price_amount` y `price_currency_code`, respectivamente. Si los ítems ya existen y solo quiere cargar precios, elija **Actualizar Ítems** y use su código, ZID o código de barras para identificarlos. Consulte [Precios sugeridos](../ventas/precios-sugeridos.md#importar-precios-desde-excel) para los campos de precios de ítems y paquetes.
+Para cargar un catálogo nuevo, elija **Crear items con precio**. Cada fila puede incluir los datos del ítem y de su precio. Por ejemplo, mapee «Código», «Nombre», «Precio» y «Moneda del precio» a `code`, `name`, `price_amount` y `price_currency_code`, respectivamente. Si los ítems ya existen y solo quiere cargar precios, elija **Actualizar items** y use su código, ZID o código de barras para identificarlos. Consulte [Precios sugeridos](../ventas/precios-sugeridos.md#importar-precios-desde-excel) para los campos de precios de ítems y paquetes.
 
-Para cargar también las cantidades de inventario, importe primero los ítems y sus precios. Luego use [Subir existencias iniciales](../inventarios/inventarios-existencia.md) para cargar las cantidades por agencia. Los tipos de ítems de **Importaciones de Datos** no incluyen columnas de existencias.
+Para cargar también las cantidades de inventario, importe primero los ítems y sus precios. Luego use [Subir existencias iniciales](../inventarios/inventarios-existencia.md) para cargar las cantidades por agencia. Los tipos de ítems de "Importaciones de Datos" no incluyen columnas de existencias.
 
 Las [cuentas y partidas contables](../contabilidad/importaciones.md), las [facturas no pagadas](../ventas/importar-facturas-no-pagadas.md) y los [costos iniciales](../compras/preparacion-subir-costos-iniciales.md) también tienen formularios de importación propios.
 

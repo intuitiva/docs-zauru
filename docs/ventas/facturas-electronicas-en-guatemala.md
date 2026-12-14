@@ -7,31 +7,31 @@ sidebar_position: 8
 ¿Va a empezar a emitir factura electrónica en Guatemala y no sabe por dónde comenzar? Aquí encontrará el contexto y el proceso completo: qué son FACE y FEL, qué necesita preparar con la SAT y con su certificador, y cuáles son los pasos para dejar su empresa facturando electrónicamente. Este documento le sirve cuando está por implementar la facturación FEL o cuando necesita entender las piezas que Zauru requiere para conectarse.
 
 ## Historia de FACE
-A partir del 2007 en Guatemala se empezó a implementar la factura electrónica FACE, este esquema involucraba a obligatoriamente a terceros (generadores de facturas electrónicas - __GFACE__) a ser intermediarios entre la Superintendencia de Administración Tributaria __SAT__ y el contribuyente emisor de facturas.
+A partir del 2007 en Guatemala se empezó a implementar la factura electrónica FACE. Este esquema involucraba obligatoriamente a terceros (generadores de facturas electrónicas - __GFACE__) para que actuaran como intermediarios entre la Superintendencia de Administración Tributaria __SAT__ y el contribuyente emisor de facturas.
 
-Este esquema FACE arrastraba muchas restricciones/condiciones que se utilizaban en el esquema viejo de facturas emitidas manualmente, entre eso un número de resolución y correlativo (serie) de facturas que era proporcionado por la SAT y que el GFACE utilizaba para generar o aprobar números de factura válidos. Cada Serie de facturas debía ir asociado a una sucursal que también era autorizada por la SAT. Además, el GFACE definía el esquema que los emisores tenían que utilizar, y el de todos los GFACEs eran distintos, haciendo el desarrollo de la integración mucho más dificil. En resumen, solo digitalizaron el esquema anterior y obligaron a los GFACE a utilizar tecnología relativamente obsoleta (SOAP).
+Este esquema FACE arrastraba muchas restricciones y condiciones que se utilizaban en el esquema viejo de facturas emitidas manualmente, entre ellas un número de resolución y correlativo (serie) de facturas que era proporcionado por la SAT y que el GFACE utilizaba para generar o aprobar números de factura válidos. Cada serie de facturas debía ir asociada a una sucursal que también era autorizada por la SAT. Además, cada GFACE definía el esquema que los emisores tenían que utilizar, y los esquemas de todos los GFACEs eran distintos, lo que hacía mucho más difícil el desarrollo de la integración. En resumen, solo digitalizaron el esquema anterior y obligaron a los GFACE a utilizar tecnología relativamente obsoleta (SOAP).
 
-La SAT podía conectarse a los GFACE para obtener información de los contribuyentes, o sea, la SAT no recibía esta información y solo utilizaba a los GFACEs a ser su base de datos. Algunos dicen que hay GFACEs donde la SAT nunca se pudo conectar... ¯\_(ツ)_/¯
+La SAT podía conectarse a los GFACE para obtener información de los contribuyentes; es decir, la SAT no recibía esta información directamente y utilizaba a los GFACE como su base de datos.
 
 A partir del 2019, la SAT ya no está aprobando solicitudes de emisores de facturas electrónicas con el esquema FACE.
 
 ## Historia de FEL
-A partir del 2018, se hicieron muchos cambios en las legislaciones y se implementó el esquema FEL (Factura Electrónica En Linea) lo cual corrigió muchos de los errores y aperturó un poco más las limitantes de tecnología que se habían impuesto con FACE.
+A partir del 2018, se hicieron muchos cambios en las legislaciones y se implementó el esquema FEL (Factura Electrónica en Línea), lo cual corrigió muchos de los errores y redujo las limitaciones tecnológicas que se habían impuesto con FACE.
 
-Ahora los GFACEs son opcionales, uno puede generar sus facturas electrónicas directamente desde el portal de la SAT. Y los GFACEs están obligados en enviar en menos de 48 horas los documentos tributarios electrónicos (__DTE__) que recibieron de los Emisores de Facturas Electrónicas por lo que este esquema es "casi" en Línea.
+Ahora los GFACEs son opcionales: una persona puede generar sus facturas electrónicas directamente desde el portal de la SAT. Además, los GFACEs están obligados a enviar, en menos de 48 horas, los documentos tributarios electrónicos (__DTE__) que recibieron de los Emisores de Facturas Electrónicas, por lo que este esquema es "casi" en línea.
 
 Ahora la SAT tiene un portal donde se pueden corroborar la existencia y los detalles de los DTEs [Verificador público de DTE](https://portal.sat.gob.gt/portal/verificador-publico-de-dte/).
 
-La integración entre Emisores de Factura Electrónica y los GFACEs ahora es más estandarizada, ya que todos exigen el mismo XML que es el que se le envía a la SAT. Todavía hay varios métodos de comunicación entre el Emisor de Factura Electrónica y el GFACE (SOAP, REST + Headers, REST + oAuth, etc.) pero el contenido es el mismo.
+La integración entre Emisores de Factura Electrónica y los GFACEs ahora es más estandarizada, ya que todos exigen el mismo XML que se envía a la SAT. Todavía hay varios métodos de comunicación entre el Emisor de Factura Electrónica y el GFACE (SOAP, REST + Headers, REST + oAuth, etc.), pero el contenido es el mismo.
 
 ## Configuración de Zauru para la integración con algún GFACE FEL
 
 Las partes más importantes para configurar un servicio FEL son los siguientes:
 
-### Firma Electrónica del Emisor emitido por la SAT
-Este es un archivo *.pfx* que adentro contiene un certificado con su llave privada que está protegido por una contraseña que también se asigna al generar este certificado en la SAT.
+### Firma Electrónica del Emisor emitida por la SAT
+Este es un archivo *.pfx* que contiene un certificado con su llave privada, protegido por una contraseña asignada al generar el certificado en la SAT.
 
-Con este archivo se firma cada documento tributario electrónico que la SAT verifica su autenticidad ya que la misma SAT generó ese certificado.
+Con este archivo se firma cada documento tributario electrónico, cuya autenticidad verifica la SAT, ya que ese certificado lo generó la SAT.
 
 <figure>
 
@@ -40,8 +40,8 @@ Con este archivo se firma cada documento tributario electrónico que la SAT veri
 <figcaption><a href="https://app.zauru.com/sales/settings/sales_settings/new">{"https://app.zauru.com/sales/settings/sales_settings/new"}</a></figcaption>
 </figure>
 
-### Credenciales para comunicarse al GFACE
-Estas credenciales usualmente son un usuario y contraseña (a veces se refieren al mismo como un APIKEY). Estas credenciales le van a permitir a Zauru enviarle documentos al GFACE para que los procese y nos responda.
+### Credenciales para comunicarse con el GFACE
+Estas credenciales usualmente son un usuario y una contraseña (a veces se refieren a la misma como un APIKEY). Estas credenciales le permitirán a Zauru enviar documentos al GFACE para que los procese y responda.
 
 <figure>
 
@@ -58,7 +58,7 @@ Este es el documento que se le va a enviar al cliente, ya sea una factura, una f
 
 ## Proceso típico para configurar la factura electrónica
 
-1. Solicitar a SAT que uno pueda ser emisor de factura electrónica en linea FEL
+1. Solicitar a la SAT que una persona pueda ser emisor de factura electrónica en línea (FEL).
 2. Acreditar al GFACE como el certificador que se utilizará para la factura electrónica en línea FEL
 3. Generar el certificado de la firma electrónica en la SAT (recordar la contraseña)
 4. Enviarle el certificado y la contraseña del certificado de firma electrónica al GFACE y a Zauru
@@ -66,7 +66,7 @@ Este es el documento que se le va a enviar al cliente, ya sea una factura, una f
 6. Enviar las credenciales del GFACE a Zauru
 7. Enviar la representación gráfica PDF de los documentos tributarios electrónicos a emitir al GFACE (para su verificación) y a Zauru para su implementación.
 8. Revisar las pruebas generadas por Zauru en el portal del GFACE y los PDFs generados
-9. Aprobar implementión del GFACE y de Intuitiva.
+9. Aprobar la implementación del GFACE y de Intuitiva.
 
 Siguiendo esta lista de principio a fin, su empresa queda autorizada y facturando electrónicamente con Zauru. Una vez en producción, cada factura que emita saldrá firmada, certificada y con su representación gráfica lista para entregarle al cliente, ya sea impresa o por correo.
 

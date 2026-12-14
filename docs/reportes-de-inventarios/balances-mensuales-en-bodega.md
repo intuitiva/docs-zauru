@@ -1,16 +1,16 @@
 ---
-title: "Balances Mensuales en Bodega"
-sidebar_label: "Balances Mensuales en Bodega"
+title: "Balance mensuales en bodega"
+sidebar_label: "Balance mensuales en bodega"
 sidebar_position: 1
 ---
 
 En muchas ocasiones, las empresas tienen bodegas para almacenar los productos que después venderán. Esto quiere decir que el movimiento en la bodega es constante: cada compra representa un ingreso y cada venta, una salida. Para una empresa es importante mantener el control de esos movimientos.
 
-Para ingresar al Balance Mensual en Bodega es necesario seguir los siguientes pasos:
+Para ingresar al "Balance mensuales en bodega" es necesario seguir los siguientes pasos:
 
-- Hacer click en inventarios
-- Seleccionar Reportes
-- Hacer click en Balances en Bodega
+- Hacer click en "Inventarios".
+- Seleccionar "Reportes".
+- Seleccionar "Balance mensuales en bodega".
 
 <figure>
 
@@ -19,7 +19,7 @@ Para ingresar al Balance Mensual en Bodega es necesario seguir los siguientes pa
 <figcaption><a href="https://app.zauru.com/inventories/reports">{"https://app.zauru.com/inventories/reports"}</a></figcaption>
 </figure>
 
-Una vez se haya ingresado, se tiene que seleccionar la que se quiere observar, el mes y el año. Después aparecerá enlistado los productos que ingresaron en ese mes. También se observará los productos que salieron de bodegas y por último el total de producto que se encuentra en la bodega.
+Una vez se haya ingresado, seleccionar la bodega que se quiere observar, el tipo de inventario, el mes y el año. Después aparecerá enlistado el total de producto que se encuentra en la bodega.
 
 <figure>
 
@@ -32,12 +32,13 @@ El reporte muestra el balance de inventario mensual: saldo inicial, ingresos, eg
 
 **Filtros**:
 
-- **Mes y año**: periodo a consultar.
-- **Bodega**: bodega especifica o todas.
-- **Tipo de stock**: stock disponible (available) o stock fisico (available + outgoing). Con el stock disponible, los egresos incluyen los egresos no entregados.
+- **Mes**: mes a consultar.
+- **Año**: año a consultar.
+- **Bodega**: bodega específica o todas.
+- **Tipo de Inventario**: "Disponibles" o "Físicas". Con "Disponibles", los egresos incluyen los egresos no entregados.
 
-**Columnas**: codigo, producto, categoria, unidad de volumen, saldo inicial, ingresos, egresos, saldo final.
+**Columnas**: Código, Item, Categoría del Item, Volumen Unitario, Balance Inicial, Entrada, Salida, Balance Final.
 
-**Exportacion**: disponible en formato XLS.
+**Exportación**: disponible en formato XLS.
 
 Al revisarlo mes a mes, podrá comparar el movimiento de sus bodegas y conciliar con calma el inventario contra lo que realmente tiene almacenado.

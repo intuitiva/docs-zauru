@@ -87,7 +87,7 @@ Para ver el historial de versiones de un formulario:
 
 Aparecerá un listado con todas las versiones del formulario, mostrando el número de versión, la fecha de creación y el usuario que la creó. Desde esta pantalla usted puede:
 
-- **Restaurar una versión:** Haga click en "Hacer versión actual" para crear una nueva versión basada en la versión seleccionada, restaurando efectivamente esa configuración.
+- **Restaurar una versión:** Haga click en "Volverla en la versión actual" para crear una nueva versión basada en la versión seleccionada, restaurando efectivamente esa configuración.
 
 ### Duplicar un Formulario
 

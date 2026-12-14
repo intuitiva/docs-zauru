@@ -1,6 +1,6 @@
 ---
-title: "Libro de Salarios entre Fechas"
-sidebar_label: "Libro de Salarios entre Fechas"
+title: "Libro de salarios entre fechas"
+sidebar_label: "Libro de salarios entre fechas"
 sidebar_position: 20
 ---
 
@@ -8,9 +8,9 @@ Cuando un empleado pide ver el desglose completo de todo lo que ha ganado y todo
 
 Para ingresar al reporte:
 
-1. Ir a **"Nominas"**.
+1. Ir a "Planillas".
 2. Seleccionar **"Reportes"**.
-3. Seleccionar **"Libro de Salarios entre Fechas"**.
+3. Seleccionar **"Libro de salarios entre fechas"**.
 
 <figure>
 
@@ -19,11 +19,11 @@ Para ingresar al reporte:
 <figcaption><a href="https://app.zauru.com/payroll/reports/wage_ledger_between_dates">{"https://app.zauru.com/payroll/reports/wage_ledger_between_dates"}</a></figcaption>
 </figure>
 
-**Parametros**:
+**Parámetros**:
 
-- Empleado.
-- Rango de fechas.
+- "Empleado".
+- "Fecha de inicio" y "Fecha de Fin": período del reporte.
 
-**Opcion de exportacion**: descarga en Excel (XLS).
+**Opción de exportación**: descarga en Excel (XLS).
 
 Con la exportación a Excel puede guardarlo como respaldo o entregarlo directamente al empleado o a su contador.

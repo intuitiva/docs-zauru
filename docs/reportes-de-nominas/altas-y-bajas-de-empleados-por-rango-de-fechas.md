@@ -8,15 +8,15 @@ sidebar_position: 22
 
 Para ingresar al reporte:
 
-1. Ir a **"Nominas"**.
+1. Ir a "Planillas".
 2. Seleccionar **"Reportes"**.
 3. Seleccionar **"Altas y Bajas de Empleados por Rango de Fechas"**.
 
-**Parametros**:
+**Parámetros**:
 
-- Rango de fechas.
+- "Fecha de inicio" y "Fecha de Fin": período del reporte.
 
-**Opcion de exportacion**: descarga en Excel (XLS).
+**Opción de exportación**: descarga en Excel (XLS).
 
 Con esta lista a la vista puede responder de inmediato cualquier consulta sobre el movimiento de personal y detectar a tiempo las vacantes que necesitan cubrirse.
 

@@ -72,7 +72,7 @@ q. En este campo puede colocar el nombre del barrio o colonia de la agencia.
 
 r. Si su entidad utiliza servicios de facturación electrónica, puede especificar el nombre del servicio de almacenamiento externo para esta agencia.
 
-Para guardar los cambios presione “Crear Agencia”.
+Para guardar los cambios presione "Crear agencia".
 
 <figure>
 
@@ -109,8 +109,8 @@ Zauru le permite llevar control de todas sus agencias organizándolas por Catego
 
 1. Ir a “Configuraciones”.
 2. Ir a la opción de "Agencias".
-3. Seleccionar “Categoría de Agencias”.
-4. Seleccionar “Nueva categoría de Agencia”.
+3. Seleccionar “Categoría de agencias”.
+4. Seleccionar “Nueva categoría de agencia”.
 
 <figure>
 

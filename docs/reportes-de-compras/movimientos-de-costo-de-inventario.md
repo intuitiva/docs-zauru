@@ -1,6 +1,6 @@
 ---
-title: "Movimientos de Costo de Inventario"
-sidebar_label: "Movimientos de Costo de Inventario"
+title: "Movimientos en costo de inventario"
+sidebar_label: "Movimientos en costo de inventario"
 sidebar_position: 5
 ---
 
@@ -10,7 +10,7 @@ Para ingresar al reporte:
 
 1. Ir a "Compras".
 2. Seleccionar "Reportes".
-3. Seleccionar "Movimientos de Costo de Inventario".
-4. Seleccionar el rango de fechas y el tipo de existencias (disponibles o físicas).
+3. Seleccionar "Movimientos en costo de inventario".
+4. Seleccionar el rango de fechas y el "Tipo de Inventario" (disponibles o físicas).
 
 Con este reporte podrá revisar el historial de movimientos de sus productos y confirmar que los saldos finales cuadren con lo que tiene registrado.

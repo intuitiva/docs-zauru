@@ -11,7 +11,7 @@ Los pasos para ver las reservaciones son:
 1. Ir a "Inventarios".
 2. Seleccionar "Reservaciones".
 
-La tabla muestra una fila por reservación con las columnas "ID", "Reservación #", "Referencia", "Necesita Transporte", "Entrega Estimada", "Origen", "Destino", "Tipo" e "Items". Los filtros de alcance, rango de fechas y etiquetas se describen en [Envíos](/inventarios/envios/).
+La tabla muestra una fila por reservación con las columnas "ID", "Reservación #", "Referencia", "Necesita Transporte", "Entrega Estimada", "Origen", "Destino", "Tipo" e "Items". Los filtros de alcance, rango de fechas y proyectos se describen en [Envíos](/inventarios/envios/).
 
 ## Crear una reservación
 
@@ -41,7 +41,7 @@ Los campos del formulario son:
 - **Destino**: bodega hacia donde van los productos.
 - **Carga**: lista de items con su cantidad. Presionar "+" para agregar una fila, "+2" para dos filas o "+5" para cinco filas; también hay botones "+10" y "+20".
 - **Imagen**: foto del envío.
-- **Etiquetas**: etiquetas para categorizar y filtrar el envío.
+- **Proyectos**: permite clasificar el envío y filtrarlo en las consultas.
 - **Memo**: notas internas.
 
 Presionar "Crear envío" para guardar la reservación.
@@ -90,14 +90,14 @@ Mientras el envío esté en estado de Reservación puede editarlo. Una vez despa
 3. Buscar la reservación que desea editar.
 4. Seleccionar "Editar".
 
-Podrá modificar la referencia, fechas, transportista, items, cantidades, etiquetas, imagen y notas.
+Podrá modificar la referencia, fechas, transportista, items, cantidades, proyectos, imagen y notas.
 
 ## Imprimir una reservación
 
 1. Ir a "Inventarios".
 2. Seleccionar "Reservaciones".
 3. Buscar la reservación que desea imprimir.
-4. Seleccionar "Imprimir".
+4. Seleccionar "Imprimir como" con la plantilla que se desea usar.
 
 El documento incluye referencia, fechas, productos, cantidades y bodegas origen y destino.
 

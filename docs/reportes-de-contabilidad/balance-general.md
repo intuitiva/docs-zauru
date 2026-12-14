@@ -6,13 +6,13 @@ sidebar_position: 1
 
 Cuando el banco o su contador le piden saber cómo está la empresa en una fecha concreta, el balance general es la respuesta. Representa la situación financiera de su empresa en un momento determinado, con una descripción general de los activos, pasivos y capital contable.
 
-Los pasos para ver el balance general son:
+Los pasos para ver el balance general son los siguientes:
 
-1. Ir a “Contabilidad.
-2. Seleccionar “Reportes”.
-3. Seleccionar “Balance General”.
+1. Ir a "Contabilidad".
+2. Seleccionar "Reportes".
+3. Seleccionar "Balance General".
 
-Acá puede ver ver su balance general global o puede seleccionar los detalles por mes.
+Acá puede ver su balance general global o puede seleccionar los detalles por mes.
 
 <figure>
 
@@ -27,10 +27,10 @@ El reporte presenta:
 - Pasivos (corrientes y no corrientes)
 - Capital o Patrimonio
 
-**Parametros**:
+**Parámetros**:
 
 - **Fecha de inicio** (mes y año): primer mes del balance.
-- **Cantidad de meses**: meses que se muestran a partir de ese mes (permite ver la evolucion mensual).
+- **Meses**: meses que se muestran a partir de ese mes (permite ver la evolución mensual).
 
 **Reportes relacionados**:
 

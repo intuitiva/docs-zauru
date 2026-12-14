@@ -1,6 +1,6 @@
 ---
-title: "Pagos Pendientes de Clientes a una Fecha"
-sidebar_label: "Pagos Pendientes de Clientes a una Fecha"
+title: "Clientes con pagos pendientes en fecha"
+sidebar_label: "Clientes con pagos pendientes en fecha"
 sidebar_position: 54
 ---
 
@@ -17,7 +17,7 @@ Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
-3. Seleccionar "Pagos Pendientes de Clientes a una Fecha".
+3. Seleccionar "Clientes con pagos pendientes en fecha".
 4. Seleccionar la fecha de referencia.
 
 Con esa fotografía histórica podrá medir el progreso de su gestión de cobro y presentar cifras exactas de cualquier fecha.

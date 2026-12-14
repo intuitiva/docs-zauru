@@ -1,6 +1,6 @@
 ---
-title: "Tipos de destajo"
-sidebar_label: "Tipos de destajo"
+title: "Tipos de Destajo"
+sidebar_label: "Tipos de Destajo"
 sidebar_position: 1
 ---
 
@@ -8,12 +8,12 @@ Si sus empleados ganan por quintal cortado, caja armada o tarea sembrada, cada u
 
 Para gestionar tipos de destajo:
 
-1. Ir a **"Nominas"**.
-2. En **"Settings"**, seleccionar **"Tipos de destajo"**.
+1. Ir a "Planillas".
+2. En **"Configuraciones"**, seleccionar **"Tipos de Destajo"**.
 
 ## Crear un tipo de destajo
 
-1. Hacer clic en **"Nuevo"**.
+1. Hacer clic en **"Nuevo Tipo de Destajo"**.
 2. Completar los campos:
 
 <figure>
@@ -23,27 +23,27 @@ Para gestionar tipos de destajo:
 <figcaption><a href="https://app.zauru.com/payroll/settings/piecework_types/new">{"https://app.zauru.com/payroll/settings/piecework_types/new"}</a></figcaption>
 </figure>
 
-- **Activo**: marcar para que este disponible.
+- **¿Activa?**: marcar para que este disponible.
+- **Categoría de Tipo de Destajo**: agrupación para organización y reportes.
 - **Código**: código del tipo de destajo (obligatorio).
 - **Nombre**: nombre del tipo de destajo (ej. "Corte de cafe", "Siembra", "Limpieza de terreno").
+- **Unidad de Medida**: unidad en que se mide el trabajo (ej. "quintal", "tarea", "hectarea", "unidad").
+- **Extraordinario**: si se marca, el destajo se considera como pago de horas extra.
 - **Valor**: pago por unidad de trabajo realizada.
-- **Unidad de medida**: unidad en que se mide el trabajo (ej. "quintal", "tarea", "hectarea", "unidad").
+- **Incluye Bono**: si se marca, el valor del destajo ya incluye la bonificación mensual.
+- **Forzar toda la semana con bono si hubieran otros destajos con bono la misma semana**: si se marca, fuerza el cálculo de bonificación para empleados que completan la semana laboral completa con destajos.
 - **Descripción**: texto libre para detallar la tarea.
-- **Cuenta contable**: cuenta de gasto asociada al destajo.
-- **Grupo de tipo de destajo**: agrupacion para organizacion y reportes.
-- **Incluye bonificacion**: si se marca, el valor del destajo ya incluye la bonificacion mensual.
-- **Forzar bonificacion de semana completa**: si se marca, fuerza el calculo de bonificacion para empleados que completan la semana laboral completa con destajos.
-- **Es hora extra**: si se marca, el destajo se considera como pago de horas extra.
+- **Cuenta**: cuenta de gasto asociada al destajo.
 
-3. Hacer clic en **"Crear tipo de destajo"**.
+3. Hacer clic en **"Crear Tipo de Destajo"**.
 
 ## Exportar tipos de destajo
 
-En el listado de tipos de destajo, hacer clic en **"Exportar"** para descargar un archivo Excel con todos los tipos de destajo configurados.
+En el listado de tipos de destajo, hacer clic en **"Exportar a Excel"** para descargar un archivo Excel con todos los tipos de destajo configurados.
 
 ## Editar y borrar tipos de destajo
 
-Desde el detalle del tipo de destajo, usar los botones **"Editar"** y **"Borrar"**.
+Desde el detalle del tipo de destajo, usar los botones **"Editar"** y **"Destruirlo"**.
 
 Con los tipos de destajo listos, ya puede registrar el trabajo diario de cada empleado y el sistema calculará el valor automáticamente. Si su listado empieza a crecer, los grupos de tipos de destajo le ayudarán a mantenerlo ordenado.
 

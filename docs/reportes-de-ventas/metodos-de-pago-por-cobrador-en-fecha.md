@@ -1,6 +1,6 @@
 ---
-title: "Métodos de Pago por Cobrador en Fecha"
-sidebar_label: "Métodos de Pago por Cobrador en Fecha"
+title: "Metodos de pago por cobrador en fecha"
+sidebar_label: "Metodos de pago por cobrador en fecha"
 sidebar_position: 64
 ---
 
@@ -10,12 +10,12 @@ Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
-3. Seleccionar "Métodos de Pago por Cobrador en Fecha".
+3. Seleccionar "Metodos de pago por cobrador en fecha".
 4. Seleccionar el rango de fechas.
 
 <figure>
 
-![Reporte Métodos de Pago por Cobrador en Fecha mostrando filtros de fecha y tabla de resultados.](/img/reportes-de-ventas/metodos-de-pago-por-cobrador-en-fecha-1.png)
+![Reporte de métodos de pago por cobrador en fecha mostrando filtros de fecha y tabla de resultados.](/img/reportes-de-ventas/metodos-de-pago-por-cobrador-en-fecha-1.png)
 
 <figcaption><a href="https://app.zauru.com/sales/reports/payment_methods_by_charger_in_date">{"https://app.zauru.com/sales/reports/payment_methods_by_charger_in_date"}</a></figcaption>
 </figure>

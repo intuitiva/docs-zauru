@@ -26,8 +26,8 @@ El sistema __va a cambiar__ el URL para redirigirlos a nuestro autorizador de oA
 
 Podemos accesar desde nuestra computadora, nuestro teléfono móvil o tablet a un solo clic desde cualquier parte del mundo.
 
-- Colocamos nuestro usuario:    __usuario@zauru.com__
-- Colocamos nuestra contraseña:	__******__
+- Colocamos en "Correo Electrónico":    __usuario@zauru.com__
+- Colocamos en "Contraseña":	__******__
 
 ## Ingresar al CRM
 

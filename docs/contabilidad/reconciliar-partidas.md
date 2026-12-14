@@ -31,15 +31,15 @@ Le apareceran los detalles de la cuenta, siga los siguientes pasos para reconcil
 <figcaption><a href="https://app.zauru.com/accounting/accounts/:id">{"https://app.zauru.com/accounting/accounts/:id"}</a></figcaption>
 </figure>
 
-Le apareceran todas las transacciones que estan asociadas con la cuenta. En este ejemplo, salen las transacciones que pasaron por cuentas por pagar. Se puede ver una transaccion que genero una deuda o un "Pago" y una transaccion que disminuyo la cuenta por pagar o un "Deposito". En el ejemplo se muestra el ingreso de la factura por servicio y luego una transaccion del pago de la factura.
+Le apareceran todas las transacciones que estan asociadas con la cuenta. En este ejemplo, salen las transacciones que pasaron por cuentas por pagar. Se puede ver una transaccion que genero una deuda o un "Pago" y una transaccion que disminuyo la cuenta por pagar o un "Depósito". En el ejemplo se muestra el ingreso de la factura por servicio y luego una transaccion del pago de la factura.
 
 **Importante**: La primera transaccion que selecciono (desde la vista de la cuenta) ya viene preseleccionada. Las demas transacciones se muestran en orden cronologico inverso para que pueda seleccionar cual o cuales la compensan.
 
 A continuacion vamos a reconciliar las transacciones que estan asociadas. Los pasos para hacerlo son los siguientes:
 
 1. Marque la transaccion(es) que desea reconciliar con la transaccion que selecciono anteriormente.
-2. Verifique los totales de Debito y Credito. Para que la reconciliacion sea valida, los montos deben coincidir.
-3. Click sobre "Crear reconciliacion".
+2. Verifique los totales de Pago y Depósito. Para que la reconciliacion sea valida, los montos deben coincidir.
+3. Click sobre "Crear reconciliación".
 
 <figure>
 
@@ -72,7 +72,7 @@ Si necesita deshacer una reconciliacion:
 
 1. Vaya al detalle de la cuenta.
 2. Haga clic en el numero de reconciliacion.
-3. En el detalle de la reconciliacion, haga clic en "Eliminar" (Destroy).
+3. En el detalle de la reconciliacion, haga clic en "Destruirlo" (Destroy).
 
 Esto desvinculara las transacciones sin eliminar las transacciones en si, dejandolas disponibles para ser reconciliadas nuevamente.
 

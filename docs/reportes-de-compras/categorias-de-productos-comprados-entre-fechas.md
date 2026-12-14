@@ -1,6 +1,6 @@
 ---
-title: "Categorias de Productos Comprados entre Fechas"
-sidebar_label: "Categorias de Productos Comprados entre Fechas"
+title: "Categorías de items Comprados Entre Fechas"
+sidebar_label: "Categorías de items Comprados Entre Fechas"
 sidebar_position: 12
 ---
 
@@ -10,7 +10,7 @@ Para ingresar al reporte:
 
 1. Ir a "Compras".
 2. Seleccionar "Reportes".
-3. Seleccionar "Categorias de Productos Comprados entre Fechas".
+3. Seleccionar "Categorías de items Comprados Entre Fechas".
 4. Seleccionar la fecha de inicio y la cantidad de días.
 
 Con esta vista podrá identificar qué categorías consumen más presupuesto y planear sus próximas compras con datos claros.

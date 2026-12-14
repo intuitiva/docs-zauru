@@ -54,7 +54,7 @@ Luego se configura la parametrización:
 Solo hay 2 cosas que seleccionar:
 
 1. __Documentos:__ Cantidad de cuotas *individuales* (no consolidadas) a generar.
-2. __En la fecha esperada:__ Si está marcado, genera la cuota con la fecha que correspondía. Ejemplo: hoy 28 de agosto quiere adelantar una factura que se generaría el 1 de septiembre (4 días después). Si está marcado, la genera con fecha 1 de septiembre; si no, con fecha 28 de agosto.
+2. __en la fecha esperada (OnExpectedDate):__ Si está marcado, genera la cuota con la fecha que correspondía. Ejemplo: hoy 28 de agosto quiere adelantar una factura que se generaría el 1 de septiembre (4 días después). Si está marcado, la genera con fecha 1 de septiembre; si no, con fecha 28 de agosto.
 
 Arriba se muestra una tabla con las próximas cuotas a generar: fechas, items, cuentas contables (para contratos de orden de compra), totales por cuota y acumulados. La fila marcada indica cuántas cuotas se generan: la cantidad de documentos se toma de la fila seleccionada.
 
@@ -116,10 +116,10 @@ Los contratos cerrados se pueden reabrir desde [Contratos Cerrados](https://docs
 
 ## Estado del Contrato (Contract Status)
 
-En el detalle del contrato activo, el botón "Estado del Contrato" muestra una vista detallada con:
+En el detalle del contrato activo, el botón "Estado del contrato" muestra una vista detallada con:
 
 - **Información general**: Periodicidad, Fecha de Inicio y Cuota Actual. Si el contrato no es indefinido, también muestra Total de Cuotas, Tasa de Interés, Monto Total y Anticipo.
-- **Tabla de cuotas**: Una fila por cuota con el número, la fecha esperada, el monto y el estado del documento generado (o "No Generado").
+- **Tabla de cuotas**: Una fila por cuota con el número, la fecha esperada, el monto y el estado del documento generado (o "No generado").
 - **Enviar por correo**: Permite enviar el estado del contrato al beneficiario o a uno mismo por correo.
 
 <figure>
@@ -154,7 +154,7 @@ Similar al anterior, pero muestra solo las cuotas aún no generadas. Útil para 
 
 ## Moras Actuales (Current Arrears)
 
-En el detalle, si el contrato tiene moras activas, el botón "Moras Actuales" muestra:
+En el detalle, si el contrato tiene moras activas, el botón "Moras actuales" muestra:
 
 - **Configuración de moras**: Si son detalladas, días para iniciar, periodicidad, monto o fórmula, tasa de interés.
 - **Selector de fecha**: Para calcular las moras a una fecha específica.
@@ -231,10 +231,10 @@ Para asociar un documento, entre al detalle del contrato e ingrese al tipo de do
 
 En el detalle se muestran los documentos asociados en secciones separadas:
 
-- **Entradas Asociadas**: Transacciones contables vinculadas.
+- **Transacciones Asociadas**: Transacciones contables vinculadas.
 - **Envíos Asociados**: Envíos con su estado y agencias de origen/destino.
 - **Facturas Asociadas**: Facturas adicionales (no generadas automáticamente) vinculadas.
-- **Órdenes de Compra Asociadas**: Órdenes de compra vinculadas.
+- **Ordenes de Compra Asociadas**: Órdenes de compra vinculadas.
 - **Casos Asociados**: Casos de soporte vinculados.
 
 Con esto, su contrato activo queda completo: Zauru genera cada cuota en su fecha y usted tiene a la mano el estado, las moras, los documentos y la impresión. El día a día se reduce a revisar que las cuotas salgan bien y, al terminar el servicio, decidir si cierra o deja corriendo el contrato.

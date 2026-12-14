@@ -1,17 +1,17 @@
 ---
-title: "Ordenes de Trabajo"
-sidebar_label: "Ordenes de Trabajo"
+title: "Ordenes de Trabajo Abiertas"
+sidebar_label: "OT abiertas"
 sidebar_position: 8
 ---
 
-Si en su operacion hay consumos internos que no siguen una corrida formal de manufactura — materiales para mantenimiento, repuestos para un equipo o insumos que se entregan a un area — la orden de trabajo es la forma correcta de registrarlos para que el inventario y la contabilidad queden al dia. Es el registro que usa cuando algo sale de bodega hacia un uso interno. Las ordenes de trabajo permiten registrar consumos internos de inventario; pueden contener items individuales o paquetes (bundles), y soportan el manejo de lotes y numeros de serie.
+Si en su operación hay consumos internos que no siguen una corrida formal de manufactura — materiales para mantenimiento, repuestos para un equipo o insumos que se entregan a un área — la orden de trabajo es la forma correcta de registrarlos para que el inventario y la contabilidad queden al dia. Es el registro que usa cuando algo sale de bodega hacia un usó interno. Las órdenes de trabajo permiten registrar consumos internos de inventario; pueden contener items individuales o paquetes (bundles), y soportan el manejo de lotes y numeros de serie.
 
 ## Crear una orden de trabajo
 
 Los pasos para crear una orden de trabajo son los siguientes:
 
-1. Ir a **"Produccion"**.
-2. Seleccionar **"Ordenes de Trabajo"**.
+1. Ir a **"Producción"**.
+2. Seleccionar "OT abiertas".
 3. Seleccionar **"Nueva Orden de Trabajo"**.
 
 <figure>
@@ -21,37 +21,37 @@ Los pasos para crear una orden de trabajo son los siguientes:
 <figcaption><a href="https://app.zauru.com/production/open_work_orders">{"https://app.zauru.com/production/open_work_orders"}</a></figcaption>
 </figure>
 
-Le aparecera el formulario para crear una nueva orden de trabajo. Los campos que debe llenar son los siguientes:
+Le aparecerá el formulario para crear una nueva orden de trabajo. Los campos que debe llenar son los siguientes:
 
-a. **Numero de Orden**: Numero que identifica la orden de trabajo. Se propone automaticamente si la entidad tiene configurada la numeracion automatica; puede cambiarlo.
+a. **Número de Orden**: Número que identifica la orden de trabajo. Se propone automáticamente si la entidad tiene configurada la numeración automática; puede cambiarlo.
 
-b. **Orden / Factura**: Si la orden de trabajo esta relacionada con una factura de venta, seleccionela aqui. Este campo solo aparece cuando la configuracion de produccion habilita documentos asignables; si la orden se crea desde una factura, la agencia se toma automaticamente de esa factura.
+b. **Orden / Factura**: Si la orden de trabajo está relacionada con una factura de venta, seleccionela aquí. Este campo solo aparece cuando la configuración de producción habilita documentos asignables; si la orden se crea desde una factura, la agencia se toma automáticamente de esa factura.
 
-c. **Bodega de Origen**: Seleccione la bodega fisica desde donde se tomaran los materiales. Solo se muestran bodegas fisicas activas. El boton **"Refrescar"** que acompana al campo vuelve a cargar las existencias disponibles para esa bodega.
+c. **Bodega de Origen**: Seleccione la bodega física desde donde se tomaran los materiales. Solo se muestran bodegas físicas activas. El botón **"Refrescar"** que acompana al campo vuelve a cargar las existencias disponibles para esa bodega.
 
 d. **Responsable**: Seleccione el empleado responsable de la orden de trabajo.
 
-e. **Etiqueta**: Asigne una etiqueta (tag) para categorizar la orden de trabajo y facilitar su busqueda y generacion de reportes.
+e. **Etiqueta**: Asigne una etiqueta (tag) para categorizar la orden de trabajo y facilitar su busqueda y generación de reportes.
 
 f. **Fecha de Orden**: Coloque la fecha en que se crea la orden de trabajo. Por defecto se asigna la fecha actual.
 
-g. **Requiere Entrega**: Active este cheque si la orden de trabajo requiere una entrega formal de los materiales (genera un envio de inventario).
+g. **Requiere Entrega**: Active este cheque si la orden de trabajo requiere una entrega formal de los materiales (genera un envío de inventario).
 
 h. **Referencia**: Coloque una breve referencia para identificar la orden de trabajo.
 
-i. **Detalles**: Agregue los items o paquetes que conforman la orden de trabajo. Por cada linea de detalle debe especificar:
-   - **Item o Paquete**: Seleccione el item de inventario que se consumira o el paquete. Si el codigo del item comienza con "b" seguido de un numero (ej. "b42"), el sistema lo interpretara como un paquete (bundle).
-   - **Centro de Costos**: Puede asignar un centro de costos a la linea. La columna solo se muestra cuando la entidad tiene centros de costos activos.
-   - **Lote**: Si el item es perecedero, seleccione el lote especifico del cual se tomara (se muestran las cantidades disponibles y por ingresar).
-   - **Numero de Serie**: Si el item es identificable, seleccione el numero de serie especifico.
-   - **Cantidad**: La cantidad requerida del item o paquete. En items identificables la cantidad queda fija en 1 por linea.
-   - **Referencia**: Una referencia libre para la linea.
+i. **Detalles**: Agregue los items o paquetes que conforman la orden de trabajo. Por cada línea de detalle debe especificar:
+   - **Item o Paquete**: Seleccione el item de inventario que se consumirá o el paquete. Si el código del item comienza con "b" seguido de un número (ej. "b42"), el sistema lo interpretará como un paquete (bundle).
+   - **Centro de Costos**: Puede asignar un centro de costos a la línea. La columna solo se muestra cuando la entidad tiene centros de costos activos.
+   - **Lote**: Si el item es perecedero, seleccione el lote específico del cual se tomará (se muestran las cantidades disponibles y por ingresar).
+   - **Número de Serie**: Si el item es identificable, seleccione el número de serie específico.
+   - **Cantidad**: La cantidad requerida del item o paquete. En items identificables la cantidad queda fija en 1 por línea.
+   - **Referencia**: Una referencia libre para la línea.
 
-   Para agregar mas lineas de detalle, presione el boton **"+"**, **"+2"** o **"+5"** segun la cantidad de filas que desee agregar.
+   Para agregar más líneas de detalle, presione el botón **"+"**, **"+2"** o **"+5"** según la cantidad de filas que desee agregar.
 
-   Si desea utilizar un paquete y necesita visualizar o editar sus componentes, utilice la funcion **"Explotar"** que expande el paquete en sus componentes individuales.
+   Si desea utilizar un paquete y necesita visualizar o editar sus componentes, utilice la función **"Explotar"** que expande el paquete en sus componentes individuales.
 
-j. **Memo**: En la seccion **"Informacion Adicional"** puede agregar una nota interna sobre la orden de trabajo.
+j. **Memo**: En la sección **"Información Adicional"** puede agregar una nota interna sobre la orden de trabajo.
 
 <figure>
 
@@ -62,7 +62,7 @@ j. **Memo**: En la seccion **"Informacion Adicional"** puede agregar una nota in
 
 Cuando haya completado todos los campos, presione **"Crear Orden de Trabajo"**.
 
-Le aparecera un mensaje de exito notificandole que la orden de trabajo fue creada exitosamente. La orden quedara en estado abierta.
+Le aparecerá un mensaje de éxito notificándole que la orden de trabajo fue creada exitosamente. La orden quedará en estado abierta.
 
 <figure>
 
@@ -78,8 +78,8 @@ Le aparecera un mensaje de exito notificandole que la orden de trabajo fue cread
 Al crear o editar una orden de trabajo, si el paquete tiene componentes con existencia en la bodega de origen, aparece un recuadro **"Paquete"** al pie de la tabla de detalles. Para expandirlo:
 
 1. En el recuadro al pie de la tabla de detalles, seleccione el paquete en el campo **"Paquete"**.
-2. Indique la **"Cantidad"** de paquetes y, si lo desea, una **"Referencia"** para las lineas generadas.
-3. Presione el boton **"Explotar"**.
+2. Indique la **"Cantidad"** de paquetes y, si lo desea, una **"Referencia"** para las líneas generadas.
+3. Presione el botón **"Explotar"**.
 
 <figure>
 
@@ -90,16 +90,16 @@ Al crear o editar una orden de trabajo, si el paquete tiene componentes con exis
 <figcaption><a href="https://app.zauru.com/production/open_work_orders/new">{"https://app.zauru.com/production/open_work_orders/new"}</a></figcaption>
 </figure>
 
-El sistema reemplaza el paquete por una linea por cada componente, con la cantidad multiplicada por la cantidad de paquetes indicada. Los items identificables (con numero de serie) se agregan como lineas de cantidad 1, una por unidad; los demas se agregan como una sola linea con la cantidad total. Despues de explotar el paquete puede asignar el lote o el numero de serie en cada linea.
+El sistema reemplaza el paquete por una línea por cada componente, con la cantidad multiplicada por la cantidad de paquetes indicada. Los items identificables (con número de serie) se agregan como líneas de cantidad 1, una por unidad; los demás se agregan como una sola línea con la cantidad total. Después de explotar el paquete puede asignar el lote o el número de serie en cada línea.
 
 ## Editar una orden de trabajo
 
 Para editar una orden de trabajo abierta:
 
-1. Ir a **"Produccion"**.
-2. Seleccionar **"Ordenes de Trabajo"**.
+1. Ir a **"Producción"**.
+2. Seleccionar "OT abiertas".
 3. Seleccione la orden que desea editar.
-4. Presione el boton **"Editar"**.
+4. Presione el botón **"Editar"**.
 
 <figure>
 
@@ -108,7 +108,7 @@ Para editar una orden de trabajo abierta:
 <figcaption><a href="https://app.zauru.com/production/open_work_orders/:id/edit">{"https://app.zauru.com/production/open_work_orders/:id/edit"}</a></figcaption>
 </figure>
 
-Puede modificar los campos de la orden y las lineas de detalle. Para refrescar las cantidades disponibles de inventario sin guardar, utilice el boton **"Refrescar"**.
+Puede modificar los campos de la orden y las líneas de detalle. Para refrescar las cantidades disponibles de inventario sin guardar, utilice el botón **"Refrescar"**.
 
 Cuando termine, presione **"Actualizar Orden de Trabajo"**.
 
@@ -116,10 +116,10 @@ Cuando termine, presione **"Actualizar Orden de Trabajo"**.
 
 Cuando el material ya fue consumido y quiere dejar el inventario y la contabilidad al dia, llega el momento de cerrar. El cierre de una orden de trabajo genera los movimientos de inventario y asientos contables correspondientes:
 
-1. Ir a **"Produccion"**.
-2. Seleccionar **"Ordenes de Trabajo"**.
+1. Ir a **"Producción"**.
+2. Seleccionar "OT abiertas".
 3. Seleccione la orden que desea cerrar.
-4. Presione el boton **"Cerrar"**.
+4. Presione el botón **"Cerrar"**.
 
 <figure>
 
@@ -128,20 +128,20 @@ Cuando el material ya fue consumido y quiere dejar el inventario y la contabilid
 <figcaption><a href="https://app.zauru.com/production/open_work_orders/:id">{"https://app.zauru.com/production/open_work_orders/:id"}</a></figcaption>
 </figure>
 
-Le aparecera el formulario de cierre donde debera confirmar o ajustar la cantidad entregada de cada linea de detalle:
+Le aparecerá el formulario de cierre donde deberá confirmar o ajustar la cantidad entregada de cada línea de detalle:
 
-a. **Cantidad Entregada**: Verifique y ajuste la cantidad de cada item que efectivamente se entrego. Por defecto se sugiere la cantidad requerida, o la cantidad que realmente salio de bodega si el envio ya fue entregado desde Inventario.
+a. **Cantidad Entregada**: Verifique y ajuste la cantidad de cada item que efectivamente se entrego. Por defecto se sugiere la cantidad requerida, o la cantidad que realmente salió de bodega si el envío ya fue entregado desde Inventario.
 
-El costo unitario de cada linea no se captura en este formulario: el sistema lo calcula automaticamente con el costo promedio del item o sus costos computados.
+El costo unitario de cada línea no se captura en este formulario: el sistema lo calcula automáticamente con el costo promedio del item o sus costos computados.
 
-Al presionar **"Cerrar Orden de Trabajo"**, el sistema realizara las siguientes operaciones:
+Al presionar **"Cerrar Orden de Trabajo"**, el sistema realizará las siguientes operaciones:
 
 - Generara los movimientos de inventario de salida para los items consumidos.
-- Si la orden tiene asignado un lote de destino, numero de serie de destino o agencia de destino (y no tiene factura asignada), ajustara los costos promedio de esos elementos.
-- Creara los asientos contables debitando la cuenta de destino de costos de ordenes de trabajo y acreditando las cuentas de inventario correspondientes.
+- Si la orden tiene asignado un lote de destino, número de serie de destino o agencia de destino (y no tiene factura asignada), ajustará los costos promedio de esos elementos.
+- Creará los asientos contables debitando la cuenta de destino de costos de órdenes de trabajo y acreditando las cuentas de inventario correspondientes.
 - Calculara los costos computados para la orden.
 
-Le aparecera un mensaje de exito notificandole que la orden de trabajo fue cerrada exitosamente.
+Le aparecerá un mensaje de éxito notificándole que la orden de trabajo fue cerrada exitosamente.
 
 <figure>
 
@@ -156,31 +156,31 @@ Le aparecera un mensaje de exito notificandole que la orden de trabajo fue cerra
 
 Para anular una orden de trabajo abierta:
 
-1. Ir a **"Produccion"**.
-2. Seleccionar **"Ordenes de Trabajo"**.
+1. Ir a **"Producción"**.
+2. Seleccionar "OT abiertas".
 3. Seleccione la orden que desea anular.
-4. Presione el boton **"Anular"**.
+4. Presione el botón **"Anular"**.
 
-La orden sera marcada como anulada y se anulara la reserva de inventario asociada, siempre que el envio de la orden no haya salido de bodega: si el envio esta en transito o ya fue entregado, la orden no se puede anular.
+La orden será marcada como anulada y se anulará la reserva de inventario asociada, siempre que el envío de la orden no haya salido de bodega: si el envío esta en transito o ya fue entregado, la orden no se puede anular.
 
 ## Busqueda y filtrado
 
-Las ordenes de trabajo pueden filtrarse por multiples criterios:
-- Etiqueta (tag) y su jerarquia completa (ej. "Departamento > Area > Proceso").
-- Numero de orden, referencia o ZID.
+Las órdenes de trabajo pueden filtrarse por múltiples criterios:
+- Etiqueta (tag) y su jerarquia completa (ej. "Departamento > Área > Proceso").
+- Número de orden, referencia o ZID.
 - Nombre de agencia de origen o destino.
 - Nombre del responsable.
-- Numero de factura asignada o numero de orden de venta.
+- Número de factura asignada o número de orden de venta.
 - Lote de destino (nombre de item o nombre de lote).
-- Numero de serie de destino (nombre de serial, ID o nombre de item).
+- Número de serie de destino (nombre de serial, ID o nombre de item).
 
-Puede utilizar la barra de busqueda en la parte superior de la lista para encontrar ordenes rapidamente.
+Puede utilizar la barra de busqueda en la parte superior de la lista para encontrar órdenes rapidamente.
 
-Una vez cerrada, la orden pasara a la seccion de ordenes de trabajo cerradas, donde podra consultarla, imprimirla o reabrirla si descubre que falto registrar algo. Si la etiqueto, los reportes consolidados por etiqueta le mostraran todos estos consumos agrupados.
+Una vez cerrada, la orden pasará a la sección de órdenes de trabajo cerradas, donde podrá consultarla, imprimirla o reabrirla si descubre que faltó registrar algo. Si la etiquetó, los reportes consolidados por etiqueta le mostrarán todos estos consumos agrupados.
 
 ## API (llamadas desde sistemas externos)
 
-### Obtener listado de ordenes de trabajo abiertas
+### Obtener listado de órdenes de trabajo abiertas
 ```bash
 curl -v \
   -H "Accept: application/json" \
@@ -359,9 +359,9 @@ curl -v \
   https://app.zauru.com/production/open_work_orders/1.json
 ```
 
-En caso de exito, retorna un codigo HTTP `204 No Content` (sin cuerpo).
+En caso de éxito, retorna un código HTTP `204 No Content` (sin cuerpo).
 
-### Obtener listado de ordenes de trabajo abiertas en formato DataTables
+### Obtener listado de órdenes de trabajo abiertas en formato DataTables
 
 Endpoint optimizado para la libreria DataTables con paginacion, ordenamiento y busqueda.
 
@@ -416,7 +416,7 @@ Esto devolverá un JSON similar a este:
 }
 ```
 
-### Obtener listado de ordenes de trabajo anuladas en formato DataTables
+### Obtener listado de órdenes de trabajo anuladas en formato DataTables
 
 ```bash
 curl -v \

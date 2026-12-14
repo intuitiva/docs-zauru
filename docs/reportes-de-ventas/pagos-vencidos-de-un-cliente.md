@@ -1,6 +1,6 @@
 ---
-title: "Pagos Vencidos de un Cliente"
-sidebar_label: "Pagos Vencidos de un Cliente"
+title: "Pagos vencidos pendientes del Cliente"
+sidebar_label: "Pagos vencidos pendientes del Cliente"
 sidebar_position: 60
 ---
 
@@ -10,7 +10,7 @@ Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
-3. Seleccionar "Pagos Vencidos de un Cliente".
+3. Seleccionar "Pagos vencidos pendientes del Cliente".
 4. Seleccionar el cliente.
 
 Así puede presentarle a su cliente una cuenta clara de lo vencido y acordar el pago sin sorpresas.

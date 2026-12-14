@@ -1,50 +1,51 @@
 ---
-title: "Conciliacion Bancaria"
-sidebar_label: "Conciliacion Bancaria"
+title: "Conciliación Bancaria"
+sidebar_label: "Conciliación Bancaria"
 sidebar_position: 23
 ---
 
 Cada vez que el banco le entrega el estado de cuenta del mes, conviene tomarlo y comprobar que lo que dice coincide con lo que está registrado en Zauru: aquí le mostramos cómo hacerlo de forma rápida y ordenada. Es el momento de conciliar cuando quiere estar seguro de que no le falta ningún depósito ni le sobra ningún cheque, y de paso ver los cheques en circulación: transacciones que ya están en Zauru pero que el banco todavía no refleja (o viceversa).
 
-Como datos iniciales necesitamos el estado de cuenta del banco para poder generar la conciliacion, algo similar a esto:
+Como datos iniciales necesitamos el estado de cuenta del banco para poder generar la conciliación, algo similar a esto:
 
 ![imagen1](/img/contabilidad/conciliacion-bancaria-1.png)
 
-## Pasos para crear la conciliacion
+## Pasos para crear la conciliación
 
-### 1. Crear una nueva conciliacion
+### 1. Crear una nueva conciliación
 
-Primero debe crear una nueva conciliacion bancaria desde "Contabilidad" > "Conciliaciones" > "Nueva Conciliacion".
+Primero debe crear una nueva conciliación bancaria desde "Contabilidad" > "Conciliaciones" > "Nueva Conciliación".
 
 <figure>
 
-![entrar a nueva conciliacion](/img/contabilidad/conciliacion-bancaria-2.png)
+![entrar a nueva conciliación](/img/contabilidad/conciliacion-bancaria-2.png)
 
 <figcaption><a href="https://app.zauru.com/accounting/conciliations">{"https://app.zauru.com/accounting/conciliations"}</a></figcaption>
 </figure>
 
-### 2. Datos de la nueva conciliacion
+### 2. Datos de la nueva conciliación
 
-Complete los datos de la conciliacion basandose en la informacion del estado de cuenta del banco:
+Complete los datos de la conciliación basándose en la información del estado de cuenta del banco:
 
-- **Cuenta de banco**: seleccione la cuenta contable de banco que desea conciliar.
-- **Mes y ano**: periodo de la conciliacion.
-- **Saldo inicial**: segun el estado de cuenta del banco al inicio del mes.
-- **Saldo final**: segun el estado de cuenta del banco al final del mes.
+- **Cuenta**: seleccione la cuenta contable de banco que desea conciliar.
+- **Mes**: mes de la conciliación.
+- **Año**: año de la conciliación.
+- **Balance Inicial**: saldo inicial según el estado de cuenta del banco al inicio del mes.
+- **Balance Final**: saldo final según el estado de cuenta del banco al final del mes.
 - **Memo**: notas opcionales.
 
-Todavia no vamos a comparar la informacion de Zauru (ese es el paso 4).
+Todavía no vamos a comparar la información de Zauru (ese es el paso 4).
 
 <figure>
 
-![Datos de nueva conciliacion](/img/contabilidad/conciliacion-bancaria-3.png)
+![Datos de nueva conciliación](/img/contabilidad/conciliacion-bancaria-3.png)
 
 <figcaption><a href="https://app.zauru.com/accounting/conciliations/new">{"https://app.zauru.com/accounting/conciliations/new"}</a></figcaption>
 </figure>
 
 ### 3. Ingresar a conciliar
 
-Para conciliar hay que entrar al icono de conciliar (el de la lista) en la conciliacion recien creada.
+Para conciliar hay que entrar al icono de conciliar (el de la lista) en la conciliación recién creada.
 
 <figure>
 
@@ -57,12 +58,12 @@ Para conciliar hay que entrar al icono de conciliar (el de la lista) en la conci
 
 Este es el paso donde realmente comparamos lo que dice Zauru vs. lo que dice el estado de cuenta del banco. El proceso consiste en:
 
-1. El sistema muestra las transacciones de la cuenta de banco en Zauru desde el primer movimiento registrado hasta el final del mes de la conciliacion, incluidas las de meses anteriores que sigan pendientes.
+1. El sistema muestra las transacciones de la cuenta de banco en Zauru desde el primer movimiento registrado hasta el final del mes de la conciliación, incluidas las de meses anteriores que sigan pendientes.
 2. Usted debe marcar una a una las partidas que SI aparecen en el estado de cuenta del banco.
-3. Las partidas que no aparecen en el estado de cuenta (cheques en circulacion, depositos no acreditados) se dejan sin marcar.
-4. Haga clic en "Actualizar conciliación" para registrar las marcas.
+3. Las partidas que no aparecen en el estado de cuenta (cheques en circulación, depósitos no acreditados) se dejan sin marcar.
+4. Haga clic en "Actualizar Conciliación" para registrar las marcas.
 
-Puede guardar la conciliacion este cuadrada o no, y volver a editarla despues.
+Puede guardar la conciliación esté cuadrada o no, y volver a editarla después.
 
 <figure>
 
@@ -73,55 +74,55 @@ Puede guardar la conciliacion este cuadrada o no, y volver a editarla despues.
 
 ### Posibles diferencias
 
-Ahora podemos revisar los casos donde no coincide la informacion del banco y Zauru, estos casos pueden ser:
+Ahora podemos revisar los casos donde no coincide la información del banco y Zauru, estos casos pueden ser:
 
-**1. Que en Zauru no aparezca una partida que SI esta en el banco.**
+**1. Que en Zauru no aparezca una partida que SÍ está en el banco.**
 Posibles razones:
-- Posiblemente sea un cheque en circulacion: un cheque emitido en Zauru que el beneficiario no ha cobrado, o un cheque recibido que no se ha descompensado.
-- Posiblemente fue una partida que deberia estar asociada a otra cuenta de banco y por error se asocio mal.
-- Posiblemente fue una partida de otro mes y se registro mal.
+- Posiblemente sea un cheque en circulación: un cheque emitido en Zauru que el beneficiario no ha cobrado, o un cheque recibido que no se ha descompensado.
+- Posiblemente fue una partida que debería estar asociada a otra cuenta de banco y por error se asoció mal.
+- Posiblemente fue una partida de otro mes y se registró mal.
 
-**2. Que en el banco aparezca una partida que NO esta en Zauru.**
+**2. Que en el banco aparezca una partida que NO está en Zauru.**
 Posibles razones:
-- Posiblemente sea una transaccion que no conocian (debito o credito automatico) y solo queda investigar de donde entro o salio el dinero para registrarlo en Zauru.
-- Posiblemente se registro la partida en una cuenta erronea y solo hay que tipificarla correctamente.
-- Posiblemente la fecha esta mal registrada.
+- Posiblemente sea una transacción que no conocían (débito o crédito automático) y solo queda investigar de dónde entró o salió el dinero para registrarlo en Zauru.
+- Posiblemente se registró la partida en una cuenta errónea y solo hay que tipificarla correctamente.
+- Posiblemente la fecha está mal registrada.
 
-### 5. Cerrar la conciliacion
+### 5. Cerrar la conciliación
 
-Para cerrar una conciliacion, debe estar cuadrada, o sea que el monto de ingresos - egresos nos cuadre entre el banco y Zauru. El sistema nos va a mostrar si se puede cerrar o no.
+Para cerrar una conciliación, debe estar cuadrada, o sea que el monto de ingresos - egresos nos cuadre entre el banco y Zauru. El sistema nos va a mostrar si se puede cerrar o no.
 
-Una vez cerrada, la conciliacion ya no se puede editar ni borrar. Sin embargo, si necesita reabrirla, puede usar la opcion "Des-cerrar" (unclose).
+Una vez cerrada, la conciliación ya no se puede editar ni borrar. Sin embargo, si necesita reabrirla, puede usar la opción "Re-Abrir" (unclose).
 
 <figure>
 
-![Cerrar conciliacion](/img/contabilidad/conciliacion-bancaria-6.png)
+![Cerrar conciliación](/img/contabilidad/conciliacion-bancaria-6.png)
 
 <figcaption><a href="https://app.zauru.com/accounting/conciliations">{"https://app.zauru.com/accounting/conciliations"}</a></figcaption>
 </figure>
 
-### 6. Generar reporte de conciliacion
+### 6. Generar reporte de conciliación
 
-Al cerrar una conciliacion ya no se puede editar ni borrar, ya solo se puede ver y generar el reporte de conciliacion:
+Al cerrar una conciliación ya no se puede editar ni borrar, ya solo se puede ver y generar el reporte de conciliación:
 
 <figure>
 
-![generar reporte de conciliacion](/img/contabilidad/conciliacion-bancaria-7.png)
+![generar reporte de conciliación](/img/contabilidad/conciliacion-bancaria-7.png)
 
 <figcaption><a href="https://app.zauru.com/accounting/conciliations">{"https://app.zauru.com/accounting/conciliations"}</a></figcaption>
 </figure>
 
-El reporte de conciliacion muestra:
+El reporte de conciliación muestra:
 
-- **Transacciones conciliadas**: egresos e ingresos que si estan tanto en Zauru como en el banco, con sus totales.
-- **Transacciones no conciliadas**: partidas que estan en Zauru pero no en el banco (ej. cheques en circulacion) y partidas que estan en el banco pero no en Zauru (ej. notas de debito/credito no registradas).
+- **Transacciones conciliadas**: egresos e ingresos que sí están tanto en Zauru como en el banco, con sus totales.
+- **Transacciones no conciliadas**: partidas que están en Zauru pero no en el banco (ej. cheques en circulación) y partidas que están en el banco pero no en Zauru (ej. notas de débito/crédito no registradas).
 - El reporte cuadra los saldos para demostrar que la diferencia entre el banco y Zauru se explica por las partidas no conciliadas.
 
 Este reporte ya se puede imprimir para presentarlo.
 
 <figure>
 
-![reporte de conciliacion](/img/contabilidad/conciliacion-bancaria-8.png)
+![reporte de conciliación](/img/contabilidad/conciliacion-bancaria-8.png)
 
 <figcaption><a href="https://app.zauru.com/accounting/conciliations/:id/report">{"https://app.zauru.com/accounting/conciliations/:id/report"}</a></figcaption>
 </figure>
@@ -168,7 +169,7 @@ Esto devolverá un JSON similar a este:
 ]
 ```
 
-### Obtener detalle de una conciliacion
+### Obtener detalle de una conciliación
 ```bash
 curl -v \
   -H "Accept: application/json" \
@@ -204,7 +205,7 @@ Esto devolverá un JSON similar a este:
 }
 ```
 
-### Obtener el formulario de nueva conciliacion
+### Obtener el formulario de nueva conciliación
 ```bash
 curl -v \
   -H "Accept: application/json" \
@@ -240,7 +241,7 @@ Esto devolverá un JSON similar a este:
 }
 ```
 
-### Obtener el formulario de edicion de una conciliacion
+### Obtener el formulario de edición de una conciliación
 ```bash
 curl -v \
   -H "Accept: application/json" \
@@ -276,7 +277,7 @@ Esto devolverá un JSON similar a este:
 }
 ```
 
-### Crear una conciliacion
+### Crear una conciliación
 ```bash
 curl -v \
   -H "Accept: application/json" \
@@ -306,7 +307,7 @@ Esto devolverá un JSON similar a este:
 }
 ```
 
-### Actualizar una conciliacion
+### Actualizar una conciliación
 ```bash
 curl -v \
   -H "Accept: application/json" \
@@ -349,7 +350,7 @@ Esto devolverá un JSON similar a este:
 }
 ```
 
-### Borrar una conciliacion
+### Borrar una conciliación
 ```bash
 curl -v \
   -H "Accept: application/json" \
@@ -360,7 +361,7 @@ curl -v \
   https://app.zauru.com/accounting/conciliations/1.json
 ```
 
-En caso de exito, retorna un codigo HTTP `204 No Content` (sin cuerpo).
+En caso de éxito, retorna un código HTTP `204 No Content` (sin cuerpo).
 
 ### Obtener las partidas para conciliar
 ```bash
@@ -398,7 +399,7 @@ Esto devolverá un JSON similar a este:
 }
 ```
 
-### Guardar las marcas de conciliacion
+### Guardar las marcas de conciliación
 ```bash
 curl -v \
   -H "Accept: application/json" \
@@ -412,7 +413,7 @@ curl -v \
   https://app.zauru.com/accounting/conciliations/1/conciliate_action.json
 ```
 
-### Cerrar una conciliacion
+### Cerrar una conciliación
 ```bash
 curl -v \
   -H "Accept: application/json" \
@@ -435,7 +436,7 @@ Esto devolverá un JSON similar a este:
 }
 ```
 
-### Des-cerrar una conciliacion
+### Des-cerrar una conciliación
 ```bash
 curl -v \
   -H "Accept: application/json" \
@@ -458,7 +459,7 @@ Esto devolverá un JSON similar a este:
 }
 ```
 
-### Generar el reporte de conciliacion
+### Generar el reporte de conciliación
 ```bash
 curl -v \
   -H "Accept: application/json" \

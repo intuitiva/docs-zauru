@@ -1,6 +1,6 @@
 ---
-title: "Ordenes de Compra entre Fechas"
-sidebar_label: "Ordenes de Compra entre Fechas"
+title: "Ordenes de compra entre fechas"
+sidebar_label: "Ordenes de compra entre fechas"
 sidebar_position: 18
 ---
 
@@ -10,7 +10,7 @@ Para ingresar al reporte:
 
 1. Ir a "Compras".
 2. Seleccionar "Reportes".
-3. Seleccionar "Ordenes de Compra entre Fechas".
+3. Seleccionar "Ordenes de compra entre fechas".
 4. Seleccionar la fecha inicial, la cantidad de días y la fecha a utilizar.
 
 <figure>

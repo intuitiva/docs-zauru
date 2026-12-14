@@ -8,7 +8,7 @@ Cada nómina del periodo incluye una nómina por empleado: el registro de su pag
 
 Para llegar a una nómina individual:
 
-1. Ir a **"Nóminas"**.
+1. Ir a **"Planillas"**.
 2. Seleccionar **"Nóminas no Pagadas"** o **"Nóminas Pagadas"**.
 3. Abrir el detalle de la nómina y hacer clic en el empleado.
 
@@ -18,42 +18,41 @@ El detalle muestra:
 
 ### Resumen de la nómina
 
-- **Fechas de inicio y fin de la nómina.**
-- **Días pagados en el periodo** y **tipo de calendario de pago** (solo en nóminas de ciclo regular; las nóminas fuera de ciclo no muestran estos dos datos).
+- **Entre Fechas**: rango de fechas que cubre la nómina.
+- **Días** pagados en el periodo y **Frecuencia del pago de salario** (solo en nóminas de ciclo regular; las nóminas fuera de ciclo no muestran estos dos datos).
 
 ### Datos del empleado
 
-- ID de la nómina individual.
-- Empleado (código, nombre y puesto).
-- Fecha de inicio del contrato de trabajo.
-- Método de pago.
-- Días aplicables en el periodo.
-- Días de tiempo fuera personal en el periodo.
+- **ID**: identificador único de la nómina individual.
+- **Empleado**: código, nombre y puesto.
+- **Contrato de Trabajo Empezó**: fecha de inicio del contrato de trabajo.
+- **Método de Pago de Planilla**: método de pago para esta nómina individual.
+- **Días aplicables**: días aplicables en el periodo.
+- **Días en tiempo fuera personal**: días de tiempo fuera personal en el periodo.
 
 ### Detalle de beneficios, deducciones e incidentes
 
-Tabla principal con el desglose completo de la nómina individual. Cada fila muestra una columna de incidente (si aplica), referencia, monto empleado y monto entidad:
+Tabla principal con el desglose completo de la nómina individual. Cada fila muestra el beneficio o deducción, el incidente (si aplica), la referencia, el **Monto del Empleado** y el **Monto de la Entidad**:
 
 **Componentes fijos** (para nóminas en ciclo regular):
 
 - **Salario**: monto del salario base del periodo. Para frecuencia semanal y catorcenal, muestra también los días con destajo bonificado.
-- **Horas extra**: monto por horas extra trabajadas, con la cantidad de horas y la referencia.
-- **Jornada nocturna**: monto por horas nocturnas trabajadas, con la cantidad de horas y la referencia.
-- **Bonificación**: monto de la bonificación mensual obligatoria (si está habilitada para el puesto).
-- **Comisiones por ventas**: monto de comisiones (si están habilitadas para el puesto).
+- **Salario por Horas Extras**: monto por horas extra trabajadas, con la cantidad de horas y la referencia.
+- **Salario por Horas Extras Nocturnas**: monto por horas nocturnas trabajadas, con la cantidad de horas y la referencia.
+- **Bonificación-Incentivo (Decreto 78-89)**: monto de la bonificación mensual obligatoria (si está habilitada para el puesto).
+- **Comisiones de Ventas**: monto de comisiones (si están habilitadas para el puesto).
 
 **Beneficios y deducciones**: cada beneficio o deducción configurado aparece como una fila con:
 
 - Nombre del beneficio o deducción.
-- Tipo de incidente asociado (si aplica).
-- Referencia.
-- Monto del empleado (positivo para beneficios, negativo para deducciones).
-- Monto de la entidad (aporte patronal).
+- **Incidente**: tipo de incidente asociado (si aplica).
+- **Referencia**.
+- **Monto del Empleado** (positivo para beneficios, negativo para deducciones).
+- **Monto de la Entidad** (aporte patronal).
 
 **Totales**:
 
-- Total pago empleado.
-- Total costo entidad.
+- **Total**: pago total para el empleado y costo total para la entidad.
 
 ### Datos de referencia histórica (solo para nóminas fuera de ciclo)
 
@@ -68,39 +67,39 @@ Ambas tablas muestran los montos del empleado y de la entidad por separado.
 
 Tabla con todos los destajos del empleado incluidos en esta nómina individual:
 
-- Fecha del destajo.
-- Supervisor.
-- Tipo de destajo.
-- Si es hora extra.
-- Cantidad.
-- Valor unitario.
-- Valor total.
-- Si incluye bonificación.
-- Si fuerza bonificación de semana completa.
+- **Fecha**: fecha del destajo.
+- **Supervisor**: supervisor asignado.
+- **Tipo de Destajo**: tipo de destajo.
+- **Extraordinario**: indica si es hora extra.
+- **Cantidad**: cantidad de unidades.
+- **Valor Unitario**: valor unitario.
+- **Valor**: valor total.
+- **Incluye Bono**: indica si incluye bonificación.
+- **Forzar toda la semana con bono si hubieran otros destajos con bono la misma semana**: indica si fuerza bonificación de semana completa.
 
-Total de valores de destajo incluidos.
+**Total**: valores de destajo incluidos.
 
 ### Tiempo fuera personal utilizado
 
 Tabla con las solicitudes de tiempo fuera personal que afectan esta nómina individual:
 
-- Notas de la solicitud.
-- Fecha de inicio y fin.
-- Total de días de la solicitud.
-- Días que aplican en esta nómina.
-- Monto pagado por tiempo fuera personal.
+- **Notas**: notas de la solicitud.
+- **Fecha de inicio** y **Fecha de Fin**.
+- **Días totales**: días de la solicitud.
+- **Días en la nómina**: días que aplican en esta nómina.
+- **Monto en la nómina**: monto pagado por tiempo fuera personal.
 
 ### Partidas contables asociadas
 
 Tabla con las transacciones contables (partidas) generadas por esta nómina individual:
 
-- ID de la transacción.
-- Número de partida.
-- Fecha.
-- Referencia.
-- Beneficiario.
-- Cuentas de origen (debe) y destino (haber).
-- Monto.
+- **ID**: identificador de la transacción.
+- **Transacción #**: número de partida.
+- **Fecha**: fecha de la transacción.
+- **Referencia**: referencia de la transacción.
+- **Beneficiario**: beneficiario de la transacción.
+- **Desde** y **Hasta**: cuentas de origen y destino.
+- **Monto**: monto de la transacción.
 
 Cada partida tiene un enlace al detalle completo en el módulo de contabilidad.
 
@@ -110,8 +109,8 @@ Si existen plantillas de impresión configuradas para nóminas, se muestran los 
 
 ### Información adicional
 
-- Creador y fecha de creación.
-- Último editor y fecha de última edición.
+- **Creador** y **Creado el**.
+- **Actualizado por** y **Actualizado el**.
 
 ## Crear una nómina individual
 
@@ -124,10 +123,10 @@ Si existen plantillas de impresión configuradas para nóminas, se muestran los 
 3. En la tabla de beneficios, deducciones e incidentes, revisar y ajustar los montos:
 
 - **Salario**: monto calculado según el contrato y el periodo.
-- **Horas extra**: ingresar las horas trabajadas y una referencia; el sistema calcula el monto con la tarifa horaria del contrato.
-- **Jornada nocturna**: ingresar las horas nocturnas y una referencia; el sistema calcula el monto con la tarifa horaria del contrato.
-- **Comisiones por ventas**: si aplica, ingresar el monto y una referencia.
-- **Beneficios y deducciones**: cada uno aparece con su monto calculado. Si el beneficio o deducción tiene marcado **"Monto Flexible"**, el campo del monto empleado es editable.
+- **Salario por Horas Extras**: ingresar las horas trabajadas y una referencia; el sistema calcula el monto con la tarifa horaria del contrato.
+- **Salario por Horas Extras Nocturnas**: ingresar las horas nocturnas y una referencia; el sistema calcula el monto con la tarifa horaria del contrato.
+- **Comisiones de Ventas**: si aplica, ingresar el monto y una referencia.
+- **Beneficios y Deducciones**: cada uno aparece con su monto calculado. Si el beneficio o deducción tiene marcado **"Monto Flexible"**, el campo **Monto del Empleado** es editable.
 - **Incidentes**: los incidentes del empleado en el periodo aparecen como filas de deducción.
 
 Usar los botones **"+"**, **"+2"** y **"+5"** para agregar filas de beneficios o deducciones adicionales. El botón **"Refrescar"** vuelve a calcular los montos.

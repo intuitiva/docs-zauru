@@ -1,6 +1,6 @@
 ---
-title: "Productos Comprados a Proveedores entre Fechas"
-sidebar_label: "Productos Comprados a Proveedores entre Fechas"
+title: "Items por Proveedores Comprados entre fechas"
+sidebar_label: "Items por Proveedores Comprados entre fechas"
 sidebar_position: 10
 ---
 
@@ -10,7 +10,7 @@ Para ingresar al reporte:
 
 1. Ir a "Compras".
 2. Seleccionar "Reportes".
-3. Seleccionar "Productos Comprados a Proveedores entre Fechas".
+3. Seleccionar "Items por Proveedores Comprados entre fechas".
 4. Seleccionar la fecha inicial y la cantidad de días.
 
 Con este desglose podrá preparar sus negociaciones y decidir con datos si le conviene consolidar compras o diversificar proveedores.

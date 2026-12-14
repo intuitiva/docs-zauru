@@ -1,6 +1,6 @@
 ---
-title: "Ventas Agrupadas de Ítems por Vendedor"
-sidebar_label: "Ventas Agrupadas de Ítems por Vendedor"
+title: "Items agrupados vendidos por vendedor"
+sidebar_label: "Items agrupados vendidos por vendedor"
 sidebar_position: 28
 ---
 
@@ -10,6 +10,6 @@ Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
-3. Seleccionar "Ventas Agrupadas de Ítems por Vendedor".
+3. Seleccionar "Items agrupados vendidos por vendedor".
 
 Así puede ver de un vistazo qué productos vendió cada vendedor y en qué categorías se concentran sus ventas.

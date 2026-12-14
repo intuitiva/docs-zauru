@@ -1,6 +1,6 @@
 ---
-title: "Requisiciones de Compra"
-sidebar_label: "Requisiciones de Compra"
+title: "Requisiciones de Compras"
+sidebar_label: "Requisiciones de Compras"
 sidebar_position: 17
 ---
 
@@ -11,8 +11,8 @@ sidebar_position: 17
 Los pasos para crear una requisicion de compra son los siguientes:
 
 1. Ir a "Compras".
-2. Seleccionar "Requisiciones de Compra".
-3. Seleccionar "Nueva Requisicion de Compra".
+2. Seleccionar "Requisiciones de Compras".
+3. Seleccionar "Nueva Requisición de Compras".
 
 <figure>
 
@@ -31,13 +31,13 @@ c. Seleccione el empleado que esta solicitando la compra.
 
 d. Coloque la fecha en que espera que se reciba la compra.
 
-e. En la sección **Ítems**, seleccione los productos que necesita y la cantidad solicitada. Para agregar más productos presione "+1".
+e. En la sección **Items**, seleccione los productos que necesita y la cantidad solicitada. Para agregar más productos presione "+1".
 
 f. En la sección **Cuentas**, seleccione las cuentas contables y una referencia. Para agregar más cuentas presione "+1".
 
-g. El costo unitario de cada producto y el costo de cada cuenta contable se asignan al aprobar la requisicion (vea "Aprobacion en lote").
+g. El costo unitario de cada producto y el costo de cada cuenta contable se asignan al aprobar la requisición. Ver [Aprobación en lote](#aprobacion-en-lote).
 
-h. Presione "Crear requisicion de compra" para guardar los cambios.
+h. Presione "Crear requisición de compra" para guardar los cambios.
 
 <figure>
 
@@ -64,14 +64,14 @@ Le aparecera un mensaje de exito notificandole que la requisicion fue creada exi
 Las requisiciones de compra pueden ser aprobadas de dos formas:
 
 1. **Aprobacion individual**: Aprobar una requisicion a la vez.
-2. **Aprobacion en lote**: Aprobar varias requisiciones al mismo tiempo.
+2. **Aprobación en lote**: aprobar varias requisiciones al mismo tiempo.
 
 ### Aprobacion individual
 
 Los pasos para aprobar una requisicion individual son los siguientes:
 
 1. Ir a "Compras".
-2. Seleccionar "Requisiciones de Compra".
+2. Seleccionar "Requisiciones de Compras".
 3. Seleccionar "Detalles" (El Ojo) en la requisicion que desea aprobar.
 4. Seleccionar "Aprobar".
 
@@ -86,16 +86,16 @@ Al seleccionar "Aprobar" se abre el formulario de aprobación con la requisició
 
 Al aprobar la requisicion, esta cambiara su estado a "Aprobada" y ya no podra ser editada.
 
-### Aprobacion en lote
+### Aprobación en lote {#aprobacion-en-lote}
 
-La aprobacion en lote permite aprobar varias requisiciones al mismo tiempo y generar automaticamente las ordenes de compra agrupadas por proveedor.
+La aprobación en lote permite aprobar varias requisiciones al mismo tiempo y generar automáticamente las órdenes de compra agrupadas por proveedor.
 
 Los pasos para aprobar en lote son los siguientes:
 
 1. Ir a "Compras".
-2. Seleccionar "Requisiciones de Compra".
+2. Seleccionar "Requisiciones de Compras".
 3. Seleccionar las requisiciones que desea aprobar marcando las casillas correspondientes.
-4. Seleccionar "Aprobar en Lote".
+4. Seleccionar "Aprobar Seleccionadas".
 
 <figure>
 
@@ -104,13 +104,13 @@ Los pasos para aprobar en lote son los siguientes:
 <figcaption><a href="https://app.zauru.com/purchases/purchase_requisitions">{"https://app.zauru.com/purchases/purchase_requisitions"}</a></figcaption>
 </figure>
 
-Le aparecera el formulario de aprobacion en lote, los campos que debe llenar son los siguientes:
+El formulario de aprobación en lote muestra los siguientes campos:
 
 a. Verifique las requisiciones seleccionadas.
 
 b. Para cada producto en las requisiciones, seleccione el proveedor al que se le comprara.
 
-c. Verifique o ajuste el costo unitario de cada producto. En la columna "Ultimo Costo" verá el costo de la última compra realizada a ese proveedor; haga clic en el enlace para copiarlo al costo unitario.
+c. Verifique o ajuste el costo unitario de cada producto. En la columna "Ultimo Costo Unitario" verá el costo de la última compra realizada a ese proveedor; haga clic en el enlace para copiarlo al costo unitario.
 
 d. Presione "Aprobar".
 
@@ -139,9 +139,9 @@ Luego de aprobar una requisicion, puede ver el resultado de la aprobacion donde 
 Los pasos para ver el resultado son:
 
 1. Ir a "Compras".
-2. Seleccionar "Requisiciones de Compra".
+2. Seleccionar "Requisiciones de Compras".
 3. Seleccionar "Detalles" en la requisicion aprobada.
-4. Seleccionar "Detalles de aprobación".
+4. Seleccionar "Detalles de la Aprobación".
 
 Allí podrá ver las ordenes de compra creadas a partir de la requisicion.
 
@@ -150,11 +150,11 @@ Allí podrá ver las ordenes de compra creadas a partir de la requisicion.
 Si necesita anular una requisicion de compra, puede hacerlo de la siguiente forma:
 
 1. Ir a "Compras".
-2. Seleccionar "Requisiciones de Compra".
+2. Seleccionar "Requisiciones de Compras".
 3. Seleccionar "Detalles" en la requisicion que desea anular.
 4. Seleccionar la opción de eliminar (el icono de papelera). La requisicion no se borra: queda anulada.
 
-La requisicion pasara a la lista de requisiciones anuladas. Puede ver las requisiciones anuladas con el botón "Requisiciones Anuladas" del listado de requisiciones.
+La requisicion pasara a la lista de requisiciones anuladas. Puede ver las requisiciones anuladas con el botón "Requisiciones de Compra Anuladas" del listado de requisiciones.
 
 Con esto ya conoce el ciclo completo de una requisición: crearla, aprobarla y ver cómo se convierte en órdenes de compra, o anularla si ya no aplica. De las órdenes generadas hacia adelante, el flujo sigue como cualquier compra normal: autorizar, recibir en bodega y pagar al proveedor.
 

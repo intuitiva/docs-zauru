@@ -19,7 +19,7 @@ Para consultar la lista de términos de pago:
 2. Seleccionar la pestaña de **"Términos de Pago"**.
 
 Los términos de pago pueden filtrarse por estado:
-- **Activos**: Muestra solo los términos de pago activos.
+- **Activa**: Muestra solo los términos de pago activos.
 - **Inactivos**: Muestra solo los inactivos.
 - **Todos**: Muestra todos sin filtrar.
 
@@ -41,13 +41,13 @@ Los pasos para crear un nuevo término de pago son los siguientes:
 
 Entrará a los detalles del nuevo término de pago; las opciones para crearlo son las siguientes:
 
-1. Si selecciona el cuadro de Activo quiere decir que el término de pago se podrá usar.
-2. Coloque el Nombre del Nuevo Término de Pago.
-3. Especifique desde qué cuenta saldrá la venta (Cuenta Desde / Account From).
-4. Especifique a qué cuenta de activo irá (Cuenta Hacia / Account To).
-5. Coloque el porcentaje de crédito que se dará con este término de pago.
-6. Coloque la cantidad de días de crédito que tiene el cliente para pagar.
-7. Para guardar los cambios presione "Crear término de pago".
+1. Si selecciona el cuadro de **¿Activa?** quiere decir que el término de pago se podrá usar.
+2. Coloque el **Nombre** del Nuevo Término de Pago.
+3. Especifique desde qué cuenta saldrá la venta (**DESDE**).
+4. Especifique a qué cuenta de activo irá (**HACIA**).
+5. Coloque el **Porcentaje en Crédito** que se dará con este término de pago.
+6. Coloque la cantidad de **Días de Crédito** que tiene el cliente para pagar.
+7. Para guardar los cambios presione **"Crear término de pago"**.
 
 <figure>
 

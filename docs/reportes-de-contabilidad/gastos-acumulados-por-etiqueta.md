@@ -1,20 +1,18 @@
 ---
-title: "Gastos Acumulados por Etiqueta"
-sidebar_label: "Gastos Acumulados por Etiqueta"
+title: "Gastos por Proyecto"
+sidebar_label: "Gastos por Proyecto"
 sidebar_position: 26
 ---
 
-¿Quiere saber cuánto ha gastado en total en un concepto desde que empezó a usar Zauru? Este reporte le muestra todos los gastos históricos asociados a una etiqueta (tag), sin límite de fecha, para que tenga la foto completa del gasto acumulado.
+Este reporte muestra los gastos acumulados de un proyecto sin limitar la consulta por fecha.
 
 Para ingresar a este reporte:
 
 1. Ir a "Contabilidad".
 2. Seleccionar "Reportes".
-3. Seleccionar "Gastos Acumulados por Etiqueta".
+3. Seleccionar "Gastos por Proyecto".
 
-**Parametros**:
+**Parámetros**:
 
-- **Etiqueta**.
+- **Proyecto**: proyecto cuyos gastos se acumulan.
 - **Agrupado**: opcionalmente agrupa por grupo de cuenta.
-
-Ideal para revisar cuánto se ha invertido en un proyecto o en una campaña a lo largo del tiempo, sin importar el mes en que se registró cada gasto.

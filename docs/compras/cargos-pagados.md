@@ -20,7 +20,7 @@ Los pasos para ver los cargos pagados son los siguientes:
 <figcaption><a href="https://app.zauru.com/purchases/paid_charges">{"https://app.zauru.com/purchases/paid_charges"}</a></figcaption>
 </figure>
 
-Le aparecera un listado con todos los cargos que han sido pagados. En este listado puede:
+Le aparecerá un listado con todos los cargos que han sido pagados. En este listado puede:
 
 - Buscar por número de cargo, referencia, factura, proveedor, orden de compra o monto en el cuadro "Filtrar".
 - Ordenar por cualquiera de las columnas mostradas.
@@ -40,11 +40,11 @@ Los pasos para ver los detalles de un cargo pagado son:
 <figcaption><a href="https://app.zauru.com/purchases/paid_charges/:id">{"https://app.zauru.com/purchases/paid_charges/:id"}</a></figcaption>
 </figure>
 
-En la vista de detalles de un cargo pagado podra encontrar:
+En la vista de detalles de un cargo pagado podrá encontrar:
 
-a. Informacion general del cargo (numero, referencia, factura, fecha de emision).
+a. Información general del cargo (número, referencia, factura, fecha de emisión).
 
-b. Termino de pago acordado.
+b. Término de pago acordado.
 
 c. Datos del proveedor.
 
@@ -58,7 +58,7 @@ g. Pagos realizados al cargo.
 
 h. Partidas contables generadas.
 
-i. Documentos electronicos asociados.
+i. Documentos electrónicos asociados.
 
 <figure>
 
@@ -69,7 +69,7 @@ i. Documentos electronicos asociados.
 <figcaption><a href="https://app.zauru.com/purchases/paid_charges/:id">{"https://app.zauru.com/purchases/paid_charges/:id"}</a></figcaption>
 </figure>
 
-## Editar informacion de un cargo pagado
+## Editar información de un cargo pagado
 
 A veces, después de pagar, se da cuenta de que el número de factura quedó mal o quiere agregar una nota para su archivo. Los cargos pagados permiten ediciones limitadas a ciertos campos informativos, sin tocar los montos ni la contabilidad; por eso no se pueden modificar los tipos de cargo, los montos ni la orden de compra asociada.
 
@@ -78,7 +78,7 @@ Los pasos para editar un cargo pagado son:
 1. Ir a "Compras".
 2. Seleccionar "Cargos Pagados".
 3. Seleccionar "Detalles" en el cargo que desea editar.
-4. Seleccionar "Editar".
+4. Seleccionar "Editar superficialmente".
 
 <figure>
 
@@ -89,17 +89,17 @@ Los pasos para editar un cargo pagado son:
 
 Los campos que puede editar en un cargo pagado son:
 
-a. Numero de cargo (id_number).
+a. Cargo # (id_number).
 
-b. Numero de factura (invoice).
+b. Factura # (invoice).
 
-c. Referencia.
+c. Referencia (reference).
 
-d. Fecha de emision (issue_date).
+d. Fecha de emisión (issue_date).
 
-e. Memo o notas.
+e. Memo (memo).
 
-f. Etiquetas (tags).
+f. Proyectos (tags).
 
 <figure>
 
@@ -110,7 +110,7 @@ f. Etiquetas (tags).
 <figcaption><a href="https://app.zauru.com/purchases/paid_charges/:id">{"https://app.zauru.com/purchases/paid_charges/:id"}</a></figcaption>
 </figure>
 
-Al terminar de editar, presione "Actualizar" para guardar los cambios.
+Al terminar de editar, presione "Actualizar cargo" para guardar los cambios.
 
 Con esto ya puede mantener ordenado el historial de cargos pagados sin alterar su contabilidad. Recuerde que los cargos que todavía están pendientes de pago se manejan desde la sección de Cargos, y pasarán a esta lista automáticamente en cuanto usted los pague.
 
@@ -150,8 +150,8 @@ Esto devolverá un JSON similar a este:
 {}
 ```
 
-### Actualizar informacion de un cargo pagado
-Permite editar campos informativos limitados (numero, factura, referencia, fecha, memo y etiquetas) sin disparar los callbacks contables.
+### Actualizar información de un cargo pagado
+Permite editar campos informativos limitados (número, factura, referencia, fecha, memo y etiquetas) sin disparar los callbacks contables.
 ```bash
 curl -v \
   -H "Accept: application/json" \

@@ -1,6 +1,6 @@
 ---
-title: "Ventas Mensuales por Vendedor y Término de Pago"
-sidebar_label: "Ventas Mensuales por Vendedor y Término de Pago"
+title: "Ventas mensuales por vendedor y términos de pago"
+sidebar_label: "Mensual por Términos de Pago"
 sidebar_position: 8
 ---
 
@@ -10,8 +10,8 @@ Para ingresar al reporte:
 
 1. Hacer click en "Ventas".
 2. Seleccionar "Reportes".
-3. Seleccionar "Ventas Mensuales por Vendedor y Término de Pago".
+3. Seleccionar "Mensual por Términos de Pago".
 
-Permite incluir o excluir IVA en los montos.
+Usar "¿IVA incluido?" para indicar si los montos deben incluir el IVA.
 
 Con este cruce puede vigilar el flujo de caja y ajustar las condiciones de crédito donde convenga.

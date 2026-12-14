@@ -1,6 +1,6 @@
 ---
-title: "Precios sugeridos"
-sidebar_label: "Precios sugeridos"
+title: "Precios Sugeridos"
+sidebar_label: "Precios Sugeridos"
 sidebar_position: 3
 ---
 
@@ -76,7 +76,7 @@ Si desea crear un precio sugerido para un item o paquete de forma manual:
 
 1. Ir a **"Ventas"**.
 2. Seleccionar **"Precios Sugeridos"**.
-3. En la fila del item o paquete, presione el botón **"+"** (Nuevo precio).
+3. En la fila del item o paquete, presione el botón **"+"** (Nuevo Precio).
 
 <figure>
 
@@ -87,17 +87,17 @@ Si desea crear un precio sugerido para un item o paquete de forma manual:
 
 Los campos del formulario son:
 
-a. **Item o Paquete**: Seleccione el item o paquete al que desea asignar el precio. Los paquetes se identifican con el prefijo "b" en el código (ej. "b123"). Los items aparecen agrupados por categoria y también se muestran items sin categoria.
+a. **Item**: Seleccione el item o paquete al que desea asignar el precio. Los paquetes se identifican con el prefijo "b" en el código (ej. "b123"). Los items aparecen agrupados por categoria y también se muestran items sin categoria.
 
-b. **Listado de precios**: Seleccione el listado de precios al que pertenecerá este precio. Solo aparecen los listados de precios activos.
+b. **Listado de Precios**: Seleccione el listado de precios al que pertenecerá este precio. Solo aparecen los listados de precios activos.
 
 c. **Moneda**: Seleccione la moneda del precio.
 
-d. **Precio unitario**: Coloque el precio de venta sugerido.
+d. **Precio Unitario**: Coloque el precio de venta sugerido.
 
-e. **Precio flexible**: Marque esta opción si desea que el precio pueda ser modificado al momento de facturar.
+e. **Precio Flexible**: Marque esta opción si desea que el precio pueda ser modificado al momento de facturar.
 
-f. **Fecha de expiración**: Aparece solo si marcó "Precio flexible". Indica hasta qué fecha el precio podrá modificarse al facturar; vencida la fecha, el precio queda fijo en su monto. Ver [Precios flexibles con fecha de expiración](#precios-flexibles-con-fecha-de-expiración) para el detalle completo.
+f. **Fecha de Expiración**: Aparece solo si marcó "Precio Flexible". Indica hasta qué fecha el precio podrá modificarse al facturar; vencida la fecha, el precio queda fijo en su monto. Ver [Precios flexibles con fecha de expiración](#precios-flexibles-con-fecha-de-expiración) para el detalle completo.
 
 g. **Notas**: Coloque notas adicionales sobre el precio.
 
@@ -105,7 +105,7 @@ h. **Margen estimado**: Margen esperado del precio en puntos porcentuales (opcio
 
 i. **Margen mínimo**: Margen mínimo aceptado para el precio en puntos porcentuales (opcional).
 
-Para guardar presione **"Crear Precio"**.
+Para guardar presione **"Crear Precio Sugerido"**.
 
 ### Creación con Pre-llenado de Campos desde la URL
 
@@ -118,7 +118,7 @@ Zauru permite pre-llenar el formulario de creación de precios pasando parámetr
 | `a` | Monto del precio |
 | `b` | ID del paquete (bundle) |
 | `c` | ID de la moneda |
-| `f` | Precio flexible (use "f" para activarlo) |
+| `f` | Precio Flexible (use "f" para activarlo) |
 | `m` | Margen estimado |
 | `mm` | Margen mínimo |
 
@@ -137,7 +137,7 @@ Un precio flexible es aquel que puede modificarse al momento de facturar. Un pre
 
 Cómo funciona:
 
-- El campo "Fecha de expiración" solo aplica a precios flexibles. Si el precio no es flexible, el sistema elimina la fecha aunque se haya indicado.
+- El campo "Fecha de Expiración" solo aplica a precios flexibles. Si el precio no es flexible, el sistema elimina la fecha aunque se haya indicado.
 - Si el precio tiene fecha de expiración, el monto es obligatorio. Un precio flexible sin fecha de expiración es el único caso en que el monto puede quedar vacío.
 - Cuando la fecha de expiración llega (fecha menor o igual al día actual), una tarea programada diaria marca el precio como no flexible. El precio no se elimina ni cambia de monto: solo deja de poder modificarse al facturar.
 - La fecha de expiración se muestra en el detalle del precio y en la columna "Fecha de expiración flexible" del historial.
@@ -198,7 +198,7 @@ El flujo completo (mapeo de columnas, validación fila por fila e importación) 
 4. Preparar el archivo con la plantilla o con columnas propias, adjuntarlo en formato XLSX o CSV y hacer clic en **"Crear importación de datos"**.
 5. Mapear las columnas, validar las filas e importarlas.
 
-El tipo de documento queda fijo en **"Actualizar Ítems"** (`items_update`). Para cargar solo precios, mapee un identificador (`zid`, `code` o `ean13`) y el monto (`price_amount`), más los campos de precio que apliquen. Si mapea otros campos del ítem, también pueden actualizarse. Para crear ítems nuevos con su precio, use **"Crear Ítems con Precios"** desde **Configuraciones → Importaciones de Datos**.
+El tipo de documento queda fijo en **"Actualizar items"** (`items_update`). Para cargar solo precios, mapee un identificador (`zid`, `code` o `ean13`) y el monto (`price_amount`), más los campos de precio que apliquen. Si mapea otros campos del ítem, también pueden actualizarse. Para crear ítems nuevos con su precio, use **"Crear items con precio"** desde **Configuraciones → Importaciones de Datos**.
 
 ### Importar precios de paquetes
 

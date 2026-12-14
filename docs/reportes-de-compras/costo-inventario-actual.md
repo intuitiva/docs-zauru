@@ -1,6 +1,6 @@
 ---
-title: "Costo Inventario Actual"
-sidebar_label: "Costo Inventario Actual"
+title: "Costo del Inventario Actual"
+sidebar_label: "Costo del Inventario Actual"
 sidebar_position: 1
 ---
 
@@ -8,9 +8,9 @@ Cuando va a fijar el precio de un producto, lo primero que necesita es saber cu�
 
 Para ingresar es necesario realizar lo siguiente:
 
-1. Hacer click en el módulo Compras
-2. Seleccionar Reportes
-3. Hacer click en Costo del Inventario Actual
+1. Hacer click en el módulo "Compras"
+2. Seleccionar "Reportes"
+3. Hacer click en "Costo del Inventario Actual"
 
 <figure>
 

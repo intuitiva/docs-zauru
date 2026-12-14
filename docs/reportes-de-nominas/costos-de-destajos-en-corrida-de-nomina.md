@@ -1,6 +1,6 @@
 ---
-title: "Costos de Destajos en Corrida de Nomina"
-sidebar_label: "Costos de Destajos en Corrida de Nomina"
+title: "Costos de los Destajos en Nómina"
+sidebar_label: "Costos de los Destajos en Nómina"
 sidebar_position: 8
 ---
 
@@ -8,9 +8,9 @@ Antes de aprobar el pago de una corrida, conviene confirmar que los montos cuadr
 
 Para ingresar al reporte:
 
-1. Ir a **"Nominas"**.
+1. Ir a "Planillas".
 2. Seleccionar **"Reportes"**.
-3. Seleccionar **"Costos de Destajos en Corrida de Nomina"**.
+3. Seleccionar **"Costos de los Destajos en Nómina"**.
 
 <figure>
 
@@ -19,12 +19,12 @@ Para ingresar al reporte:
 <figcaption><a href="https://app.zauru.com/payroll/reports/payroll_run_pieceworks_costs">{"https://app.zauru.com/payroll/reports/payroll_run_pieceworks_costs"}</a></figcaption>
 </figure>
 
-**Parametros**:
+**Parámetros**:
 
-- Corrida de nomina.
-- Ubicación.
+- "Nómina": corrida de nómina a revisar.
+- "Locación": ubicación del destajo, con la opción "Todos".
 
-**Opcion de exportacion**: descarga en Excel (XLS).
+**Opción de exportación**: descarga en Excel (XLS).
 
 En el selector solo aparecen las corridas aprobadas.
 

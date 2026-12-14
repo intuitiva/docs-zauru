@@ -121,7 +121,7 @@ Esto devolverá un JSON similar a este:
 
 ### Obtener ítems disponibles para la venta con imágenes
 
-Igual que el anterior, pero incluye las imágenes codificadas de cada ítem.
+Igual que el anterior, pero incluye las imágenes de cada ítem.
 
 ```bash
 curl -v \
@@ -687,7 +687,7 @@ Si la petición falla, `status` es `5` y el detalle aparece en `message`.
 
 ## Enviar correo con archivo adjunto
 
-Envía un correo electrónico con uno o más archivos adjuntos desde URLs externas.
+Envía un correo electrónico con un archivo adjunto desde una URL externa.
 
 ```bash
 curl -v \
@@ -827,7 +827,7 @@ Esto devolverá un JSON similar a este:
 }
 ```
 
-Si los datos no son válidos, la respuesta es `422` con la lista de errores.
+Si los datos no son válidos, la respuesta es `422` con el detalle de los errores.
 
 ## Crear orden de venta (Sales Order)
 

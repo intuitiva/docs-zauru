@@ -1,18 +1,18 @@
 ---
-title: "Nominas por Corrida de Nomina"
-sidebar_label: "Nominas por Corrida de Nomina"
+title: "Detalle de Pago de Empleados en Nómina"
+sidebar_label: "Detalle de Pago de Empleados en Nómina"
 sidebar_position: 10
 ---
 
 Antes de aprobar una corrida de nómina, conviene revisar que cada empleado haya quedado bien calculado, y este reporte le da ese panorama completo, empleado por empleado. También es la mejor manera de responderle a alguien que pregunta cómo se integró su pago de la quincena. Para cada empleado muestra:
 
-- Salario base.
-- Horas extra.
+- Salario.
+- Salario por Horas Extras.
 - Jornada nocturna.
-- Comisiones por ventas.
-- Bonificacion.
-- Lista de beneficios y deducciones con el monto que corresponde al empleado.
-- Total pago empleado.
+- Comisiones de Ventas.
+- Bonificación-Incentivo (Decreto 78-89).
+- Beneficios y Deducciones con el monto que corresponde al empleado.
+- Pago Total.
 
 Las columnas de comisiones por ventas y de bonificación aparecen solo cuando la corrida incluye alguno de esos conceptos.
 
@@ -20,22 +20,22 @@ Es el reporte mas completo para revision de una corrida.
 
 <figure>
 
-![Página de selección del reporte Nominas por Corrida de Nomina](/img/reportes-de-nominas/nominas-por-corrida-de-nomina-1.png)
+![Página de selección del reporte Detalle de Pago de Empleados en Nómina](/img/reportes-de-nominas/nominas-por-corrida-de-nomina-1.png)
 
 <figcaption><a href="https://app.zauru.com/payroll/reports/payroll_run_payrolls">{"https://app.zauru.com/payroll/reports/payroll_run_payrolls"}</a></figcaption>
 </figure>
 
 Para ingresar al reporte:
 
-1. Ir a **"Nominas"**.
+1. Ir a **"Planillas"**.
 2. Seleccionar **"Reportes"**.
-3. Seleccionar **"Nominas por Corrida de Nomina"**.
+3. Seleccionar **"Detalle de Pago de Empleados en Nómina"**.
 
-**Parametros**:
+**Parámetros**:
 
-- Corrida de nomina.
-- Ubicación.
+- "Nómina": la corrida de nómina a revisar.
+- "Locación": la locación, con la opción "Todos".
 
-**Opcion de exportacion**: descarga en Excel (XLS).
+**Opción de exportación**: descarga en Excel (XLS).
 
 Con el Excel en la mano, la revisión de la corrida y el respaldo de cada cálculo quedan resueltos.
