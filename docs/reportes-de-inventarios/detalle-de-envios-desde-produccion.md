@@ -1,7 +1,7 @@
 ---
 title: "Detalle de Envios Desde Produccion"
 sidebar_label: "Detalle de Envios Desde Produccion"
-sidebar_position: 10
+sidebar_position: 9
 ---
 
 Si su empresa fabrica productos, este reporte es la memoria de todo lo que salió de la bodega virtual de Producción en un mes: qué se produjo, en qué cantidad y a dónde se envió. Úselo al cierre de cada mes para tener ordenada su producción.

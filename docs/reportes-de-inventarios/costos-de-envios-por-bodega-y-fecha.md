@@ -1,7 +1,7 @@
 ---
 title: "Costos de Envios por Bodega y Fecha"
 sidebar_label: "Costos de Envios por Bodega y Fecha"
-sidebar_position: 14
+sidebar_position: 13
 ---
 
 Cuando envía productos a la bodega de un cliente y quiere saber cuánto le costó de verdad cada entrega, este reporte le muestra el costo y el precio de venta sugerido de cada envío realizado. Es una forma sencilla de entender la rentabilidad de lo que sale de su bodega.

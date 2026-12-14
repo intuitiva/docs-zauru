@@ -17,6 +17,10 @@ Con esta página tiene a la vista todo lo que su entidad ha pagado a Zauru a lo 
 
 ## API (llamadas desde sistemas externos)
 
+Las rutas bajo `/access_control/billings` trabajan con las cuotas de pago de Zauru (modelo `Fee`). En la interfaz, estas cuotas aparecen como **Mis Pagos**.
+
+Reemplace el correo y el token de los ejemplos por sus credenciales de Zauru.
+
 ### Obtener listado de facturaciones (pagos)
 ```bash
 curl -v \
@@ -27,10 +31,22 @@ curl -v \
   https://app.zauru.com/access_control/billings.json
 ```
 
-Esto devolverá un JSON similar a este:
+Devuelve en JSON un arreglo con las cuotas de pago de la entidad seleccionada por el usuario:
+
 ```json
 [
-  {}
+  {
+    "id": 1,
+    "reference": "Serie A 46",
+    "subscriptions": 3,
+    "amount": "507.0",
+    "from": "2026-04-01",
+    "to": "2026-04-30",
+    "membership_id": 1,
+    "notes": "Pago correspondiente a abril 2026",
+    "created_at": "2026-04-01T15:00:00.000Z",
+    "updated_at": "2026-04-01T15:00:00.000Z"
+  }
 ]
 ```
 
@@ -44,9 +60,21 @@ curl -v \
   https://app.zauru.com/access_control/billings/1.json
 ```
 
-Esto devolverá un JSON similar a este:
+Devuelve en JSON el pago correspondiente al ID indicado en la URL (`1` en el ejemplo). Los datos corresponden a la entidad seleccionada por el usuario.
+
 ```json
-{}
+{
+  "id": 1,
+  "reference": "Serie A 46",
+  "subscriptions": 3,
+  "amount": "507.0",
+  "from": "2026-04-01",
+  "to": "2026-04-30",
+  "membership_id": 1,
+  "notes": "Pago correspondiente a abril 2026",
+  "created_at": "2026-04-01T15:00:00.000Z",
+  "updated_at": "2026-04-01T15:00:00.000Z"
+}
 ```
 
 ### Crear facturación
@@ -58,22 +86,37 @@ curl -v \
   -H "X-User-Token: XSDFKK09238487DLFS" \
   -X POST \
   -d '{
-    "notes": "Pago correspondiente a mayo 2024"
+    "notes": "Pago correspondiente a mayo 2026"
   }' \
   https://app.zauru.com/access_control/billings.json
 ```
 
-Esto devolverá un JSON similar a este:
+Crea el pago y devuelve la cuota generada con HTTP `201 Created`:
+
 ```json
-{}
+{
+  "id": 7,
+  "reference": "temp",
+  "subscriptions": 3,
+  "amount": "507.0",
+  "from": "2026-05-01",
+  "to": "2026-05-31",
+  "membership_id": 1,
+  "notes": "Pago correspondiente a mayo 2026",
+  "created_at": "2026-05-01T15:00:00.000Z",
+  "updated_at": "2026-05-01T15:00:00.000Z"
+}
 ```
+
+El monto, el período y la cantidad de suscripciones se calculan automáticamente a partir de su contrato actual, y la referencia se registra como `temp`. Si la cuota no es válida, devuelve los errores del modelo con HTTP `422 Unprocessable Entity`.
 
 ### Exportar facturaciones
 ```bash
 curl -v \
-  -H "Accept: application/json" \
-  -H "Content-type: application/json" \
+  -H "Accept: text/csv" \
   -H "X-User-Email: prueba@zauru.com" \
   -H "X-User-Token: XSDFKK09238487DLFS" \
   https://app.zauru.com/access_control/billings/export.csv
 ```
+
+Descarga el listado de pagos de la entidad en formato CSV, con una fila por pago (referencia del contrato, referencia del pago, desde, hasta, monto, suscripciones y fecha de creación). Para descargarlo en XLS, use `/access_control/billings/export.xls` con `Accept: application/xls`.

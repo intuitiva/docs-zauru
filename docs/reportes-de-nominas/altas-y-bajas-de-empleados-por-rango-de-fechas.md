@@ -1,7 +1,7 @@
 ---
 title: "Altas y Bajas de Empleados por Rango de Fechas"
 sidebar_label: "Altas y Bajas de Empleados por Rango de Fechas"
-sidebar_position: 24
+sidebar_position: 22
 ---
 
 ¿Cuántas personas entraron a la empresa y cuántas salieron en un período? Si necesita preparar un resumen de rotación de personal o confirmar la fecha exacta en que un empleado se integró o se desvinculó, este reporte le presenta todas las altas y bajas dentro del rango de fechas que usted elija.

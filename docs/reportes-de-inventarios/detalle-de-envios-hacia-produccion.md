@@ -1,7 +1,7 @@
 ---
 title: "Detalle de Envios Hacia Produccion"
 sidebar_label: "Detalle de Envios Hacia Produccion"
-sidebar_position: 11
+sidebar_position: 10
 ---
 
 Antes de producir, los insumos tienen que llegar a la bodega virtual de Producción. Este reporte le muestra todo lo que ingresó a producción durante el mes, para que sepa con qué materiales contó su equipo y de qué bodega provino cada envío.

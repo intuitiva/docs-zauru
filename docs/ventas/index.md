@@ -63,5 +63,4 @@ Si necesita tener claras las respuestas a cuánto le debe cada cliente y si la m
 35. **[Costos, márgenes y rentabilidad](/reportes-de-ventas/ventas-con-costos-resumen)**: ventas con costos y detalle de ventas con costos y pagos.
 36. **[Órdenes, envíos y entregas](/reportes-de-ventas/ordenes-diarias-por-punto-de-venta)**: órdenes por punto de venta, facturas sin envío, ítems no entregados y variación entre facturas y envíos.
 37. **[Reportes operativos y administrativos](/reportes-de-ventas/numeros-de-factura-duplicados)**: números de factura duplicados y facturas sin asiento contable de ventas.
-38. **[Reporte de cheques](/reportes-de-ventas/reporte-de-cheques)**: control de cheques recibidos.
-39. **[Mis clientes y mis facturas](/reportes-de-ventas/mis-clientes)**: reportes del vendedor actual: sus clientes y sus facturas.
+38. **[Mis clientes y mis facturas](/reportes-de-ventas/mis-clientes)**: reportes del vendedor actual: sus clientes y sus facturas.

@@ -1,7 +1,7 @@
 ---
 title: "Total de Pago Sin Conciliar"
 sidebar_label: "Total de Pago Sin Conciliar"
-sidebar_position: 17
+sidebar_position: 15
 ---
 
 Cuando el total de pago de una nómina no coincide con la suma de sus conceptos, este reporte le señala con precisión dónde está la diferencia. Recalcula el total de pago de cada nómina a partir de sus conceptos —salario, horas extra, comisiones y el detalle de beneficios y deducciones— y lo compara con el total de pago guardado; solo lista las nóminas en las que ambos montos no coinciden.

@@ -1,7 +1,7 @@
 ---
 title: "Ultimos Movimientos por Bodega"
 sidebar_label: "Ultimos Movimientos por Bodega"
-sidebar_position: 13
+sidebar_position: 12
 ---
 
 Cuando quiere saber qué está pasando en su bodega sin revisar cientos de movimientos, este reporte le muestra el último movimiento registrado de cada producto. Así descubre en segundos si un producto se movió hace poco o si lleva tiempo sin actividad.

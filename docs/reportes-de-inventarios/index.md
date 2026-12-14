@@ -12,4 +12,3 @@ Los reportes de inventarios le ayudan a responder las preguntas que importan en 
 - **[Balances de bodega](/reportes-de-inventarios/grupo-balances-de-bodega)**: Entradas, salidas y saldo mensual por proveedor y categoría.
 - **[Existencias](/reportes-de-inventarios/grupo-existencias)**: Existencias por proveedor, consumo y productos bajo punto de re orden.
 - **[Movimientos](/reportes-de-inventarios/grupo-movimientos)**: Traslados entre bodegas, últimos movimientos y costos de envíos.
-- **[Auditoría del sistema](/reportes-de-inventarios/grupo-auditoria-del-sistema)**: Movimientos con serial o lote que no coincide con el producto.

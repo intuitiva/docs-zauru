@@ -1,7 +1,7 @@
 ---
 title: "Total de Costo Sin Conciliar"
 sidebar_label: "Total de Costo Sin Conciliar"
-sidebar_position: 18
+sidebar_position: 16
 ---
 
 Si el costo total de una nómina no coincide con la suma de sus conceptos, este reporte le dice exactamente en qué montos está la diferencia. Recalcula el costo total de cada nómina —salario, horas extra, comisiones, y el detalle de beneficios y deducciones tanto del empleado como de la entidad— y lo compara con el costo total guardado; solo lista las nóminas en las que ambos montos no coinciden.

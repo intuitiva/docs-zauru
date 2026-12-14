@@ -1,7 +1,7 @@
 ---
 title: "Producciones Mensuales"
 sidebar_label: "Producciones Mensuales"
-sidebar_position: 8
+sidebar_position: 7
 ---
 
 Al finalizar el mes, este reporte le ofrece un panorama completo de la producción: todas las producciones del mes, agrupadas por empleado. Úselo para ver quién produjo qué y cuánto contribuyó cada uno al resultado del mes.

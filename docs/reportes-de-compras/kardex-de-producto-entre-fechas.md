@@ -1,7 +1,7 @@
 ---
 title: "Kardex de Producto entre Fechas"
 sidebar_label: "Kardex de Producto entre Fechas"
-sidebar_position: 26
+sidebar_position: 25
 ---
 
 Cuando el costo de un producto no le cuadra o necesita rastrear su historial completo, el kardex es su mejor aliado. Este reporte le muestra todas las entradas y salidas de un producto entre dos meses, con costos unitarios, costos promedio y saldos acumulados, para que pueda seguir el rastro de cada movimiento. Es una herramienta útil para auditorías de costos y trazabilidad de inventario.

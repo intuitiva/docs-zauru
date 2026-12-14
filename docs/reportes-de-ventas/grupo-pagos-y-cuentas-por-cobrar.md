@@ -23,9 +23,6 @@ Pagos recibidos, saldos pendientes, aging, cobradores y cheques.
 - **[Pagos Diarios por Método de Pago](/reportes-de-ventas/pagos-diarios-por-metodo-de-pago)**: Muestra los pagos de cada día del mes, separados por método de pago.
 - **[Métodos de Pago por Cobrador en Fecha](/reportes-de-ventas/metodos-de-pago-por-cobrador-en-fecha)**: Muestra los métodos de pago utilizados por cada cobrador en un rango de fechas.
 - **[Detalle de Ventas con Pagos](/reportes-de-ventas/detalle-de-ventas-con-pagos)**: Cruza cada venta con sus ítems y los métodos de pago asociados a cada factura.
-- **[Reporte de Cheques](/reportes-de-ventas/reporte-de-cheques)**: Muestra los cheques pendientes de cobro y su estado.
-- **[Montos de Facturas en Aging Detallado](/reportes-de-ventas/montos-de-facturas-en-aging-detallado)**: Desglosa por antigüedad los montos de las facturas pendientes.
-- **[Subtotales en Aging Detallado](/reportes-de-ventas/subtotales-en-aging-detallado)**: Organiza la cartera en tramos de tiempo con subtotales por categoría.
 - **[Balance Detallado de Cuentas por Cobrar](/reportes-de-ventas/balance-detallado-de-cuentas-por-cobrar)**: Presenta todas las facturas pendientes con montos, vencimientos y saldos.
 - **[Pagos por Método de Pago Agrupados por Vendedor](/reportes-de-ventas/pagos-por-metodo-de-pago-agrupados-por-vendedor)**: Agrupa por vendedor los pagos recibidos y, dentro, por método de pago.
 

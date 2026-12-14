@@ -1,7 +1,7 @@
 ---
 title: "Partidas Faltantes en Destajos"
 sidebar_label: "Partidas Faltantes en Destajos"
-sidebar_position: 19
+sidebar_position: 17
 ---
 
 Cuando los destajos ya se pagaron pero la contabilidad no los refleja, aquí encuentra las partidas que faltan por generar. Es el complemento del reporte de destajos sin partida contable: en lugar de partir de los destajos, parte de las partidas que deberían existir y no aparecen.

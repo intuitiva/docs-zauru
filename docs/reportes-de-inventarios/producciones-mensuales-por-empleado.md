@@ -1,7 +1,7 @@
 ---
 title: "Producciones Mensuales por Empleado"
 sidebar_label: "Producciones Mensuales por Empleado"
-sidebar_position: 7
+sidebar_position: 6
 ---
 
 Si quiere reconocer el trabajo de un colaborador en particular, este reporte le muestra los envíos de producción realizados por ese empleado en un mes determinado. Es ideal para medir el avance de cada persona sin mezclarlo con el del resto del equipo.

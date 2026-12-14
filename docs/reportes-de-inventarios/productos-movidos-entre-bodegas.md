@@ -1,7 +1,7 @@
 ---
 title: "Productos Movidos Entre Bodegas"
 sidebar_label: "Productos Movidos Entre Bodegas"
-sidebar_position: 12
+sidebar_position: 11
 ---
 
 Cuando transfiere productos entre bodegas, conviene tener un registro claro de lo que se movió cada día. Este reporte le muestra las cantidades diarias de productos movidos entre dos bodegas específicas, para que sepa qué salió de cada una y qué llegó a la otra.

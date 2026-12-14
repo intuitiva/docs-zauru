@@ -1,7 +1,7 @@
 ---
 title: "Bundles de Categoría Vendidos por Item"
 sidebar_label: "Bundles de Categoría Vendidos por Item"
-sidebar_position: 87
+sidebar_position: 84
 ---
 
 Este reporte tiene el mismo aspecto que el reporte de ventas de un vendedor, pero está agrupado por ítem. Le permite ver, para cada item, los bundles de categoría que se vendieron, mostrando la información del bundle padre (cantidad, precio prorrateado y fecha) y un total por item.

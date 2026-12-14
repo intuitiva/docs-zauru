@@ -1,7 +1,7 @@
 ---
 title: "Detalle de Facturas de Bundle Dinámico"
 sidebar_label: "Detalle de Facturas de Bundle Dinámico"
-sidebar_position: 86
+sidebar_position: 83
 ---
 
 Si trabaja con bundles dinámicos y necesita revisar qué ítems se facturaron dentro de cada uno, este reporte le muestra el detalle de las facturas que incluyen bundles dinámicos. Además, por cada línea incluye la información del bundle padre: su cantidad, su precio prorrateado y la fecha del documento.

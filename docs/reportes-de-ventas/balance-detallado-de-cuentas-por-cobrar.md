@@ -1,7 +1,7 @@
 ---
 title: "Balance Detallado de Cuentas por Cobrar"
 sidebar_label: "Balance Detallado de Cuentas por Cobrar"
-sidebar_position: 85
+sidebar_position: 82
 ---
 
 Cuando un socio o su gerente le pregunte cuánto le deben los clientes, este reporte le da la respuesta con una hoja de balance detallada de cuentas por cobrar: todas las facturas pendientes con sus montos, fechas de vencimiento y antigüedad, lista para exportar a Excel con formato de balance.

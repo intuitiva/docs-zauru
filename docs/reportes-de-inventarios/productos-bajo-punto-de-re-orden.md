@@ -1,7 +1,7 @@
 ---
 title: "Productos Bajo Punto de Re Orden"
 sidebar_label: "Productos Bajo Punto de Re Orden"
-sidebar_position: 9
+sidebar_position: 8
 ---
 
 La mejor manera de no quedarse sin producto es anticiparse: este reporte le muestra todo lo que ya está por debajo de su punto de re orden y necesita reabastecimiento. Consúltelo antes de preparar su próxima compra y conviértalo en su lista de pendientes de inventario.

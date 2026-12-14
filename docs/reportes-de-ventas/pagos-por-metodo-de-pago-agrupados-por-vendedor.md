@@ -1,7 +1,7 @@
 ---
 title: "Pagos por Método de Pago Agrupados por Vendedor"
 sidebar_label: "Pagos por Método de Pago Agrupados por Vendedor"
-sidebar_position: 88
+sidebar_position: 85
 ---
 
 Si necesita ver cuánto cobró cada vendedor y por qué medio llegó el dinero, este reporte agrupa los pagos recibidos por vendedor y, dentro de cada uno, por método de pago. Así podrá comparar el desempeño de cobro del equipo y el uso de cada forma de pago en un rango de fechas.

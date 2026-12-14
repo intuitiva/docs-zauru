@@ -1,7 +1,7 @@
 ---
 title: "Pagos por Comprador por Mes"
 sidebar_label: "Pagos por Comprador por Mes"
-sidebar_position: 23
+sidebar_position: 22
 ---
 
 ¿Quiere ver cuánto pagó cada comprador y por qué medio en un periodo? Este reporte lista los pagos realizados en el periodo con el comprador y el método de pago, ideal para revisar la salida de efectivo del mes o para aclarar cómo se pagaron las compras de cada persona.
