@@ -33,7 +33,7 @@ Aparecerán las opciones para crear el tipo de cambio:
 </figure>
 
 
-Le deberá aparecer un mensaje de éxito en la pantalla notificándole que el tipo de cambio fue creado exitosamente. Cada vez que se factura o se cobre en esta moneda, se utilizará el tipo de cambio más reciente para calcular la conversión de la moneda.
+Le deberá aparecer un mensaje de éxito en la pantalla notificándole que el tipo de cambio fue creado exitosamente. Cada vez que se factura o se cobra en esta moneda, Zauru llena por defecto el campo "Tipo de Cambio" del formulario con la tasa registrada que tenga la fecha más reciente para el par de monedas, sin importar la fecha de la factura o del cobro. Ese valor puede modificarse antes de guardar. Si no existe ninguna tasa registrada para el par de monedas, el campo se llena con 1 y los importes quedan sin convertir.
 
 <figure>
 
