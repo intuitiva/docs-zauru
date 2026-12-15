@@ -13,11 +13,11 @@ sidebar_position: 7
 
 ## Anular el pago de una factura pagada
 
-En el siguiente ejemplo se muestra como anular el pago de una factura pagada, para después poder anular la factura. Los pasos son los siguientes:
+En el siguiente ejemplo se muestra cómo anular el pago de una factura pagada, para después poder anular la factura. Los pasos son los siguientes:
 
 1. Ir a “Ventas”.
 2. Seleccionar “Facturas Pagadas”.
-3. Seleccionar “Detalles” (El ojo) para ver los detalles de la factura.
+3. Seleccionar el icono del ojo ("Detalles") para ver los detalles de la factura.
 
 <figure>
 
@@ -26,7 +26,7 @@ En el siguiente ejemplo se muestra como anular el pago de una factura pagada, pa
 <figcaption><a href="https://app.zauru.com/sales/paid_invoices">{"https://app.zauru.com/sales/paid_invoices"}</a></figcaption>
 </figure>
 
-Aparecerán los detalles de la factura, en la parte inferior de la pagina podrá encontrar los cobros asociados. Haga click sobre el ID o la referencia del cobro que quiere eliminar.
+Aparecerán los detalles de la factura, en la parte inferior de la página podrá encontrar los cobros asociados. Haga click sobre el ID o la referencia del cobro que quiere eliminar.
 
 <figure>
 
@@ -37,7 +37,7 @@ Aparecerán los detalles de la factura, en la parte inferior de la pagina podrá
 
 
 
-Aparecerán los detalles del pago, presione “Destruirlo” en la parte inferior de la página para eliminar el pago asociado a la factura.
+Aparecerán los detalles del pago, presione “Destruirlo” en la parte inferior de la página y confirme en el diálogo “¿Está seguro de destruirlo?”. El pago quedará anulado, no eliminado: la factura vuelve a quedar pendiente de pago.
 
 <figure>
 
@@ -46,7 +46,7 @@ Aparecerán los detalles del pago, presione “Destruirlo” en la parte inferio
 <figcaption><a href="https://app.zauru.com/sales/payments/:id">{"https://app.zauru.com/sales/payments/:id"}</a></figcaption>
 </figure>
 
-Le aparecerá un mensaje de éxito en pantalla notificándole que el pago se anulo exitosamente.
+Le aparecerá un mensaje de éxito en pantalla notificándole que el pago se anuló exitosamente.
 
 <figure>
 
@@ -57,11 +57,11 @@ Le aparecerá un mensaje de éxito en pantalla notificándole que el pago se anu
 
 ## Anular una factura no pagada
 
-Ahora la factura ya no aparecerá como factura pagada, si no como factura no pagada. Los pasos para eliminar la factura son los siguientes:
+Ahora la factura ya no aparecerá como factura pagada, sino como factura no pagada. Los pasos para anular la factura son los siguientes:
 
 1. Ir a “Ventas”.
 2. Seleccionar “Facturas no Pagadas”.
-3. Click sobre “Destruirlo” (Basurero)
+3. Click sobre “Destruirlo” (Basurero) y confirmar en el diálogo “¿Está seguro de destruirlo?”.
 
 <figure>
 
@@ -70,7 +70,7 @@ Ahora la factura ya no aparecerá como factura pagada, si no como factura no pag
 <figcaption><a href="https://app.zauru.com/sales/unpaid_invoices">{"https://app.zauru.com/sales/unpaid_invoices"}</a></figcaption>
 </figure>
 
-Le aparecerá un mensaje notificándole que la factura fue eliminada exitosamente, automáticamente se regresaran los productos que habían salido de la bodega, y se regresara
+Le aparecerá un mensaje notificándole que la factura fue anulada exitosamente. Automáticamente se regresarán los productos que habían salido de la bodega y se revertirán las transacciones contables de la venta y del IVA por Pagar.
 
 <figure>
 
@@ -88,7 +88,7 @@ Acá puede consultar el historial de las facturas anuladas, siempre y cuando no 
 3. Seleccionar “Facturas Anuladas”
 
 ## Pagos Anulados
-Acá puede consultar el historial de los pagos anulados, pueden sucitar por colocar mal el método de pago, cantidad que están pagando, etc.
+Acá puede consultar el historial de los pagos anulados, pueden suscitar por colocar mal el método de pago, cantidad que están pagando, etc.
 
 1. Seleccionar “Ventas”
 2. Seleccionar “Pagos”
@@ -98,7 +98,7 @@ Listo. Con esto ya sabe cómo deshacer una factura junto con su pago, y dónde c
 
 ## API (llamadas desde sistemas externos)
 
-### eliminar pago
+### Eliminar pago
 ```bash
 curl -v \
   -H "Accept: application/json" \
@@ -109,7 +109,7 @@ curl -v \
   https://app.zauru.com/sales/payments/1.json
 ```
 
-Esto devolverá un JSON similar a este:
+En caso de éxito, retorna un código HTTP `204 No Content`, sin cuerpo. La respuesta siguiente corresponde a un caso de error (HTTP `422 Unprocessable Entity`):
 ```json
 {
   "entries": [
