@@ -8,6 +8,12 @@ El primer día que abre Zauru, lo último que quiere es quedarse esperando a que
 
 Estas tareas son:
 
+1. **[Ingresar a Zauru](/configuraciones-de-mi-usuario/ingresar-a-zauru)**: acceso al sistema con su correo electrónico y contraseña desde app.zauru.com, ya sea en la computadora, el teléfono móvil o la tablet.
+2. **[Olvidé mi contraseña](/configuraciones-de-mi-usuario/olvide-mi-contrasena)**: solicite un enlace para restablecerla ingresando su correo electrónico en la pantalla de ingreso.
+3. **[Se bloqueó mi usuario](/configuraciones-de-mi-usuario/se-bloqueo-mi-cuenta)**: desbloquee su cuenta tras 10 intentos de acceso fallidos, o espere una hora a que se desbloquee automáticamente.
+4. **[Cambiar mi contraseña](/configuraciones-de-mi-usuario/cambiar-mi-contrasena)**: cambie su clave desde «Editar Perfil» en su propio perfil de usuario.
+5. **[Cambiar de entidad/empresa](/configuraciones-de-mi-usuario/cambiar-de-entidad-empresa)**: pase de una empresa a otra sin cerrar sesión, desde «Cambiar Entidad» en la parte superior derecha de la pantalla.
+
 ## API (llamadas desde sistemas externos)
 
 ### Obtener perfil del usuario actual
