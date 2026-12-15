@@ -7,9 +7,9 @@ description: Flujo completo para actualizar el manual de usuario de Zauru (Docus
 
 ## Repos implicados
 
-- **Manual (Docusaurus 3):** `~/Documentos/zauru/code/docs-zauru` — aquí se edita (`docs/**/*.md`).
+- **Manual (Docusaurus 3):** este repo (`docs-zauru`) — aquí se edita (`docs/**/*.md`).
   La validación de correctitud es `npm run build` (falla con links rotos o MDX inválido).
-- **Código del ERP Zauru (Rails):** `~/Documentos/zauru/code/baculo` — NO se edita; sirve para validar que
+- **Código del ERP Zauru (Rails):** `../baculo` (relativo a este repo) — NO se edita; sirve para validar que
   lo documentado coincide con la aplicación real.
 
 ## Regla 0: branch desde main limpio (obligatoria antes de escribir)
@@ -19,7 +19,7 @@ Dos personas pueden estar editando a la vez: no commitear directo en `main`. El 
 se crea **después** del pull, con el árbol limpio, y **antes** del primer cambio que
 va a caer en ese branch. No abrir PR. No pushear el branch.
 
-1. En `~/Documentos/zauru/code/docs-zauru`: confirmar `git branch --show-current` es `main`.
+1. En este repo (`docs-zauru`): confirmar `git branch --show-current` es `main`.
    Si no lo es, parar y avisarle al usuario; no cambiar de branch ni seguir.
 2. `git status --porcelain`. Si hay archivos modificados sin commit, otra sesión pudo
    dejar trabajo a medias: avisarle al usuario y preguntar qué hacer (stash, esperar o
@@ -115,7 +115,7 @@ la voz del documento existente (no reescribir secciones completas por gusto):
      reales verificadas, imágenes si aplica.
    - Esperar OK del usuario. Si pide ajustes, replantear. No escribir archivos sin aprobación.
 
-3. **Validar contra baculo (`~/Documentos/zauru/code/baculo`)**
+3. **Validar contra baculo (`../baculo`)**
    - Confirmar en controladores, vistas y rutas que la funcionalidad existe. Verificar los
      nombres de interfaz según «Nombres oficiales de la interfaz en español».
    - Verificar que todos los archivos destino existen en `docs-zauru` y que los links internos
