@@ -78,7 +78,9 @@ Estos son los campos del nuevo beneficiario, en el orden del formulario:
 Además de los campos del formulario, un beneficiario puede tener:
 
 - **Actividad económica**: actividad del beneficiario.
-- **Tipo de contribuyente**: Pequeño Contribuyente, Gran contribuyente o Exento.
+- **Exento**: si el beneficiario está exento de impuestos, las transacciones con este beneficiario no llevan IVA.
+- **Pequeño Contribuyente**: si el beneficiario es pequeño contribuyente; Zauru lo considera al calcular los impuestos de sus transacciones.
+- **Gran Contribuyente**: si el beneficiario es gran contribuyente.
 - **Agente de retención**: si el beneficiario es agente de retención de impuestos.
 - **Sujeto a retención de impuestos**: si el beneficiario está sujeto a retenciones.
 - **Cliente para exportación**: si el beneficiario es cliente de exportación.
