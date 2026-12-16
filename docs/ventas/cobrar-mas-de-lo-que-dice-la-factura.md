@@ -58,7 +58,15 @@ Le aparecerá un mensaje en la pantalla notificándole que el pago fue creado ex
 
 ## Devolver el pago adicional
 
-Ahora iremos a las facturas no pagadas para devolverle al cliente los Q50 adicionales que pago.
+Ahora iremos a las facturas no pagadas para devolverle al cliente los Q50 adicionales que pagó. Los pasos son los siguientes:
+
+1. Ir a “Ventas”.
+2. Seleccionar “Facturas no Pagadas”. La factura volverá a aparecer en el listado con un saldo pendiente negativo: los Q50 que el cliente pagó de más.
+3. Click sobre “Cobrar” (la tarjeta) en esa factura.
+4. El formulario se abrirá con la factura y el monto de la devolución prellenado (Q-50); coloque la fecha, el punto de pago, el método de pago por donde saldrá el dinero y una breve referencia.
+5. Presionar “Crear pago”.
+
+El pago quedará registrado con monto negativo y la factura quedará saldada: su saldo pasa de Q-50 a 0.
 
 <figure>
 
