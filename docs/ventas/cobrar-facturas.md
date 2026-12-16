@@ -99,7 +99,14 @@ Al cobrar el total de la factura la factura pasa a ser una factura pagada. Los p
 
 
 ## Cobro Consolidado de Facturas
-Piense en un cliente que le debe varias facturas y quiere saldarlas todas con un solo depósito: en lugar de crear un pago por cada una, el cobro consolidado permite pagar dos o mas facturas del mismo cliente con un solo pago.
+Piense en un cliente que le debe varias facturas y quiere saldarlas todas con un solo depósito: en lugar de crear un pago por cada una, el cobro consolidado permite pagar dos o más facturas del mismo cliente con un solo pago. Los pasos son los siguientes:
+
+1. Ir a “Ventas”.
+2. Seleccionar “Facturas no Pagadas”.
+3. Click sobre “Cobrar” (el icono de la tarjeta) en cualquiera de las facturas pendientes del cliente.
+4. El formulario aparecerá con todas las facturas no pagadas de ese cliente y su saldo pendiente como monto. Desmarque las facturas que no correspondan a este cobro, ajuste los montos si el abono es parcial, o agregue más facturas pendientes con el selector junto al botón “+”.
+5. Completar fecha, punto de venta, método de pago y referencia, como en el cobro normal.
+6. Presionar “Crear pago”. Cada factura quedará con su saldo actualizado.
 
 ## Listar y Gestionar Pagos
 
