@@ -27,11 +27,11 @@ c. Una bodega de tipo virtual es una bodega que no registra existencias pero si 
 
 d. Los tipos de bodegas virtuales y su uso son:
 
-- Producción: Una agencia a donde se puede enviar materia prima de la bodega y después regresar producto terminado.
-- Proveedor: Cuando se hace una compra el producto entra por default desde esta agencia. A esta agencia también  se puede regresar producto del proveedor, ya sea producto que estaba en consignación o producto defectuoso.
-- Cliente: A esta agencia virtual se envía por default el producto cuando se hace una venta.
-- Perdido: Este tipo de agencia sirve para sacar producto del inventario por perdida.
-- Descartado: Esta agencia sirve para descartar producto del inventario por daño o robo.
+- Producción: se usa para enviar materia prima de la bodega y después regresar producto terminado.
+- Proveedor: se usa para que el producto entre por default desde esta agencia cuando se hace una compra. También se puede regresar producto del proveedor a esta agencia, ya sea producto que estaba en consignación o producto defectuoso.
+- Cliente: se usa para que el producto se envíe por default a esta agencia cuando se hace una venta.
+- Perdido: se usa para sacar producto del inventario por pérdida.
+- Descartado: se usa para descartar producto del inventario por daño o robo.
 
 e. En este campo puede colocar al empleado encargado de esta agencia. Para poder seleccionar a un empleado lo tuvo que haber creado antes de crear la agencia.
 
