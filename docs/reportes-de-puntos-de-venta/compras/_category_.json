@@ -1,0 +1,10 @@
+{
+  "label": "Compras",
+  "position": 2,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "doc",
+    "id": "reportes-de-puntos-de-venta/compras/index"
+  }
+}

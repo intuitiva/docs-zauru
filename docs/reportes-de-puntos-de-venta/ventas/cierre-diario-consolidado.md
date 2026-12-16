@@ -1,7 +1,7 @@
 ---
 title: "Cierre diario consolidado"
 sidebar_label: "Cierre diario consolidado"
-sidebar_position: 5
+sidebar_position: 6
 ---
 
 Cuando termina el mes y quiere ver cómo fue la operación de su punto de venta día por día, este reporte se lo cuenta todo: ventas, anulaciones, créditos y cobros. Es el repaso mensual que le ayuda a detectar días fuertes, días flojos y tendencias sin revisar cada cierre por separado.

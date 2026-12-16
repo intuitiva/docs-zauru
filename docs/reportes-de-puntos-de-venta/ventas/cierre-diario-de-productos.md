@@ -1,7 +1,7 @@
 ---
 title: "Cierre por Producto Diario"
 sidebar_label: "Cierre por Producto Diario"
-sidebar_position: 3
+sidebar_position: 5
 ---
 
 Al final del día, saber cuánto vendió no siempre es suficiente: a veces quiere ver qué productos fueron los protagonistas. Este reporte le muestra el cierre diario con el desglose de productos vendidos, para que sepa exactamente qué salió de su inventario y cuánto aportó cada uno.

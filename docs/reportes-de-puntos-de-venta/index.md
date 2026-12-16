@@ -8,5 +8,5 @@ Estos reportes son los compañeros de trabajo del vendedor y del encargado del m
 
 ## Grupos de reportes
 
-- **[Ventas](/reportes-de-puntos-de-venta/grupo-ventas)**: Facturas propias, cierres diarios, productos vendidos y ventas por vendedor.
-- **[Compras](/reportes-de-puntos-de-venta/grupo-compras)**: Productos comprados entre fechas, con cantidades y costos.
+- **[Ventas](/reportes-de-puntos-de-venta/ventas)**: Facturas propias, cierres diarios, productos vendidos y ventas por vendedor.
+- **[Compras](/reportes-de-puntos-de-venta/compras)**: Productos comprados entre fechas, con cantidades y costos.

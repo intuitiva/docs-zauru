@@ -1,7 +1,7 @@
 ---
 title: "Items Comprados Entre Fechas"
 sidebar_label: "Items Comprados Entre Fechas"
-sidebar_position: 8
+sidebar_position: 1
 ---
 
 Las ventas empiezan con las compras: saber qué compró, cuánto y a qué costo es la base de un buen control. Este reporte le muestra los ítems y cuentas comprados entre dos fechas, con cantidades, costos y costos sin IVA, para revisar sus adquisiciones del período con total claridad.

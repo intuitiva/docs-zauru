@@ -1,7 +1,7 @@
 ---
 title: "Cierre Diario"
 sidebar_label: "Cierre Diario"
-sidebar_position: 2
+sidebar_position: 3
 ---
 
 Cuando termina la jornada y quiere dejar el día bien cerrado, este reporte es su resumen de confianza: todo lo facturado, cobrado y anulado en el punto de venta. Es el documento para cerrar la caja con calma, ya sea que atienda usted el mostrador o que supervise a su equipo de vendedores.

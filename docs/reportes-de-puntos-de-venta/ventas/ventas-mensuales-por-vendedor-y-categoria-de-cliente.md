@@ -1,7 +1,7 @@
 ---
 title: "Ventas Mensuales por Vendedor y Categoría de Cliente"
 sidebar_label: "Mensual por Categoría de Clientes"
-sidebar_position: 6
+sidebar_position: 2
 ---
 
 Cuando quiere entender de dónde vienen sus ventas del mes, este reporte le desglosa las ventas mensuales por vendedor y por categoría de cliente. Es la herramienta para descubrir quiénes están vendiendo más y qué tipo de clientes sostienen su negocio.
