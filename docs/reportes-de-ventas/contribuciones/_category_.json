@@ -1,0 +1,10 @@
+{
+  "label": "Contribuciones",
+  "position": 8,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "doc",
+    "id": "reportes-de-ventas/contribuciones/index"
+  }
+}

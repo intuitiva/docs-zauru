@@ -54,13 +54,13 @@ Si necesita tener claras las respuestas a cuánto le debe cada cliente y si la m
 
 ## Reportes
 
-29. **[Ventas por vendedor y punto de venta](/reportes-de-ventas/ventas-mensuales-por-vendedor-resumen)**: ventas mensuales y resumidas por vendedor, punto de venta y categoría de cliente.
-30. **[Ventas por ítem y cliente](/reportes-de-ventas/item-mensual)**: ventas de ítems y paquetes por mes, semana y cliente, con contribución de clientes e ítems a las ventas.
-31. **[Cierres](/reportes-de-ventas/reportes-ventas-cierre-diario)**: cierre diario, consolidado, resumido, por hora y de ítems.
-32. **[Facturación electrónica](/reportes-de-ventas/almacenamiento-consolidado-de-facturas-electronicas)**: almacenamiento de facturas y pagos electrónicos, respuestas certificadas y documentos emitidos en contingencia.
-33. **[Cobros y pagos pendientes (aging)](/reportes-de-ventas/pagos-pendientes-de-clientes-aging)**: aging de saldos pendientes con buckets detallados, pagos vencidos y estado de cuenta del cliente.
-34. **[Pagos por método, cobrador y vendedor](/reportes-de-ventas/pagos-diarios-por-metodo-de-pago)**: pagos diarios y mensuales por método de pago, cobrador y vendedor, con comisiones de vendedores.
-35. **[Costos, márgenes y rentabilidad](/reportes-de-ventas/ventas-con-costos-resumen)**: ventas con costos y detalle de ventas con costos y pagos.
-36. **[Órdenes, envíos y entregas](/reportes-de-ventas/ordenes-diarias-por-punto-de-venta)**: órdenes por punto de venta, facturas sin envío, ítems no entregados y variación entre facturas y envíos.
-37. **[Reportes operativos y administrativos](/reportes-de-ventas/numeros-de-factura-duplicados)**: números de factura duplicados y facturas sin asiento contable de ventas.
-38. **[Mis Facturas](/reportes-de-ventas/mis-facturas-vendedor-actual)**: facturas del vendedor actual. Para consultar clientes por vendedor y mes, usar [Clientes Mensuales del Vendedor](/reportes-de-ventas/clientes-mensuales-por-vendedor).
+29. **[Ventas por vendedor y punto de venta](/reportes-de-ventas/vendedores/ventas-mensuales-por-vendedor-resumen)**: ventas mensuales y resumidas por vendedor, punto de venta y categoría de cliente.
+30. **[Ventas por ítem y cliente](/reportes-de-ventas/items/item-mensual)**: ventas de ítems y paquetes por mes, semana y cliente, con contribución de clientes e ítems a las ventas.
+31. **[Cierres](/reportes-de-ventas/puntos-de-venta/reportes-ventas-cierre-diario)**: cierre diario, consolidado, resumido, por hora y de ítems.
+32. **[Facturación electrónica](/reportes-de-ventas/documentos/almacenamiento-consolidado-de-facturas-electronicas)**: almacenamiento de facturas y pagos electrónicos, respuestas certificadas y documentos emitidos en contingencia.
+33. **[Cobros y pagos pendientes (aging)](/reportes-de-ventas/pagos/pagos-pendientes-de-clientes-aging)**: aging de saldos pendientes con buckets detallados, pagos vencidos y estado de cuenta del cliente.
+34. **[Pagos por método, cobrador y vendedor](/reportes-de-ventas/pagos/pagos-diarios-por-metodo-de-pago)**: pagos diarios y mensuales por método de pago, cobrador y vendedor, con comisiones de vendedores.
+35. **[Costos, márgenes y rentabilidad](/reportes-de-ventas/documentos/ventas-con-costos-resumen)**: ventas con costos y detalle de ventas con costos y pagos.
+36. **[Órdenes, envíos y entregas](/reportes-de-ventas/puntos-de-venta/ordenes-diarias-por-punto-de-venta)**: órdenes por punto de venta, facturas sin envío, ítems no entregados y variación entre facturas y envíos.
+37. **[Reportes operativos y administrativos](/reportes-de-ventas/auditar-sistema/numeros-de-factura-duplicados)**: números de factura duplicados y facturas sin asiento contable de ventas.
+38. **[Mis Facturas](/reportes-de-ventas/vendedores/mis-facturas-vendedor-actual)**: facturas del vendedor actual. Para consultar clientes por vendedor y mes, usar [Clientes Mensuales del Vendedor](/reportes-de-ventas/vendedores/clientes-mensuales-por-vendedor).

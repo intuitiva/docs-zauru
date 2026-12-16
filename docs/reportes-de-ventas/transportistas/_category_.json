@@ -1,0 +1,10 @@
+{
+  "label": "Transportistas",
+  "position": 7,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "doc",
+    "id": "reportes-de-ventas/transportistas/index"
+  }
+}

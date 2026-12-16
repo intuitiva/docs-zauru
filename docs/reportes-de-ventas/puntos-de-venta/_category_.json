@@ -1,0 +1,10 @@
+{
+  "label": "Puntos de Venta",
+  "position": 6,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "doc",
+    "id": "reportes-de-ventas/puntos-de-venta/index"
+  }
+}

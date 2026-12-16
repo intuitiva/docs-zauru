@@ -4,7 +4,7 @@ sidebar_label: "Filtros de Item por Cliente"
 sidebar_position: 81
 ---
 
-El reporte [Item por Cliente](/reportes-de-ventas/item-por-cliente) permite consultar las ventas de un artículo o paquete. El formulario no ofrece un filtro para separar las facturas de contado de las de crédito.
+El reporte [Item por Cliente](/reportes-de-ventas/items/item-por-cliente) permite consultar las ventas de un artículo o paquete. El formulario no ofrece un filtro para separar las facturas de contado de las de crédito.
 
 Para ingresar al reporte:
 
