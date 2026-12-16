@@ -1,7 +1,7 @@
 ---
 title: "Balance de Comprobación"
 sidebar_label: "Balance de Comprobación"
-sidebar_position: 21
+sidebar_position: 20
 ---
 
 ¿Su contador le pidió la balanza para revisar que todo cuadre antes de cerrar el periodo, o quiere comprobarlo usted mismo? Este reporte lista las cuentas con movimientos o saldo, con sus sumas del debe, sumas del haber y saldos en un rango de fechas personalizado.

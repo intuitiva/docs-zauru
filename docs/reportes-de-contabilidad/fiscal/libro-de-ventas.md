@@ -1,7 +1,7 @@
 ---
 title: "Libro de Ventas"
 sidebar_label: "Libro de Ventas"
-sidebar_position: 20
+sidebar_position: 8
 ---
 
 Cuando su contador le pide el respaldo de todas las facturas del mes para calcular los impuestos, el libro de ventas es el documento que necesita. Aquí se registran, de manera cronológica y correlativa, todas las facturas de venta emitidas en el mes y sus notas de crédito, con el detalle de IVA débito fiscal de cada documento.

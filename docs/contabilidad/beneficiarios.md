@@ -45,14 +45,14 @@ Los pasos para crear un nuevo beneficiario son:
 
 - **Nombre**: nombre de la persona o empresa.
 - **Referencia**: nombre común o apodo con el que identifica al beneficiario.
-- **Proveedor**: marcar si el beneficiario es proveedor de bienes o servicios.
-- **Tipo de Proveedor**: al marcar "Proveedor", elegir si es "Proveedor de Bienes" o "Proveedor de Servicios".
-- **Cliente**: marcar si el beneficiario es cliente.
+- **Proveedor**: seleccione "Sí" si el beneficiario es proveedor de bienes o servicios; "No" en caso contrario.
+- **Tipo de Proveedor**: al seleccionar "Sí" en "Proveedor", elegir si es "Proveedor de Bienes" o "Proveedor de Servicios".
+- **Cliente**: seleccione "Sí" si el beneficiario es cliente; "No" en caso contrario.
 - **Categoría de Beneficiario**: clasificación del beneficiario (ej. nacional, extranjero, empleado, etc.).
 - **NIT**: número de identificación tributaria.
 - **Moneda**: moneda en la que opera el beneficiario.
 - **Proyectos**: proyectos para clasificar y filtrar al beneficiario.
-- **Término de Pago Predeterminado**: plazo de pago que se asigna automáticamente en transacciones. Se muestra al marcar "Cliente".
+- **Término de Pago Predeterminado**: plazo de pago que se asigna automáticamente en transacciones. Se muestra al seleccionar "Sí" en "Cliente".
 - **CUI**: documento personal de identificación (para personas individuales).
 
 ### Datos fiscales

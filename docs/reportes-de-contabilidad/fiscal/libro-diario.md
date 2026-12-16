@@ -1,7 +1,7 @@
 ---
 title: "Libro Diario"
 sidebar_label: "Libro Diario"
-sidebar_position: 13
+sidebar_position: 15
 ---
 
 Si quiere recorrer la contabilidad de su empresa transacción por transacción, o revisar el detalle de una operación de una fecha específica, el libro diario es el lugar para empezar. Aquí se anotan todas las operaciones por día y en orden cronológico.

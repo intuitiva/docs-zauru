@@ -48,14 +48,14 @@ Si quiere saber en todo momento cuánto dinero entra, cuánto sale y dónde est�
 
 ## Libros fiscales y reportes
 
-17. **[Balance General](/reportes-de-contabilidad/balance-general)**: reporte multi-mes de activos, pasivos y capital, con desglose por moneda, liquidez y grupos de cuenta. Incluye balance en moneda local con generación asíncrona.
-18. **[Estado de Resultados](/reportes-de-contabilidad/estado-resultados)**: reporte de ingresos, costos y gastos para un período, con utilidad bruta y neta por moneda, versión por grupos de cuenta.
-19. **[Flujo de Efectivo](/reportes-de-contabilidad/flujos-de-caja)**: estado de flujo de efectivo mensual que muestra cambios en activos líquidos, cuentas por cobrar/pagar y movimientos de capital.
-20. **[Libro de Ventas](/reportes-de-contabilidad/libro-de-ventas)**: reporte fiscal mensual de facturas emitidas, con desglose de bienes, servicios, exportaciones, IVA y otros impuestos. Incluye versiones consolidada, sin impuestos y diaria.
-21. **[Libro de Compras](/reportes-de-contabilidad/libro-de-compras)**: reporte fiscal mensual de compras, con versiones estándar y para El Salvador, generación asíncrona.
-22. **[Libro Diario](/reportes-de-contabilidad/libro-diario)**: registro cronológico de todas las transacciones del mes, con versión consolidada y generación de Excel en segundo plano.
-23. **[Libro Mayor](/reportes-de-contabilidad/libro-mayor)**: mayor contable por cuenta para un mes, con generación asíncrona y versión diaria.
-24. **[Balanza de Comprobación](/reportes-de-contabilidad/balanza-de-comprobacion)**: sumas y saldos de todas las cuentas para un rango de fechas personalizado.
+17. **[Balance General](/reportes-de-contabilidad/fiscal/balance-general)**: reporte multi-mes de activos, pasivos y capital, con desglose por moneda, liquidez y grupos de cuenta. Incluye balance en moneda local con generación asíncrona.
+18. **[Estado de Resultados](/reportes-de-contabilidad/fiscal/estado-resultados)**: reporte de ingresos, costos y gastos para un período, con utilidad bruta y neta por moneda, versión por grupos de cuenta.
+19. **[Flujo de Efectivo](/reportes-de-contabilidad/fiscal/flujos-de-caja)**: estado de flujo de efectivo mensual que muestra cambios en activos líquidos, cuentas por cobrar/pagar y movimientos de capital.
+20. **[Libro de Ventas](/reportes-de-contabilidad/fiscal/libro-de-ventas)**: reporte fiscal mensual de facturas emitidas, con desglose de bienes, servicios, exportaciones, IVA y otros impuestos. Incluye versiones consolidada, sin impuestos y diaria.
+21. **[Libro de Compras](/reportes-de-contabilidad/fiscal/libro-de-compras)**: reporte fiscal mensual de compras, con versiones estándar y para El Salvador, generación asíncrona.
+22. **[Libro Diario](/reportes-de-contabilidad/fiscal/libro-diario)**: registro cronológico de todas las transacciones del mes, con versión consolidada y generación de Excel en segundo plano.
+23. **[Libro Mayor](/reportes-de-contabilidad/fiscal/libro-mayor)**: mayor contable por cuenta para un mes, con generación asíncrona y versión diaria.
+24. **[Balanza de Comprobación](/reportes-de-contabilidad/fiscal/balanza-de-comprobacion)**: sumas y saldos de todas las cuentas para un rango de fechas personalizado.
 25. **[Reportes por etiqueta](/reportes-de-contabilidad)**: gastos mensuales, acumulados, por proveedor, por documento fuente, balance etiquetado, y versiones por categoría de etiqueta.
 26. **[Reportes de cuenta](/reportes-de-contabilidad)**: balance mensual de cuenta, movimientos de beneficiario en cuenta, partidas no conciliadas, activos correlativos imprimibles.
 

@@ -1,7 +1,7 @@
 ---
 title: "Libro de Ventas diario"
 sidebar_label: "Libro de Ventas diario"
-sidebar_position: 11
+sidebar_position: 12
 ---
 
 Si quiere revisar cómo se vendió en un día en particular —por ejemplo, para cuadrar la caja al cierre de la jornada o revisar la facturación de una fecha específica—, este reporte le muestra la información del libro de ventas día por día.

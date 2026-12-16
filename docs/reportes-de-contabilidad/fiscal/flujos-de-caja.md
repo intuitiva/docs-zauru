@@ -1,7 +1,7 @@
 ---
 title: "Flujo de Caja"
 sidebar_label: "Flujo de Caja"
-sidebar_position: 15
+sidebar_position: 6
 ---
 
 ¿Se ha preguntado por qué su caja no refleja las ganancias del mes, o cuánto efectivo tendrá disponible a fin de mes? El flujo de caja le muestra el conjunto de entradas y salidas de caja o efectivo en un periodo dado, para que entienda cómo se mueve realmente su dinero.

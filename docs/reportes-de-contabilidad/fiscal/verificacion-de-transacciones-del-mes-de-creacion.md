@@ -1,7 +1,7 @@
 ---
 title: "Conciliación Bancaria"
 sidebar_label: "Conciliación Bancaria"
-sidebar_position: 37
+sidebar_position: 19
 ---
 
 El reporte "Conciliación Bancaria" muestra las transacciones de una cuenta creadas en el mes seleccionado e indica cuáles se verificaron en ese mismo mes.

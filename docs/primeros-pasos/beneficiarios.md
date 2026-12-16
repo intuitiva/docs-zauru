@@ -27,13 +27,13 @@ Un beneficiario puede ser proveedor, cliente o ambos:
 
 - **Proveedor**: beneficiario al que le compra. Puede ser proveedor de bienes o de servicios; los proveedores de servicios se usan en el libro de compras.
 - **Cliente**: beneficiario al que le vende.
-- **Cliente y proveedor**: marque ambas casillas.
+- **Cliente y proveedor**: seleccione "Sí" en ambos campos.
 
-Las casillas "Proveedor" y "Cliente" se marcan al crear el beneficiario.
+Los campos "Proveedor" y "Cliente" se seleccionan al crear el beneficiario.
 
 <figure>
 
-![Casillas Proveedor y Cliente del formulario](/img/primeros-pasos/beneficiarios-2.png)
+![Campos Proveedor y Cliente del formulario](/img/primeros-pasos/beneficiarios-2.png)
 
 <figcaption><a href="https://app.zauru.com/settings/payees/new">{"https://app.zauru.com/settings/payees/new"}</a></figcaption>
 </figure>

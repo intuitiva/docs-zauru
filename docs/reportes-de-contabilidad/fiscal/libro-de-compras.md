@@ -1,7 +1,7 @@
 ---
 title: "Libro de Compras"
 sidebar_label: "Libro de Compras"
-sidebar_position: 12
+sidebar_position: 13
 ---
 
 Cada mes, al preparar la declaración del IVA, su contador necesita el detalle de todo lo que la empresa compró y gastó. El libro de compras le entrega ese detalle, con el IVA crédito fiscal y los impuestos extra de cada documento, listo para revisar y compartir.
@@ -39,7 +39,7 @@ Es un reporte fiscal que lista las compras y gastos del mes que tienen proveedor
 - Impuestos extra configurados (hasta tres).
 - Total.
 
-El libro de compras utiliza las cuentas configuradas en [Configuraciones](../contabilidad/configuraciones) para identificar gastos de combustible, impuestos al combustible y otros impuestos extra.
+El libro de compras utiliza las cuentas configuradas en [Configuraciones](/contabilidad/configuraciones) para identificar gastos de combustible, impuestos al combustible y otros impuestos extra.
 
 **Generación asíncrona**: el reporte se genera en segundo plano. El sistema mostrará el progreso y, al finalizar, permitirá consultarlo en pantalla y descargar el Excel.
 
