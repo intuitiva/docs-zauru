@@ -1,7 +1,7 @@
 ---
 title: "Eficiencia de las Ordenes de Producción"
 sidebar_label: "Eficiencia de las Ordenes de Producción"
-sidebar_position: 4
+sidebar_position: 1
 ---
 
 ¿Quiere saber qué tan cerca estuvo cada orden de producción de lo planificado? Este reporte compara, para cada orden cerrada, la materia prima que se consumió con el resultado que se obtuvo. Le sirve cuando una orden gastó más de la cuenta o cuando quiere evaluar cómo rindió la planta en un período.

@@ -20,6 +20,6 @@ Para acceder a los reportes:
 
 ## Grupos de reportes
 
-- **[Materias Primas](/reportes-de-produccion/grupo-materias-primas)**: Materias primas necesarias para las órdenes planificadas.
-- **[Ordenes de Trabajo](/reportes-de-produccion/grupo-ordenes-de-trabajo)**: Detalles y consumos de las órdenes de trabajo cerradas, por etiqueta.
-- **[Ordenes de Producción](/reportes-de-produccion/grupo-ordenes-de-produccion)**: Eficiencia, órdenes finalizadas y productos terminados por responsable.
+- **[Materias Primas](/reportes-de-produccion/materias-primas)**: Materias primas necesarias para las órdenes planificadas.
+- **[Ordenes de Trabajo](/reportes-de-produccion/ordenes-de-trabajo)**: Detalles, consumos, costos e ingresos de las órdenes de trabajo cerradas, por proyecto o grupo de proyecto.
+- **[Ordenes de Producción](/reportes-de-produccion/ordenes-de-produccion)**: Eficiencia, órdenes finalizadas y productos terminados por responsable.
