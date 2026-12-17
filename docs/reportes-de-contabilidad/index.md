@@ -8,11 +8,10 @@ sidebar_position: 0
 
 ## Grupos de reportes
 
-- **[Estados financieros y libros](/reportes-de-contabilidad/grupo-estados-financieros-y-libros)**: Balance general, estado de resultados, flujo de caja y libros contables.
-- **[Proyectos](/reportes-de-contabilidad/grupo-proyectos)**: Gastos e ingresos por proyecto, proveedor, categoría y documento.
-- **[Gastos](/reportes-de-contabilidad/grupo-gastos)**: Gastos fiscales mensuales y gastos por proveedor y cuenta.
-- **[Gastos e ingresos por proyecto](/reportes-de-contabilidad/grupo-etiquetas)**: movimientos agrupados por proyecto, proveedor o categoría de beneficiario.
-- **[Grupos de Proyectos](/reportes-de-contabilidad/grupo-categorias-de-etiquetas)**: resultados consolidados por grupo de proyectos.
-- **[Beneficiarios](/reportes-de-contabilidad/grupo-beneficiarios)**: Movimientos y pagos pendientes de proveedores o clientes en una cuenta.
-- **[General](/reportes-de-contabilidad/grupo-general)**: transacciones correlativas para ubicar comprobantes.
-- **[Auditoría del sistema](/reportes-de-contabilidad/grupo-auditoria-del-sistema)**: Transacciones de una cuenta en el mes, con su estado de verificación y su saldo.
+- **[Fiscal](/reportes-de-contabilidad/fiscal)**: Balance general, estado de resultados, flujo de caja y libros contables.
+- **[General](/reportes-de-contabilidad/general)**: Transacciones correlativas, pagos pendientes y movimientos de beneficiario.
+- **[Gastos](/reportes-de-contabilidad/gastos)**: Gastos mensuales, gastos fiscales y gastos por proveedor y cuenta.
+- **[Centros de Costo](/reportes-de-contabilidad/centros-de-costo)**: Estado de resultados y detalles de gastos por centro de costo.
+- **[Proyectos](/reportes-de-contabilidad/proyectos)**: Gastos e ingresos por proyecto, proveedor, categoría y documento.
+- **[Grupos de Proyectos](/reportes-de-contabilidad/grupos-de-proyectos)**: Resultados consolidados por grupo de proyectos.
+- **[Auditar Sistema](/reportes-de-contabilidad/auditar-sistema)**: Corregir balance inicial de las cuentas y asientos contables desbalanceados.

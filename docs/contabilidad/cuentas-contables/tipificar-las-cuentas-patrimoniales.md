@@ -12,7 +12,7 @@ El balance general se arma con las cuentas patrimoniales: activos, pasivos y cap
 2. **Pasivos** (tipo 2): deudas u obligaciones, como cuentas por pagar, préstamos e impuestos por pagar.
 3. **Capital** (tipo 5): aportes de los socios y resultados acumulados.
 
-Las tres son cuentas patrimoniales: se reportan en el [Balance General](/reportes-de-contabilidad/balance-general) y no en el estado de resultados.
+Las tres son cuentas patrimoniales: se reportan en el [Balance General](/reportes-de-contabilidad/fiscal/balance-general) y no en el estado de resultados.
 
 <figure>
 

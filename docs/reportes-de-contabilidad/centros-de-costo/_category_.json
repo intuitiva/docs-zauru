@@ -1,0 +1,10 @@
+{
+  "label": "Centros de Costo",
+  "position": 4,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "doc",
+    "id": "reportes-de-contabilidad/centros-de-costo/index"
+  }
+}
