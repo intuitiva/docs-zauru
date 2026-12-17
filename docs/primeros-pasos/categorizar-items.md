@@ -22,9 +22,12 @@ Los pasos para crear una categoría de ítems son los siguientes:
 <figcaption><a href="https://app.zauru.com/settings/items/item_categories">{"https://app.zauru.com/settings/items/item_categories"}</a></figcaption>
 </figure>
 
-5. Colocar el nombre de la categoría de ítems.
-6. Colocar una nota sobre la categoría de ítems. (opcional)
-7. Presionar "Crear categoría de item".
+5. Indicar si la categoría está activa (Sí/No).
+6. Colocar el nombre de la categoría de ítems.
+7. Seleccionar un color para la categoría. (opcional)
+8. Elegir la súper categoría de item a la que pertenece. (opcional)
+9. Colocar una nota sobre la categoría de ítems. (opcional)
+10. Presionar "Crear categoría de item".
 
 <figure>
 
@@ -32,6 +35,15 @@ Los pasos para crear una categoría de ítems son los siguientes:
 
 <figcaption><a href="https://app.zauru.com/settings/items/item_categories/new">{"https://app.zauru.com/settings/items/item_categories/new"}</a></figcaption>
 </figure>
+
+El formulario de categoría de ítems muestra los siguientes campos:
+
+- **¿Activa?**: indica si la categoría está activa para uso. Al desactivarla se desactivan también sus ítems y paquetes asociados.
+- **Nombre**: nombre de la categoría de ítems (obligatorio).
+- **Color**: color de la categoría (opcional).
+- **Súper categoría de item**: súper categoría a la que pertenece la categoría (opcional).
+- **Notas**: nota sobre la categoría de ítems (opcional).
+- **Imagen**: imagen de la categoría (opcional).
 
 Luego de crear la categoría de ítems deberá asignarla al ítem o ítems que desea categorizar. La forma de hacerlo es la siguiente:
 
