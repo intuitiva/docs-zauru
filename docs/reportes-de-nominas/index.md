@@ -13,7 +13,7 @@ Para acceder a los reportes:
 
 ## Grupos de reportes
 
-- **[Destajos](/reportes-de-nominas/grupo-destajos)**: Valores, costos y tareas de destajo por empleado, fecha y tipo.
-- **[Ejecuciones de Nómina](/reportes-de-nominas/grupo-corridas-de-nomina)**: Cálculo por empleado, cuentas contables, historial, libro de salarios y contratos.
-- **[Incidentes](/reportes-de-nominas/grupo-incidencias)**: Incidencias por tipo y estado en un período.
-- **[Auditar Sistema](/reportes-de-nominas/grupo-auditoria-del-sistema)**: Totales sin conciliar, partidas contables faltantes en destajos e incidencias no descontadas correctamente.
+- **[Destajos](/reportes-de-nominas/destajos)**: Valores, costos y tareas de destajo por empleado, fecha y tipo.
+- **[Ejecuciones de Nómina](/reportes-de-nominas/ejecuciones-de-nomina)**: Cálculo por empleado, cuentas contables, historial, libro de salarios y contratos.
+- **[Incidentes](/reportes-de-nominas/incidentes)**: Incidencias por tipo y estado en un período.
+- **[Auditar Sistema](/reportes-de-nominas/auditar-sistema)**: Totales sin conciliar, partidas contables faltantes en destajos e incidencias no descontadas correctamente.

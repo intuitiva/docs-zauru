@@ -49,7 +49,7 @@ Cuando llega la quincena o fin de mes, este módulo resuelve todo lo relacionado
 
 22. **Reportes de destajos**: valores semanales por empleado, costos semanales por tipo, tareas por empleado en rango de fechas, empleados por tarea, matriz de empleados x tipos de destajo, cantidades diarias y costos de destajos en la nómina.
 23. **Reportes de nómina**: consolidado de nóminas con desglose de beneficios y deducciones, desglose diario, historial de empleado entre fechas (consolidado y detallado), totales de beneficios/deducciones por agencia.
-24. **Reportes de conciliación contable**: destajos sin partida, nóminas sin partida, totales de pago sin conciliar, totales de costo sin conciliar, partidas faltantes en destajos e incidencias no descontadas correctamente.
+24. **Reportes de conciliación contable**: totales de pago sin conciliar, totales de costo sin conciliar, partidas faltantes en destajos e incidencias no descontadas correctamente.
 25. **Libro de salarios**: reporte completo de salarios por empleado en un rango de fechas.
 26. **Incidencias por tipo**: listado de incidencias agrupadas por tipo entre fechas.
 
