@@ -31,7 +31,7 @@ curl -v \
   https://app.zauru.com/access_control/billings.json
 ```
 
-Devuelve en JSON un arreglo con las cuotas de pago de la entidad seleccionada por el usuario:
+Devuelve, con HTTP `200 OK`, un arreglo en JSON con las cuotas de pago de la entidad seleccionada por el usuario:
 
 ```json
 [
@@ -60,7 +60,7 @@ curl -v \
   https://app.zauru.com/access_control/billings/1.json
 ```
 
-Devuelve en JSON el pago correspondiente al ID indicado en la URL (`1` en el ejemplo). Los datos corresponden a la entidad seleccionada por el usuario.
+Devuelve, con HTTP `200 OK`, el pago en JSON correspondiente al ID indicado en la URL (`1` en el ejemplo). Los datos corresponden a la entidad seleccionada por el usuario.
 
 ```json
 {
@@ -108,7 +108,7 @@ Crea el pago y devuelve la cuota generada con HTTP `201 Created`:
 }
 ```
 
-El monto, el período y la cantidad de suscripciones se calculan automáticamente a partir de su contrato actual, y la referencia se registra como `temp`. Si la cuota no es válida, devuelve los errores del modelo con HTTP `422 Unprocessable Entity`.
+El monto, el período y la cantidad de suscripciones se calculan automáticamente a partir de su contrato actual; la referencia de la cuota creada siempre es `temp`. Si la cuota no es válida, devuelve los errores del modelo con HTTP `422 Unprocessable Entity`.
 
 ### Exportar facturaciones
 ```bash

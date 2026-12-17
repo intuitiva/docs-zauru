@@ -106,6 +106,8 @@ Devuelve en JSON el listado de membresías de la entidad seleccionada por el usu
 ]
 ```
 
+El campo `licenses_count` indica la cantidad de licencias (aplicaciones) asignadas a la membresía.
+
 ### Obtener detalle de un contrato
 ```bash
 curl -v \
@@ -146,7 +148,7 @@ curl -v \
   https://app.zauru.com/access_control/contracts/1.json
 ```
 
-La API devuelve `200 OK` sin cuerpo después del intento de eliminación. Una membresía con cuotas asociadas no se elimina, aunque la API devuelva `200 OK`.
+La API devuelve `200 OK` sin cuerpo después del intento de eliminación, aunque no indica si la membresía se borró. Una membresía con cuotas asociadas no se elimina; para confirmarlo, consulte el detalle o el listado de contratos. Si la membresía no tiene cuotas, se elimina junto con sus licencias.
 
 ### Exportar contratos
 ```bash
