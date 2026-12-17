@@ -1,7 +1,7 @@
 ---
 title: "Envíos de Producción"
 sidebar_label: "Envíos de Producción"
-sidebar_position: 7
+sidebar_position: 1
 ---
 
 Al finalizar el mes, este reporte le ofrece un panorama completo de la producción: todas las producciones del mes, agrupadas por empleado. Úselo para ver quién produjo qué y cuánto contribuyó cada uno al resultado del mes.
@@ -15,7 +15,7 @@ Para generar el reporte:
 
 **Filtros**:
 
-- **"Mes"** y **"Año"**: seleccione el periodo a consultar.
+- **"Mes"** y **"Año"**: seleccione el período a consultar.
 
 **Columnas**: "Solicitante" y "Envíos".
 

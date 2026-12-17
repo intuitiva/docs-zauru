@@ -1,7 +1,7 @@
 ---
 title: "Detalles de los envíos hacia producción en el mes"
 sidebar_label: "Detalles de los envíos hacia producción en el mes"
-sidebar_position: 10
+sidebar_position: 4
 ---
 
 Antes de producir, los insumos tienen que llegar a la bodega virtual de Producción. Este reporte le muestra todo lo que ingresó a producción durante el mes, para que sepa con qué materiales contó su equipo y de qué bodega provino cada envío.
@@ -10,7 +10,7 @@ Para generar el reporte:
 
 <figure>
 
-![Formulario de filtros del reporte Detalle de envios hacia produccion (mes y año)](/img/reportes-de-inventarios/detalle-de-envios-hacia-produccion-2.png)
+![Formulario de filtros del reporte Detalle de envíos hacia producción (mes y año)](/img/reportes-de-inventarios/detalle-de-envios-hacia-produccion-2.png)
 
 <figcaption><a href="https://app.zauru.com/inventories/reports/monthly_shipment_details_to_production">{"https://app.zauru.com/inventories/reports/monthly_shipment_details_to_production"}</a></figcaption>
 </figure>
@@ -22,10 +22,10 @@ Para generar el reporte:
 
 **Filtros**:
 
-- **Mes** y **Año**: periodo a consultar.
+- **Mes** y **Año**: período a consultar.
 
 **Columnas**: ID, "Reservación #", "Beneficiario", "Referencia", "Necesita Transporte", "Entregado el", "Origen", "Solicitante", "Código", "Item", "Cantidad", "Referencia".
 
-**Exportacion**: disponible en formato XLS.
+**Exportación**: disponible en formato XLS.
 
 Con este detalle podrá verificar qué materiales llegaron a producción y desde dónde, y conciliar sus entregas internas del mes.

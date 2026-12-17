@@ -1,0 +1,10 @@
+{
+  "label": "Producción",
+  "position": 1,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "doc",
+    "id": "reportes-de-inventarios/produccion/index"
+  }
+}

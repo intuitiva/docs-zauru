@@ -1,7 +1,7 @@
 ---
-title: "Ultimos Movimientos por Bodega"
-sidebar_label: "Ultimos Movimientos por Bodega"
-sidebar_position: 12
+title: "Últimos Movimientos por Bodega"
+sidebar_label: "Últimos Movimientos por Bodega"
+sidebar_position: 4
 ---
 
 Cuando quiere saber qué está pasando en su bodega sin revisar cientos de movimientos, este reporte le muestra el último movimiento registrado de cada producto. Así descubre en segundos si un producto se movió hace poco o si lleva tiempo sin actividad.
@@ -9,7 +9,7 @@ Cuando quiere saber qué está pasando en su bodega sin revisar cientos de movim
 Para generar el reporte:
 
 1. Ir a "Inventarios" > "Reportes".
-2. Seleccionar "Ultimos movimientos por bodega".
+2. Seleccionar "Últimos movimientos por bodega".
 3. Seleccionar la "Bodega" y la "Fecha límite".
 4. Presionar "Cambiar".
 
@@ -29,20 +29,20 @@ Para generar el reporte:
 
 **Funcionamiento**:
 
-- La primera vez que consulta este reporte, se inicia la generacion en segundo plano.
+- La primera vez que consulta este reporte, se inicia la generación en segundo plano.
 - Puede monitorear el progreso en pantalla.
-- Una vez generado, el reporte queda disponible en cache durante un dia.
+- Una vez generado, el reporte queda disponible en cache durante un día.
 - Puede refrescar el reporte para regenerarlo con datos actualizados.
 
-**Exportacion**: disponible en formato XLS.
+**Exportación**: disponible en formato XLS.
 
 Es el reporte ideal para un vistazo rápido al estado de su bodega o para detectar productos que llevan demasiado tiempo sin moverse.
 
 ## API (llamadas desde sistemas externos)
 
-### Consultar el estado de generacion del reporte
+### Consultar el estado de generación del reporte
 
-Al abrir la pagina del reporte en el sistema, la generacion en segundo plano se inicia y se obtiene un `zid`. Con ese identificador puede consultar el estado por API:
+Al abrir la página del reporte en el sistema, la generación en segundo plano se inicia y se obtiene un `zid`. Con ese identificador puede consultar el estado por API:
 
 ```bash
 curl -v \
@@ -64,4 +64,4 @@ Esto devolverá un JSON similar a este:
 }
 ```
 
-Los valores posibles de `status` son `pending`, `processing`, `completed`, `failed` y `expired`. El campo `redirect_url` solo aparece cuando el reporte esta listo. Si el `zid` no existe, devuelve `{"status": "not_found"}`.
+Los valores posibles de `status` son `pending`, `processing`, `completed`, `failed` y `expired`. El campo `redirect_url` solo aparece cuando el reporte está listo. Si el `zid` no existe, devuelve `{"status": "not_found"}`.

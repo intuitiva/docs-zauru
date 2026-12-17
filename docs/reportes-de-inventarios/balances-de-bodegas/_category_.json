@@ -1,0 +1,10 @@
+{
+  "label": "Balances de bodegas",
+  "position": 2,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "doc",
+    "id": "reportes-de-inventarios/balances-de-bodegas/index"
+  }
+}

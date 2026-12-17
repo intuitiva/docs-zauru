@@ -1,7 +1,7 @@
 ---
 title: "Items trasladados entre bodegas"
 sidebar_label: "Items trasladados entre bodegas"
-sidebar_position: 11
+sidebar_position: 1
 ---
 
 Cuando transfiere productos entre bodegas, conviene tener un registro claro de lo que se movió cada día. Este reporte le muestra las cantidades diarias de items trasladados entre dos bodegas específicas, para que sepa qué salió de cada una y qué llegó a la otra.
@@ -25,12 +25,12 @@ Para generar el reporte:
 
 - **"Bodega Origen"**: bodega desde donde salen los productos.
 - **"Bodega Destino"**: bodega hacia donde van los productos, o "Todos".
-- **"Fecha de inicio"**: primer día del periodo a consultar.
+- **"Fecha de inicio"**: primer día del período a consultar.
 - **"Días"**: cantidad de días a mostrar, de 1 a 31.
-- **"Fecha"**: "Entregado el (Automátíco)" o "Entrega Estimada (Manual)".
+- **"Fecha"**: "Entregado el (Automático)" o "Entrega Estimada (Manual)".
 
-**Columnas**: "Item", una columna por cada día del periodo con la cantidad movida, "Cantidad Total" y "Costo Total".
+**Columnas**: "Item", una columna por cada día del período con la cantidad movida, "Cantidad Total" y "Costo Total".
 
-**Exportacion**: disponible en formato XLS.
+**Exportación**: disponible en formato XLS.
 
 Con este detalle día a día, las transferencias internas dejan de ser una duda y pasan a ser un registro confiable.

@@ -1,0 +1,10 @@
+{
+  "label": "Existencias",
+  "position": 4,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "doc",
+    "id": "reportes-de-inventarios/existencias/index"
+  }
+}

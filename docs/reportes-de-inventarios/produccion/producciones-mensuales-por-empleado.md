@@ -1,7 +1,7 @@
 ---
 title: "Envíos de Producción por Solicitante"
 sidebar_label: "Envíos de Producción por Solicitante"
-sidebar_position: 6
+sidebar_position: 2
 ---
 
 Este reporte muestra los envíos de producción del solicitante en el mes seleccionado.
